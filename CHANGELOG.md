@@ -2,9 +2,9 @@
 
 ## 0.1.0
 
-The first release: a complete Rust port of [PyBot](https://github.com/huggingface/pybot), in nine languages.
+The first release: a chatbot made of rules, in nine languages, written with reference to [pybot-cn](https://github.com/eust-w/pybot-cn).
 
-- **English**, translated from PyBot function by function; no real difference was found in 76,295 turns.
+- **English**, with rules translated from [PyBot](https://github.com/huggingface/pybot); no real difference was found in 76,295 turns.
 - **Chinese**, ported from [pybot-cn](https://github.com/eust-w/pybot-cn).
 - **Japanese, Korean, Spanish, French, German, Russian and Arabic**, with rules written for this project.
 - Each line is answered in its own language. Names, and questions about capitals and dates, carry over from one language to another.

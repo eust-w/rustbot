@@ -15,9 +15,8 @@
 
 </div>
 
-RustBot is a complete Rust port of [PyBot](https://github.com/huggingface/pybot), a chatbot made of about 640,000 lines of
-hand-written Python rules, with eight more languages. It has no weights and was never trained: every reply comes from a rule
-you can find, read and change.
+RustBot is a chatbot made of rules, written with reference to [pybot-cn](https://github.com/eust-w/pybot-cn). It has no weights
+and was never trained: every reply comes from a rule you can find, read and change.
 
 ## Highlights
 
@@ -26,7 +25,7 @@ you can find, read and change.
 - **Private.** It never uses the network, and forgets the conversation when it ends.
 - **Tiny if you want.** An edition with a single language other than English is about 2 MB and answers in milliseconds.
 - **Explainable.** `-v` names the module behind each reply, and `-s` makes the replies repeatable.
-- **Faithful.** On 76,295 turns, no real difference from the original was found: replies, candidates and memory are the same.
+- **Checked.** English and Chinese were compared with the projects their rules come from, over hundreds of thousands of turns.
 
 ## Install
 
