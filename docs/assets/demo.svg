@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 699" width="860" height="699" role="img" aria-label="A conversation with RustBot in seven languages">
+<style>
+text{font:14.5px ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono","Noto Sans Mono CJK SC",monospace;fill:#d8dee6;white-space:pre}
+.logo{fill:#f0883e;font-weight:700}.user{fill:#58a6ff;font-weight:700}.bot{fill:#f0883e;font-weight:700}
+@keyframes s0{0%,0.00%{opacity:0}1.00%,100%{opacity:1}}.s0{animation:s0 32.0s infinite}@keyframes s1{0%,4.69%{opacity:0}5.69%,100%{opacity:1}}.s1{animation:s1 32.0s infinite}@keyframes s2{0%,9.38%{opacity:0}10.38%,100%{opacity:1}}.s2{animation:s2 32.0s infinite}@keyframes s3{0%,14.06%{opacity:0}15.06%,100%{opacity:1}}.s3{animation:s3 32.0s infinite}@keyframes s4{0%,18.75%{opacity:0}19.75%,100%{opacity:1}}.s4{animation:s4 32.0s infinite}@keyframes s5{0%,23.44%{opacity:0}24.44%,100%{opacity:1}}.s5{animation:s5 32.0s infinite}@keyframes s6{0%,28.12%{opacity:0}29.12%,100%{opacity:1}}.s6{animation:s6 32.0s infinite}@keyframes s7{0%,32.81%{opacity:0}33.81%,100%{opacity:1}}.s7{animation:s7 32.0s infinite}@keyframes s8{0%,37.50%{opacity:0}38.50%,100%{opacity:1}}.s8{animation:s8 32.0s infinite}@keyframes s9{0%,42.19%{opacity:0}43.19%,100%{opacity:1}}.s9{animation:s9 32.0s infinite}@keyframes s10{0%,46.88%{opacity:0}47.88%,100%{opacity:1}}.s10{animation:s10 32.0s infinite}@keyframes s11{0%,51.56%{opacity:0}52.56%,100%{opacity:1}}.s11{animation:s11 32.0s infinite}@keyframes s12{0%,56.25%{opacity:0}57.25%,100%{opacity:1}}.s12{animation:s12 32.0s infinite}@keyframes s13{0%,60.94%{opacity:0}61.94%,100%{opacity:1}}.s13{animation:s13 32.0s infinite}@keyframes s14{0%,65.62%{opacity:0}66.62%,100%{opacity:1}}.s14{animation:s14 32.0s infinite}@keyframes s15{0%,70.31%{opacity:0}71.31%,100%{opacity:1}}.s15{animation:s15 32.0s infinite}@keyframes s16{0%,75.00%{opacity:0}76.00%,100%{opacity:1}}.s16{animation:s16 32.0s infinite}@keyframes s17{0%,79.69%{opacity:0}80.69%,100%{opacity:1}}.s17{animation:s17 32.0s infinite}
+@media (prefers-reduced-motion:reduce){g{animation:none!important}}
+</style>
+<rect width="860" height="699" rx="12" fill="#0d1117" stroke="#30363d"/>
+<circle cx="26" cy="24" r="6" fill="#ff5f57"/><circle cx="46" cy="24" r="6" fill="#febc2e"/><circle cx="66" cy="24" r="6" fill="#28c840"/>
+<text class="logo" x="28" y="74">    ____             __  ____        __</text>
+<text class="logo" x="28" y="92">   / __ \__  _______/ /_/ __ )____  / /_</text>
+<text class="logo" x="28" y="110">  / /_/ / / / / ___/ __/ __  / __ \/ __/</text>
+<text class="logo" x="28" y="128"> / _, _/ /_/ (__  ) /_/ /_/ / /_/ / /_</text>
+<text class="logo" x="28" y="146">/_/ |_|\__,_/____/\__/_____/\____/\__/</text>
+<g class="s0">
+<text x="28" y="180"><tspan class="user">user:</tspan> hi, i&#x27;m Sam</text>
+</g>
+<g class="s1">
+<text x="28" y="201"><tspan class="bot">rustbot:</tspan> Nice to meet you, Sam. What can I help with?</text>
+</g>
+<g class="s2">
+<text x="28" y="230"><tspan class="user">user:</tspan> what&#x27;s 15% of 80?</text>
+</g>
+<g class="s3">
+<text x="28" y="251"><tspan class="bot">rustbot:</tspan> 15% of 80 is 12.</text>
+</g>
+<g class="s4">
+<text x="28" y="280"><tspan class="user">user:</tspan> 我叫什么名字</text>
+</g>
+<g class="s5">
+<text x="28" y="301"><tspan class="bot">rustbot:</tspan> 你叫Sam。</text>
+</g>
+<g class="s6">
+<text x="28" y="330"><tspan class="user">user:</tspan> what&#x27;s the capital of Australia?</text>
+</g>
+<g class="s7">
+<text x="28" y="351"><tspan class="bot">rustbot:</tspan> Canberra, not Sydney: it was purpose-built as the compromise between</text>
+<text x="28" y="372">Sydney and Melbourne.</text>
+</g>
+<g class="s8">
+<text x="28" y="401"><tspan class="user">user:</tspan> et du Canada ?</text>
+</g>
+<g class="s9">
+<text x="28" y="422"><tspan class="bot">rustbot:</tspan> La capitale du Canada est Ottawa.</text>
+</g>
+<g class="s10">
+<text x="28" y="451"><tspan class="user">user:</tspan> じゃあ日本は？</text>
+</g>
+<g class="s11">
+<text x="28" y="472"><tspan class="bot">rustbot:</tspan> 日本の首都は東京です。</text>
+</g>
+<g class="s12">
+<text x="28" y="501"><tspan class="user">user:</tspan> ich kann nicht schlafen, was hilft?</text>
+</g>
+<g class="s13">
+<text x="28" y="522"><tspan class="bot">rustbot:</tspan> Steh immer zur gleichen Zeit auf, nachmittags kein Kaffee mehr und die</text>
+<text x="28" y="543">letzte Stunde kein Bildschirm. Nach 20 Minuten wach liegen lieber aufstehen und</text>
+<text x="28" y="564">etwas Ruhiges tun. Dauert es länger als einen Monat, sprich mit einem Arzt.</text>
+</g>
+<g class="s14">
+<text x="28" y="593"><tspan class="user">user:</tspan> ¿cómo se dice perro en inglés?</text>
+</g>
+<g class="s15">
+<text x="28" y="614"><tspan class="bot">rustbot:</tspan> «perro» en inglés es «dog».</text>
+</g>
+<g class="s16">
+<text x="28" y="643"><tspan class="user">user:</tspan> как меня зовут?</text>
+</g>
+<g class="s17">
+<text x="28" y="664"><tspan class="bot">rustbot:</tspan> Вас зовут Sam.</text>
+</g>
+</svg>

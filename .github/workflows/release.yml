@@ -7,7 +7,7 @@ on:
     tags: ["v*"]
   workflow_dispatch:
   pull_request:
-    paths: [tools/release.sh, .github/workflows/release.yml]
+    paths: [tools/release.sh, .github/workflows/release.yml, install.sh]
 
 permissions:
   contents: read
@@ -21,31 +21,72 @@ defaults:
 
 jobs:
   package:
+    name: ${{ matrix.name || matrix.target }}
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, ubuntu-24.04-arm, macos-latest, windows-latest]
+        # `with` is what builds it, if not the system's own tools, and `run` what runs it, if not the system.
+        include:
+          - { target: x86_64-unknown-linux-musl, os: ubuntu-latest }
+          - { target: aarch64-unknown-linux-musl, os: ubuntu-24.04-arm }
+          - { target: armv7-unknown-linux-musleabihf, os: ubuntu-latest, with: zigbuild, run: qemu-arm }
+          - { target: riscv64gc-unknown-linux-musl, os: ubuntu-latest, with: zigbuild, run: qemu-riscv64 }
+          # Both in one job, because GitHub is short of these machines.
+          - { target: aarch64-apple-darwin x86_64-apple-darwin, name: apple-darwin, os: macos-latest }
+          - { target: x86_64-pc-windows-msvc, os: windows-latest }
+          - { target: aarch64-pc-windows-msvc, os: windows-11-arm }
     runs-on: ${{ matrix.os }}
-    timeout-minutes: 60
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v7
       - name: Check that the tag is the version
         if: github.ref_type == 'tag'
         run: grep -qx "version = \"${GITHUB_REF_NAME#v}\"" Cargo.toml
-      - run: rustup toolchain install "$RUST" --profile minimal && rustup default "$RUST"
-      - run: tools/release.sh
+      - name: Rust
+        run: |
+          rustup toolchain install "$RUST" --profile minimal
+          rustup default "$RUST"
+          rustup target add ${{ matrix.target }}
+      - name: Linux linkers
+        if: runner.os == 'Linux'
+        run: sudo apt-get update -q && sudo apt-get install -yq musl-tools qemu-user
+      - name: Zig
+        if: matrix.with == 'zigbuild'
+        run: |
+          python3 -m venv "$RUNNER_TEMP/zig"
+          "$RUNNER_TEMP/zig/bin/pip" install -q ziglang==0.17.1 cargo-zigbuild==0.25.1
+          echo "$RUNNER_TEMP/zig/bin" >> "$GITHUB_PATH"
+      - name: Rosetta
+        if: runner.os == 'macOS'
+        run: arch -x86_64 /usr/bin/true || softwareupdate --install-rosetta --agree-to-license
+      - name: Build the packages
+        run: for target in ${{ matrix.target }}; do tools/release.sh --target "$target"; done
+        env:
+          CARGO_BUILD: ${{ matrix.with || 'build' }}
       - name: Try the packages
         run: |
           cd dist
-          for archive in *.tar.gz; do
-            tar -xzf "$archive"
-            "${archive%.tar.gz}/rustbot" --version
-            "${archive%.tar.gz}/rustbot" -p "3+5" | grep 8
+          tried=0
+          run="${{ matrix.run }}"
+          for sum in *.sha256; do
+            archive=${sum%.sha256}
+            case $archive in
+              *.zip) 7z x -bso0 "$archive"; bot=${archive%.zip}/rustbot.exe ;;
+              *) tar -xzf "$archive"; bot=${archive%.tar.gz}/rustbot ;;
+            esac
+            case $archive in *x86_64-apple*) run="arch -x86_64" ;; *aarch64-apple*) run= ;; esac
+            $run "$bot" --version
+            $run "$bot" -p "3+5" | grep 8
+            tried=$((tried + 1))
           done
+          set -- ${{ matrix.target }}
+          test "$tried" = $(($# * 10))
       - uses: actions/upload-artifact@v7
         with:
-          name: rustbot-${{ matrix.os }}
-          path: dist/*.tar.gz*
+          name: rustbot-${{ matrix.name || matrix.target }}
+          path: |
+            dist/*.tar.gz*
+            dist/*.zip*
           if-no-files-found: error
 
   draft:
@@ -55,10 +96,20 @@ jobs:
     permissions:
       contents: write
     steps:
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with:
           path: dist
           merge-multiple: true
-      - run: gh release create "$GITHUB_REF_NAME" dist/* --repo "$GITHUB_REPOSITORY" --draft --verify-tag --generate-notes
+      - name: One list of checksums
+        run: |
+          cd dist
+          cat *.sha256 | tr -d '\r' | sed 's/ \*/  /' | sort -k 2 > SHA256SUMS
+          rm *.sha256
+          test "$(wc -l < SHA256SUMS)" = 80
+          sha256sum -c --quiet SHA256SUMS
+      - name: What is new
+        run: awk -v v="${GITHUB_REF_NAME#v}" '/^## /{on = $2 == v; next} on' CHANGELOG.md > notes.md && test -s notes.md
+      - run: gh release create "$GITHUB_REF_NAME" dist/* --repo "$GITHUB_REPOSITORY" --draft --verify-tag --title "RustBot $GITHUB_REF_NAME" --notes-file notes.md
         env:
           GH_TOKEN: ${{ github.token }}
