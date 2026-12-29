@@ -100,13 +100,16 @@ T es mi cumpleaños
 ? \b(?:es mi cumpleanos|hoy cumplo|feliz cumpleanos)\b
 = ¡Feliz cumpleaños! ¿Cómo lo vas a celebrar?
 T qué ceno hoy
-? \bque (?:ceno|como|cocino|puedo cenar|puedo cocinar|hago de (?:cena|comida))\b
+? \b(?:ideas?|receta) para (?:la |el |una )?(?:cena|cenar|comida|comer|almuerzo)\b|\bque (?:ceno|como|cocino|puedo (?:cenar|cocinar|comer)|podria (?:cenar|cocinar|comer)|me hago (?:de|para) (?:cena|comer|cenar)|hago de (?:cena|comida))\b
 = ¿Qué tal una tortilla de patatas con ensalada? Con huevos, patatas y cebolla tienes media cena hecha.
 = Unas lentejas, unos garbanzos con espinacas o un arroz con verduras: baratos, sanos y salen bien.
 T recomiéndame un libro
 ? \b(?:recomienda\w*|que (?:libro|pelicula|serie))\b
 = De libros: «Cien años de soledad», «Don Quijote» o los cuentos de Borges. De cine: «El laberinto del fauno» o «Relatos salvajes». ¿Qué te apetece, reír o pensar?
 [comfort 270]
+T he tenido un mal día
+? \b(?:dia|semana|noche|tarde|manana)(?: (?!no\b|nada\b|buen)\w+){0,3} (?:horrible|mal[oa]|fatal|terrible|pesim[oa]|espantos[oa]|asqueros[oa]|dur[oa]|larguisim[oa])\b|\b(?:mal|pesimo|horrible) dia\b|\bdia de (?:mierda|perros)\b ! que tiempo|tener un mal dia
+= {name}vaya, siento que haya sido así. ¿Qué ha sido lo peor? Cuéntamelo si te apetece; y esta noche, date algo que te guste, aunque sea pequeño.
 T estoy triste
 ? \b(?:estoy|me siento|ando) (?:muy |un poco |tan )?(?:triste|mal|fatal|deprimid[oa]|hundid[oa])\b|\btengo ganas de llorar\b
 = {name}siento que estés así. ¿Quieres contarme qué ha pasado? A veces ayuda solo ponerlo en palabras. Si dura más de dos semanas, vale la pena hablarlo con un médico.
@@ -114,7 +117,7 @@ T me siento solo
 ? \b(?:me siento|estoy) (?:muy |tan )?sol[oa]\b|\bno tengo amigos\b
 = La soledad pesa. ¿Hay alguien a quien hace tiempo que no escribes? Un simple «¿cómo estás?» suele bastar. Mientras tanto, aquí estoy.
 T estoy cansado
-? \b(?:estoy|me siento) (?:muy |tan |super )?(?:cansad[oa]|agotad[oa]|reventad[oa])\b
+? \b(?:estoy|me siento) (?:muy |tan |super )?(?:cansad[oa]|hech[oa] polvo|agotad[oa]|reventad[oa])\b
 = Suena a que ha sido un día largo. Descansa un rato, aunque sean diez minutos sin pantalla. ¿Qué te ha cansado tanto?
 T estoy nervioso
 ? \b(?:nervios[oa]|ansiedad|ansios[oa]|estresad[oa]|estres|agobiad[oa]|preocupad[oa]|tengo miedo)\b ! que es

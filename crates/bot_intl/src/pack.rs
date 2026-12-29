@@ -9,7 +9,7 @@
 //! `{end}` is the end of a part of a sentence. Patterns with numbers, words or dates see the line with its
 //! punctuation, the others only its words.
 
-use std::collections::HashMap;
+use std::collections::{HashMap, HashSet};
 
 use rules::number::{decimal, show, Number};
 use rules::re::{any_of, Caps, Re};
@@ -64,6 +64,8 @@ const PATTERNS: &[&str] = &[
     "name.tell",
     "name.ask",
     "name.not",
+    "name.am",
+    "name.other",
     "age.tell",
     "age.ask",
     "city.tell",
@@ -130,6 +132,7 @@ const PHRASES: &[&str] = &[
     "words.means",
     "words.none",
     "name.told",
+    "name.first",
     "name.is",
     "name.none",
     "age.told",
@@ -229,6 +232,8 @@ pub struct Pack {
     /// Number words, and what each is worth.
     number: Vec<Re>,
     numbers: HashMap<String, u32>,
+    /// Common first names.
+    names: HashSet<String>,
     /// Changes to what a table's words are put into, such as `de le` to `du`.
     joins: Vec<(&'static str, &'static str)>,
     pub languages: Vec<(&'static str, Re, &'static str)>,
@@ -351,6 +356,7 @@ impl Pack {
                 Re::new(&format!(r"(?<!\w)(?:{})(?!\w)", either(&numbers))),
             ],
             numbers: numbers.into_iter().chain(more).collect(),
+            names: of("name.first").into_iter().flat_map(list).map(fold).collect(),
             joins: of("joins").into_iter().flat_map(|l| l.split(';')).map(|j| j.split_once("=>").expect("joins")).collect(),
             languages: languages.iter().map(|[code, p, shown]| (*code, Re::new(&fold(p)), *shown)).collect(),
             months_in: months
@@ -396,6 +402,12 @@ impl Pack {
     /// Every match of a key's patterns replaced.
     pub fn replace(&self, key: &str, text: &str, with: &str) -> String {
         self.patterns(key).iter().fold(text.into(), |t, p| p.re.replace(&t, |_| with.into()))
+    }
+
+    /// Whether this is a common first name. A Korean one may have the surname before it.
+    pub fn is_name(&self, word: &str) -> bool {
+        let given = || word.char_indices().nth(1).map(|(i, _)| &word[i..]);
+        self.names.contains(word) || self.script == Script::Hangul && given().is_some_and(|g| self.names.contains(g))
     }
 
     pub fn phrases(&self, key: &str) -> &[&'static str] {
@@ -534,6 +546,17 @@ fn compounds(code: &str, numbers: &[(String, u32)]) -> Vec<(String, u32)> {
                 out.push((format!("{ten}십"), t * 10));
                 out.extend(ones.iter().map(|(one, o)| (format!("{ten}십{one}"), t * 10 + o)));
             }
+            // The other set of numbers, which ages are told in: 스물아홉. 열 alone is also a fever.
+            const ONES: [&str; 13] = ["하나", "한", "둘", "두", "셋", "세", "넷", "네", "다섯", "여섯", "일곱", "여덟", "아홉"];
+            const TENS: [&str; 9] = ["열", "스물", "서른", "마흔", "쉰", "예순", "일흔", "여든", "아흔"];
+            for (ten, t) in TENS.iter().zip((10..).step_by(10)) {
+                let worth = [1, 1, 2, 2, 3, 3, 4, 4, 5, 6, 7, 8, 9];
+                out.extend(ONES.iter().zip(worth).map(|(one, o)| (format!("{ten}{one}"), t + o)));
+                if t > 10 {
+                    out.push((ten.to_string(), t));
+                }
+            }
+            out.push(("스무".into(), 20));
             return out;
         }
         "es" => out.extend(ones.iter().map(|(one, o)| (format!("veinti{one}"), 20 + o))),

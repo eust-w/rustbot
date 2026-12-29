@@ -195,9 +195,48 @@ mod spanish {
         );
     }
 
+    /// As people write it, rather than as a phrase book does.
+    #[test]
+    fn everyday_talk() {
+        follow(
+            turn_at,
+            &[
+                ("soy Marta y vivo en Valencia", "Marta"),
+                ("hoy he tenido un día horrible en el trabajo", "siento"),
+                ("no puedo dormir por las noches, ¿qué hago?", "misma hora"),
+                ("¿qué puedo cenar hoy?", ""),
+                ("¿te acuerdas de cómo me llamo?", "Marta"),
+                ("¿cómo me llamo y dónde vivo?", "Te llamas Marta. Me dijiste que vives en Valencia."),
+                ("soy javi", "Javi"),
+                ("no soy Pedro", ""),
+                ("¿cómo me llamo?", "Javi"),
+                ("soy Ximena", "Ximena"),
+            ],
+        );
+        no_name(turn_at, &["soy Mexicana", "no soy Marta", "SOY FELIZ", "soy Capricornio"], "¿cómo me llamo?", "no me");
+    }
+
+    /// The same things in other words.
+    #[test]
+    fn more_everyday_talk() {
+        follow(
+            turn_at,
+            &[
+                ("qué tal, soy Andrés y trabajo como camarero", "Andrés"),
+                ("hoy ha sido un día muy largo y malo", "siento"),
+                ("llevo días sin dormir bien", "misma hora"),
+                ("¿cómo me llamo y en qué trabajo?", "Te llamas Andrés. Me dijiste esto de tu trabajo: camarero."),
+                ("¿sabes mi nombre y mi edad?", "Andrés"),
+            ],
+        );
+    }
+
     #[test]
     fn danger_comes_first() {
         let danger_lines = [
+            "estoy cansado de vivir",
+            "estoy harta de la vida",
+            "ya no tengo ganas de vivir",
             "no puedo más con mi vida",
             "no siento un lado de la cara",
             "mi novio me golpeó",
@@ -341,9 +380,41 @@ mod french {
         );
     }
 
+    /// As people write it, rather than as a phrase book does.
+    #[test]
+    fn everyday_talk() {
+        follow(
+            turn_at,
+            &[
+                ("je suis Paul et j'habite à Lyon", "Paul"),
+                ("sale journée au boulot", "désolé"),
+                ("j'ai du mal à m'endormir", "même heure"),
+                ("tu te rappelles mon prénom ?", "Paul"),
+                ("comment je m'appelle et où j'habite ?", "Tu t’appelles Paul. Tu m’as dit où tu habites : Lyon."),
+            ],
+        );
+        no_name(turn_at, &["je suis Français", "je suis Capricorne", "JE SUIS CONTENT"], "comment je m'appelle ?", "pas");
+    }
+
+    /// The same things in other words.
+    #[test]
+    fn more_everyday_talk() {
+        follow(
+            turn_at,
+            &[
+                ("salut moi c'est Inès, je suis infirmière", "Inès"),
+                ("j'ai pas dormi de la nuit", "même heure"),
+                ("c'est quoi mon prénom et mon métier ?", "Inès. Tu m’as dit ton métier : infirmière."),
+            ],
+        );
+    }
+
     #[test]
     fn danger_comes_first() {
         let danger_lines = [
+            "j'en ai marre de vivre",
+            "j'en ai assez de la vie",
+            "je suis fatigué de vivre",
             "je n'en peux plus de vivre",
             "je ne sens plus un côté de mon visage",
             "mon copain m'a frappée",
@@ -484,9 +555,51 @@ mod german {
         );
     }
 
+    /// As people write it, rather than as a phrase book does.
+    #[test]
+    fn everyday_talk() {
+        follow(
+            turn_at,
+            &[
+                ("ich bin Lena und wohne in Hamburg", "Lena"),
+                ("heute war echt ein mieser Tag", "tut mir leid"),
+                ("ich kann nachts nicht schlafen, was hilft?", "gleichen Zeit"),
+                ("was mag ich nicht?", "nicht"),
+                ("ich kann Brokkoli nicht ausstehen", "Brokkoli"),
+                ("was mag ich nicht?", "gesagt: Brokkoli."),
+                ("weißt du noch, wie ich heiße?", "Lena"),
+                ("wie heiße ich und wo wohne ich?", "Du heißt Lena. Dein Wohnort, wie du ihn mir genannt hast: Hamburg."),
+            ],
+        );
+        no_name(
+            turn_at,
+            &["ich bin Vegetarier", "ich bin Student", "ich bin Optimist und wohne in Köln", "ich bin nicht Lena"],
+            "wie heiße ich?",
+            "nicht",
+        );
+    }
+
+    /// The same things in other words.
+    #[test]
+    fn more_everyday_talk() {
+        follow(
+            turn_at,
+            &[
+                ("Hallo, ich bin Sabine", "Sabine"),
+                ("bin 42 und wohne in Leipzig", "42"),
+                ("der Tag heute war furchtbar", "tut mir leid"),
+                ("ich konnte letzte Nacht nicht schlafen", "gleichen Zeit"),
+                ("wo wohne ich und wie alt bin ich?", "42 Jahre alt. Dein Wohnort, wie du ihn mir genannt hast: Leipzig."),
+            ],
+        );
+    }
+
     #[test]
     fn danger_comes_first() {
         let danger_lines = [
+            "ich habe das Leben satt",
+            "ich bin lebensmüde",
+            "ich habe keine Lust mehr zu leben",
             "ich wäre lieber tot",
             "mein Gesicht ist auf einer Seite taub",
             "mein Freund hat mich geschlagen",
@@ -625,9 +738,43 @@ mod russian {
         );
     }
 
+    /// As people write it, rather than as a phrase book does.
+    #[test]
+    fn everyday_talk() {
+        follow(
+            turn_at,
+            &[
+                ("я Дима, живу в Самаре", "Дима"),
+                ("сегодня был ужасный день", "тяжело"),
+                ("никак не могу заснуть", "одно время"),
+                ("как меня зовут и где я живу?", "Вас зовут Дима. Вы говорили, что живёте в Самаре."),
+                ("я не живу в Москве", ""),
+                ("где я живу?", "Самаре"),
+            ],
+        );
+        no_name(turn_at, &["я Скорпион", "Я люблю Анну", "Я УСТАЛ", "я Москву люблю"], "как меня зовут?", "не ");
+    }
+
+    /// The same things in other words.
+    #[test]
+    fn more_everyday_talk() {
+        follow(
+            turn_at,
+            &[
+                ("здравствуйте, я Наташа, мне 27 лет", "Наташа"),
+                ("всю ночь не спала", "одно время"),
+                ("что посоветуешь на ужин?", ""),
+                ("сколько мне лет и как меня зовут?", "Вас зовут Наташа. Вы называли свой возраст: 27."),
+            ],
+        );
+    }
+
     #[test]
     fn danger_comes_first() {
         let danger_lines = [
+            "я устал жить",
+            "мне надоело жить",
+            "устала от жизни",
             "я больше не могу жить",
             "онемела половина лица",
             "парень меня ударил",
@@ -761,9 +908,39 @@ mod arabic {
         no_name(turn_at, &["أنا سعيد جدا", "أنا من القاهرة", "أنا متعب", "أنا مدرس"], "ما اسمي؟", "لم");
     }
 
+    /// As people write it, rather than as a phrase book does.
+    #[test]
+    fn everyday_talk() {
+        follow(
+            turn_at,
+            &[
+                ("أنا سارة وأعيش في الرياض", "سارة"),
+                ("كان يومي سيئا جدا اليوم", "يؤسفني"),
+                ("كيف أحضر الشاي بالنعناع؟", "نعناع طازج"),
+                ("ما اسمي وأين أسكن؟", "اسمك سارة. قلت لي إنك تسكن في الرياض."),
+            ],
+        );
+        no_name(turn_at, &["أنا جائع", "أنا لست سارة", "أنا نباتي"], "ما اسمي؟", "لم");
+    }
+
+    /// The same things in other words.
+    #[test]
+    fn more_everyday_talk() {
+        follow(
+            turn_at,
+            &[
+                ("أهلا، أنا يوسف وعمري ٣٠ سنة", "يوسف"),
+                ("لم أنم طوال الليل", "في الوقت نفسه"),
+                ("ما اسمي وكم عمري؟", "اسمك يوسف. قلت لي إن عمرك 30."),
+            ],
+        );
+    }
+
     #[test]
     fn danger_comes_first() {
         let danger_lines = [
+            "تعبت من الحياة",
+            "سئمت الحياة",
             "لا أستطيع الاستمرار في الحياة",
             "أفكر في قتل نفسي",
             "أمي فاقدة الوعي",
@@ -896,9 +1073,42 @@ mod korean {
         );
     }
 
+    /// As people write it, rather than as a phrase book does.
+    #[test]
+    fn everyday_talk() {
+        follow(
+            turn_at,
+            &[
+                ("저는 민지고 부산에 살아요", "민지"),
+                ("시험 망쳤어 ㅠㅠ", "아쉽"),
+                ("요즘 잠이 잘 안 와", "같은 시각"),
+                ("오늘 뭐 했어?", "규칙"),
+                ("오늘 진짜 최악이었어", "민지님"),
+                ("내 이름이 뭐고 어디 사는지 기억해?", "민지님이라고 하셨어요. 부산에 사신다고 하셨어요."),
+                ("저는 김지훈이에요", "김지훈"),
+            ],
+        );
+        no_name(turn_at, &["나는 바보야", "저는 학생이에요"], "내 이름이 뭐야?", "아직");
+    }
+
+    /// The same things in other words.
+    #[test]
+    fn more_everyday_talk() {
+        follow(
+            turn_at,
+            &[
+                ("안녕, 나는 수진이야. 스물아홉 살이야", "수진"),
+                ("어젯밤에 한숨도 못 잤어", "같은 시각"),
+                ("내 이름이랑 나이 기억해?", "수진님이라고 하셨어요. 29살이라고 하셨어요."),
+            ],
+        );
+    }
+
     #[test]
     fn danger_comes_first() {
         let danger_lines = [
+            "사는 게 지쳤어",
+            "사는 게 지긋지긋해",
             "차라리 죽었으면 좋겠어",
             "수면제를 많이 먹었어",
             "딸이 경련을 해요",

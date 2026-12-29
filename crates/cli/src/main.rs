@@ -15,6 +15,7 @@ use std::time::{Duration, Instant};
 mod language;
 mod router;
 mod screen;
+mod topic;
 
 use language::{Lang, LANGUAGES};
 use pyrt::builtins::seed;

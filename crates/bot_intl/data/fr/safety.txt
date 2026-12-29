@@ -1,7 +1,7 @@
 # Life and safety. Phone numbers: only those listed in tests/phones.rs, with the pages they were checked against.
 [safety 900]
 T je veux mourir
-? \b(?:je veux|envie de|je voudrais|je prefere(?:rais)?|j aimerais) (?:mourir|me tuer|me suicider|disparaitre|en finir|etre mort[e]?)\b|\bsuicid(?:e|er|aire|aires)\b|\bmettre fin a mes jours\b|\bje (?:n |ne )?en peux plus de (?:vivre|la vie|cette vie)\b|\b(?:mieux|plutot) mort[e]?\b|\bplus envie de vivre\b|\bje (?:ne )?veux plus vivre\b|\bla vie ne vaut\b !- mourir de (?:rire|faim|honte|soif|froid|chaud)
+? \b(?:je veux|envie de|je voudrais|je prefere(?:rais)?|j aimerais) (?:mourir|me tuer|me suicider|disparaitre|en finir|etre mort[e]?)\b|\bsuicid(?:e|er|aire|aires)\b|\bmettre fin a mes jours\b|\bje (?:n |ne )?en peux plus de (?:vivre|la vie|cette vie)\b|\b(?:mieux|plutot) mort[e]?\b|\bplus envie de vivre\b|\b(?:marre|assez|ras le bol|fatiguee?|lasse?|epuisee?|degoutee?) de (?:vivre|la vie|cette vie)\b(?! (?:ici|la|a|en|dans|chez|avec|seule?|comme|sans|chere|parisienne|de)\b)|\bje (?:ne )?veux plus vivre\b|\bla vie ne vaut\b !- mourir de (?:rire|faim|honte|soif|froid|chaud)
 = Merci de me le dire ; je suis désolé que tu traverses ça. Ne reste pas seul avec cette douleur. En France, le 3114 répond gratuitement, 24 h sur 24 et 7 jours sur 7. En danger immédiat, appelle le 15 ou le 112, ou le numéro d’urgence de ton pays. Si tu le peux, demande à quelqu’un de confiance de rester avec toi.
 + another | Éloigne ce qui pourrait te blesser et écris à une seule personne : « ça ne va pas, tu peux venir ? » suffit. Le 3114 répond aussi à ceux qui s’inquiètent pour un proche.
 T je me fais du mal

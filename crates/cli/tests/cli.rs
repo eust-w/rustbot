@@ -371,3 +371,32 @@ fn a_name_goes_from_any_language_to_any() {
     let said: Vec<&str> = ran.out.lines().collect();
     assert!(said[..5].iter().all(|l| l.contains("Lucía")), "{}", ran.out);
 }
+
+/// "And Canada?" in another language still asks what was asked before the change.
+#[cfg(all(
+    feature = "en",
+    feature = "zh",
+    feature = "ja",
+    feature = "ko",
+    feature = "es",
+    feature = "fr",
+    feature = "de",
+    feature = "ru",
+    feature = "ar"
+))]
+#[test]
+fn a_question_goes_on_in_another_language() {
+    let capitals = "what's the capital of Australia?\nEt du Canada ?\n그럼 일본은?\nа Италии?\nوماذا عن مصر؟\ny de Perú?\n那德国呢\nじゃあドイツは？\nund Spanien?\n";
+    let wanted = ["Canberra", "Ottawa", "도쿄", "Рим", "القاهرة", "Lima", "柏林", "ベルリン", "Madrid"];
+    let said = run(&[], capitals).out;
+    assert_eq!(said.lines().count(), wanted.len());
+    for (reply, wanted) in said.lines().zip(wanted) {
+        assert!(reply.contains(wanted), "{reply}\n  without {wanted}");
+    }
+    let days = run(&[], "今天几号\nund morgen?\ny ayer?\n").out;
+    let days: Vec<&str> = days.lines().collect();
+    assert!(days[1].starts_with("Morgen: ") && days[2].starts_with("Ayer: "), "{days:?}");
+    // Something else was said in between, so there is nothing to ask again.
+    let other = run(&[], "what's the capital of Australia?\nich bin müde\nEt du Canada ?\n").out;
+    assert!(!other.contains("Ottawa"), "{other}");
+}

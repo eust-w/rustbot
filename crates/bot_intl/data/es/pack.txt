@@ -1,5 +1,5 @@
 # Spanish. The keys are described in src/pack.rs.
-question = ^(?:y |pero |oye |hola |entonces )*(?:que|cual|cuales|quien|quienes|como|cuando|donde|adonde|cuanto|cuanta|cuantos|cuantas|por que|para que|puedes|puede|podrias|sabes|sabe|conoces|tienes|eres|es verdad|dime|explicame|cuentame)\b
+question = ^(?:y |pero |oye |hola |entonces )*(?:que(?! tal\b)|cual|cuales|quien|quienes|como|cuando|donde|adonde|cuanto|cuanta|cuantos|cuantas|por que|para que|puedes|puede|podrias|sabes|sabe|conoces|tienes|eres|es verdad|dime|explicame|cuentame)\b
 polite = ^(?:(?:hola|oye|oiga|por favor|porfa|perdona|perdone|disculpa|disculpe|buenas|bueno|pues|dime|rustbot|pybot|a ver|y) )+
 polite = (?: (?:por favor|porfa|gracias|rustbot|pybot|amigo|amiga|tio|tia))+$
 and = y|e|pero|aunque|porque|que
@@ -143,13 +143,20 @@ words.means = «{word}» significa «{answer}».
 words.none = «{word}» no está en mi pequeño diccionario, y prefiero no inventarme una traducción.
 
 name.tell = \b(?:me llamo|mi nombre es|puedes llamarme|llamame) {x}{end}
+# "Soy ..." is a name when it is a common one, or has capitals and is none of name.other.
+name.am = (?<!no )\bsoy {x}{end}
+name.other = espanol[a]?|mexican[oa]|argentin[oa]|colombian[oa]|chilen[oa]|peruan[oa]|venezolan[oa]|cuban[oa]|ecuatorian[oa]|bolivian[oa]|uruguay[oa]|paraguay[oa]|catalan[a]?|andaluz[a]?|galleg[oa]|vasc[oa]|europe[oa]|latin[oa]|frances[a]?|ingles[a]?|aleman[a]?|italian[oa]|american[oa]|catolic[oa]|cristian[oa]|musulman[a]?|judi[oa]|budista|ate[oa]|aries|tauro|geminis|cancer|leo|virgo|libra|escorpio|sagitario|capricornio|acuario|piscis|dios|feliz|yo|dr|dra|don|dona|senor|senora
+name.first = Marta;María;Ana;Lucía;Carmen;Laura;Elena;Sara;Paula;Cristina;Isabel;Raquel;Beatriz;Andrea;Sofía;Julia;Irene;Nuria;Silvia;Patricia;Teresa;Rosa;Pilar;Rocío;Alicia;Eva;Claudia;Daniela;Valentina;Camila;Martina;Carolina;Gabriela;Natalia;Verónica;Mónica;Lorena;Inés;Noelia;Miriam;Sandra;Susana;Yolanda;Adriana;Fernanda;Valeria;Mariana;Lola;Celia;Clara;Emma;Olga;Diana
+name.first = Juan;José;Luis;Carlos;Javier;Antonio;Manuel;Pedro;Pablo;Miguel;Alejandro;Daniel;David;Diego;Sergio;Jorge;Fernando;Alberto;Álvaro;Adrián;Rubén;Raúl;Iván;Óscar;Andrés;Francisco;Paco;Pepe;Rafael;Ramón;Roberto;Ricardo;Eduardo;Enrique;Jaime;Hugo;Mateo;Martín;Lucas;Nicolás;Santiago;Sebastián;Gabriel;Ignacio;Nacho;Marcos;Mario;Víctor;Gonzalo;Jesús;Emilio;Tomás;Felipe;Guillermo;Héctor;Joaquín;Samuel;Javi;Dani;Santi;Manu;Nico;Alex;Álex;Rafa;Quique;Kike;Toni;Fran;Edu;Alba;Ainhoa;Lidia;Rebeca;Marina;Carla;Noa;Vero;Cris;Bea;Isa;Lupe;Guadalupe;Ximena;Renata
 name.not = que|como .*|igual que .*|como|cuando|asi|bien|mal|nada|algo|eso|esto|todo|mucho|nadie|loco|tonto|de|a|el|la|un|una|muy .*|tu|usted|ti
-name.ask = \b(?:como me llamo|cual es mi nombre|quien soy(?: yo)?|recuerdas mi nombre|sabes mi nombre|sabes como me llamo|te acuerdas de mi nombre)\b
+name.ask = \bmi nombre (?:y|e) (?:(?:mi )?edad|(?:mi )?(?:trabajo|profesion))\b
+name.ask = \b(?:como me llamo|cual es mi nombre|quien soy(?: yo)?|(?:recuerdas|sabes) mi nombre|sabes como me llamo|te acuerdas de mi nombre)\b
 name.told = ¡Encantado, {x}! ¿De qué te apetece hablar?
 name.told = Mucho gusto, {x}. Me acordaré de tu nombre.
 name.is = Te llamas {x}.
 name.none = Aún no me has dicho tu nombre. ¿Cómo te llamas?
 age.tell = \btengo {n} anos
+age.ask = \bmi nombre (?:y|e) (?:mi )?edad\b
 age.ask = \b(?:cuantos anos tengo|que edad tengo|cual es mi edad)\b
 age.told = {x} años, apuntado.
 age.is = Me dijiste que tienes {x} años.
@@ -160,6 +167,7 @@ city.told = Así que vives en {x}, me lo apunto. ¿Qué es lo que más te gusta 
 city.is = Me dijiste que vives en {x}.
 city.none = No me has dicho dónde vives.
 job.tell = \b(?:trabajo como|trabajo de|soy (?=(?:medic|enfermer|profesor|maestr|ingenier|abogad|estudiant|programador|cociner|camarer|arquitect|period|pintor|music|bomber|polici|psicolog|dentist|contador|vendedor|disenador|conductor|electricist|carpinter|mecanic|veterinari|farmaceutic|escritor|actor|actriz|jubilad))) ?{x}{end}
+job.ask = \bmi nombre (?:y|e) (?:mi )?(?:trabajo|profesion)\b
 job.ask = \b(?:(?:a|en) que (?:me dedico|trabajo)|cual es mi (?:trabajo|profesion)|de que trabajo)\b
 job.told = {x}, qué interesante. Me lo apunto.
 job.is = Me dijiste esto de tu trabajo: {x}.

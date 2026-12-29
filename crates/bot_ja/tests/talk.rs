@@ -239,3 +239,26 @@ fn nothing_said_breaks_it_3() {
 fn nothing_said_breaks_it_4() {
     babble(4);
 }
+
+#[test]
+fn everyday_talk() {
+    let said = talk(&[
+        "美咲といいます。大阪で看護師をしています",
+        "東京に住んでます",
+        "何かおすすめの夕飯ある？",
+        "私の名前と仕事、覚えてる？",
+        "私の名前とどこに住んでるか覚えてる？",
+        "私の名前は？",
+    ]);
+    assert_eq!(said[2].0, "chat", "{said:?}");
+    assert_eq!(said[3].1, "美咲さん、ですね。看護師だと聞きました。");
+    assert_eq!(said[4].1, "美咲さん、ですね。東京にお住まいだと聞きました。");
+    assert_eq!(said[5].1, "美咲さん、ですね。");
+}
+
+#[test]
+fn an_age_is_the_users_own() {
+    let age = |told: &str| talk(&[told, "私は何歳？"]).remove(1).1;
+    assert_eq!(age("私は佐藤です。30歳です"), "30歳だと聞きました。");
+    assert_eq!(age("弟がいます。5歳です"), "まだ年齢を聞いていません。");
+}

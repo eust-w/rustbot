@@ -52,7 +52,7 @@ T tengo diarrea
 ? \bdiarrea\b
 = Lo principal es no deshidratarse: suero de farmacia a sorbos frecuentes. Come arroz, plátano o tostadas. Ve al médico si hay sangre, fiebre alta, dura más de 2 o 3 días, o si es un niño pequeño o una persona mayor.
 T no puedo dormir
-? \b(?:no puedo dormir|insomnio|no duermo|dormir mejor)\b
+? \b(?:no (?:puedo|consigo|logro) (?:dormir|dormirme)|sin (?:poder )?dormir|no he (?:podido )?(?:dormido|dormir)|no dormi|(?:he )?dormido? (?:muy |bastante )?(?:mal|fatal|poco)|duermo (?:muy |fatal|mal|poco)|me cuesta dormir|insomnio|no duermo|dormir mejor)\b
 = Levántate siempre a la misma hora, evita el café desde la tarde y las pantallas en la última hora. Si no te duermes en unos 20 minutos, levántate y haz algo tranquilo. Si dura más de un mes, consúltalo.
 T tengo resaca
 ? \bresaca\b

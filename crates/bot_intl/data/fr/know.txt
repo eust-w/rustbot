@@ -52,7 +52,7 @@ T j’ai la diarrhée
 ? \b(?:diarrhee|gastro)\b
 = Le plus important est de ne pas se déshydrater : une solution de réhydratation de la pharmacie, par petites gorgées. Riz, banane, pain grillé. Consulte s’il y a du sang, une forte fièvre, si ça dure plus de 2 ou 3 jours, ou pour un petit enfant ou une personne âgée.
 T je n’arrive pas à dormir
-? \b(?:insomnies?|(?:arrive pas|n arrive pas) a (?:dormir|m endormir)|mieux dormir|dors mal)\b
+? \b(?:insomnies?|(?:pas|rien|peu|mal) dormi|dormi de la nuit|nuit blanche|(?:arrive pas|n arrive pas) a (?:dormir|m endormir)|mieux dormir|dors (?:tres |vraiment |super )?mal|n arrive plus a dormir|arrive plus a dormir|mal a (?:dormir|m endormir))\b
 = Lève-toi toujours à la même heure, pas de café après midi, pas d’écran la dernière heure. Si le sommeil ne vient pas en 20 minutes, lève-toi et fais quelque chose de calme. Au-delà d’un mois, parles-en à un médecin.
 T gueule de bois
 ? \bgueule de bois\b

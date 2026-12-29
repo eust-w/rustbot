@@ -157,8 +157,11 @@ fn latin(text: &str, words: &[String], spoken: Option<Lang>) -> Option<Lang> {
         count(known) + if marks == 2 && !own { 1 } else { marks }
     };
     let scores: Vec<(Lang, usize)> = WORDS.iter().map(|(lang, known)| (*lang, score(*lang, known))).collect();
-    let english = count(&COMMON);
     let best = scores.iter().map(|s| s.1).max().unwrap_or(0);
+    // "Hi" is said before a line in any language, so against two words of another it counts for nothing.
+    let greetings = plain.iter().filter(|w| ["hi", "hey", "hello", "ok", "okay"].contains(&w.as_str()));
+    let greetings = greetings.filter(|w| COMMON.contains(w.as_str())).count();
+    let english = count(&COMMON) - if best >= 2 { greetings } else { 0 };
     let is_spoken = |s: &&(Lang, usize)| spoken == Some(s.0);
     if best == 0 && english == 0 {
         return scores.iter().find(is_spoken).is_none().then_some(Lang::En);
@@ -317,6 +320,9 @@ mod tests {
             ("tengo 31 años", None, Some(Es)),
             ("j'ai 31 ans", None, Some(Fr)),
             ("ich bin 31", None, Some(De)),
+            ("hi, ich bin der Jonas", None, Some(De)),
+            ("hi, me llamo Ana", None, Some(Es)),
+            ("ok, me too", None, Some(En)),
             // English, with words that are not.
             ("what is déjà vu", None, Some(En)),
             ("I ordered a crème brûlée", None, Some(En)),

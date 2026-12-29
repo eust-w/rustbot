@@ -99,13 +99,16 @@ T ich habe geburtstag
 ? \b(?:ich habe (?:heute )?geburtstag|alles gute zum geburtstag|mein geburtstag ist heute)\b
 = Alles Gute zum Geburtstag! Wie feierst du?
 T was soll ich kochen
-? \b(?:was soll ich (?:heute )?(?:kochen|essen)|was koche ich|was esse ich|was gibt es zu essen|ich habe hunger)\b
+? \b(?:idee(?:n)? (?:fuers|fuer das|zum|fuer) (?:abend|mittag)\w*|was (?:soll|kann|koennte) ich (?:heute |heut |abends |zum abendessen |am abend |abend |mir )*(?:kochen|essen|machen zum abendessen)|was koche ich|was esse ich|was gibt es zu essen|ich habe hunger)\b
 = Wie wäre es mit Bratkartoffeln, Spiegelei und Gurkensalat? Eine Pfanne, 25 Minuten.
 = Linsensuppe, Nudeln mit Tomatensoße oder ein Ofengemüse: einfach und gut.
 T empfiehl mir ein buch
 ? \b(?:empfiehl\w*|empfehl\w*|welches buch|welchen film)\b
 = Bücher: „Der Vorleser“, „Die Verwandlung“ oder „Momo“. Filme: „Good Bye, Lenin!“ oder „Das Leben der Anderen“. Lieber lachen oder nachdenken?
 [comfort 270]
+T heute war ein schlechter tag
+? \b(?:mies|schlecht|furchtbar|schrecklich|schlimm|scheiss|hart|anstrengend|beschissen|grauenhaft|uebl)\w* (?:tag|woche|nacht|abend)\b|\b(?:scheisstag|(?:mein|der|dieser) tag (?:heute )?war (?:heute )?(?:echt |so |sehr |total |wirklich )?(?:mies|schlecht|furchtbar|schrecklich|schlimm|hart|anstrengend|beschissen))\b
+= {name}das klingt wirklich anstrengend, tut mir leid. Was war das Schlimmste? Erzähl, wenn du magst, und gönn dir heute Abend etwas Schönes.
 T ich bin traurig
 ? \b(?:ich bin|fuehle mich|ich fuehle mich) (?:so |sehr |ein bisschen |heute )?(?:traurig|schlecht|deprimiert|niedergeschlagen|ungluecklich|elend)\b|\bmir geht(?: es|s| s)? (?:nicht (?:so )?gut|schlecht|mies)\b|\bkoennte heulen\b
 = {name}das tut mir leid. Magst du erzählen, was los ist? Manchmal hilft es schon, es in Worte zu fassen. Dauert es länger als zwei Wochen, sprich mit einer Ärztin oder einem Arzt.

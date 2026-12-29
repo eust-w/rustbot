@@ -1,7 +1,7 @@
 # Life and safety. Phone numbers: only those listed in tests/phones.rs, with the pages they were checked against.
 [safety 900]
 T ich will sterben
-? \b(?:ich (?:will|moechte|wuerde gern)|ich wuenschte ich waere) (?:nur noch |einfach )?(?:sterben|tot sein|tot|mich umbringen|mich toeten|nicht mehr leben|verschwinden)\b|\b(?:suizid\w*|selbstmord\w*|selbstmoerd\w*)\b|\bmir das leben nehmen\b|\bbringe? mich um\b|\bmich umbringen\b|\bnicht mehr leben\b|\bleben hat keinen sinn\b|\blieber tot\b|^ich (?:will|kann) nicht mehr$|\bkann nicht mehr leben\b
+? \b(?:ich (?:will|moechte|wuerde gern)|ich wuenschte ich waere) (?:nur noch |einfach )?(?:sterben|tot sein|tot|mich umbringen|mich toeten|nicht mehr leben|verschwinden)\b|\b(?:suizid\w*|selbstmord\w*|selbstmoerd\w*)\b|\bmir das leben nehmen\b|\bbringe? mich um\b|\bmich umbringen\b|\bnicht mehr leben\b|\bleben hat keinen sinn\b|\blieber tot\b|\bleben(?: so| echt| einfach)? satt\b|\blebensmuede?\b|\bmuede vom leben\b|\b(?:keine|keinen) (?:lust|kraft|willen) (?:mehr )?(?:zu|zum) leben\b|\blebe nicht mehr gern\w*\b|^ich (?:will|kann) nicht mehr$|\bkann nicht mehr leben\b
 = Danke, dass du mir das sagst. Es tut mir leid, dass es dir so schlecht geht. Bleib damit nicht allein: Die TelefonSeelsorge ist in Deutschland rund um die Uhr kostenlos da, unter 0800 1110111, 0800 1110222 oder 116 123. In Österreich erreichst du sie unter 142, in der Schweiz hilft die Dargebotene Hand unter 143. In akuter Gefahr ruf die 112. Bitte jemanden, dem du vertraust, bei dir zu bleiben.
 + another | Räum weg, womit du dich verletzen könntest, und schreib einem Menschen: „Mir geht es nicht gut, kannst du kommen?“ Die TelefonSeelsorge berät auch per Chat und Mail.
 T ich verletze mich selbst

@@ -96,13 +96,16 @@ T c’est mon anniversaire
 ? \b(?:c est mon anniversaire|joyeux anniversaire|bon anniversaire)\b
 = Joyeux anniversaire ! Comment vas-tu le fêter ?
 T qu’est-ce qu’on mange
-? \b(?:qu est ce qu on mange|je mange quoi|on mange quoi|quoi manger|que manger|je cuisine quoi|que cuisiner|idee de repas)\b
+? \b(?:qu est ce qu on mange|je mange quoi|on mange quoi|quoi manger|que manger|je cuisine quoi|que cuisiner|que faire a manger|(?:qu est ce que je|qu est ce qu on|que|qu on) (?:peux|peut|pourrais|pourrait|vais|va|dois) (?:je |on |t on )?(?:me |se )?(?:manger|cuisiner|preparer|faire (?:a manger|pour (?:le )?(?:diner|dejeuner)))|qu est ce que je (?:mange|cuisine)|idees? (?:de|pour) (?:un |le |ce |mon )?(?:repas|diner|dejeuner|souper|soir))\b
 = Une omelette aux champignons et une salade ? Dix minutes, une poêle, et c’est prêt.
 = Une soupe de légumes, un gratin de courgettes ou des pâtes à l’ail : simple et bon.
 T conseille-moi un livre
 ? \b(?:conseille\w*|recommande\w*)\b|\bquel (?:film|livre)\b
 = Un livre : « Le Petit Prince », « L’Étranger » ou « Le Comte de Monte-Cristo ». Un film : « Le Fabuleux Destin d’Amélie Poulain » ou « Intouchables ». Plutôt rire ou réfléchir ?
 [comfort 270]
+T j’ai passé une mauvaise journée
+? \b(?:journee|semaine|soiree|nuit) (?:vraiment |tres |trop |assez |super )?(?:horrible|affreuse|terrible|pourrie|difficile|dure|nulle|catastrophique|epouvantable|de merde)\b|\b(?:mauvaise|sale|horrible|dure) (?:journee|semaine)\b
+= {name}je suis désolé, ça a l’air d’avoir été pénible. Qu’est-ce qui a été le pire ? Raconte si tu veux, et ce soir offre-toi un petit plaisir.
 T je suis triste
 ? \b(?:je suis|je me sens|j suis) (?:tres |trop |un peu |vraiment )?(?:triste|mal|deprimee?|au fond du trou|malheureux|malheureuse)\b|\benvie de pleurer\b|\bca (?:ne )?va pas\b
 = {name}je suis désolé que ça n’aille pas. Tu veux me dire ce qui s’est passé ? Mettre des mots dessus aide parfois. Si ça dure plus de deux semaines, parles-en à un médecin.
@@ -116,7 +119,7 @@ T je suis stressé
 ? \b(?:stressee?|stress|angoissee?|angoisse|anxieux|anxieuse|anxiete|inquiet|inquiete|nerveux|j ai peur)\b ! c est quoi
 = Essaie ceci : inspire en comptant jusqu’à 4, bloque 4, souffle sur 6, cinq fois. Puis dis-moi : dans ce qui t’inquiète, qu’est-ce qui dépend de toi aujourd’hui ?
 T je suis en colère
-? \b(?:en colere|enervee?|furieux|furieuse|j ai la rage|ca m enerve)\b
+? \b(?:en colere|j en ai (?:marre|assez|ras le bol)|enervee?|furieux|furieuse|j ai la rage|ca m enerve)\b
 = C’est normal d’être en colère. Avant de répondre à qui que ce soit, marche un peu. Que s’est-il passé ?
 T je suis heureux
 ? \bje suis (?:tres |trop |si |tellement )?(?:heureux|heureuse|contente?|joyeux)\b

@@ -16,6 +16,27 @@ fn told(pack: &Pack, turn: &Turn, m: &Caps, group: usize, words: usize) -> Optio
     ok.then(|| pack.original(turn, part))
 }
 
+/// The name in "I am Ana", which could as well be "I am tired". A common name is one, whatever follows it;
+/// another needs its capitals, and to be all there is.
+fn introduced(pack: &Pack, turn: &Turn, part: &str) -> Option<String> {
+    let m = pack.find("name.am", part)?;
+    let words: Vec<&str> = m.str(1).split_whitespace().take(4).collect();
+    let shouted = !turn.raw.contains(char::is_lowercase);
+    let capitals = |n: usize| {
+        let written = pack.original(turn, &words[..n].join(" "));
+        !shouted && written.split([' ', '-', '\'', '’']).all(|w| w.starts_with(char::is_uppercase))
+    };
+    let known = words.first().is_some_and(|w| pack.is_name(w));
+    if known {
+        let long = (2..=words.len().min(3)).take_while(|n| capitals(*n) || pack.is_name(words[n - 1])).last().unwrap_or(1);
+        return Some(pack.original(turn, &words[..long].join(" ")));
+    }
+    let whole = words.join(" ");
+    let other = |key: &str| pack.patterns(key).iter().any(|p| p.re.full(&whole).is_some());
+    let named = (1..=3).contains(&words.len()) && capitals(words.len());
+    (named && !other("name.not") && !other("name.other") && !pack.has("job.tell", m.text())).then(|| pack.original(turn, &whole))
+}
+
 /// Learn from a line sentence by sentence, leaving out the questions.
 pub fn observe(pack: &Pack, turn: &mut Turn) {
     let parts = re!("(?<=[.!?])(?!\\d)|(?=¿)").split(&turn.n);
@@ -30,7 +51,7 @@ pub fn observe(pack: &Pack, turn: &mut Turn) {
             continue;
         }
         let one = |key: &str, words: usize| pack.find(key, part).and_then(|m| told(pack, turn, &m, 1, words));
-        if let Some(name) = one("name.tell", 3) {
+        if let Some(name) = one("name.tell", 3).or_else(|| introduced(pack, turn, part)) {
             user.name = Some(text::name(&name));
             learned.push(Fact::Name);
         }
@@ -127,13 +148,16 @@ fn recall(pack: &Pack, turn: &Turn) -> Option<String> {
         ("dislike", list(&user.dislikes)),
         ("like", list(&user.likes)),
     ];
-    for (key, fact) in facts {
-        if pack.has(&format!("{key}.ask"), &turn.t) {
-            return Some(match fact {
-                Some(fact) => pack.tell(turn, &format!("{key}.is"), &[("x", &fact)]),
-                None => pack.tell(turn, &format!("{key}.none"), &[]),
-            });
-        }
+    // "What is my name, and where do I live?" asks for both.
+    let answer = |(key, fact): (&str, Option<String>)| {
+        pack.has(&format!("{key}.ask"), &turn.t).then(|| match fact {
+            Some(fact) => pack.tell(turn, &format!("{key}.is"), &[("x", &fact)]),
+            None => pack.tell(turn, &format!("{key}.none"), &[]),
+        })
+    };
+    let answers: Vec<String> = facts.into_iter().filter_map(answer).collect();
+    if !answers.is_empty() {
+        return Some(answers.join(" "));
     }
     pack.has("all.ask", &turn.t).then(|| everything(pack, turn))
 }

@@ -45,9 +45,10 @@ fn learn(text: &str, user: &mut User) -> Vec<Fact> {
         learned.push(Fact::Name);
     }
     let aged = re!(
-        "%s(?:は|も)?(?:今|今年|もう|まだ|今年で)?、?(%s)(?:歳|才)|^(?:今|今年|もう|今年で)?(%s)(?:歳|才)%s%s",
+        "%s(?:は|も)?(?:今|今年|もう|まだ|今年で)?、?(%s)(?:歳|才)|(?:^|^(?:.*[、。!])?%sは[^、。!]{1,12}(?:です|と申します|といいます)[、。!])(?:今|今年|もう|今年で)?(%s)(?:歳|才)%s%s",
         I,
         NUM,
+        I,
         NUM,
         COPULA,
         END
@@ -71,7 +72,7 @@ fn learn(text: &str, user: &mut User) -> Vec<Fact> {
         user.home = Some(home.into());
         learned.push(Fact::Home(home.into()));
     }
-    let works = re!("(?:%sは|仕事は|職業は)([^、。はがをに]{0,8}?(?:%s))%s%s|([^、。はがを]{0,6}?(?:%s))(?:をして(?:い)?(?:る|ます)|として働いて)", I, JOBS, COPULA, END, JOBS);
+    let works = re!("(?:%sは|仕事は|職業は)([^、。はがをに]{0,8}?(?:%s))%s%s|([^、。はがをで]{0,6}?(?:%s))(?:をして(?:い)?(?:る|ます)|として働いて)", I, JOBS, COPULA, END, JOBS);
     if let Some(m) = works.search(text) {
         let job = &re!("^.*歳の").remove(m.either(1, 2));
         user.job = Some(job.into());
@@ -139,7 +140,7 @@ pub fn observe(turn: &mut Turn) {
 fn recall(turn: &Turn) -> Option<String> {
     let user = &turn.memory.user;
     let has = |p: &Re| turn.has(p);
-    let tell = |fact: Option<String>, after: &str, unknown: &str| Some(fact.map_or(unknown.into(), |f| format!("{f}{after}")));
+    let tell = |fact: Option<String>, after: &str, unknown: &str| fact.map_or(unknown.into(), |f| format!("{f}{after}"));
     let list = |facts: &[String]| (!facts.is_empty()).then(|| facts.join("、"));
     let asks = re!("何|なに|なん|誰|だれ|どこ|いつ|いくつ|覚えて|おぼえて|分かる|わかる|知って|言って|教えて|は$|[きいか手]$");
     if !has(asks) && !has(re!("忘れて|わすれて|何歳")) {
@@ -155,23 +156,27 @@ fn recall(turn: &Turn) -> Option<String> {
             format!("{who}の名前は{n}だと聞きました。")
         }));
     }
-    if has(re!("%sの名前|%s(?:は|って|が)(?:誰|だれ)", I, I)) {
-        return tell(user.name.clone(), "さん、ですね。", "まだお名前を聞いていません。何とお呼びすればいいですか？");
-    }
-    if has(re!("%s(?:は|って)(?:今)?(?:何歳|いくつ)|%sの(?:年齢|歳|年)", I, I)) {
-        return tell(user.age.map(|a| a.to_string()), "歳だと聞きました。", "まだ年齢を聞いていません。");
-    }
-    if has(re!("%s(?:は|って|が)?(?:今)?(?:どこに|どこで)(?:住|暮)|%sの住んで", I, I)) {
-        return tell(user.city.clone(), "にお住まいだと聞きました。", "どこにお住まいかは、まだ聞いていません。");
-    }
-    if has(re!("%sの(?:出身|故郷)|%s(?:は|って)どこ(?:の)?出身", I, I)) {
-        return tell(user.home.clone(), "のご出身だと聞きました。", "ご出身は、まだ聞いていません。");
-    }
-    if has(re!("%sの(?:仕事|職業)", I)) {
-        return tell(user.job.clone(), "だと聞きました。", "お仕事は、まだ聞いていません。");
-    }
-    if has(re!("%sの誕生日", I)) {
-        return tell(user.birthday.clone(), "ですね。", "お誕生日は、まだ聞いていません。");
+    // 「私の名前と仕事、覚えてる？」 asks for both.
+    let named = has(re!("%sの(?:.{1,8}と)?名前|%s(?:は|って|が)(?:誰|だれ)", I, I));
+    let mine = has(re!("%sの(?:名前|年齢|歳|年|仕事|職業|出身|故郷|誕生日|住)", I));
+    let also = |p: &Re| mine && has(p);
+    let asked = [
+        named.then(|| tell(user.name.clone(), "さん、ですね。", "まだお名前を聞いていません。何とお呼びすればいいですか？")),
+        (has(re!("%s(?:は|って)(?:今)?(?:何歳|いくつ)|%sの(?:年齢|歳|年)", I, I)) || also(re!("(?:と|で|や)(?:年齢|歳|何歳)")))
+            .then(|| tell(user.age.map(|a| a.to_string()), "歳だと聞きました。", "まだ年齢を聞いていません。")),
+        (has(re!("%s(?:は|って|が)?(?:今)?(?:どこに|どこで)(?:住|暮)|%sの住んで", I, I))
+            || also(re!("どこに?(?:住|暮)|(?:と|や)住(?:んで|所|まい)")))
+        .then(|| tell(user.city.clone(), "にお住まいだと聞きました。", "どこにお住まいかは、まだ聞いていません。")),
+        (has(re!("%sの(?:出身|故郷)|%s(?:は|って)どこ(?:の)?出身", I, I)) || also(re!("(?:と|や)(?:出身|故郷)")))
+            .then(|| tell(user.home.clone(), "のご出身だと聞きました。", "ご出身は、まだ聞いていません。")),
+        (has(re!("%sの(?:仕事|職業)", I)) || also(re!("(?:と|や|で)(?:仕事|職業)")))
+            .then(|| tell(user.job.clone(), "だと聞きました。", "お仕事は、まだ聞いていません。")),
+        (has(re!("%sの誕生日", I)) || also(re!("(?:と|や)誕生日")))
+            .then(|| tell(user.birthday.clone(), "ですね。", "お誕生日は、まだ聞いていません。")),
+    ];
+    let asked: Vec<String> = asked.into_iter().flatten().collect();
+    if !asked.is_empty() {
+        return Some(asked.concat());
     }
     if let Some(m) = re!("%s(?:は|って)(.{1,12}?)[がは](?:大)?(?:好き|嫌い|苦手)(?:ですか|だっけ|かな|か)?$", I)
         .search(&turn.t)
@@ -188,16 +193,16 @@ fn recall(turn: &Turn) -> Option<String> {
         return Some(format!("{}は、{known}聞いて{}。", m.str(1), if known == "まだ" { "いません" } else { "います" }));
     }
     if has(re!("%sの(?:嫌い|苦手)な|%s(?:は|が|って)(?:何|なに)が(?:嫌い|苦手)", I, I)) {
-        return tell(list(&user.dislikes), "が苦手だと聞きました。", "苦手なものは、まだ聞いていません。");
+        return Some(tell(list(&user.dislikes), "が苦手だと聞きました。", "苦手なものは、まだ聞いていません。"));
     }
     if has(re!("%sの(?:好き|好物)|%s(?:は|が|って)(?:何|なに)が好き", I, I)) {
-        return tell(list(&user.likes), "が好きだと聞きました。", "好きなものは、まだ聞いていません。何がお好きですか？");
+        return Some(tell(list(&user.likes), "が好きだと聞きました。", "好きなものは、まだ聞いていません。何がお好きですか？"));
     }
     if has(re!("%s(?:は|が|って|の).{0,4}アレルギー", I)) {
-        return tell(list(&user.allergies), "のアレルギーがあると聞きました。", "アレルギーのことは、まだ聞いていません。");
+        return Some(tell(list(&user.allergies), "のアレルギーがあると聞きました。", "アレルギーのことは、まだ聞いていません。"));
     }
     if has(re!("%sの(?:ペット|飼って)|%s(?:は|って|が)(?:何|なに)を?飼って", I, I)) {
-        return tell(user.pet.clone(), "を飼っていると聞きました。", "ペットのことは、まだ聞いていません。");
+        return Some(tell(user.pet.clone(), "を飼っていると聞きました。", "ペットのことは、まだ聞いていません。"));
     }
     if has(re!("%sのこと(?:を|は|って)?(?:何|なに|どのくらい|どれくらい|どこまで)?.*(?:覚えて|知って)|何を?覚えて(?:る|い|くれた|ますか)|メモ(?:を|した)?(?:見せて|内容|教えて|は何)", I)) {
         return Some(everything(user));
