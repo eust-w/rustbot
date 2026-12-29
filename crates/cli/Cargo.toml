@@ -1,0 +1,15 @@
+[package]
+name = "rustbot"
+description = "RustBot: PyBot, a chatbot made of rules, in Rust. No weights, no training."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "rustbot"
+path = "src/main.rs"
+
+[dependencies]
+bot = { path = "../bot" }
+rustyline = { version = "15", default-features = false }
+mimalloc = { version = "0.1", default-features = false }

@@ -1,0 +1,33 @@
+"[a-z']+"
+""
+"turns"
+"user"
+"bot"
+"steps"
+"answer"
+" "
+"said"
+"module"
+": "
+"\\b[a-z]{3,}ed\\b"
+"."
+"[a-z']{4,}"
+"topic"
+"text"
+"at"
+"turn"
+"at_turn"
+"done"
+(".", "!", "?")
+"^(?:(?:ok|okay|right|so|yeah|yes|alright|and|then|well|ah)\\s+)*(?:and\\s+then|then\\s+what|what\\s+next|what\\s+now|next|and\\s+after\\s+that|after\\s+that|and\\s+next|go\\s+on|carry\\s+on|keep\\s+going)\\s*[.?!]*$"
+("Start with this: {step}.", "Begin here: {step}.", "The thing to do first: {step}.", "Do this bit first: {step}.")
+("First up: {step}.", "Begin with the mix: {step}.", "Start with what goes in: {step}.")
+"^(?:start(?:\\s+(?:with|by|off))?|begin(?:\\s+(?:with|by))?|first(?:ly)?|to\\s+start|the\\s+first\\s+thing)\\b(?:[,:]|\\s)"
+{2: "I make it two steps.", 3: "I make it three steps.", 4: "I make it four steps.", 5: "I make it five steps."}
+("Next: {step}.", "Then: {step}.", "The next bit: {step}.", "Once that is done: {step}.", "The step after that: {step}.")
+("There is nothing after that bit that I can pick out. The last of it is: {step}. Where have you got to?", "That is the last step I can pick out of it: {step}. Say where you are and I'll help with the rest.", "I have nothing more to hand you after: {step}. Tell me which bit you are on.")
+("That is every step I can pick out of it - nothing left of what I can hand you. Tell me how it went.", "There is nothing after that I can pick out. Say what happened and we will go from there.", "Nothing more I can pull out of that answer. How did it go?")
+("loss", "grief", "safety")
+("take", "have", "with", "that", "this", "what", "when", "them", "they", "your", "from", "into", "just", "like", "some", "then", "than", "also", "once", "done", "make", "over", "will", "back", "again", "away", "each", "every", "about", "after", "before", "under", "while", "there", "here", "been", "being")
+"\\b(?:tried|trying|already|gave it|had a go|no luck|used)\\b"
+"\\b\\d+(?:\\.\\d+)?\\s*(?:g|kg|ml|l|oz|lb|tsp|tbsp|teaspoons?|tablespoons?)\\b"

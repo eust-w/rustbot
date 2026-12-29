@@ -1,0 +1,8 @@
+""
+"\\bmeat juices\\b"
+"vegetable juices"
+"\\b(?:chicken|beef|ham|turkey|lamb|pork|fish)\\s+stock\\b"
+"vegetable stock"
+"\\b(?:chicken|beef|ham|turkey|lamb|pork)\\s+stocks?\\s+cubes?\\b"
+"vegetable stock cubes"
+("meat", "fish")

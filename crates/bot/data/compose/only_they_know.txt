@@ -1,0 +1,81 @@
+"\\bshould\\b"
+"\\bwhat\\s+i\\s+(?:said|did|wrote|sent|texted|told)\\b"
+"{who}"
+"{them}"
+"{poss}"
+"'s"
+"your "
+("they", "them", "their")
+"\\b(?:he|she|they|him|her)\\b"
+"\\b[a-z']+\\b"
+"they"
+"who"
+"them"
+"{subject}"
+"{object}"
+"{she}"
+"understood"
+" "
+""
+"clean"
+"'"
+"words"
+"\\b(?:too\\s+\\w+|old\\s+enough|ready|fair|fair\\s+enough|right|wrong|harsh|strict|soft|hard\\s+on|badly|rude|unkind|unfair|blunt|mean|a\\s+bit\\s+much|overreact\\w*|over\\s+the\\s+top|out\\s+of\\s+order|unreasonable|mistake|handled|selfish|childish|silly|stupid|ok(?:ay)?|alright|worth\\s+it|would\\s+(?:like|love|enjoy|hate|mind|be\\s+upset))\\b"
+"\\b(?:is|would|will)\\s+it\\s+(?:ok(?:ay)?|alright|fine|rude|weird|bad)\\b|\\bis\\s+(?:it|that)\\s+ok(?:ay)?\\s+(?:to|if)\\b|\\bits\\s+(?:ok(?:ay)?|alright|fine)\\s+(?:to|if)\\b"
+"\\b(?:do|did|would)\\s+(?:you|u|ya)\\s+(?:think|reckon)\\b|\\b(?:d'?you|dya)\\s+(?:you\\s+)?(?:think|reckon)\\b|^\\s*(?:u|ya|you)\\s+think\\b|\\bwould\\s+you\\s+say\\b|\\bwhat\\s+(?:do|would)\\s+(?:you|u|ya)\\s+(?:think|reckon|say)\\b"
+"^\\s*(?:(?:and|so|but|ok|okay|well|honestly|seriously|be\\s+honest)\\s+)*(?:was|were|am|did|do|have)\\s+(?:i|we|that|it)\\b[^.?!]{0,40}\\b(?:out\\s+of\\s+order|overreact\\w*|over\\s+the\\s+top|too\\s+(?:harsh|strict|hard|soft|much|blunt|quick)|unreasonable|in\\s+the\\s+wrong|right\\s+thing|wrong(?:ly)?|handled|fair|badly|rude|unfair|unkind|mean|a\\s+mistake)\\b"
+"\\b(?:was|were|am|is|did)\\s+(?:i|that|it|we)\\b[^.?!]{0,32}?(?:\\b(?:a\\s+bit|a\\s+little|rather|quite|being)\\s+(?:harsh|soft|strict|blunt|mean|hard|much)\\b|\\b(?:harsh|soft|strict|blunt|mean|hard)\\s+(?:of|on)\\s+(?:me|him|her|them|us|my)\\b|\\b(?:harsh|soft|strict|blunt|mean)\\b\\s*[?.!]*\\s*$)"
+"mum|mom|mother|dad|father|parent|parents|son|daughter|kid|kids|child|children|baby|brother|brothers|sister|sisters|sibling|siblings|nan|nana|grandma|grandad|granny|grandparents?|wife|husband|partner|boyfriend|girlfriend|ex|friend|friends|mate|mates|neighbour|neighbours|flatmate|housemate|landlord|boss|manager|colleague|carer|boy|girl|little\\s+ones?|teenager|teen|toddler|lad|lass|bloke|in[- ]laws?|aunt|auntie|uncle|cousin|cousins|niece|nephew|family"
+"\\b(?:he|he'?s|she|she'?s|they|they'?re|him|her|them)\\b|\\b(?:my|our|his|her|their)\\s+(?:"
+")\\b"
+"\\b(?:we|us|our\\s+(?:relationship|marriage))\\b"
+"\\b(?:my|our)\\s+(?!"
+")\\w+"
+"\\b(?:i|me|myself|ive|im)\\b"
+"^\\s*(?:(?:and|so|but|ok|okay|well|honestly)\\s+)*(?:am\\s+i|do\\s+you\\s+think\\s+i(?:\\s+am|'?m|\\s+was)|a?m\\s+i)\\b[^.?!]{0,30}\\b(?:too\\s+old|past\\s+it|over\\s+the\\s+hill)\\b"
+"\\b(?:too\\s+old|past\\s+it)\\s+(?:for|to)\\b"
+"\\b(?:mammogram|smear|screening|screen\\w*|scan|test|surgery|operation|operat\\w*|replacement|transplant|hrt|hormone\\w*|medication|medicine|jab|vaccine|vaccinat\\w*|fast|fasting|blood|donor|donat\\w*|army|navy|raf|forces|military|police|fire\\s*service|foster\\w*|adopt\\w*|vote|voting|voter|licence|license|driv\\w*|pension|retire\\w*|insurance|mortgage|visa|pilot|airline|midwife\\w*|nurse|teach\\w*|carer|childminder)\\b"
+("The number is the least useful part of it: what matters is whether you would enjoy the thing. What is the bit you would look forward to?", "Nobody is too old for a thing they want to do - the ones who regret it are the ones who waited. What is it that has you hesitating?", "I would go on what you want rather than on your age, honestly. What would you do if nobody was going to comment?")
+("I would go on what you have seen them do - you know them and I never will. What is it you are not sure about?", "Only you know them well enough to say, and I would trust that over anything I could guess. What has you wondering?", "That one is yours rather than mine, honestly: you are the one who knows them. What would a good version of it look like?")
+("I would go on what you have seen them do, not on a number - you know them and I never will. What is it you are not sure about?", "Nobody can weigh that from outside, and the number is the least useful part of it anyway. What would a good day of it look like for them?")
+"\\b(?:\\d+|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred)\\b|\\b(?:years?\\s+old|how\\s+old|old\\s+enough|too\\s+(?:old|young)|ready|at\\s+that\\s+age)\\b"
+"\\b(?:would|will|do\\s+you\\s+think)\\b[^.?!]{0,25}\\b(?:like|love|want|wear|use|enjoy|suit)\\b[^.?!]{0,20}\\b(?:this|that|it|these|those)\\b"
+("Whether {who} would like it is for {them} to say, not mine to guess. What is it, and what has {who} liked before?", "I have never met {who}, so I cannot tell you {poss} taste. What is the thing, and what does {who} usually go for?", "Only {who} knows what {who} likes, honestly. What were you thinking of getting?")
+"\\b(?:said|say|saying|told|tells|texted|messaged|wrote|replied|answered|shouted|snapped|argued|arguing|argument|row|rowed|fought|fighting|fight|falling out|fell out|handled|handle|overreacted|overreacting|rude|harsh|unfair|out of order|my fault|apologise|apologize|apology|confronted|tackled it|brought it up)\\b"
+("I cannot call that from one line, and one side of a row always sounds better. What did you actually say?", "Not from here, no. Tell me what happened and what you would do differently, and I will tell you what I make of it.", "That needs the whole thing rather than a line of it. What is the bit you keep going back over?")
+("I cannot call that one for you from a line, and I would rather not guess at it. What is it that has you doubting it?", "That is yours to weigh rather than mine, honestly. What would change your mind?", "No way for me to say yes or no to that. Tell me what you would do if it went well.")
+("Nobody outside the two of you can weigh that, me least of all. What are the rows like after - forgotten by the next day, or sore for a while?", "I cannot count somebody else's rows from here. Are they about the same thing each time?")
+"\\b(?:should|shall|how\\s+do\\s+i|how\\s+can\\s+i|what\\s+do\\s+i\\s+do|what\\s+should\\s+i|hit|hits|hitting|hurt|hurts|shout\\w*|scream\\w*|push\\w*|grab\\w*|threat\\w*|abuse\\w*|touch\\w*|assault\\w*|rape\\w*|died|dying|death|passed\\s+away|funeral)\\b"
+"\\b(?:temperature|fever|flu|covid|cough|cold|ill|sick|unwell|poorly|pain|pains|ache|aches|aching|sore|hurt|hurts|hurting|injury|injured|symptom|symptoms|rash|swelling|swollen|bleed\\w*|blood|dose|doses|insulin|inhaler|medication|medicine|tablet|tablets|pill|pills|antibiotic\\w*|doctor|gp|hospital|nurse|pharmac\\w*|checkup|check-up|scan|pregnan\\w*|asthma|diabet\\w*|dementia|depress\\w*|anxious|anxiety|allerg\\w*|eat\\s+enough|eating\\s+enough)\\b"
+"like|love|hate|prefer|want|enjoy|mind|drive|drink|smoke|play|support|vote|get\\s+on|get\\s+along|take\\s+(?:sugar|milk)|eat|care|sleep|nap|walk|run|swim|read|cook|bake|garden|fish|shop|work|live|earn|study|go\\s+out|go\\s+to|come\\s+to|come\\s+round|visit|call|text|ring|write|draw|sing|dance|travel|watch|listen|collect|keep|wear|use|remember|know|think|believe|volunteer|retir\\w*|cycle|park|belong|help\\s+out|help|have\\s+a|have\\s+any|need\\s+a"
+"(?:he|she|they|him|her|them|(?:my|our|his|her|their)\\s+(?:"
+"))"
+"^\\s*(?:(?:and|so|but|ok|okay|well|also|anyway|btw)\\s+)*(?:does|do|did|would|will)\\s+(?P<who>"
+")\\s+(?:(?:still|actually|even|really|ever|now)\\s+)?(?:"
+"^\\s*(?:(?:and|so|but|ok|okay|well|also|anyway|btw)\\s+)*(?:what|where|who|when|whats|wheres|how\\s+often|how\\s+long)(?:'s|\\s+is|\\s+was|\\s+does|\\s+do|\\s+did|\\s+has|\\s+had|\\s+are|\\s+were)?\\s+(?P<who>"
+")\\s+(?:(?:still|actually|even|really|ever|now|usually|normally)\\s+)?(?:up\\s+to|into|do|doing|say|spend|"
+")(?:s|es|ed|d|ing)?\\b"
+"^\\s*(?:is|was|are|were)\\s+(?P<who>"
+")\\s+(?:(?:still|actually|even|really|now|also)\\s+)?(?:retired|married|single|divorced|separated|widowed|ok|okay|alright|happy|unhappy|well|better|alive|working|studying|at\\s+home|back|settled|keeping\\s+well)\\b"
+")\\s+(?:(?:still|actually|even|really|now|already|finally|back)\\s+)?(?:in|at|near|round|around|off\\s+to|down\\s+in|up\\s+in|over\\s+in|back\\s+in|out\\s+in)\\s+(?!a\\s|an\\s|the\\s|pain|trouble|danger|labour|labor|tears|need|agony|hospital\\s+bed)[a-z]"
+")\\s+(?:\\d+|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)\\b"
+"\\b(?:my|our)\\s+("
+"\\b(?:his|her|their)\\s+("
+("I cannot check that from here - {she} is the one who knows. Ask {who}, and tell me what you get.", "Nothing on this side holds that; only {she} can say. What made you ask?", "You would have to ask {who} - that is not a thing I can look up. What has you wondering?")
+("I cannot check that from here, and {she} would know better than any page. Ask {who}, and tell me what you get.", "Nothing I can see holds that one - {she} is the one to check with. What has you asking?")
+("I have never met {who}, so that one is yours to answer. What made you ask?", "That is a fact about {who} rather than something I could look up. What were you thinking of doing about it?", "Only you can say that about {who}, honestly. What has you wondering?")
+("Only {subject} can tell you that, and I would not guess at it. What has happened between you?", "That is not mine to answer, but I would ask {object} plainly rather than sit guessing. What has you wondering?", "Nobody can settle that from outside the two of you. What made you ask?")
+"\\b(?:about|for|with|of)\\s+me\\b|\\b(?:love|loves|like|likes|want|wants|need|needs|miss|misses|fancy|fancies|hate|hates)\\s+me\\b"
+{"him": "he", "her": "she", "them": "they"}
+{"he": "him", "she": "her", "they": "them", "him": "him", "her": "her", "them": "them"}
+{"he": ("he", "him", "his"), "him": ("he", "him", "his"), "his": ("he", "him", "his"), "she": ("she", "her", "her"), "her": ("she", "her", "her"), "shes": ("she", "her", "her"), "hes": ("he", "him", "his"), "theyre": ("they", "them", "their"), "they": ("they", "them", "their"), "them": ("they", "them", "their"), "their": ("they", "them", "their")}
+"\\b(?:is|was|are|were|has|have|had|does|do|did|why)\\b[^?]{0,45}?\\b(?:annoyed|angry|upset|mad|cross|bothered|proud|disappointed|ashamed|embarrassed|jealous|bored|fed\\s+up|gone\\s+off|gone\\s+quiet|gone\\s+cold|stopped\\s+talking|avoiding|ignoring|cheating|done\\s+with\\s+me|over\\s+me|hate|hates|dislike|dislikes|think|thinks|talk(?:ing)?\\s+to\\s+me)\\b[^?]{0,30}?\\b(?:me|us)\\b"
+"\\bwhy\\b[^?]{0,40}?\\b(?:not\\s+invite|invite|text|call|visit|ignore|avoid|leave\\s+me|shut\\s+me\\s+out|cancel|forget|forgot|blank\\s+me|quiet\\s+with|off\\s+with|cold\\s+with|short\\s+with|distant)\\b[^?]{0,20}?\\b(?:me|us)\\b"
+"\\bwhy\\b[^?]{0,30}?\\b(?:so|being|been|suddenly|always|acting|gone|getting)\\s+(?:distant|quiet|cold|off|short|snappy|withdrawn|weird|strange|funny)\\b"
+"\\b(?:his|her|their)\\s+\\w+"
+"^\\s*am\\s+i\\s+(?:being\\s+)?(?:too\\s+)?(?:annoying|boring|clingy|much|needy|pushy|a\\s+lot|hard\\s+work|too\\s+much)\\b"
+"\\b(?:is|was)\\s+(?:he|she|they|(?:my|our)\\s+\\w+)\\s+(?:seeing|cheating\\s+on|two-timing|lying\\s+to)\\b"
+"\\b(?:should|shall|how\\s+do\\s+i|how\\s+can\\s+i|what\\s+do\\s+i\\s+do|what\\s+should\\s+i|hit|hits|hitting|hurt|hurts|hitting|shout\\w*|scream\\w*|push\\w*|grab\\w*|threat\\w*|abuse\\w*|touch\\w*|assault\\w*|rape\\w*|died|dying|death|passed\\s+away|funeral|dog|dogs|cat|cats|puppy|puppies|kitten|pet|pets|horse|rabbit|hamster)\\b"
+("Only {who} can tell you that, and guessing at it makes it worse. Ask once, plainly - 'you seem off with me, have I done something?' What has changed lately?", "That answer is in {poss} head and nowhere else, so I would not guess at it. Ask {them} straight out rather than reading the gaps; being asked is not the same as being accused. What has you wondering?", "Nobody outside that conversation can settle it. What has {who} done - or stopped doing?")
+("The reason is in {poss} head, not on a page. Ask {them} once and in one sentence - no list of charges - and leave room for an answer you did not expect. What do you think it was?", "I can't know that, and the guess you make up in the gap is usually the unkindest one. Ask {them} straight out. What has you asking now?", "Only {who} knows why. Ask {them} plainly, and be ready for an answer you did not want. What has you asking now?")
+("That is not something I can see or check, and I would not guess at it. What has made you wonder?", "I can't know what is going on there, and guessing will hurt more than asking. Is there something specific that has changed?", "That one is between the two of you - I have none of it in front of me. What happened that has you asking?")

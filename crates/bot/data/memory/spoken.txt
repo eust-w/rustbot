@@ -1,0 +1,23 @@
+("hour", "hr")
+"s"
+"%s minutes"
+"%s hours"
+""
+"%s %s%s"
+"half"
+("a", "an")
+"(?:minutes?|mins?|hours?|hrs?|days?|weeks?|nights?|miles?|km|kilometres?|kilometers?|litres?|liters?|glasses?|steps?|grams?|grammes?|calories|cals?|micrograms?|milligrams?)"
+"\\b(half|a half|a quarter|quarter|three quarters?|a couple of|a couple|a dozen|a few)\\s+(?:of\\s+)?(?:a\\b|an\\b)?\\s*("
+")\\b"
+{"half": 0.5, "a half": 0.5, "a quarter": 0.25, "quarter": 0.25, "three quarters": 0.75, "three quarter": 0.75, "a couple of": 2.0, "a couple": 2.0, "a dozen": 12.0}
+"\\b(?:(an?|one|two|three|four|five|six|seven|eight|nine)\\s+)?("
+")\\s+and\\s+(?:a\\s+)?(half|quarter)\\b"
+{"thirteen": 13, "fourteen": 14, "fifteen": 15, "sixteen": 16, "seventeen": 17, "eighteen": 18, "nineteen": 19, "twenty": 20, "thirty": 30, "forty": 40, "fifty": 50, "sixty": 60, "seventy": 70, "eighty": 80, "ninety": 90, "a hundred": 100, "hundred": 100}
+"^(?:days?|weeks?|nights?)$"
+"\\b(one|two|three|four|five|six|seven|eight|nine|ten|a|an|\\d+)\\s+and\\s+a\\s+(half|quarter)\\s+("
+"(?:twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)"
+"\\b("
+"(?:[-\\s](?:one|two|three|four|five|six|seven|eight|nine))?|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|a hundred|an?)\\s+("
+")[-\\s](one|two|three|four|five|six|seven|eight|nine)\\b"
+{"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9}
+{"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10, "eleven": 11, "twelve": 12, "a": 1.0, "an": 1.0, "once": 1, "twice": 2}

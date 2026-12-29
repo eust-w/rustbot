@@ -1,0 +1,56 @@
+" "
+""
+"’"
+"'"
+"[^a-z' -]"
+("firm", "polite", "short", "formal", "casual")
+"[a-z']+"
+"firm"
+"polite"
+"short"
+"formal"
+"casual"
+("\"([^\"]{8,400})\"", "\\u201c([^\\u201d]{8,400})\\u201d")
+"turns"
+"bot"
+" .;,"
+". Please confirm when it will be done"
+("?", "!", ".")
+"."
+"\\bplease\\b"
+"?"
+", please?"
+", please"
+". Please let me know what happens next"
+("?", "!")
+" Thank you."
+". Thank you"
+"(?<=[.?!])\\s+"
+"Dear Sir or Madam, "
+"Dear"
+"Yours faithfully."
+"Hi, "
+"Cheers."
+"\nfirm firmer firmest firmly assertive stronger strongest direct directly blunt blunter\napologetic unapologetic no-nonsense stern serious\n"
+"\npolite politely courteous respectful nicer nice friendly friendlier warm warmer kinder kind\nsofter gentle gentler professional tactful diplomatic\n"
+"\nshorter short brief briefer concise tighter trim condensed\n"
+"\nformal officially\n"
+"\ncasual chatty relaxed informal\n"
+"\\b(?:make|makes|making|say|sound|sounds|sounding|write|rewrite|word|put|say it|said|again|version|tone|it|that|this|a|an|the|bit|more|less|much|very|really|far|too|could|can|would|will|you|i|me|my|please|and|but|so|just|to|of|in|on|as|is|be|need|want|like|something|text|message|email|note|letter|reply|draft|line|lines|words|one|ones|now|then|instead|also|still|shorter|again)\\b"
+(("\\bi\\s+was\\s+(?:just\\s+)?wondering\\s+(?:if|whether)\\b", "I need to know"), ("\\bi\\s+just\\s+wanted\\s+to\\s+(?:ask|check|say)\\b", "I am writing about"), ("\\bwould\\s+it\\s+be\\s+possible\\s+to\\b", "please"), ("\\bif\\s+you\\s+(?:get|have)\\s+a\\s+(?:chance|moment)\\b", ""), ("\\bwhen\\s+you\\s+(?:get|have)\\s+a\\s+(?:chance|moment)\\b", ""), ("\\bat\\s+your\\s+earliest\\s+convenience\\b", ""), ("\\bi\\s+hope\\s+you\\s+(?:don't|do not)\\s+mind\\b", ""), ("\\bi\\s+know\\s+you(?:'re| are)\\s+busy\\b", ""), ("\\bsorry\\s+to\\s+(?:bother|trouble|disturb)\\s+you\\b", ""), ("\\bif\\s+possible\\b", ""), ("\\bif\\s+you\\s+wouldn't\\s+mind\\b", "please"), ("\\bjust\\b", ""))
+"|"
+"\\?|\\bplease\\b|\\bcan you\\b|\\bcould you\\b|\\bwould you\\b|\\blet me know\\b"
+"\\b(?:by|before|on|for)\\s+(?:monday|tuesday|wednesday|thursday|friday|saturday|sunday|the\\s+\\d+|\\d+\\s*(?:st|nd|rd|th)?\\b|tomorrow|today|the\\s+end\\s+of\\s+the\\s+week|next\\s+week|this\\s+week|end\\s+of\\s+month)"
+"\\b(?:thank(?:s|\\s+you)|cheers|much\\s+appreciated|grateful)\\b"
+(("\\bi'm\\b", "I am"), ("\\bi've\\b", "I have"), ("\\bi'd\\b", "I would"), ("\\bdon't\\b", "do not"), ("\\bdoesn't\\b", "does not"), ("\\bdidn't\\b", "did not"), ("\\bit's\\b", "it is"), ("\\bthat's\\b", "that is"), ("\\bcan't\\b", "cannot"), ("\\bwon't\\b", "will not"), ("\\bwe're\\b", "we are"), ("\\bthey're\\b", "they are"), ("\\bhavent\\b", "have not"), ("\\bhasnt\\b", "has not"), ("\\bdont\\b", "do not"), ("\\bcant\\b", "cannot"), ("\\bim\\b", "I am"), ("\\bive\\b", "I have"))
+"^(?:hi|hey|hello|dear)\\b[ ,]*"
+"\\b(?:thanks|thank\\s+you|cheers|kind\\s+regards|many\\s+thanks|regards)[\\s.!]*$"
+"\\bless\\s+([a-z']+)\\b"
+{"blunt": "polite", "blunter": "polite", "rude": "polite", "abrupt": "polite", "aggressive": "polite", "harsh": "polite", "formal": "casual", "stiff": "casual", "wordy": "short", "long": "short", "soft": "firm", "soppy": "firm", "apologetic": "firm"}
+("Firm is the same facts with the apology and the \"just\" taken out: \"{draft}\" That leads with the fact and ends with the ask. Give me the date you want an answer by and I will put it in.", "Here it is with the soft words out: \"{draft}\" The boiler and the two weeks do the arguing; a firm message only needs a date on the end - say one and I will write it in.", "Stripped back: \"{draft}\" No apology, no \"whenever you get a chance\", and the ask is the last sentence. Tell me the date you want to name and I will put it in for you.")
+("One courtesy does it: \"{draft}\" That is the same ask with a please and a thank you round it, which is all politeness is on a message like this.", "Politer, same content: \"{draft}\" The please goes on the ask and the thanks on the end - any more than that and the ask gets lost in it.", "With the courtesy in: \"{draft}\" Say the thing plainly and put the please and thank you around it; that reads better than a paragraph of softening.")
+("Cut to the two sentences that do the work: \"{draft}\" A message like this only needs what is wrong and what you want - say if you want the date in it and I will add one line more.", "Shorter, same ask: \"{draft}\" Everything after the first sentence and the ask was doing nothing, so it is gone.")
+("Formal is no contractions and the full form of address: \"{draft}\" If you have a name and an address for them I will put those in instead.", "In the formal register: \"{draft}\" Same facts, no shortened words, and the salutation and sign-off to match.")
+("Casual keeps the facts and drops the ceremony: \"{draft}\" That is how you would say it to a neighbour rather than a council.", "Loosened off: \"{draft}\" Nothing in the meaning changed - only the greeting and the sign-off.")
+("Firm but polite is the ask in plain words with the courtesy kept: \"{draft}\" The fact first, then please, then the date. Give me the date and I will put it in.", "Both at once: \"{draft}\" Nothing soft, nothing rude - the facts, a please, and the ask at the end. Say the date you want and it is ready to send.")
+{"firm": "That draft already reads firm: \"{draft}\" The facts are there and the ask is in it. The one thing it is short of is the date you want an answer by.", "polite": "It already reads politely: \"{draft}\" There is a request in it and no edge. If you want it warmer still, say how you know them and I will open with that.", "short": "That is as short as it goes without losing the facts: \"{draft}\" The date and the thing that is wrong are the parts that have to stay.", "formal": "That is already the formal version: \"{draft}\" What it still needs is their name and address at the top rather than a greeting you make up.", "casual": "That is already casual enough: \"{draft}\" Nothing in it sounds like a letter."}

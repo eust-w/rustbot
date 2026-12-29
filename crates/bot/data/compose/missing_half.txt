@@ -1,0 +1,40 @@
+"\\b(?:them|they)\\b"
+"\\bher\\b|\\bshe\\b"
+"\\bhim\\b|\\bhis\\b|\\bhe\\b"
+"\\bmy\\s+"
+"\\b[^.!?,]{0,16}?\\b\\d{1,3}\\b"
+"user"
+"age"
+"others"
+""
+"who"
+"your "
+" at "
+" and "
+"nothing"
+" "
+"\\b\\d{4}\\b|\\b(?:19|20)\\d\\d\\b"
+"\\bwho(?:'s|s| is| was)?\\s+(?:the\\s+)?(?:older|younger|eldest|oldest|youngest)\\b|\\b(?:am|is|are|was|were)\\b[^.!?]{0,40}\\b(?:older|younger|eldest|oldest)\\b|\\bhow (?:much|many years)\\s+(?:older|younger)\\b|\\b(?:older|younger) (?:than )?(?:me|him|her|them)\\b"
+"\\bhow\\s+(?:much|many\\s+years)\\s+(?:older|younger)\\b"
+"\\b(?:family|families|class|team|group|household|siblings|relatives|relations|kids|children|brothers|sisters|friends|everyone|everybody|all of them|the rest)\\b"
+("mum", "mam", "mom", "mother", "dad", "father", "parent", "parents", "brother", "sister", "son", "daughter", "child", "kid", "wife", "husband", "partner", "girlfriend", "boyfriend", "fiance", "fiancee", "gran", "granny", "nan", "nana", "grandma", "grandad", "grandpa", "grandfather", "aunt", "auntie", "uncle", "cousin", "nephew", "niece", "stepson", "stepdaughter", "stepdad", "stepmum", "mate", "friend", "boss", "colleague", "neighbour", "landlord", "flatmate", "housemate", "boy", "girl", "baby")
+"\\b(?:my|our)\\s+("
+"|"
+")(?:'s|s')?\\b"
+"\\bmy\\s+([a-z][a-z'-]+)\\b"
+"\\b(?:him|her|them|they|he|she)\\b"
+"\\b(?:his|hers|her|their|theirs|its)\\s+[a-z][a-z'-]+"
+"\\b(?:i|i'm|im|me|my|mine|myself|we|us|our)\\b"
+("I've got you at {mine}, but nothing on {theirs}, so there's no two numbers to put together. Tell me that one and I'll say which of you is older.", "You're {mine} in what you've told me and {theirs} has no age beside it. Give me that and the comparison takes one line.")
+("There's nothing beside {theirs}: I have no age of yours either. Give me both and I'll say which of you is older.", "The only age here would be {theirs}, and yours is the other half. Tell me yours and I'll do the rest.")
+("I have {known} and no age of yours, and nothing on {theirs} either. Those two numbers and the comparison takes one line.", "What I have is {known}; what is missing is your own age and {theirs}. Give me those and I'll say which of you is older.")
+("Nothing beside your own age is here to put it against. Give me theirs and I'll say which of you is older.", "One number is not a comparison, and yours is the only one here. Tell me theirs and the answer is one line.")
+("Those are two made things, so what settles it is the year each one was made - on the thing itself, on its rating label, or in its manual. Give me the two years and I'll say which is older.", "The age of a made thing is the year it was made, and nothing you've told me has either one. The label or the manual will have it; two years and the comparison takes one line.")
+("I've got {theirs} at {their_age}, but never your age, so there is one number where there should be two. Tell me yours and I'll say which of you is older.", "{theirs} is {their_age} in what you've told me and your own age is not there. Give me that and the comparison takes one line.")
+("I've an age here and no way to tell who you mean. Say who it is and I'll put the two side by side.", "Nothing in the line says who that is, so there's no second age for me to reach. Name the person and the comparison takes one line.")
+("{Theirs} is older - {their_age} to your {mine}.")
+("You're older - {mine} to {theirs}'s {their_age}.")
+("Neither of you - you're both {mine}.")
+"mum mam mom mother sister wife gran granny nan nana grandma daughter aunt auntie niece stepmum stepdaughter girlfriend fiancee"
+"dad father brother husband grandad grandpa grandfather son uncle nephew stepdad stepson boyfriend fiance"
+["the_missing_half", "A_COMPARISON"]

@@ -1,0 +1,9 @@
+""
+(None, ())
+()
+"hours"
+"[a-z]+"
+"^(?:and|or|also|what\\s+about|how\\s+about|what\\s+if|and\\s+what\\s+about|so)?\\s*(?:(?:on|for|at)\\s+)?(?:the\\s+)?(?:bank\\s+holiday\\s+)?(?:(?:next|this|that)\\s+)?(?:monday|tuesdays?|wednesdays?|thursdays?|fridays?|saturdays?|sundays?|weekends?|weekly|tomorrow|today|tonight|week|month|christmas|boxing\\s+day|new\\s+year|easter|half\\s+term|bank\\s+holidays?|holidays?)(?:\\s+(?:day|morning|afternoon|evening|lunchtime|night))?[\\s.?!]*$"
+"\\b(?:can|could|would|will)\\s+(?:you|u|ya)\\s+(?:just\\s+|please\\s+|maybe\\s+|quickly\\s+|quick\\s+)*(?:check|look\\s+(?:it|that|this)?\\s*up|look|search|google|find\\s+(?:it\\s+)?out|see)\\b|\\bjust\\s+(?:check|look\\s+it\\s+up|look|google\\s+it|google|search)\\b|\\b(?:check|look\\s+it\\s+up|search|google)\\s+(?:it|that|this)?\\s*for\\s+me\\b"
+"^\\s*(?:(?:and|so|ok|okay|well|but|then|cool|right|please)\\s+)*(?:(?:can|could|would|will)\\s+(?:you|u|ya)\\s+)?(?:just\\s+|please\\s+|maybe\\s+|quickly\\s+|quick\\s+)*(?:check|look\\s+(?:it|that|this)?\\s*up|look|search|google|find\\s+(?:it\\s+)?out|see)(?:\\s+(?:it|that|this|for\\s+me|then|now|again|please))*[\\s.?!]*$"
+("open", "shut", "cost", "time", "road", "news", "bus", "car", "hot", "cold", "won", "jam", "tube")

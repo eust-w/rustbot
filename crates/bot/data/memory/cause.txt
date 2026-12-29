@@ -1,0 +1,62 @@
+" "
+""
+"’"
+"'"
+"turns"
+"user"
+"\\b"
+(None, None)
+"bot"
+("the", "my", "our", "his", "her", "their", "a", "an", "this", "that", "just", "only", "mostly", "mainly", "probably", "definitely")
+".,!?'"
+" .!,"
+"?"
+" .,:;-"
+("the", "my", "our", "his", "her", "their", "this", "that", "a", "an", "it", "just", "only", "mostly", "mainly", "probably", "definitely", "honestly", "maybe", "i", "think", "suppose")
+"im "
+", "
+"understood"
+"..modules."
+()
+("the", "my", "our", "his", "her", "their", "a", "an", "this", "that", "just", "only", "mostly", "mainly")
+("the", "my", "our", "his", "her", "their", "a", "an", "this", "that")
+"{reason}"
+"repeated"
+"(?<=[.!?])\\s+"
+", and i don't know why"
+("answers", "chat")
+"no reason"
+"..modules.answers"
+"about-the-bot"
+"topic"
+"question"
+"kind"
+"entities"
+"\\b(?:i'?m|i am|i feel|i'?ve been|i have been|i'?ve had|i have had|i had|it'?s been|its been|feel|feeling|been)\\s+(?:(?:so|very|really|proper|properly|totally|completely|absolutely|a bit|a little|well|fairly|quite|pretty|dead|bloody|seriously|still|just|always|knackered|feeling)\\s+)*(?:(?:having|had)\\s+)?(?:(?:a|an|the)\\s+)?([a-z']+(?:\\s+up)?)\\b"
+"\ntired knackered shattered exhausted drained worn weary stressed stressed-out anxious worried\nnervous low down depressed miserable unhappy sad lonely bored fed up hacked off angry cross\nannoyed upset rubbish awful terrible rough ill sick poorly unwell sore achy achey hurting\nskint broke strapped poor lost stuck overwhelmed snowed swamped\nflat empty numb crap\n"
+("in a state", "at the end of my tether", "at the end", "under the weather", "run down", "worn out", "fed up", "hacked off", "on my knees", "all over the place", "not sleeping", "not been sleeping", "short of money", "hard up", "out of work", "off sick", "bad day", "rough day", "hard day", "long day", "tough day", "off day", "down day", "flat day", "rubbish week", "bad week", "rough week", "hard week", "long week")
+"\\?\\s*[\\\"'”’)]?\\s*$"
+"^(?:(?:just|only|mostly|mainly|probably|definitely|honestly|mostly just|just the|probably the|i think|i suppose|suppose|maybe)\\s+)*(?:the|my|our|his|her|their|this|that|a|an|no|not having|having|being|work|money|sleep|kids|family|everything|it|me|us)?\\s*([a-z' ]{1,40})$"
+"^(?:(?:maybe|probably|likely|definitely|honestly|really|just|only|actually|possibly|must be|its|it's|i think|i suppose|suppose|i reckon|reckon|though|but|and|also)\\s+)+"
+"\neverything everyone everybody anything nothing something life stuff things\n"
+("it all", "all of it", "the world", "the lot", "everything else", "everything at once")
+"\\bmy\\b"
+"your"
+"\\bour\\b"
+"\\bhis\\b|\\bher\\b|\\btheir\\b"
+"\\bme\\b"
+"you"
+"\\bi\\b"
+"\\b(?:do(?:n'?t| not)|doesnt|doesn'?t|didnt|didn'?t|dunno|dun+o)\\s+(?:really\\s+)?know\\b|\\bno idea\\b|\\bnot (?:sure|a clue)\\b|\\bwho knows\\b|\\bgod knows\\b|\\bbeats me\\b|\\bno clue\\b|\\bsearch me\\b|\\bhaven'?t a clue\\b|\\bnot got a clue\\b"
+"\\b(?:(?:my|his|her|their|the)\\s+)?(?:head|heads|back|knee|knees|shoulder|shoulders|hip|hips|neck|stomach|belly|gut|tooth|teeth|gum|gums|foot|feet|ankle|ankles|arm|arms|leg|legs|hand|hands|wrist|elbow|ear|ears|throat|chest|skin|eye|eyes|migraine|migraines|cough|cold|flu|toothache|backache|sciatica|arthritis)\\b|\\b(?:my|our|his|her|their)\\s+(?:husband|wife|partner|boyfriend|girlfriend|mum|mom|mam|mother|dad|father|son|daughter|child|kid|kids|baby|brother|sister|friend|mate|boss|colleague|nan|gran|grandma|grandad|aunt|uncle|cousin)\\b"
+"\nyes yeh yeah yep ok okay k cool nice right sure no nope nah nothing none nothing much\nthanks thank you ta cheers hi hello hey hmm mm mmm oh ah sorry alright fine definitely\nmaybe probably dont know dunno what why how who when where l don't know not sure\n"
+"\ngood great brilliant brill ace excellent amazing wonderful lovely loverly luvly fab fabulous\nsuper top sorted sound grand mint quality class legend star stuff things one\nmate matey fella boss hun love dude bud pal thats that thank ta cheers much many lot lots\nha haha lol lols hehe x xx xxx aye yeh yep yes yeah ok okay kk alright then so well too anyway\nanyhow though also still just only really honestly actually truly right fine\n"
+"^\\W*(?:(?:(?:i\\s+)?(?:really|honestly|actually|genuinely)\\s+)?(?:i\\s+)?(?:(?:dont|don'?t|do not)\\s+(?:really\\s+)?know|(?:have\\s+)?no\\s+idea|(?:i\\s*(?:'m|m| am)\\s+)?(?:not|cant|can'?t|cannot)\\s+(?:really\\s+)?(?:sure|explain|say|tell)|dunno)\\s+why\\b|(?:but\\s+|and\\s+|so\\s+)?(?:nothing|nowt)(?:\\s+(?:much|really|at all))?\\s+(?:has\\s+|had\\s+)?happened\\b|(?:for\\s+)?(?:no|not\\s+any|without\\s+a)\\s+(?:particular\\s+|real\\s+|obvious\\s+)?reason\\b|(?:i\\s+)?(?:dont|don'?t|do not)\\s+(?:really\\s+)?know|(?:have\\s+)?no\\s+idea|dunno)(?:\\s+(?:really|at all|though|today|honestly|maybe|i suppose))*\\s*[.!?]*\\s*$"
+"\\b(?:is|are|was|were|be|been|am|do|does|did|have|has|had|will|would|can|could|should|shall|may|might|must|need|needs|needed|want|wants|wanted|got|get|gets|getting|go|goes|went|make|makes|made|take|takes|took|keep|keeps|kept|wake|wakes|woke|feed|feeds|cries|cried|come|comes|came|start|starts|started|stop|stops|stopped|work|works|working|left|leave|leaves|lost|lose|loses|hate|hates|love|loves|said|says|tell|told)\\b"
+"^\\W*(?:what|whats|what's|why|how|hows|how's|when|whens|where|who|whos|which|whose|do|does|did|is|are|was|were|can|could|would|should|will|shall|have|has|had|am)\\b"
+"^\\W*(?:same (?:answer|as|one)|it'?s what i said|as i said|said already|that is the same|the same as|again:)"
+"\\b(?:i'?m listening|say more|not sure about that one|don'?t know enough|beyond what i know|rather not guess|everything i have on that one|not much (?:i can add|to go on)|which bit do you|tell me more|i'?m here if you want|anything you'?d like a hand with|thanks for telling me)\\b|\\u2014\\s*noted\\.|\\s-\\s*noted\\."
+"^\\W*(?:i\\s*(?:'m|m| am)\\s+)?(?:not\\s+(?:really\\s+|too\\s+|so\\s+)?sure|unsure|not\\s+(?:really\\s+)?certain|(?:i\\s+)?(?:dont|don'?t|do not)\\s+(?:really\\s+)?know|dunno|no\\s+idea)\\b"
+("{reason} can do that to you. What is the worst of it at the moment?", "That is a lot to carry, and {reason} would wear anyone down.", "{reason} - that is the usual one. Is it worse now than it was a month ago?", "Anyone would be worn down by {reason}. What is the worst part of it just now?")
+("There's often no reason you could point at. It's still worth telling me.", "That's alright — a lot of it arrives without a why.", "You don't have to have the reason for it. Say what it's like and we'll go from there.", "Plenty of it has no cause you could name. It still counts.")
+("sad")

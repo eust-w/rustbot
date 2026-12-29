@@ -1,0 +1,23 @@
+""
+"thing2"
+"thing"
+" "
+" .!,;:"
+"?"
+"lovely|beautiful|gorgeous|brilliant|great|wonderful|fantastic|perfect|cracking|smashing|nice|amazing|glorious|grand|super|fab|stunning|lush|decent"
+"[a-z][a-z' -]{0,24}"
+("day", "morning", "afternoon", "evening", "weather", "sun", "sunshine", "sky", "view", "sunset", "sunrise", "night", "light", "breeze")
+"\nmess shame pity nightmare waste disaster worry state pain fuss palaver joke\n"
+"^(?:oh|ah|wow|ooh)[,\\s]+what a\\s+(?:"
+")\\s+(?P<thing>"
+")$|^(?:what|such) a\\s+(?:"
+")\\s+(?P<thing2>"
+")$"
+"^(?:what|such) a (?:relief|weight off|load off)$|^that'?s? a relief$"
+"^(?:what|such) a (?:result|win|good result|great result)$"
+"^(?:lovely|great|wonderful|brilliant|smashing|nice) news$"
+("Good to hear. What are you up to today?", "Nice one. Make the most of it - what's the plan?", "That's good. Tell me about it.")
+("Good to hear. Are you getting out in it?", "Lovely. What are you up to today?", "That's the kind of day to be outside. What's the plan?")
+("That's a weight off. What was it about?", "Good - that's the end of it, then. What changed?", "Phew. What was it in the end?")
+("Good news. What is it?", "Nice one. Tell me.", "Lovely. What's happened?")
+("Good result. What was it for?", "Nice one. Tell me how it went.", "That's a good one. What happened?")

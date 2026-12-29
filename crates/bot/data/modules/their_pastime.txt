@@ -1,0 +1,67 @@
+""
+"_after_a_feeling"
+" "
+"[^a-z\\-]+"
+("ss", "us", "is", "ous")
+"s"
+"them"
+"it"
+"[^a-z]+"
+"watch"
+"{has}"
+"do"
+"have"
+"has"
+"{is}"
+"are"
+"is"
+"{it}"
+"has they"
+"have they"
+"Has they"
+"Have they"
+"is they"
+"are they"
+"Is they"
+"Are they"
+"does they"
+"do they"
+"Does they"
+"Do they"
+"role"
+"{Job}"
+"person"
+"thing"
+"_the_line_before"
+"turns"
+"user"
+"?"
+"[^a-z0-9' ]+"
+"\\s+"
+"my "
+"(?:"
+"|father in law|mother in law|son in law|daughter in law|sister in law|brother in law|friend|best friend|neighbour|neighbor|mate|boss|aunty|auntie|boyfriend|girlfriend|other half|flatmate|housemate|fella|missus|stepmum|stepdad|grandson|granddaughter)"
+"(?:loves|adores|likes|is obsessed with|is mad about|is nuts about)"
+"(?:plays|does|collects|makes|teaches|runs|swims|sings|paints|draws|bakes|cooks|gardens|reads|writes|dances)"
+("smoking", "drinking", "gambling", "drugs", "cocaine", "heroin", "betting", "vaping", "the bottle", "fighting", "biting", "wetting", "stealing", "drink", "alcohol", "weed", "pills", "porn", "scratchcards", "debt", "self-harm", "harm", "cutting", "shouting", "bottle", "cans", "booze")
+("another woman", "another man", "another bloke", "another person", "another fella", "another lad", "another girl", "someone else", "somebody else", "an affair", "an ex", "his ex", "her ex", "the ex", "a row", "rows", "arguing", "arguments", "a fight", "trouble", "the police", "a gang", "crime", "money he hasnt got", "the horses")
+"^my (?P<person>"
+")(?:'?s)? (?:is|are) (?:really |well |properly |totally |so )?into (?P<thing>[a-z][a-z' \\-]{1,22})$"
+")(?:'?s)? "
+" (?P<thing>[a-z][a-z' \\-]{1,22})$"
+" (?:in |with |for |at )?(?P<thing>[a-z][a-z' \\-]{1,22})$"
+")(?:'?s)? (?:has|have) (?:just |recently )?(?:taken up|got into|started) (?P<thing>[a-z][a-z' \\-]{1,22})$"
+")(?:'?s)? keeps (?:some |a few |two |three )?(?P<thing>[a-z]{2,12}s)$"
+")(?:'?s)? (?:is|are) (?:really |very |so |quite )?good at (?P<thing>[a-z][a-z' \\-]{1,22})$"
+")(?:'?s)? (?:is|are) (?:coming|visiting|staying) (?P<when>(?:on |at |this |next |for |in |over )[a-z0-9' \\-]{1,24})$"
+")(?:'?s)? (?:is|works as) (?:a|an) (?P<role>[a-z][a-z'\\-]{2,20})$"
+("{Job}. What does a normal day look like for {them}?", "{Job}. Is that what {they} always wanted to do?", "{Job} — how long {has} {they} been at it?")
+("How did {they} get into that?", "Is that a new thing, or {has} {they} always been into {it}?", "Are you into {it} too, or is that {their} thing?", "What got {them} started on {it}?")
+("What {do} {they} like most about {it}?", "How did that start?", "Do you get roped in too?", "Did {they} get you into {it} as well?")
+("How long {has} {they} been doing that?", "How often {do} {they} do it?", "Do you ever go and watch?", "What is {their} favourite bit of it?")
+("How long {has} {they} been at that?", "Is it a class, or something {they} {do} at home?", "Where did {they} learn that?", "Do they get much chance to show it off?")
+("{is} {they} staying with you, or nearby?", "Is it a flying visit, or a long one?", "Are you looking forward to it?", "How much of the week is that taking up?")
+("chess", "darts", "news", "gymnastics", "athletics", "bowls", "skittles", "billiards", "physics", "maths", "mathematics", "business", "class", "glass", "bass", "gas", "bus", "christmas", "tennis", "series", "species", "means", "this", "his", "hers", "its")
+("football", "rugby", "cricket", "tennis", "netball", "hockey", "athletics", "racing", "races", "matches", "dancing", "ballet", "singing", "choir", "gigs", "bands", "drama", "theatre", "plays", "stand up", "swimming", "speedway", "boxing", "darts", "golf")
+("noted", "i'm listening", "i am listening", "got it", "ok.", "that's noted", "thanks for telling me", "i don't know enough", "i dont know enough", "that's beyond what i know", "thats beyond what i know", "i'm not sure about that one", "im not sure about that one")
+"\\b(?:bull(?:y|ied|ying)|bullies|ill|unwell|poorly|poorlier|sick|sicker|sickness|diagnos\\w*|cancer|tumou?r|chemo\\w*|radiotherap\\w*|dementia|alzheim\\w*|parkinson\\w*|stroke|sepsis|pneumonia|surgery|operation|transplant|dialysis|hospice|palliative|terminal|sectioned|sectioning|depress\\w*|anxiety|anorexi\\w*|bulimi\\w*|addict\\w*|relapse\\w*|overdose\\w*|self[- ]harm|suicidal|miscarr\\w*|stillborn|funeral|burial|cremat\\w*|griev\\w*|bereave\\w*|died|dying|death|passed away|lost (?:him|her|them|my)|hospital|icu|a&e|ambulance|in pain|suffering|struggling|carer|carers|dementia)\\b"

@@ -1,0 +1,8 @@
+""
+"name"
+" "
+"said"
+"name_taken_back"
+"asked_for"
+("Sorry — I had you as {name}. What should I call you?", "My mistake on {name}. What should I call you?", "Sorry about that — {name} was wrong. What do you go by?", "Ah, sorry. Not {name}, then — what should I call you?")
+("Sorry about that — what should I call you?", "My mistake. What should I call you?", "Sorry — what do you go by?")

@@ -1,0 +1,18 @@
+"turns"
+"safety"
+"module"
+""
+"user"
+"bot"
+" "
+"understood"
+"asks_a_verdict"
+"safety_case"
+"safety_safe"
+("Yes - it is serious, and that is why ringing is the thing to do now rather than something to sleep on. Tell me how it goes.", "Yes. Ringing is not an overreaction here: it is the whole point of the line I gave you. Do that first, and come back to me after.", "Yes it is, and the number I gave you is what it is for. Make the call, and we can go through the rest after.", "Yes - this is not one to wait and see about. Do the call now, and come back to me when you have.")
+("greeting", "already")
+("abuse", "bleeding", "breathing", "chest", "chest_slow", "dog_attack", "dog_bite", "fire", "gas", "general", "hanging", "head_injury", "heat", "overdose", "poison", "seizure", "self_harm", "stroke", "swallowed_thing", "unconscious")
+("Still yes - and you have made the call, which was the part that mattered. Stay with what they tell you, and say if anything changes.", "Still yes, and it is with people who can do something about it now. Do what they say over anything I could offer, and tell me how it goes.", "Yes it is, and the call was the thing to do - you have done it. Whatever they told you to do next is what matters now.")
+"\\b(?:999|911|112|ambulance|paramedics|emergency\\s+services|116\\s?123|988|0808|0800|1-?800)\\b"
+"\\b(?:i|we|he|she|they)\\s+(?:have\\s+|had\\s+|has\\s+)?(?:already\\s+)?(?:rang|phoned|called)\\b|\\brang\\s+(?:them|999|911|112|an\\s+ambulance|the\\s+(?:police|line))\\b|\\b(?:on\\s+(?:their|its|the)\\s+way|are\\s+coming|is\\s+coming|are\\s+here|is\\s+here|has\\s+arrived|have\\s+arrived|the\\s+crew|paramedics|the\\s+operator|the\\s+emergency\\s+line|fire\\s+brigade|emergency\\s+line\\s+says|they\\s+said)\\b"
+"^\\W*(?:that|thats|that'?s|this|it|its|it'?s)\\s+(?:is\\s+|was\\s+)?(?:really\\s+|pretty\\s+|very\\s+|so\\s+|proper\\s+|well\\s+)?(?:bad|awful|terrible|serious|grim|horrible|scary|frightening)\\W*$"

@@ -1,0 +1,95 @@
+"[a-z']+"
+""
+" "
+"?"
+"'"
+("ing", "ies", "ied", "es", "ed", "s")
+"e"
+"topic"
+"text"
+"turns"
+"user"
+("", "", "")
+()
+"words"
+"\\bhow long\\b"
+"\\bhow soon\\b"
+"howlong"
+"\\bhow much\\b"
+"\\bhow many\\b"
+"howmuch"
+"^\\s*how\\b"
+"how"
+"^\\s*(?:what|which|who|when|where)\\b"
+"what"
+"yesno"
+"bot"
+". "
+", "
+" ,;:-"
+", and"
+("\"", "(", "[")
+"in "
+"(?<=[.!?])\\s+"
+"%s, then. %s"
+"oven"
+"boil"
+"either"
+"car"
+"the "
+"{subject}"
+".!?"
+"; "
+"."
+"\\s+"
+" ."
+"^\\s*(?:can|could|do|does|did|is|are|was|were|would|will|should|am|shall|have|has|had|what|when|where|which|who|why|how|if)\\b"
+"\\b(?:it|that|this|there|he|she|they|him|her|them|one|those|these|hers|his|theirs)\\b"
+"^\\s*(?:how|when)\\b"
+"^\\s*(?:which|who)\\b|^\\s*how\\s+come\\b"
+"^\\s*(?:what|anything)\\s+(?:would\\s+|will\\s+|might\\s+)?helps?\\b|^\\s*what\\s+(?:can|should|could)\\s+(?:i|we)\\s+do\\b|^\\s*how\\s+(?:do|can|should)\\s+i\\s+(?:help|calm|support|comfort|reassure)\\b"
+"^\\s*(?:how many|how much)\\b(?:(?!\\bhow much (?:is|does|do|will|would)\\b).)*?\\b(?:do i have|have i got|do we have|did i|did we|did he|did she)\\b|^\\s*how many\\b(?:\\s+\\w+){0,2}\\s*$|^\\s*how many\\b.*\\bagain\\s*$|^\\s*what (?:day|date|time)\\b|^\\s*whats the (?:day|date|time)\\b|^\\s*when (?:did|was that|were that|does my|is my|do i|are we)\\b|^\\s*did you (?:get|catch|hear|note|remember|write)\\b|\\b(?:what|how old|how long ago) (?:did|do|was) i (?:say|said|tell|told|mention|planning|planning to do|doing)\\b|\\bdid i (?:say|tell|mention)\\b"
+"\\b(?:too (?:far|much|long|late|early|expensive|cheap|old|big|small)|worth it|a lot|any good|good value|cheaper|expensive|good for|reasonable|enough)\\b|\\b(?:is|was|would) (?:that|it|this) (?:good|bad|fair|ok|okay|decent)\\b"
+"\\b(?:it|them|those|that)\\b"
+"\\b(?:roast|roasting|roasted|bake|baking|baked|oven)\\b"
+"\\b(?:boil|boiling|boiled|simmer|simmering)\\b"
+"\\b(?:grill|grilling|grilled|fry|frying|fried|rest|resting|steam|steaming|poach|poaching|barbecue|barbeque|bbq|microwave|air fryer|toast|toasting)\\b"
+"\\b(?:chicken|turkey|beef|lamb|pork|ham|gammon|duck|goose|joint|steak|sausage|sausages|fish|salmon|potato|potatoes|egg|eggs|rice|pasta|bread|cake|pastry|pie|casserole|stew|chops|chop|brisket|shoulder|leg|breast|thigh|fillet|kettle)\\b"
+{"oven": "Time depends on what it is and how heavy: a chicken is about 20 minutes per 500g plus 20 minutes at 190C, and a joint of beef 15 to 25 minutes per 500g once it has browned. Tell me which it is and how much it weighs, and I'll do the sum.", "boil": "Boiling time depends on what they are: eggs are 6 minutes from boiling water for a runny yolk and 9 to 10 for a hard one. Tell me what it is and I'll narrow it down.", "either": "Time depends on the food and how it is cooked: a chicken is about 20 minutes per 500g plus 20 minutes at 190C in the oven, and eggs are 6 minutes from boiling water for a runny yolk. Tell me what it is and how you are cooking it."}
+"\\b(?:cook|cooking|cooked|roast|roasting|bake|baking|boil|boiling|fry|frying|grill|oven|freezer|fridge|thaw|defrost|stuffing|gravy|rice|pasta|potato|potatoes|recipe|rest it)\\b"
+"\\b(?:lost|mislaid|misplaced|can'?t find|cannot find)\\b|\\bleft (?:it|them|my|the|his|her)\\b[^.?!]*\\b(?:in|on|at|by)\\b"
+"\\b(?:laptop|computer|phone|tablet|charger|charging|screen|windows|macbook|pc)\\b"
+"^\\s*(?:what|whats|when|whens|where|wheres|which|who|whos|why|whys|how|hows|is|are|was|were|do|does|did|can|could|should|would|will|shall|have|has|am|any|anything)\\b"
+"\\b(?:stupid|silly|daft|mad|unreasonable|out of order|selfish|allowed)\\b"
+"\\b(?:is|was|would) (?:that|it|this) (?:good|bad|ok|okay|enough|fair|normal|reasonable|a lot|too much|too little|decent)\\b"
+("money", "bills")
+("car")
+"^\\s*(?:what|whats|how|hows|should|shall|can you|could you|would you|do i need to|give me|help me)\\b[^?]*\\b(?:write|writing|word|words|say|saying|tell|telling|ask|asking|reply|answer|email|letter|phone|ring|call|complain|phrase)\\b"
+"\\b(?:should|shall|will|would|can|could|do|to) (?:i|we|you) (?:call|name)\\b|\\b(?:call|name) (?:it|him|her|them)\\b"
+("work", "school", "college", "hospital", "bank", "town", "city", "flat", "flats", "home", "house", "garage")
+("a", "an", "the", "my", "our", "your", "his", "her", "their", "this")
+("at", "to", "from", "in", "into", "near", "off", "for", "of", "on")
+"\\b(?:thats why|that is why|because|so that|the reason)\\b"
+"washing"
+("machine", "machines", "powder", "liquid", "detergent", "basket", "line", "drum", "load", "cycle")
+{"washing": "washing machine", "sacked": "job"}
+"\\b(?:little one|little man|youngest|eldest|oldest|the baby)\\b|\\b(?:he|she|they|him|her|them|son|daughter|child|kid|boy|girl)\\b[^?]{0,12}\\b\\d+\\b"
+"\\b(?:mot|dvla|tax|sorn|licence|license|log ?book|v5|clamped)\\b"
+"a garage will tell you over the phone"
+("leave", "pay", "order", "booking", "paint", "drill", "work", "delivery", "bid", "invoice", "credit", "deal", "cover", "fill", "charge", "term")
+"\na an the and or but if so then than that this those these i me my mine you your yours we us our he\nshe it they them him her his hers their there here what which who whom whose when where why how do\ndoes did done doing is are was were be been being am have has had having will would can could\nshould shall may might must not no nor yes ok okay just also too very really quite about for with\nwithout on in into at by from to of as up down out off over under again more most much many any\nsome all both each either neither other another same such own only ever never always still yet\nalready even though although because while since until before after during against between among\nright well thing things stuff get got give take make made say said tell told want wanted need\nneeded like liked know knew think thought feel felt go going went come came back put let try tried\nuse used find found work works working day days time times week weeks month months year years one\ntwo three four five six seven eight nine ten bit lot lots sort kind way ways now today tomorrow\nyesterday please thanks thank hi hello hey yeah yep nope um uh oh ah eh due anyway gonna wanna dont\ndoesnt didnt isnt wasnt cant couldnt wouldnt shouldnt havent hasnt im ive id ill youre youve theyre\nthats whats heres theres whose wont\n"
+(("tenancy", ("landlord", "tenancy", "tenant", "tenants", "deposit", "eviction", "lease", "letting", "lettings", "rent", "flat", "flats")), ("pet", ("vet", "puppy", "puppies", "kitten", "kittens", "dog", "dogs", "cat", "cats", "rabbit", "rabbits", "hamster", "guinea", "parrot", "fleas", "flea", "litter")), ("car", ("mot", "tyre", "tyres", "brake", "brakes", "clutch", "gearbox", "engine", "battery", "batteries", "hybrid", "mileage", "garage", "mechanic", "dvla", "car", "cars")), ("bills", ("bill", "bills", "electric", "electricity", "energy", "supplier", "meter", "standing", "tariff", "direct", "debit", "arrears")), ("health", ("prescription", "pharmacist", "pharmacy", "symptom", "symptoms", "migraine", "infection", "swelling", "swollen", "rash", "piles", "pain", "dose", "tablets", "tablet", "medicine", "doctor", "hospital", "nurse", "clinic", "surgery")), ("work", ("sacked", "redundancy", "disciplinary", "warning", "rota", "shift", "shifts", "overtime", "payslip", "employer", "manager", "boss", "hr", "union", "interview", "contract", "job", "workplace", "work", "leave")), ("school", ("gcse", "gcses", "a-level", "a-levels", "exam", "exams", "revision", "homework", "teacher", "lesson", "lessons", "school", "college", "university", "ucas", "course", "term", "paper", "papers")), ("home", ("boiler", "radiator", "radiators", "thermostat", "dishwasher", "washer", "washing", "fridge", "freezer", "oven", "hob", "toilet", "shower", "leak", "leaking", "damp", "mould", "ceiling", "roof", "gutter", "gutters", "socket", "wiring", "plumber", "electrician", "limescale", "drain", "drains", "filter", "pump", "tap", "taps")), ("diy", ("curtain", "curtains", "rail", "drill", "shelf", "shelves", "paint", "wall", "walls", "screw", "screws", "rawplug", "rawplugs", "tile", "tiles", "tiling", "grout", "sanding", "filler", "sealant", "flatpack")), ("travel", ("passport", "visa", "boarding", "luggage", "suitcase", "adapter", "plug", "flight", "flights", "airport", "hotel", "train", "booking", "holiday", "abroad", "japan", "spain", "france", "italy", "greece", "portugal", "germany", "holland", "turkey", "egypt", "mexico", "canada", "america", "australia", "ireland", "scotland", "wales", "england", "london", "paris", "rome", "madrid", "lisbon")), ("shopping", ("receipt", "refund", "returns", "warranty", "guarantee", "seller", "order", "delivery", "shop", "store")), ("money", ("overdraft", "mortgage", "loan", "loan", "benefits", "universal", "pension", "savings", "debt", "invoice", "bill", "bills", "tax", "salary", "wages", "wage", "pay", "bank", "credit", "budget", "money")))
+("japan", "spain", "france", "italy", "greece", "portugal", "germany", "holland", "turkey", "egypt", "mexico", "canada", "america", "australia", "ireland", "scotland", "wales", "england", "london", "manchester", "birmingham", "edinburgh", "cardiff", "belfast", "dublin", "paris", "rome", "madrid", "lisbon", "new", "york", "florida", "california")
+("passport", "passports", "visa", "visas")
+"gov.uk's own page states it, and the passport office will confirm it on the phone"
+"\\b(?:renew|renewing|cancel|cancelling|canceled|refund|rebook|upgrade|print|return)\\b"
+{"tenancy": "Shelter's advice line or your council's tenancy team will tell you what the rule is", "pet": "your vet's reception will answer that in one call, and the breeder or rescue you got them from knows the rest", "car": "a garage will tell you over the phone, and the DVLA's own page has the rule", "bills": "your supplier will say what their own rules are, and Citizens Advice has the free script for asking them", "health": "a pharmacist will settle it across the counter, and 111 if it cannot wait", "work": "ACAS will tell you where you stand in one free call, and your contract says what was agreed", "school": "the school office will tell you, and the exam board's specification says it in writing", "home": "the manual for that model says what it does, and a plumber will confirm it on the phone", "diy": "the instructions that came with it say, and anyone behind the counter at a builders' merchant will tell you", "travel": "the operator's own site states it, and the airline or the hotel will confirm it in a message", "shopping": "the shop's own page states it, and their chat will confirm it in writing", "money": "your bank or the office that runs it has the exact rule in writing"}
+{"howlong": "{subject}, then. {on} I can't put a time on that from here; {who}.", "yesno": "{subject}, then. {on} I can't say yes or no from here; {who}.", "how": "{subject}, then. {on} I can't talk you through it without seeing it; {who}.", "what": "{subject}, then. {on} That one is past what I know well; {who}.", "words": "{subject}, then. Keep it to three lines, say what you want and by when; {who}.", "howmuch": "I haven't got a figure for {subject}, and a guessed one is worse than none. {on} {who}."}
+"\\bwhat (?:do|should|shall|can|could|would) (?:i|we|you|they) do\\b|\\bwhat (?:happens|now|next)\\b|\\bwhat does (?:that|it|this) mean\\b"
+"[a-z0-9']+"
+{"tenancy": "what settles it is the agreement and what is in writing", "pet": "what settles it is the age and the breed", "car": "what settles it is the age, the mileage and the last MOT", "bills": "what settles it is the account and what the supplier has already been told", "health": "what settles it is how long it has gone on and what has already been tried", "work": "what settles it is the dates and what was put in writing", "school": "what settles it is the subject, the board and the dates", "home": "what settles it is the model and when it started", "diy": "what settles it is the size and what it is fixed to", "travel": "what settles it is the booking reference and the dates", "shopping": "what settles it is the receipt and the date you bought it", "money": "what settles it is the account and the figures"}
+"\\bthere\\b"
+("january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december", "jan", "feb", "mar", "apr", "jun", "jul", "aug", "sep", "sept", "oct", "nov", "dec", "monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday", "week", "weeks", "weekend", "month", "months", "year", "years", "day", "days", "morning", "afternoon", "evening", "night", "spring", "summer", "autumn", "winter", "a", "an", "the", "my", "our", "your", "his", "her", "their", "this", "that", "these", "those", "it", "them", "all", "some", "any", "no", "one", "two", "three", "ten", "twenty", "future", "past", "total", "general", "fact", "particular", "touch", "writing", "person", "which", "what", "order", "case", "time", "front", "bed", "hospital", "work", "school")
+"\\b(?:in|to|at|from|visiting|visit)\\s+([a-z][\\w'-]*)"
+"^same (?:as before|answer)\\b[^:]{0,40}:"
+"\\b(?:is|are|was|were|isn't|aren't|wasn't|weren't)\\s+there\\b|\\bthere(?:'s| is| are| was| were)\\b"

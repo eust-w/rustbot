@@ -1,0 +1,28 @@
+" "
+("i had", "ive had", "i have had", "i get", "i used to", "i was having")
+"words"
+""
+"clean"
+("health")
+"Stay with them and say it will pass, because it does: an attack peaks in about ten minutes. Sit them down, loosen anything tight at the neck, and breathe out loud with them - out for longer than in, so they have something to follow rather than an instruction. Do not argue with what they are frightened of and do not leave them alone to fetch anything. If they have never had one before, or there is chest pain with it, get medical advice rather than assuming it is panic."
+"Then it is behind you, and getting through one is the thing to be pleased about rather than something to keep watch on. If one starts again, the out-breath is what helps - out for longer than in - and leaving the place it started rather than fighting it. If they come back often enough to shape your week, ask your GP about CBT: it is the treatment with the best evidence for panic."
+("panic attack", "panic attacks", "panicking", "panicky", "panics", "panicked", "cant breathe", "heart racing", "hyperventilating")
+("anxiety attack", "anxiety attacks")
+("my mum", "my mom", "my dad", "my sister", "my brother", "my son", "my daughter", "my friend", "my mate", "my husband", "my wife", "my partner", "my boyfriend", "my girlfriend", "my colleague", "my boss", "my nan", "my nana", "my grandma", "my grandad", "my neighbour", "he is", "she is", "hes having", "shes having", "theyre having", "they are having", "someone", "somebody", "him", "her", "he had", "she had", "they had")
+("last year", "last month", "last week", "last summer", "yesterday", "last night", "years ago", "a year ago", "months ago", "weeks ago", "ages ago", "a while ago", "in the past", "when i was", "used to", "have had", "had one before", "had a few", "had a panic", "has had", "was having", "kept having", "got them", "get them")
+("im having a panic", "i am having a panic", "i think im having", "im panicking", "i am panicking", "ive been having panic", "im about to have a panic", "my panic attack")
+("about the", "about this", "about that", "about her", "about his", "about their", "about work", "about money", "about exams", "about tomorrow")
+("he had", "she had", "they had", "he has", "she has", "they have", "he gets", "she gets")
+("years ago", "last year", "last month", "last week", "last summer", "in the past", "when i was", "when he was", "when she was", "used to", "months ago", "weeks ago", "a while ago")
+("or is he just", "or is she just", "or is it just", "or is that just", "or am i just", "or just shy", "just shy", "or attention")
+("when he has to", "when she has to", "when they have to", "when i have to", "whenever", "every time", "each time")
+("panic attacks", "anxiety attacks", "panics")
+("has", "have", "gets", "get", "had", "having")
+("panics", "panicked", "every day", "every week", "every few days", "usually", "tends to", "at school", "before exams", "on the tube", "at work", "in meetings", "a lot")
+(" had ", " panicked", " was having", " kept having", " last ", " on the way")
+("what can i do", "what do i do", "what should i do", "how do i help", "how can i help", "how do i calm", "how do i talk", "what can i say", "how do i support", "what helps", "any advice", "what can we do")
+"Ask them, on a calm day, what helps when one starts - most people know, and being asked is worth more than being managed. What helps most between attacks is not avoiding the places they happen: the list of avoided things grows, and the fear with it. Panic disorder is treatable, so it is worth a GP conversation: CBT has the best evidence, and an SSRI helps some people alongside it. If the attacks are getting more frequent, or they start avoiding work, shops or travel, say so to the GP rather than waiting. And if one ever comes with chest pain, or it is their first, get it checked rather than assuming panic."
+"panic-someone-else"
+"panic-attack-in-the-past"
+("im having a panic", "i am having a panic", "right now")
+"panic-someone-else-habit"

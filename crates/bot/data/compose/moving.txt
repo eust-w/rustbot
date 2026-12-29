@@ -1,0 +1,10 @@
+" "
+""
+"?"
+"\\b(?:i|we|they|he|she|im|i'm|we're|were|were)\\s*(?:'m|'re|am|are|is)?\\s*(?:just\\s+|finally\\s+|now\\s+|soon\\s+|actually\\s+|been\\s+|have\\s+|had\\s+)?mov(?:e|ed|ing)\\s+(?:out|houses?|household|flats?|home|abroad|in\\b|into\\b|back\\s+(?:in\\s+)?with|away)"
+"\\b(?:our|my|the)\\s+move\\s+(?:is|to|next|soon|coming|happens|happening)\\b"
+"\\b(?:first\\s+(?:flat|house|home|place)|our\\s+own\\s+(?:flat|house|place)|dream|finally|cant\\s+wait|can'?t\\s+wait|so\\s+excited|excited\\s+to|looking\\s+forward|got\\s+the\\s+keys|we\\s+got\\s+it|brand\\s+new|bigger|nicer|better\\s+place|closer\\s+to|new\\s+job|promotion|girlfriend|boyfriend|partner|fiance|fiancee|husband|wife)\\b"
+"\\b(?:evict\\w*|kicked\\s+out|thrown\\s+out|have\\s+to|havent\\s+got\\s+a\\s+choice|no\\s+choice|break\\s*up|broke\\s+up|divorce|separat\\w*|lost\\s+my\\s+job|rent\\s+(?:rise|went\\s+up)|dreading|cant\\s+afford|can'?t\\s+afford|sad|gutted|hate|awful|nightmare|landlord|selling\\s+up|sold\\s+the\\s+(?:flat|house)|for\\s+work|because\\s+of\\s+work)\\b"
+"\\b(?:should\\s+(?:i|we)|shall\\s+(?:i|we)|do\\s+you\\s+think|is\\s+it\\s+worth|how\\s+do\\s+(?:i|we)|what\\s+should|any\\s+(?:advice|tips))\\b"
+"\\b(?:abroad|overseas|another\\s+country|to\\s+(?:spain|france|australia|canada|america|portugal|italy|germany|ireland|scotland|wales)|(?:in|into)\\s+with\\s+(?:my|her|his|our)\\s+(?:girlfriend|boyfriend|partner|fiance|fiancee|husband|wife|mum|mother|dad|father|parents))\\b"
+("Big thing to have ahead of you. Where to, and are you glad to be going?", "That's a big change. Is it a move you wanted, or one that has to happen?", "Moving is a lot of work. Where are you off to, and how are you feeling about it?", "A move is never just a move. Where to, and is it a good thing for you?")

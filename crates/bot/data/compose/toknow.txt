@@ -1,0 +1,13 @@
+"\\bknow\\b[^?.!]{0,10}?\\babout\\b\\s*([^?.!]{1,60})"
+"\\babout\\b\\s*([^?.!]{1,60})\\b(?:before|first)\\b"
+""
+" ?.!,"
+" "
+"{thing}"
+"\\b(?:anything|something|everything|nothing|what)(?:\\s+else)?\\s+(?:that\\s+)?(?:i|we|you)\\s+(?:should|ought to|need to|have to|must)\\s+know\\b|\\b(?:is|are) there (?:anything|something|much)\\b[^?.!]{0,25}\\b(?:i|we)\\s+know\\b|\\bwhat\\s+(?:should|do|would)\\s+(?:i|we)\\s+know\\b"
+"\\b(?:job|jobs|role|position|post|offer|contract|permanent|probation|shift|rota|hours|pay|salary|apprenticeship|placement|course|uni|university|college|degree|tenancy|lease|landlord|flat|house|mortgage|rent|deposit|move|mover|buying|purchase|loan|credit|insurance|policy|car|van|bike|warranty|gym|membership|subscription|phone contract|broadband|nursery|childcare|school place|deal|signing|sign|agreement|terms)\\b"
+("The things people are glad they checked are the money after the first month, what it commits you to, and how you get out of it - and all three are written down somewhere before you agree to anything. Which of those is the one you are unsure about?", "It is nearly always the small print that decides it: what it costs over time, what you can and cannot do, and the notice you have to give. Do you have the paperwork in front of you?", "Ask what happens if it goes wrong, because that is the part nobody mentions until it has. What is the thing you would be agreeing to?")
+("Tell me the part you want to get right about {thing} and I will tell you what I know. The general rule is that what you want from it and the one limit you cannot move decide everything else, and the details sit on the official page for it. Which part is it?", "What I can be useful on is the part you are unsure about, rather than a list: say which bit of {thing} you are weighing and I will take it from there. What is worrying you?")
+("what do you know about {}", "is {} worth it", "tell me about {}")
+"^(?:it|this|that|them|those|these|him|her|me|us|you|one|ones|things|stuff)\\b"
+"\\b(?:before|after|when|if|so|and|but|because|or|for|with|to|in|on|at|from)\\b"

@@ -1,0 +1,11 @@
+" %s"
+" "
+"text"
+"clean"
+"raw"
+()
+"words"
+"\\bcar windows?\\b|\\bwindows? (?:on|of|in) (?:the|my|our|a) car\\b"
+("keyed", "keying", "smashed", "smash", "shattered", "knocked off", "knocked out", "broke", "broken into", "break in", "steal", "stolen", "nicked", "damaged", "vandalised", "vandalized", "reversed into", "took it", "taken", "gone", "missing", "someone", "somebody", "thief", "thieves", "burglary", "attempted")
+("tan", "tanned", "tanning", "suntan", "sun tan", " uv", " uva", " uvb", "sunlight", "sun ", "sunny", "tint", "tints", "tinted", "tinting", "tint film", "clean", "cleaning", "cleaner", "wash", "washing", "dirty", "smear", "smears", "smudged", "squeak", "squeaky", "mist", "misted", "misting", "misty", "steam", "steamed", "steaming", "steamy", "fog", "foggy", "fogged", "condensation", "demist", "demister", "defrost", "frost", "frosted", "frosty", "frozen", "ice", "iced", "icing", "wiper", "wipers", "reflection", "glare", "blind spot")
+("crack", "cracked", "cracks", "chip", "chipped", "chips", "stone chip", "star chip", "wont open", "wont close", "wont go", "wont wind", "wont shut", "doesnt open", "doesnt close", "does not open", "does not close", "stuck", "sticking", "jammed", "jam", "off its runner", "water", "leak", "leaks", "leaking", "letting in", "coming in", "seal", "seals", "rubber", "regulator", "switch", "handle", "whistle", "whistling", "noise", "rattles", "rattling", "squeaks", "squeaking", "repair", "repairs", "replace", "replacement", "how much", "cost", "price", "cheap", "cheapest", "fix")

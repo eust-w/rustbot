@@ -1,0 +1,438 @@
+""
+"rest"
+" .!?,"
+" "
+"turns"
+"user"
+"he"
+"she"
+"vets"
+"vet"
+("me", "us", "i", "mine", "ours")
+"module"
+"bot"
+"loss"
+()
+"turn"
+"’"
+"'"
+"?"
+"([A-Za-z]+)([.!?]?)(.*)$"
+"\\b(?:should|shall|do|does|did|can|could|would|will|is|are|was|were|why|how|what|when|where|who)\\s+(?:i|we|you|he|she|they|it)\\b"
+"\\b(?:tell|explain)\\w*\\b"
+"\\b(?:about|of|people|everyone|office|work|boss)\\b"
+".,!?;:\"'()"
+",.!?"
+"my"
+("my", "his", "her", "their", "our")
+"s"
+" is "
+"'s"
+("died", "dies", "dead", "dying")
+("is", "was", "has", "had")
+"norm"
+"\\blost\\s+it\\b"
+"\\b(?:lost|losing|lose)\\s+the\\s+([a-z]+)"
+"dead"
+"the"
+("1st", "2nd", "3rd")
+("in", "on", "at", "last", "this", "that", "back")
+"at"
+"it"
+("was", "is", "has", "had")
+("my", "his", "her", "their", "your", "our")
+("buried", "bury")
+("him", "her", "them")
+"pets"
+"pets_gone"
+"name"
+",.?!"
+("he", "she", "they", "him", "her", "them")
+"own"
+"someone"
+"pet"
+"who"
+"ahead"
+" pig"
+"aeiou"
+"an"
+"a"
+("what", "how", "should", "can", "do", "does", "is", "why", "when")
+("health")
+"positive"
+"negative"
+("feelings", "health", "sleep")
+("what", "how", "should", "can", "do", "does", "is", "why", "when", "where")
+"\\s*(?:who|who's|whos|whose|where|which)\\b"
+("loss", "grief")
+("mum", "mom", "mam", "mother", "dad", "father", "nan", "nana", "gran", "granny", "grandma", "grandmother", "grandad", "granddad", "grandpa", "grandfather", "grandparents", "parents", "son", "daughter", "child", "children", "kid", "kids", "baby", "boy", "girl", "brother", "sister", "wife", "husband", "partner", "friend", "friends", "mate", "mates", "neighbour", "neighbor", "neighbours", "neighbors", "colleague", "colleagues", "aunt", "auntie", "uncle", "cousin", "niece", "nephew", "family", "relative", "relatives", "stepdad", "stepmum", "godmother", "godfather", "in-laws", "mil", "fil", "parent", "sibling", "siblings", "spouse", "spouses", "boyfriend", "girlfriend", "boyfriends", "girlfriends", "fiance", "fiancee", "fiancé", "fiancée", "fiances", "halfbrother", "halfsister", "ex", "stepson", "stepsons", "stepdaughter", "stepdaughters", "stepchild", "stepchildren", "stepbrother", "stepsister", "godson", "godsons", "goddaughter", "goddaughters", "godchild", "godchildren", "grandson", "grandsons", "granddaughter", "granddaughters", "grandchild", "grandchildren", "grandkids", "twin", "twins", "carer", "carers", "caregiver", "caregivers", "childminder", "guardian", "flatmate", "flatmates", "housemate", "housemates", "lodger", "dog", "dogs", "cat", "cats", "puppy", "kitten", "rabbit", "hamster", "budgie", "parrot", "horse", "pony", "pet", "pets", "tortoise", "ferret", "guinea", "fish", "fishes", "goldfish", "snake", "lizard", "gerbil")
+("carer", "carers", "caregiver", "caregivers", "nurse", "nurses", "doctor", "doctors", "gp", "gps", "surgeon", "surgeons", "midwife", "midwives", "therapist", "therapists", "counsellor", "counsellors", "counselor", "counselors", "physio", "physiotherapist", "psychiatrist", "childminder", "childminders", "babysitter", "babysitters", "nanny", "nannies", "cleaner", "cleaners", "lodger", "lodgers", "housemate", "housemates", "flatmate", "flatmates", "classmate", "classmates", "schoolfriend", "tutor", "tutors", "teacher", "teachers", "manager", "managers", "priest", "vicar", "pastor", "rabbi", "imam", "barber", "hairdresser", "warden", "mentor", "worker", "workers")
+"\\b(?:home\\s+(?:help|carer)|care\\s+assistant|foster\\s+carer|support\\s+staff|(?:duty|night|live-in)\\s+(?:nurse|carer))\\b"
+"\\b(?:vacuum|oven|drain|steam|carpet|dishwasher|pipe|grill|barbecue|bbq|floor|gutter|jet|pressure|upholstery|chimney)\\s+cleaners?\\b|\\bnanny\\s+goats?\\b"
+("cleaner", "cleaners", "nanny", "nannies")
+("badge", "badges", "card", "cards", "allowance", "funding", "letter", "letters", "note", "notes", "form", "forms", "paperwork", "payment", "payments", "appointment", "appointments", "referral", "referrals", "rota", "timesheet", "pass", "application", "number", "budget", "assessment", "plan", "diary", "file", "files", "folder", "prescription", "receipt", "invoice", "statement", "booking", "bookings", "certificate", "report", "results", "record", "records", "pin", "login", "password", "email", "address", "ticket", "tickets")
+"\\b(passed away|funeral|funerals|burial|cremation|cremated|cremate|grief|grieving|grieve|bereaved|bereavement|widow|widowed|mourning|condolence|condolences|eulogy|memorial service|post mortem|in memoriam)\\b"
+"\\b(?:cost|costs|costing|price|prices|pricing|cheap|cheapest|expensive|afford|affordable|budget|pay|quote|quotes)\\b|\\bhow\\s+much\\b"
+"\\b(?:how|what|which|can|could|should|do|does|any|tips?|ideas?)\\b"
+"\\b(?:the|this|that|our|their|his|her|its|today|tomorrow|yesterday)\\s+(?:\\w+\\s+){0,2}(?:funeral|burial|cremation|wake|service|viewing)\\b"
+"\\b(?:died|dying|dies|dead|death|deaths|passed\\s+away|passed\\s+on|gone|killed|lost|losing|buried|bury|burying|ashes|widow|widowed|bereaved|bereavement|grief|grieving|mourning|condolence|condolences|eulogy|sympathy|miss|missing)\\b"
+"^\\W*(?:(?:no|nope|sorry|apologies|actually|wait|hold on|oops)[\\s,.!-]+)*(?:i\\s+(?:mean|meant|said)(?:\\s+to\\s+say)?|(?:you\\s+)?mean|i\\s+did\\s+mean)[\\s,.!-]+(?P<rest>\\S.*)$"
+"\\b(?:his|her|their|the|a|mum's|dad's|nan's|grandad's|gran's)\\s+wake(?!\\s*(?:up|me|him|her|them|you|us|at|before|earlier|by|and|of)\\b)\\b"
+"\\bburied\\b"
+("a", "an", "the", "some", "old", "new", "these", "those", "his", "her", "my", "our", "their", "your")
+("old", "poor", "little", "beloved", "dear", "sweet", "big", "lovely", "late", "much", "loved", "own", "first", "precious", "wee", "new")
+"\\b(?:a|the|this|that|his|her|their|your|my|our)\\s+deaths?\\b|\\b[a-z]+(?:'s|s'|s)\\s+deaths?\\b|\\b(?:two|three|several)\\s+deaths\\b"
+"\\b(?:my|his|her|their|your|our)\\s+(?:[a-z]+(?:'s|s'|s)\\s+)?deaths?\\b|\\b([a-z]+)(?:'s|s'|s)\\s+deaths?\\b"
+"\\b(?:guilty|cope|coping|cant stop|get over|getting over|anniversary|funeral|grief|grieving|sudden|suddenly|wasnt there|wasn't there|angry|sad|numb|miss|misses|missed|cry|crying|cried|wake|ashes|burial|memorial|condolence|mourning|hit me|hit him|hit her|in the family|on the news|normal to feel|keep thinking|cant sleep|to terms|how do i|what do i say|still)\\b"
+"\\bdeath\\s+(?!(?:of|was|is|in|at|on|has|had|came|come|hit|hits|left|changed|anniversary|day|days|month|months|year|years|certificate|notice|and|or|itself|row|toll|threat|bed|i|we|he|she|they|you|my|our|his|her|their|me|us|them|really|just|still|so|but|if|when|while|after|before|because|that|this|everything|nothing)\\b)[a-z]+"
+"\\b(?:film|films|movie|movies|book|books|novel|play|episode|series|documentary|characters?|scene|plot|chapter|show|netflix|tv|actor|actress|game|anime|comic|season|trailer|storyline)\\b"
+"\\b(?:my|your|our)\\s+(?:own\\s+)?death\\b|\\bdeath anxiety\\b|\\bfear of death\\b|\\b(?:scared|afraid) of death\\b|\\bdeath itself\\b|\\bthink(?:ing)? about death\\b|\\b(?:what|when)\\s+(?:is|comes after|happens after)\\s+death\\b|\\bis death\\b"
+("laptop", "laptops", "phone", "phones", "car", "cars", "battery", "batteries", "boiler", "fridge", "freezer", "telly", "tv", "printer", "houseplant", "houseplants", "plant", "plants", "tree", "trees", "lawn", "garden", "business", "career", "job", "pub", "shop", "club", "brand", "game", "team", "band", "party", "project", "dream", "holiday", "marriage", "engine", "phone", "internet", "radio", "cinema", "print", "high")
+"\\b(?:cat|cats|dog|dogs|puppy|puppies|kitten|kittens|rabbit|rabbits|hamster|hamsters|budgie|budgies|parrot|parrots|horse|horses|pony|ponies|guinea|goldfish|fish|pet|pets)(?:'s|s'|s)?\\s+deaths?\\b"
+"\\b(?:"
+"|"
+")(?:'s|s'|s)?\\s+deaths?\\b"
+"\\bdeaths?\\s+of\\s+(?:the|my|our|a|an|his|her|their|your)\\s+((?:[a-z]+\\s+){0,2}[a-z]+)\\b"
+"\\b(died|dying|dead|dies)\\b"
+"\\b(died|dies)\\b"
+"\\bput\\s+(?:her|him|it|(?:my|our|the)\\s+\\w+)\\s+(?:down|to sleep)\\b|\\bputting\\s+(?:her|him|it|(?:my|our|the)\\s+\\w+)\\s+(?:down|to sleep)\\b|\\bput\\s+(?:down|to sleep)\\b|\\bhad\\s+(?:\\w+\\s+){0,3}?put\\s+(?:down|to sleep)\\b|\\b(?:was|were|been)\\s+put\\s+(?:down|to sleep)\\b"
+("dog", "dogs", "cat", "cats", "puppy", "puppies", "kitten", "kittens", "rabbit", "hamster", "budgie", "parrot", "horse", "pony", "pet", "pets", "tortoise", "ferret", "guinea", "hen", "chicken", "rat", "mouse", "gerbil", "lurcher", "greyhound", "collie", "labrador", "fish", "fishes", "goldfish", "snake", "lizard")
+(("other", "half"), ("other", "halves"), ("support", "worker"), ("support", "workers"), ("care", "worker"), ("care", "workers"), ("significant", "other"), ("home", "carer"), ("home", "carers"))
+("mouse", "mice")
+"\\b(?:was|were|is|are|got|been|being|had been)\\s+(?:run\\s+over|knocked\\s+(?:down|over)|drowned)\\b|\\b(?:run|knocked)\\s+(?:over|down)\\s+by\\s+(?:a|the|an)?\\s*\\w+|\\bdrowned\\b|\\b(?:was|were|got|been)\\s+electrocuted\\b(?=[^.?!]{0,45}\\b(?:died|dead|killed|didn'?t\\s+make\\s+it|did\\s+not\\s+make\\s+it|passed\\s+(?:away|on)|funeral|buried|pronounced)\\b)|\\bdied\\s+(?:in|after)\\s+(?:a\\s+|the\\s+)?(?:accident|crash|fire|fit|seizure)\\b"
+"\\bsurvived\\b|\\bstill alive\\b|\\b(?:is|was|seems|doing)\\s+(?:ok|okay|alright|fine)\\b|\\bbut\\s+(?:he|she|they|it|we|i)(?:'s|s| is| was)?\\s+(?:ok|okay|alright|fine|alive)\\b|\\bin (?:the )?hospital\\b|\\brecovering\\b|\\bstable\\b|\\bjust bruises\\b|\\bbroke (?:his|her|their|a|my)\\b|\\bstitches\\b|\\bwalked\\s+(?:away|off)\\b|\\bno\\s+harm\\b|\\bunhurt\\b|\\bnot\\s+(?:a\\s+)?scratch\\b|\\bnot\\s+(?:hurt|injured|serious)\\b|\\bno\\s+(?:injuries|injury|damage)\\b"
+("had to", "have to", "put to sleep", "vet", "euthanis", "last week", "last night", "yesterday", "we had", "i had", "it was time")
+"\\b(?:my|our|his|her|their)\\s+((?:\\w+\\s+){0,2}\\w+)"
+"\\b(?:drowned|run\\s+over|knocked\\s+(?:down|over))\\s+(?:her|his|my|our|their|its?|the|a|an)\\b"
+"\\b(?:run\\s+over|knocked\\s+(?:down|over))\\s+by\\s+(?:a|the|an)\\b"
+"\\b(?:died|dead|killed|didn'?t\\s+make\\s+it|did\\s+not\\s+make\\s+it|lost|passing|passed|gone|funeral|put\\s+to\\s+sleep|euthanis\\w*)\\b"
+"\\b(lost|we lost|i lost|he lost|she lost|they lost)\\s+(?:my|our|his|her|their)\\s+([a-z]+)"
+"\\b(?:i|we|he|she|they)\\s+lost\\s+(?!(?:my|our|his|her|their|the|it|a|an|that|this|him|them)\\b)([a-z]+)\\b"
+"\\b(?:lose|loses)\\s+(?:(?:my|our|his|her|their|the|a|an|this|that)\\s+)?([a-z]+)"
+"\\b(?:the\\s+|a\\s+|any\\s+)?loss\\s+of\\s+(?:my|our|his|her|their)\\s+([a-z]+)"
+"\\blosing\\s+(?:my|our|his|her|their|a|an|the)\\s+([a-z]+)"
+("mum", "mom", "mam", "mother", "dad", "father", "nan", "nana", "gran", "granny", "grandma", "grandmother", "grandad", "granddad", "grandpa", "grandfather", "son", "daughter", "child", "baby", "brother", "sister", "wife", "husband", "partner", "stepdad", "stepmum", "aunt", "uncle", "cousin", "niece", "nephew", "parents")
+"\\b(?:news|thought)\\s+of\\s+(?:my|our|his|her|their)\\s+([a-z]+)[^.]{0,24}?\\b(?:hit|hits|hurt|hurts|broke|breaks|is\\s+hard|was\\s+hard)\\b"
+"\\b(?:since|after|still|every|cant|couldnt|miss|missed|cry|crying|cried|grief|grieving|funeral|bereave\\w*|yesterday|anniversary|last\\s+(?:year|month|week|night|christmas|summer|winter)|(?:in|at|on)\\s+(?:january|february|march|april|may|june|july|august|september|october|november|december|christmas|christmas\\s+eve|boxing\\s+day|easter|new\\s+year))\\b"
+"\\b(?:in|at|on|into|inside|outside|near|round|around)\\s+(?:the\\s+|a\\s+|an\\s+)?([a-z]+)"
+"\nsupermarket shop shops store town city park parks playground beach seafront street streets\nroad motorway station airport bus train tube metro queue market mall museum gallery zoo fair\nfestival concert woods forest hill hills garden gardens pool lido crowd crowds field fields\narcade campsite caravan centre center precinct pier promenade high street roundabout bus stop\ncoach tram ferry harbour harbor dock docks\n"
+("someone", "somebody", "anyone", "everyone", "people", "person")
+("show", "shows", "film", "films", "movie", "movies", "series", "episode", "episodes", "game", "games", "book", "books", "soap", "documentary", "telly", "tv")
+("appetite", "sleep", "confidence", "interest", "motivation", "energy", "joy", "focus", "weight", "voice", "self", "myself", "herself", "himself", "themselves")
+"\\b(?:a\\s+|the\\s+|another\\s+)?(?:dead|dying|half\\s+dead)\\s+(?:bird|birds|mouse|mice|rat|rats|vole|voles|rabbit|rabbits|squirrel|squirrels|pigeon|pigeons|frog|frogs|hedgehog|hedgehogs|sparrow|sparrows|blackbird|blackbirds|chick|chicks|goldfish|fish)\\b"
+"\\b(bring|brings|bringing|brought|drag|drags|dragging|dragged|catch|catches|catching|caught|kill|kills|killed|killing|left|leaves|leaving|found|finds|dropping|dropped|deposit|deposits|present|presents)\\b"
+"\\b(?:we|i|he|she|they)\\s+lost\\s+the\\s+([a-z]+)\\b"
+"\\b(?:found|got)\\s+(?:him|her|them)\\b|\\b(?:in|at|near|outside|inside|by)\\s+the\\s+(?:shop|shops|park|supermarket|street|station|queue|mall|woods|beach|playground|car\\s*park|bus|train|airport|market)\\b"
+"\\b(?:still|always|every|keep|keeps)\\b[^.]{0,24}\\b(?:cry|crying|cries|tears|gutted)\\b"
+"\\b(?:my|our|his|her|their|the)\\s+(?:[a-z']+\\s+){0,2}(?:keeps?|kept|is|are|was|were|has|have|had|still|always|constantly|every|starts?|started|won'?t|wont)\\b(?:(?!\\b(?:i|we)\\b)[^.]){0,40}\\b(?:cry|crying|cries|tears|sob\\w*)\\b"
+"\\b(?:and|so|but|then)\\s+(?:he|she|they|it|the\\s+[a-z]+)\\b[^.]{0,24}\\b(?:cry|cries|cried|crying|sob\\w*|weeps?|weeping|tears)\\b"
+"\\b(?:a|any|the)\\s+death\\b|\\b[a-z]+'?s\\s+death\\b|\\b(?:his|her|their|your|my|our)\\s+death\\b"
+"\\bdeath\\s+(?:penalty|row|metal|stare|trap|wish|cab|valley|rate|rates|bed|note|star|toll|scene|threat|match|laptop|phone|duty|tax|benefit|certificate|notice|inquest|camp)\\b|\\bto\\s+death\\b|\\bdeath of (?:me|him|her|us|them|a\\s+salesman)\\b|\\bblack death\\b|\\bsudden death\\b|\\bdeath in (?:paradise|venice)\\b|\\b(?:death|deaths)\\s+(?:per|rate|rates|toll|count|figures)\\b|\\bdeath of (?:the|my|our|a)\\s+(?:[a-z]+\\s+){0,2}?(?:high street|cinema|print|telly|tv|radio|music|pub|shop|business|club|scene|brand|houseplant|plant|tree|lawn|car)\\b"
+"\\b(took|taken|take)\\s+(?:his|her|their)\\s+own life\\b"
+"\\b(?:was|were|got|been|being|is|are|had been)\\s+killed\\b|\\bkilled\\s+(?:in|by)\\b"
+"\\bkilled\\s+(?:in|on|during|at)\\b"
+"film films movie movies book books novel novels play episode\n    episodes series documentary scene chapter show netflix tv game games anime comic comics\n    season trailer storyline soap cartoon quiz"
+"crash accident road motorway car bike motorbike lorry truck bus\n    train plane bomb blast explosion shooting shot stabbing stabbing attack fire house\n    hospital childbirth home work"
+"\\b(?:call\\s+of\\s+duty|fortnite|minecraft|roblox|fifa|halo|overwatch|zelda|mario|pokemon|among\\s+us|gta|grand\\s+theft\\s+auto|world\\s+of\\s+warcraft|league\\s+of\\s+legends|apex\\s+legends|counter\\s+strike|pubg|rocket\\s+league|skyrim|tetris|pac\\s*man|street\\s+fighter|mortal\\s+kombat)\\b"
+"\\bwould(?:'ve| have)\\s+been\\s+(?:\\d{1,3}|(?:her|his|their)\\s+\\d{1,3})\\b"
+"passed on"
+("the", "a", "an", "my", "your", "his", "her", "their", "our", "this", "that", "these", "those", "it", "them", "some", "any", "all", "another", "one", "to")
+("january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december")
+"passed"
+("away", "on", "out", "by", "over", "up", "back")
+("me", "him", "her", "us", "them", "it", "you")
+("gas", "wind", "water", "blood", "comment", "comments", "remark", "remarks", "judgement", "judgment", "sentence", "motion", "muster", "note", "notes", "word", "words", "message", "messages", "memo", "review", "stone", "stones", "ball", "balloon", "duty", "laws", "law", "bill", "act", "exam", "exams", "test", "tests")
+("results", "result", "exam", "exams", "test", "tests", "interview", "course", "grade", "grades", "marks", "finals", "mocks", "driving", "theory", "gcse", "gcses", "alevels", "a-levels", "degree", "dissertation", "viva", "audition", "assessment", "inspection", "mot", "physical", "boards", "revision", "resit")
+("jan", "january", "feb", "february", "mar", "march", "apr", "april", "may", "jun", "june", "jul", "july", "aug", "august", "sep", "sept", "september", "oct", "october", "nov", "november", "dec", "december", "christmas", "easter", "spring", "summer", "autumn", "winter", "the")
+("morning", "afternoon", "evening", "night", "week", "weekend", "month", "year", "monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday")
+("phone", "phones", "battery", "car", "engine", "laptop", "computer", "pc", "tv", "telly", "boiler", "wifi", "router", "tablet", "console", "watch", "camera", "mower", "lawnmower", "plant", "plants", "tree", "tree", "hedge", "weed", "weeds", "flower", "flowers", "fire", "signal", "connection", "internet", "broadband", "radio", "speaker", "speakers", "bulb", "fuse", "printer", "headphones", "earphones", "remote", "kettle", "toaster", "washer", "dishwasher", "fridge", "freezer", "oven", "hoover", "vacuum", "scooter", "bike", "van")
+("at night", "through the night", "all night", "every night", "bedtime", "bed time", "sleep through", "sleeps through", "sleeping through", "nap")
+("against", "tired", "easy", "end", "ends", "battery", "silent", "pan", "weight", "set", "right", "on", "last", "by", "to", "heat", "centre", "center", "line", "bolt", "cert", "beat", "loss", "lift", "straight", "funny", "wrong", "certain", "serious", "stop", "cheap", "ahead", "slow", "cheerful", "glad", "lucky", "proud", "good", "bad", "keen", "jealous", "happy", "sure", "tricky", "hard", "quiet", "boring", "rude", "funny")
+"\na an the this that these those my your his her its our their\nand or but so if because when while after before since until till\nin on at by for to from with without about of into onto over under\nis was are were be been being am\nnow today already still yet again too also just only even ever never always here there\nevery any some no not nothing nobody none all both each other else\n"
+"\\b(?:going\\s+to|gonna|about\\s+to|soon\\s+to|will|won'?t|wont|isn'?t\\s+going\\s+to)\\s+(?:die\\b(?!\\s+(?:laughing|of\\s+(?:laughter|boredom|embarrassment|shame|excitement)))|pass\\s+away|make\\s+it\\b(?!\\s+(?:to\\s+the|in\\s+time|home))|be\\s+put\\s+(?:down|to\\s+sleep))"
+"\\b(?:going\\s+to|gonna|about\\s+to|will|wont|won'?t|shall)\\b[^.?!]{0,30}?\\b(?:die|dies|be\\s+put\\s+(?:down|to\\s+sleep))\\b[^.?!]{0,40}?\\b(?:if|unless|when|before|otherwise|or\\s+else|without)\\b"
+("died laughing", "die laughing", "dying to", "died of embarrassment", "die of embarrassment", "nearly died", "almost died", "i could have died", "would die", "died down", "die down", "legs are dead", "arm is dead", "legs were dead", "arms are dead", "feet are dead", "hands are dead", "is dead to me", "drop dead gorgeous", "dead on my feet", "dead on time")
+"\\bmy\\s+(?:mum|mom|mam|mother|dad|father|nan|nana|gran|granny|grandma|grandad|granddad|grandpa|sister|brother|son|daughter|wife|husband|partner|friend|mate|neighbour|neighbor|aunt|auntie|uncle|cousin|niece|nephew|parents|family)\\b[^.?!]{0,40}?\\b(?:is|are|seems?|has\\s+been|have\\s+been|keeps?\\s+(?:being|getting)|gets?|got)\\b[^.?!]{0,25}?\\b(?:lonely|alone|on\\s+(?:his|her|their)\\s+own|by\\s+(?:him|her|them)self|withdrawn|not\\s+(?:him|her|them)self|low|down|miserable|unhappy|quiet|stuck\\s+at\\s+home)\\b"
+("That's a heavy thing for them to carry, and it lands on you too. What helps is a standing date they can count on - the same walk or the same coffee each week - rather than \"let me know if you need anything\". What do they like doing most?", "The quiet after a death is what does the damage, so keep the invitation concrete and keep making it: \"Tuesday, I'll pick you up at ten\" lands where \"I'm here if you need me\" does not. Are they eating and sleeping all right?", "Ring rather than text, at the same time each week, and keep asking after a no - that is what stops somebody going days without hearing a voice. Is there anyone else close by, or are you it?")
+"\\b(?:my|our|a|an|the|one of my)\\s+(?:friend|friends|mate|mates|colleague|colleagues|neighbour|neighbors|neighbours|neighbor|boss|landlord|girlfriend|boyfriend|ex|coworker|workmate)(?:'s|s)?\\s+(?:(?:of mine|of ours)\\s+)?(?:whose\\s+|with\\s+|who\\s+has\\s+)?(?:\\w+\\s+){0,2}?(?:mum|mom|mother|dad|father|son|daughter|wife|husband|partner|nan|gran|grandma|grandad|grandpa|brother|sister|aunt|uncle|cousin|child|baby|family)\\b"
+"\\b(?:his|her|their)\\s+(?:mum|mom|mother|dad|father|son|daughter|wife|husband|partner|nan|gran|grandma|grandad|grandpa|brother|sister|aunt|uncle|cousin|child|baby|dog|cat|funeral|wake|memorial|service|viewing|burial)\\b"
+"\\b(?:my|our)\\s+[a-z]+(?:'s|s'|s)\\s+(?:[a-z]+\\s+){0,2}?(?P<who>"
+")\\b"
+"\\b(?:the|a|an|this|that)\\s+(?:[a-z]+\\s+){0,2}?(?:"
+")s?\\s+(?:[a-z]+\\s+){0,4}?\\b(?:next door|over (?:the )?road|upstairs|downstairs|in (?:our|the|my) (?:street|road|close|lane|block|crescent|estate))\\b"
+"\\b(card|cards|condolence|sympathy|note|letter|message|text|msg)\\b"
+"\\b(eulogy|eulogies)\\b"
+"\\b(write|writing|wrote|help|helped|how|draft|start|starting|opening|open|begin|example|examples|template|structure|length|long|short|words|word|minutes|include|say|saying|nervous|stuck)\\b"
+"\\b(card|cards|condolence|condolences|sympathy|note)\\b"
+"\\b(write|writing|wrote|put|say|saying|sign|signing|send|sending|word|words|something|anything|line|lines)\\b"
+"\\b(?:what|which)\\s+(?:do|should|can|could)\\s+i\\s+(?:wear|put on)\\b|\\bwhat\\s+to\\s+wear\\b|\\bdress\\s+code\\b"
+"\\b(what do i (?:say|write|put|tell)|what to (?:say|write|put)|what should i (?:say|write|put|tell)|what can i say|how do i (?:say|comfort|help|write|tell)|how to (?:comfort|write|word)|any ideas for what to say|words for|what do you say)\\b"
+"\\b(is it normal|is that normal|why do i|why am i|how long (?:does|will|do)|does it (?:get|ever)|will it (?:get|ever)|cant sleep|can't sleep|keep (?:crying|waking)|still (?:cry|crying|hurts|gutted|struggling)|when does it)\\b"
+"\\b(is it normal|is that normal|why do i|why am i|how long (?:does|will|do)|does it (?:get|ever)|will it (?:get|ever)|when does it)\\b"
+"\\b(cost|costs|price|prices|pricing|cheap|cheapest|expensive|afford\\w*|pay|pays|paid|paying|payment|payments|cover|covers|covered|how much (?:is|are|was|were|does|do|will|did)|probate|paperwork|document\\w*|register|registered|registering|certificate|death certificate|wills|estate|insurance|solicitor|lawyer|undertaker|funeral director|coffin|crematorium|cook|cooking|cooks|food|sandwiches|buffet|catering|caterer|drinks|flowers|order|book|booking|berea\\w+ leave|time off|back to work|allowance|benefit|benefits|grant|quotes?|forms?)\\b"
+"\\b(feel|feels|feeling|feelings|cope|coping|sleep|sleeping|crying|cry|normal|miss|missing|heartbroken|numb|empty|guilt|guilty|angry|lonely)\\b"
+("I'm sorry you are facing this. The waiting is the hardest part of it: ask the doctors what to expect and what will keep them comfortable, say what you would regret not saying, and let people help you - this is not a thing to carry on your own.", "I'm sorry. Being there is most of it: sit with them, keep the room calm, and let them talk about it or not. Ask about the pain relief and who you ring at night, so you know what to do when the time comes.", "I'm sorry. Spend the time on what they want rather than on what you think you should be doing. Tell the people around you what is happening - you will need them, and most of them will want to help.", "I'm sorry. Ask the doctor to explain what the next few weeks look like, in plain words, and write it down - it is hard to hold in your head. Then let the rest go and be with them.")
+("I'm sorry the time is coming. Make the days they have left good ones: their favourite food and company, their usual routine as far as they can still enjoy it. Ask the vet what will keep them comfortable and what the last day will be like - knowing that is what makes it bearable.", "I'm sorry. The waiting is the hard part now: ask the vet to walk you through the day itself before it comes, so nothing about it is a surprise, and spend the time you have with them.", "I'm sorry you are facing this. Say the things you want to say while they can still hear them, spoil them a little, and be there at the end if you can bear it - most people are glad they were. Tell the vet now that you want to be there, so nobody has to ask you on the day.", "I'm sorry. You are doing the last kind thing for them, and a day too early is kinder than a day too late. Keep them comfortable and close, and tell the vet you want each step explained before it happens.")
+("Nothing has to be sorted today. When you are ready it is the register office first - within five days in England and Wales - and then the funeral director, who takes it from there and tells you what to bring. Ask someone to sit with you for the forms.", "The practical list is shorter than it looks: the doctor or coroner gives you the medical certificate, you register the death at the local register office, and the funeral director handles what comes next. Tell Us Once covers the tax office, the council and benefits in one go. Everything else can wait.", "Take it in the order it comes. Register the death - five days, in England and Wales - and the register office gives you the certificates for the bank and the insurers and a Tell Us Once code. The rest of it, the house and the belongings and the letters, none of that is this week's job.")
+("Nothing has to be decided today. Ring the vet when you can face it and they will explain cremation or a home burial, and what you can keep - a paw print, a lock of fur. The rest of the day can just be quiet.", "The vet does the practical part, so the one thing to think about is what you would like done with their body, and whether you want them back home afterwards. Everything else can wait, and asking for a paw print or a clipping of fur is worth doing if you might want it.", "There is no rush to decide anything. The vet will talk you through the choices when you ring them, and they are used to being asked to wait while you think. Take the day slowly - people often find the first one is the hardest.")
+"\\bat\\s+the\\s+end\\b(?=\\s*(?:[,.!?;]|$)|\\s+of\\s+(?:his|her|its|their)\\s+(?:life|days|time))|\\bon\\s+(?:his|her|its|their)\\s+last\\s+legs\\b|\\bfading\\s+(?:away|fast|now)\\b|\\b(?:is|are|seems?|looks?)\\s+fading\\b(?=\\s*(?:[,.!?;]|$))|\\bnothing\\s+more\\s+(?:they|we|the\\s+vet|the\\s+doctors?|anyone)\\s+can\\s+do\\s+for\\s+(?:me|us|him|her|them|my|our|his|their)\\b|\\b(?:vets?|doctors?|consultants?|specialists?|oncologists?|surgeons?|hospital|hospice|nurses?)\\b[^.?!]{0,30}\\bnothing\\s+more\\b(?=\\s*(?:[,.!?;]|$))"
+"\\b(?:is|are|am|was|were|isn'?t|aren'?t|isnt|arent)\\s+(?:\\w+\\s+)?dying\\b(?!\\s+(?:to|for|my|her|his|their|your|our|the|a|an)\\b)|\\bdying\\s+of\\s+(?:cancer|the\\s+cancer|dementia|alzheimers|alzheimer'?s|motor\\s+neurone|mnd|huntingtons?|parkinsons?|copd|heart\\s+failure|kidney\\s+failure|liver\\s+failure|aids|leukaemia|leukemia|a\\s+brain\\s+tumour|a\\s+tumour|covid)\\b|\\b(?:(?:is|are|was|were)\\s+(?:now\\s+)?terminal|terminally\\s+ill|end\\s+of\\s+life|palliative|weeks\\s+to\\s+live|months\\s+to\\s+live|days\\s+to\\s+live|(?:is|are|was|were)\\s+(?:now\\s+)?(?:in|at)\\s+(?:a\\s+)?hospice|on\\s+(?:her|his|their)\\s+way\\s+out)\\b"
+"\\b(?:palliative|terminally\\s+ill|(?:is|are|was|were)\\s+terminal|end\\s+of\\s+life|weeks\\s+to\\s+live|months\\s+to\\s+live|days\\s+to\\s+live|(?:is|are|was|were)\\s+(?:now\\s+)?(?:in|at)\\s+(?:a\\s+)?hospice)\\b"
+"\\b(?:died|has\\s+died|had\\s+died|passed\\s+away|was\\s+buried|the\\s+funeral|the\\s+death\\b|my\\s+late\\b)\\b"
+"\\b(?:works?|worked|working|volunteers?|volunteering)\\s+(?:in|at|for|with)\\b|\\b(?:is|are|was|were|am)\\s+(?:a\\s+|an\\s+|the\\s+|my\\s+|our\\s+)?(?:\\w+\\s+){0,2}?(?:nurse|nurses|doctor|doctors|gp|carer|carers|consultant|registrar|paramedic|paramedics)s?\\b"
+"\\bdying\\b"
+"\\b(?:do|done|doing|try|trying|offer|suggest)\\s+(?:about|for|with|on|to)\\s+(.{0,40})"
+("she", "he", "her", "him", "his", "hers", "them", "their", "us", "me", "mum", "mum's", "mums", "mom", "mom's", "moms", "dad", "dad's", "dads", "nan", "nan's", "nans", "gran", "gran's", "grans", "mother", "father", "parents", "son", "daughter", "husband", "wife", "sister", "brother", "child", "baby", "friend", "partner")
+"\\b(?:said|says|say|told|tells|telling)\\b"
+"\\b(?:schools?|council|boss|manager|bank|landlord|letting\\s+agent|employer|work|hr|university|college|nursery|garage|mechanic|dealer|insurers?|insurance|dwp|benefits|union|lawyers?|solicitors?|social\\s+services|court|police|jobcentre|agent|unions?|customers?\\s+service|the\\s+office)\\b"
+("I'm sorry. That's a hard thing to be living with - is there help coming in, or is most of it on you?", "I'm sorry. It is happening now rather than after, and that is the part nobody prepares you for. Who is looking after you while you look after them?")
+("I'm so sorry. Wanting it back is not the same as having done it wrong, and it is the last call anyone wants to make. When you feel up to it the vet can arrange the cremation or a home burial, and you can ask them for a paw print.", "I'm sorry. That is the heaviest kind of decision to be carrying. You do not have to sort anything today; when you are ready the vet will handle the cremation, and they can take a paw print for you.", "I'm really sorry. Regret is what love looks like afterwards, and it does not mean you got it wrong. The practical bit can wait a day or two - the vet arranges the cremation, and ask them about a paw print if you would want one.")
+("I'm so sorry to hear that. It's a hard thing to carry — I'm here if you want to talk about it, or if anything practical would help.", "I'm really sorry. Be gentle with yourself today, and tell me if there's anything you want to talk through.", "That's such sad news, I'm sorry. Some days will be heavier than others — I'm here if you want to talk about it, or about anything else.", "I'm sorry, that's a real loss. Take today slowly, and shout if there's anything I can help you sort out.")
+("Say the plain things while they can hear them: that you love them, one memory you both laugh at, and that you will be all right. Nothing clever is needed.", "Skip the big speech and tell them one specific thing you are grateful for. It is easier to say than \"I love you\" out loud, and it is what people remember being told.", "Ask them what they want to talk about, and follow that. If they want the ordinary stuff - the garden, the football - that is not avoiding it, that is the visit.", "Bring them something to decide or to hear: how the family is, what the doctor said, the small gossip. Being useful is how most people say it.")
+("Grieving someone who is still here is normal, and it is not a rehearsal for the real thing: it is the real thing, starting early. It comes in waves in the same way.", "That heaviness before the death is common - it is called anticipatory grief, and it does not make the later grief smaller or bigger, it is just its own thing. Talk to someone about it.", "It is normal to be tired, snappy and forgetful while someone is dying, and it is not a failing. If it is stopping you sleeping or eating for more than a fortnight, tell your GP.", "You can be grieving and relieved and guilty in the same hour, and none of that makes you bad. Most people who are where you are say the same.")
+("One piece at a time is the only way anyone does it. Pick the next thing - a shower, a sandwich, one phone call - and let the rest wait until that is done.", "Keep the shape of the day: up at the usual time, food at the usual times, bed at night. The routine carries you on the days you cannot carry yourself.", "Tell one person how you are actually doing today and let them do one job for you. Most people want to help and do not know how to ask.", "The first days are the hardest and they are not a forecast of the rest. If you cannot eat or sleep, or you cannot see a way forward, tell your GP - they can help with that.")
+("An hour at a time, and the ordinary things - food, a shower, going to work - are not a break from it, they are how you keep going.", "Take one day's jobs and no more, tell people what is happening so it is not all on you, and let the visits that do not matter drop.", "You do not have to be all right while this is going on. If you cannot sleep or eat, or you are carrying it with nobody to say it to, tell your GP.")
+("Do it smaller rather than skip it: the same lunch or the same cake, with one or two people, and say out loud why you are having it. A day you have planned for is easier than one that just arrives.", "Keep the ritual and shrink it: the food they loved, their place at the table, and one story about them told to whoever is there. Doing something is what marks the day.", "Pick one thing to do at the time you would normally have spent together - the lunch, a walk, a visit - and tell someone you are doing it, so you are not carrying it on your own.", "Cook their dish or get their favourite in, and raise a glass to them: the point is to mark the day on purpose instead of letting it hit you sideways.", "Make the day about them: the meal they would have chosen, the people they liked, and the one thing you would have told them. If it all feels too heavy, do a small version and stop there.")
+("Tell a member of staff straight away — shops can call it out over the tannoy and watch the doors, which beats searching on your own.", "Go back to the last place you saw them and tell the nearest member of staff what they're wearing, so everyone is looking for the same person.", "Ask staff to put a call out and cover the exits. If it's a child, or someone vulnerable, ring 999 once it's more than a few minutes.")
+("Keep it plain and warm: \"I'm so sorry\". Use the person's name, don't rush to fill the silence, and offer one concrete thing — a lift, a meal, covering a shift.", "You don't need the perfect words. \"I'm so sorry\" and then listening is most of it; add one specific offer of help this week.", "Say you're sorry, name them if you can, and offer something practical. \"I'll bring dinner on Thursday\" helps far more than \"let me know if you need anything\".")
+("Keep it short and warm: \"I'm so sorry for your loss. Thinking of you and your family.\" If you knew them, add one small memory — that is the part people keep.", "Two or three lines is plenty: name the person, say you are sorry, and add a practical offer — a meal, a lift, a hand with the children.")
+("That is normal after a loss, and it eases slowly for most people. If it is still this heavy, your GP is the right person to talk to.", "Most people find the same, and it does get easier. Be gentle with yourself — and see your GP if it has not lifted.", "That is part of grief for most people. If it stays like this, tell your GP; there is real help for it.")
+("It does get easier, and slowly. Losing a {animal} takes something out of every day, so the quiet is loudest in the first weeks; if it is still this heavy after a month, your GP is the right person to talk to.", "It's real grief, and it eases the same way a person's does - slowly. Losing {article} {animal} leaves a gap in the day, so be gentle with yourself, and see your GP if it has not lifted in a few weeks.", "Most people find it eases, and no timetable is right. If it stays this heavy, tell your GP: grief for {article} {animal} counts, and there is real help for it.")
+("Go if you can, even just for the service: turning up matters far more than anything you say. Take a card, say the plain thing, and leave when you need to.", "If you can make it, go — families remember who came. You don't have to speak; sitting with them is the thing.")
+("Cremation usually comes out cheaper than burial: the plot, the grave being dug and often a headstone are what the difference is made of. Ask two funeral directors for a written, itemised quote and compare the coffin, the cars and the cremation fee as separate lines.", "Cremation, yes - a burial adds the plot, the digging and usually a headstone, and that is where the difference is. The rest of the bill is much the same either way, so ask for the itemised quote and look at the coffin first.", "A cremation with no service is the cheapest of the lot, and a burial is the dearest: the plot and the headstone are the difference. Prices move a lot by area, so get two itemised quotes in writing before you decide.")
+"\\b(?:flowers?|wreath|bouquet|music|songs?|hymns?|buffet|sandwiches|catering|drinks?|order of service|programme|cards|outfit|clothes|suit|dress|shoes|tie|travel|fare|fares|flights?|petrol|coach|taxi)\\b|\\b(?:go|get|going|getting) to (?:the|his|her|their) funeral\\b"
+"(?:music|songs?|hymns?|tunes?|readings?|reads?|recit(?:e|ed|ing)|poems?|psalms?|flowers?|wreaths?|bouquets?|order of service|kids?|children|child|baby|toddler|grandchildren|grandkids)"
+"\\b(?:what|which|any)\\b(?:\\W+\\w+){0,5}\\W+"
+"\\b|\\b(?:should|shall|can|could|do)\\s+(?:i|we|you)\\b(?:\\W+\\w+){0,6}\\W+"
+"\\b|\\b(?:should|shall|can|could|do|does)\\s+(?:(?:i|we|you|a|the|any|my|our)\\s+)?(?:kids?|children|child|baby|toddler|grandchildren|grandkids)\\b|\\b(?:good|nice|right|best|suitable)\\s+(?:songs?|hymns?|tunes?|music|readings?|poems?|psalms?)\\b|\\b(?:should|shall|can|could)\\s+(?:my|our)\\b(?:\\W+\\w+){0,4}\\W+"
+"\\b|\\bhow\\s+long\\s+(?:is|does|do|are|will|would)\\b(?:\\W+\\w+){0,4}\\W+(?:funeral|service|cremation|burial|wake|memorial)\\b|\\bhow\\s+long\\s+(?!until|till|to|before)\\w*(?:\\W+\\w+){0,6}\\W+\\bfuneral\\b|\\bhow\\s+many\\s+(?:days|weeks)\\b(?:\\W+\\w+){0,6}\\W+\\bfuneral\\b|\\bhow\\s+soon\\b(?:\\W+\\w+){0,4}\\W+\\bfuneral\\b|\\bis\\s+it\\s+(?:ok|okay|fine|alright)\\b(?:\\W+\\w+){0,6}\\W+"
+"\\b"
+"\\b(?:what to say|what do i say|what can i say|what should i say|what shall i say|say at|say to|words for|eulogy|eulogies|speech)\\b"
+"\\b(?:died|dies|dying|dead|death|passed away|passed on|passed|killed|cremated|buried|widow|widower)\\b"
+"(?:funerals?|cremations?|cremation|crematoriums?|cremate|burials?|bury|buried|"
+"undertakers?|funeral directors?)"
+"(?:cost|costs|costing|price|prices|priced|expensive|cheaper|cheapest|cheap|"
+"afford|affordable|pay|paid|paying|fee|fees|money|budget|quote|quotes|"
+"how much)"
+"\\b[^.?!]{0,30}?\\b"
+"\\b|\\b"
+"\\b(?:estate|probate|inheritance|the will)\\b"
+"\\b[^.?!]{0,30}?\\b(?:help|afford|claim|payment|pay for|council|benefits?|dwp|social fund|charity|charities)\\b|\\b(?:help|afford|claim|payment|pay for|council|benefits?|dwp|social fund|charity|charities)\\b[^.?!]{0,30}?\\b"
+"\\b(?:help|claim|claiming)\\b|can'?t afford|cannot afford|cant pay|can'?t pay|no money|nothing to pay"
+("There is help with it: the DWP funeral expenses payment covers part of the bill if you are on certain benefits, and you claim it after the funeral, within six months. Keep every receipt, and ring the council as well - they have a fund of their own for people who cannot pay.", "Claim the DWP funeral expenses payment within six months of the funeral: it covers the cremation or burial fees and some of the rest, and it goes to whoever arranged it. If you are on a low income, ask the council too - they pay for a funeral when there is no money at all.", "You can apply for the funeral expenses payment from the DWP after the funeral - within six months, and only on certain benefits - so tell the funeral director to invoice you and keep the receipts. The council's bereavement service has a separate fund, and Citizens Advice will help you fill the forms in.")
+"\\b(?:which|cheaper|cheapest|how much|prices?)\\b"
+"\\b(?:cheaper|cheapest|more expensive|less expensive|costs? more|costs? less|vs|versus|instead of|or a burial|or burial|or cremation|or a cremation|worth it)\\b"
+"\\b(?:burials?|bury|buried|burying|graves?|plots?|headstones?|coffins?)\\b"
+"\\b(?:cremations?|cremate|cremated|crematoriums?|ashes|urns?)\\b"
+"\\b(?:help|pay|paying|paid|afford|claim|claiming|cost|costs|costing|money|cheaper|how much)\\b[^.?!]{0,24}?\\b(?:it|that|this|them)\\b|\\b(?:it|that|this|them)\\b[^.?!]{0,24}?\\b(?:cost|costs|pay|paid|afford|expenses?|expensive|cheap)\\b"
+"\\b(?:funerals?|cremations?|cremation|crematoriums?|burials?|bury|buried|coffins?|undertakers?|funeral directors?)\\b"
+"\\b(?:cost|costs|price|prices|quote|quotes|pay|paid|paying|fee|fees|afford|bill|dwp|benefit|benefits|cheapest|cheaper)\\b|\\u00a3|\\bthousands?\\b"
+("safety", "urgent")
+"\\b(?:sorry (?:to hear|for your loss)|such sad news|condolences|my sympathy|sympathies|real loss|hard(?:est)? days?|nothing prepares you)\\b"
+"\\b(?:i|i'm|im|i've|ive|me|my|we|we're|were|us)\\b[^.]*\\b(?:cry|crying|cried|tears|guilty|guilt|miss|missing|struggling|broken|heartbroken|devastated|numb|angry|lonely|sad|empty|numb|cant stop|can't stop|cannot stop|keep thinking|nightmares?|feel awful|feel terrible|feel lost|feel sick)\\b"
+"\\b(?:my|our)\\s+(?:(?:old|poor|little|beloved|lovely|sweet|baby|family|best)\\s+)?(?:"
+"[;,]|\\b(?:and|but|then|so|because|although|though|while|after|before|which|who)\\b"
+"\\b(?:regrets?|regretted|regretting|wish)\\b[^.?!]{0,24}?\\bputting\\s+(?:\\w+\\s+){0,3}?(?:to sleep|down)\\b"
+"\\b(?:is|are|am)\\s+being\\s+(?:put|euthanis\\w*)|\\b(?:will|would|going to|about to|has to|have to|needs? to|got to|due to)\\s+(?:be\\s+)?(?:put|euthanis\\w*)|\\b(?:have|has|need|needs|got)\\s+to\\s+(?:put|be put)\\b|\\b(?:have|has|need|needs|got)\\s+to\\s+have\\s+(?:\\w+\\s+){0,3}?(?:put|euthanis\\w*)|\\bputting\\s+(?:\\w+\\s+){0,3}?(?:to sleep|down)\\b|\\b(?:is|are|am|was|were)\\s+dying\\b|\\b(?:mum|mom|mam|dad|father|mother|nan|nana|gran|granny|grandad|grandma|brother|sister|wife|husband|partner|friend|son|daughter)s\\s+dying\\b|\\b(?:isn'?t|isnt|not|never|won'?t|wont|is not)\\s+going\\s+to\\s+(?:make\\s+it|last)\\b|\\b(?:has|had|have|say|says|said|told)\\s+(?:\\w+\\s+){0,4}?(?:a\\s+few|a\\s+couple\\s+of|another|one|two|three|four|five|six|a\\s+matter\\s+of)\\s+(?:days?|weeks?|months?)\\s+(?:left|to\\s+go|or\\s+so)\\b|\\b(?:gave|given|gives)\\s+(?:\\w+\\s+){0,4}?(?:a\\s+few|a\\s+couple\\s+of|another|one|two|three|four|five|six|a\\s+matter\\s+of)\\s+(?:days?|weeks?|months?)\\b|\\b(?:days?|weeks?|months?)\\s+(?:left|to\\s+go)\\b(?!\\s+(?:of|in|on|until|till|before|for))"
+"\\b(?:has|had|have|say|says|said|told)\\s+(?:\\w+\\s+){0,4}?(?:a\\s+few|a\\s+couple\\s+of|another|one|two|three|four|five|six|a\\s+matter\\s+of)\\s+(?:days?|weeks?|months?)\\s+(?:left|to\\s+go|or\\s+so)\\b|\\b(?:gave|given|gives)\\s+(?:\\w+\\s+){0,4}?(?:a\\s+few|a\\s+couple\\s+of|another|one|two|three|four|five|six|a\\s+matter\\s+of)\\s+(?:days?|weeks?|months?)\\b"
+"\\b(?:nothing|not\\s+much|not\\s+anything)\\s+(?:more|else|further|left)\\b[^.!?]{0,40}?\\b(?:do|done|try|trying|offer|suggest)\\b"
+"\\b(?:stopped|stopping|stop|cease[ds]?|halted|withdrawn\\s+from|taken\\s+off|came\\s+off|no\\s+longer\\s+(?:having|on))\\s+(?:\\w+\\s+){0,3}?(?:treatment|chemo|chemotherapy|radiotherapy|dialysis)\\b|\\bno\\s+(?:more|further)\\s+(?:treatment|chemo|chemotherapy|radiotherapy|options)\\b|\\b(?:treatment|chemo|chemotherapy|radiotherapy|dialysis)\\s+(?:has|have|had|is|are|was|were)\\s+(?:been\\s+)?(?:stopped|halted|withdrawn)\\b"
+"\\b(?:stopped|stopping|stop|cease[ds]?|halted|no\\s+longer\\s+(?:having|on)|taken\\s+off)\\s+(?:\\w+\\s+){0,3}?(?:medication|meds|drugs|tablets|pills|painkillers)\\b|\\b(?:medication|meds|drugs|tablets|pills|painkillers)\\s+(?:has|have|had|is|are|was|were)\\s+(?:been\\s+)?(?:stopped|halted|withdrawn)\\b"
+"morphine|diamorphine|midazolam|fentanyl|oxycodone|alfentanil|levomepromazine|syringe\\s+driver|palliative\\s+sedation|end\\s+of\\s+life\\s+(?:meds|medication|drugs)"
+"\\b(?:put|puts|putting|started|starting|starts?|switched|moved)\\s+(?:\\w+\\s+){0,3}?(?:on|onto)\\s+(?:a\\s+|the\\s+|her\\s+|his\\s+|their\\s+)?(?:"
+")\\b|\\b(?:he|she|they|mum|dad|nan|gran|grandad|grandma|grandpa|husband|wife|son|daughter|mother|father|brother|sister|friend|mate)\\b[^.!?,]{0,12}?\\b(?:is|are|was|were)\\s+(?:now\\s+)?(?:on|getting)\\s+(?:a\\s+|the\\s+)?(?:"
+"\\b(?:i|i'?m|im|i'?ve|i\\s+have|i\\s+was|i\\s+got|i'?d|me|my\\s+(?:back|knee|hip|leg|arm|shoulder|teeth|tooth|wrist|ankle))\\b[^.!?]{0,20}?\\b(?:"
+"\\b(?:doctors?|doctor'?s|gps?|consultants?|surgeons?|specialists?|oncologists?|oncology|hospitals?|hospice|ward|icu|intensive\\s+care|nurses?|palliative|vets?|clinic|treatment|chemo|chemotherapy|radiotherapy|dialysis|cancer|tumours?|tumors?|leukaemia|leukemia|dementia|motor\\s+neurone|parkinsons?)\\b"
+"\\b(?:days?|weeks?|months?)\\s+left\\b(?!\\s+(?:of|in|on|at|with|before|until|for)\\b)(?!\\s+to\\b(?!\\s+live\\b))|\\b(?:days?|weeks?|months?)\\s+to\\s+live\\b|\\b(?:not\\s+)?long\\s+(?:left|to\\s+go)\\b|\\b(?:a|only\\s+a)\\s+matter\\s+of\\s+(?:time|days|weeks|hours)\\b"
+"\\b(?:left|to\\s+go)\\s+(?:of|in|on|at|with|before|until|for)\\b|\\b(?:left|to\\s+go)\\s+to\\s+(?!live\\b|be\\b)"
+"\\b(?:her|his|their|my|our)\\s+final\\s+(?:days|weeks|months)\\b|\\bfinal\\s+(?:days|weeks|months)\\s+of\\s+(?:her|his|their|my|our)\\s+life\\b"
+"\\b(?:could|might|may|probably)\\s+be\\s+(?:a\\s+)?(?:few\\s+|couple\\s+of\\s+)?(?:days|weeks|hours)\\b"
+"\\b(?:days?|weeks?|hours?)\\s+(?:for|until|till|til|before|by|of)\\s+(?!the\\s+(?:end|worst)\\b|his\\s+end\\b|her\\s+end\\b|she\\s+goes\\b|he\\s+goes\\b|it\\s+happens\\b)"
+"\\b(?:the\\s+)?(?:last|final|end)\\s+(?:days|weeks|stages?)\\b|\\bin\\s+(?:the\\s+)?(?:final|end)\\s+stages?\\b|\\b(?:final\\s+)?stages?\\s+of\\s+(?:her|his|their|my|our)\\s+(?:cancer|illness|disease|life)\\b"
+"\\b(?:isnt|isn'?t|wont|won'?t|never\\s+going\\s+to|not\\s+going\\s+to|will\\s+not)\\s+(?:will\\s+)?(?:going\\s+to\\s+)?get\\s+(?:any\\s+)?better\\b|\\bno\\s+longer\\s+going\\s+to\\s+get\\s+better\\b"
+"\\bgiven\\s+up\\s+on\\b|\\bhave\\s+given\\s+up\\b|\\bgive\\s+up\\s+on\\b"
+"\\bprepare\\s+(?:ourselves|yourself|yourselves|the\\s+family|them)\\b"
+"\\b(?:results?|exams?|tests?|interviews?|inspections?|audit|inspection|wedding|move|visit|appointment|flight|holiday|winter|storm|review|scans?|x-?rays?)\\b"
+"\\b(?:taken|taking|took|take|came|come|coming|coming\\s+off)\\s+(?:\\w+\\s+){0,2}?off\\s+(?:the\\s+)?(?:ventilator|ventilation|life\\s+support|breathing\\s+machine)\\b"
+"\\b(?:on\\s+(?:his|her|their)\\s+own|breathing\\s+(?:on|by)|himself|herself|awake|talking)\\b"
+"\\b(?:we'?ve\\s+been\\s+told|we\\s+were\\s+told|they'?ve\\s+told\\s+us|they\\s+told\\s+us|they\\s+(?:have\\s+)?said|doctors?\\s+(?:have\\s+)?said|consultants?\\s+(?:have\\s+)?said)\\b"
+"\\b(?:isnt|isn'?t|not|stopped|no\\s+longer)\\s+working\\b|\\b(?:has|have|had)\\s+stopped\\s+working\\b"
+"\\b(?:oncologists?|oncology|consultants?|specialists?|palliative|hospices?|cancer|tumours?|tumors?|leukaemia|leukemia|dementia|motor\\s+neurone|parkinsons?|mnd|end\\s+of\\s+life|morphine|syringe\\s+driver|last\\s+stages)\\b"
+"\\bhospice\\s+care\\b|\\b(?:in|at)\\s+(?:a\\s+|the\\s+|her\\s+|his\\s+|their\\s+)?hospice\\b|\\b(?:moved|moving|transferred|gone|went|going|admitted|taken|took)\\b(?:\\s+\\w+){0,3}?\\s+(?:in)?to\\s+(?:a\\s+|the\\s+|her\\s+|his\\s+|their\\s+)?hospice\\b|\\b(?:into|onto)\\s+(?:a\\s+|the\\s+|her\\s+|his\\s+|their\\s+)?hospice\\b|\\bhospice\\s+(?:is\\s+being\\s+arranged|has\\s+been\\s+arranged|at\\s+home)\\b"
+"\\b(?:jobs?|works?|worked|working|volunteers?|volunteering|nurse\\s+there|manager|staff|shifts?|sponsors?|sponsored|sponsoring|fundrais\\w*|raise\\s+(?:money|funds)|raising\\s+money|collecting|collection|donate|donating|donations?|cake\\s+sale|charity|justgiving|marathon|walk|run|cycle|ride|quiz|raffle|tombola|bring\\s+and\\s+buy|open\\s+day)\\b"
+"\\bpalliative\\b"
+"\\bdying\\s+(?:for|to)\\b|\\bdying\\s+(?:my|her|his|their|our|your|the)\\s+(?:hair|beard|roots|eyebrows|eyebrow|nails|lashes)\\b|\\bdying\\s+it\\b"
+"\\b(?:is|was|isn'?t|wasn'?t)\\s+(?:it|that|this)\\b"
+"\\b(?:what|who|where|when|how)\\s+(?:do|does|should|shall|can|could|now|next)\\b|\\b(?:do|should|shall|can|could|need)\\s+(?:we|i)\\s+\\w+|\\b(?:is|was|isn'?t|wasn'?t)\\s+(?:\\w+\\s+){0,3}(?:expensive|costly|cheap)\\b|\\bhow\\s+(?:much|expensive)\\b"
+"\\b(?:funerals?|cremation|crematorium|burial|coffin|headstone|probate|wills?|estate|solicitors?|coroner|register(?:ing)? the death|death certificate|medical certificate|bank accounts?|insurance|pension|bereavement|inheritance|funeral directors?|grave|chapel of rest|quotes?|cheapest)\\b"
+(("accounts", "\\b(?:bank\\s+)?accounts?\\b|\\bbereavement team\\b"), ("registration", "\\bregist(?:er|ering|ration)(?:\\s+(?:the|a|his|her|their))?\\s+death\\b|\\bregister office\\b"), ("death certificate", "\\bdeath certificate\\b|\\bmedical certificate\\b"), ("probate", "\\bprobate\\b|\\bletters of administration\\b"), ("inheritance", "\\binheritance(?: tax)?\\b|\\biht\\d*\\b"), ("estate", "\\bestate\\b|\\bexecutor\\b"), ("will", "\\bwills?\\b"), ("funeral", "\\bfunerals?\\b|\\bfuneral directors?\\b|\\bchapel of rest\\b"), ("cremation", "\\bcremat(?:ion|orium|e|ed)\\b"), ("burial", "\\bburials?\\b|\\bbury\\b|\\bburied\\b|\\bgrave(?:side)?\\b"), ("coffin", "\\bcoffins?\\b|\\bheadstones?\\b"), ("solicitor", "\\bsolicitors?\\b"), ("coroner", "\\bcoroners?\\b"), ("insurance", "\\binsurance\\b|\\blife cover\\b"), ("pension", "\\bpensions?\\b"))
+"^\\s*(?:a|an|the)\\s+[\\w'-]+\\s+(?:says|means|is)\\b"
+"\\b(?:died|dies|dying|death|dead|deceased|passed away|bereave\\w*|widow\\w*|widower\\w*|estate|executor|next of kin|funeral|cremation|burial)\\b"
+"^\\s*(?:(?:and|so|ok|okay|but|well|right)\\s*,?\\s*)*(?:what\\s+(?:do|should|shall|can|could)\\s+(?:i|we)\\s+(?:do|now|next)(?:\\s+(?:now|next|today))?|what\\s+(?:now|next|happens\\s+now|do\\s+i\\s+do\\s+now)|now\\s+what|where\\s+do\\s+(?:i|we)\\s+(?:start|begin)(?:\\s+now)?|what\\s+am\\s+i\\s+supposed\\s+to\\s+do(?:\\s+now)?)(?:\\s+about\\s+(?:it|that|this|him|her|them|all this|all of it))?\\s*[.?!]*$"
+"\\bget(?:ting)?\\s+through\\s+(?:it|this|that|today|tonight|the\\s+(?:day|days|night|nights|week|weeks|weekend|first\\s+few\\s+days|first\\s+week))\\b|\\bhow\\s+(?:am|do|will|can)\\s+i\\s+(?:supposed\\s+to\\s+)?(?:get\\s+through|carry\\s+on)(?:\\s+(?:it|this|that|today|tonight|the\\s+(?:day|days|night|nights|week|weeks|weekend|first\\s+few\\s+days|first\\s+week)))?\\s*[.?!]*$"
+"\\bget(?:s|ting)?\\s+through\\s+to\\b"
+"\\bget(?:ting)?\\s+through\\s+(?:christmas|the\\s+holidays?|new\\s+year|easter|(?:his|her|their|my\\s+(?:mums?|dads?|nans?|grans?|sons?|daughters?))\\s+birthday|birthdays?|the\\s+anniversary|our\\s+anniversary|mothers?\\s+day|fathers?\\s+day)\\b"
+"\\bget(?:ting)?\\s+through\\s+([a-z' ]{1,60})"
+("the", "a", "an", "this", "that", "these", "those", "my", "his", "her", "their", "our", "your", "of", "at", "in", "on", "to", "with", "without", "and", "for", "by", "from", "s", "too", "as", "well", "again", "now", "still", "just", "all", "every", "first", "next", "last", "few", "couple", "up", "through", "it", "him", "them", "us", "me", "i", "if", "when", "while", "til", "until", "alone", "so", "very", "much", "more", "each", "any", "some")
+("day", "days", "night", "nights", "week", "weeks", "weekend", "weekends", "month", "months", "year", "years", "hour", "hours", "evening", "evenings", "morning", "mornings", "afternoon", "afternoons", "today", "tonight", "tomorrow", "time", "times", "christmas", "xmas", "easter", "new", "birthday", "birthdays", "anniversary", "wedding", "funeral", "wake", "holiday", "holidays", "mothers", "fathers", "mother", "father", "mum", "mums", "dad", "dads", "nan", "nans", "gran", "grans", "son", "sons", "daughter", "daughters", "valentines", "death", "dying", "loss", "grief", "sorrow", "mourning", "missing", "absence", "empty", "quiet", "silence", "sad", "hard", "hardest", "worst", "bad", "dark", "lonely", "pain", "ache", "rest", "everything", "bit", "part", "piece", "pieces", "one", "two", "three", "it", "them", "him", "her", "work", "office", "colleagues", "people")
+"\\b(?:is|was|feels|seems|sounds)\\s+(?:\\w+\\s+){0,3}(?:cremat\\w*|burial|burying|ashes|coffin|casket|urn|grave|euthanasi\\w*)\\s+(?:\\w+\\s+){0,3}(?:sad|hard|difficult|awful|grim|brutal|expensive|cheap|costly|right|wrong|ok|okay|easy|quick|painful|kind|better)\\b|\\b(?:cremat\\w*|burial|burying|ashes|coffin|casket|urn|grave|euthanasi\\w*)\\s+(?:is|was|feels|seems|sounds)\\s+(?:\\w+\\s+){0,2}(?:sad|hard|difficult|awful|grim|brutal|expensive|cheap|costly|right|wrong|ok|okay|easy|quick|painful|kind|better)\\b"
+"\\b(what time|what day|what date|which day|when is|when's|whens|how long until|how long till|what time does)\\b"
+("The time and place are on the family's notice or the funeral director's page — ask a family member or the funeral director if you can't find it, nobody minds being asked.", "Check the notice the family put out, or ring the funeral director: they will tell you the time and where to meet. Ask whether to go straight to the crematorium or meet at the house.", "Ask a relative or the funeral director for the time and the meeting place — most services are at the church or chapel first, then the crematorium — and get there a little early.")
+"\\bis\\s+(?:it|that|this)\\s+(?:normal|weird|wrong|bad|ok|okay|common|selfish|strange|odd|awful)\\s+(?:to\\s+)?(?:feel|be)\\b|\\bis\\s+(?:it|that)\\s+(?:normal|weird|wrong|bad|ok|okay|common|selfish|strange|odd)\\s+(?:that|if)\\s+i\\s+(?:feel|felt|am)\\b|\\bis\\s+that\\s+a\\s+(?:normal|bad|selfish|strange)\\s+thing\\b|\\bwhy\\s+do\\s+i\\s+(?:still\\s+)?(?:feel|keep\\s+feeling)\\b|\\bdoes\\s+(?:it|that)\\s+(?:make\\s+me|mean\\s+i'?m)\\b"
+"\\b(sympathy|condolence|condolences|bereavement)\\b"
+"\\b(card|cards|message|note|letter|text)\\b"
+"\\b(should i|do i|can i|how do i|shall i|would you)\\b"
+"\\b(should we|can we|do we|how do we|shall we|where do we|what do we|when do we|who do we)\\b"
+",\\s*(?:is|are|was|were|do|does|did|should|can|how|what|where|when|who|will|would|shall)\\b"
+"\\b(bury|buried|burying|burial|body|bodies|dead|ashes|cremat\\w*|cremate|urn|plot|grave|graveside|headstone|memorial|paw\\s?print|lock\\s+of\\s+(?:fur|hair)|coffin|casket|collect\\w*|pick\\w*\\s+(?:\\w+\\s+){0,2}up|collect\\s+\\w+\\s+from\\s+the\\s+vet)\\b"
+"\\b(cat|dog|puppy|kitten|rabbit|hamster|guinea\\s?pig|horse|pony|budgie|parrot|pet|pets|ferret|gerbil|rat|mouse|tortoise|snake|lizard|fish|goldfish)\\b"
+"has\\s+had\\s+enough(?=\\s*(?:[,.!?;]|$)|\\s*,?\\s*(?:of\\s+)?(?:it|this|life|everything|it\\s+all|all\\s+of\\s+it)\\b|\\s*,?\\s*(?:of\\s+)?(?:the|his|her|their)\\s+(?:pain|suffering|treatment|chemo|medication|operations|surgery|seizures|incontinence)\\b|\\s*,?\\s+(?:he|she|it|they)?\\s*(?:is|are|s)?\\s*(?:not\\s+eating|stopped\\s+eating|cant\\s+eat|cant\\s+get\\s+up|cant\\s+walk|cant\\s+stand|in\\s+pain|suffering|giving\\s+up)\\b|\\s+(?:now|today|already)\\b)"
+"\\b(?:wants?\\s+to\\s+die|wants?\\s+to\\s+be\\s+put\\s+to\\s+sleep|no\\s+will\\s+to\\s+live|doesn'?t\\s+want\\s+to\\s+live|does\\s+not\\s+want\\s+to\\s+live|no\\s+quality\\s+of\\s+life|"
+"\\b(?:i|me|myself)\\b[^.?!]{0,24}\\b(?:die|dying|kill\\s+myself|end\\s+it|go\\s+on)\\b|\\b(?:so\\s+(?:do|will|would|can|am|are|have|has)\\s+i|me\\s+too)\\b"
+"\\b(?:and\\s+)?so\\s+(?:am|do|have|has|will|would|can|are|is)\\s+i\\b|\\b(?:and\\s+)?i(?:'m|\\s+am|\\s+do|\\s+have|\\s+will|\\s+would|\\s+can)\\s+(?:too|as\\s+well)\\b|\\b(?:me\\s+too|same\\s+here|i\\s+feel\\s+the\\s+same|i\\s+feel\\s+it\\s+too|neither\\s+(?:do|am|have)\\s+i)\\b"
+"\\b(?:want|wants|wanted|wanna|wish|wishes|wished|plan|plans|planning|tempted|urge|thinking\\s+(?:of|about)|thought\\s+about)\\b|\\b(?:going|gonna)\\s+to\\b"
+("You are carrying their ending and your own in the same breath, and that is more than one person should hold. Tell someone today - a GP, a friend, or a crisis line on 116 123 in the UK or 988 in the US - and let them take a share of it.", "That is two of you at the end at once, and you should not be managing it on your own. Ring a crisis line today (116 123 in the UK, 988 in the US), or tell someone close so they can be with you while you say the rest.", "I'm sorry. Both at once is more than one person can carry quietly: say it out loud to someone today - a friend, your GP, or a crisis line on 116 123 in the UK or 988 in the US - and let them help with the next bit.", "You matter in this too, not only the one you are losing. Please tell someone today - a crisis line is 116 123 in the UK and 988 in the US - and let them sit with you while you say it.")
+"\\b(?:is|are|seems?|looks?)\\s+done\\b(?=\\s*(?:[,.!?;]|$))|\\bready\\s+to\\s+go\\b(?=\\s*(?:[,.!?;]|$))|\\btelling\\s+me\\s+(?:its|it'?s|his|her)\\s+time\\b|\\bi\\s+think\\s+(?:its|it'?s)\\s+time\\b"
+("actually", "really", "even", "just", "exactly", "honestly", "literally", "basically", "anyway", "still", "perhaps", "maybe")
+{"guilty": "guilt", "guilt": "guilt", "ashamed": "guilt", "shame": "guilt", "angry": "anger", "anger": "anger", "furious": "anger", "rage": "anger", "numb": "numb", "relieved": "relief", "relief": "relief"}
+{"guilt": ("Guilt turns up with grief for most people, whether or not there is anything to be guilty about. Say the thing you keep going over out loud to someone who knew them; it weighs less that way.", "That guilt is a common part of it, and it is rarely fair. Tell one person who knew them what you keep turning over — you do not have to carry it on your own."), "anger": ("Anger is part of grief for most people, and it does not have to make sense. Let it out somewhere safe, then tell someone who knew them what you are angry about.", "Being angry at them, or at the world, or at whoever was there is common after a death. Say it out loud to one person you trust rather than keeping it in."), "numb": ("That numb feeling is common early on; it is not coldness. Be gentle with yourself today, and tell me or one person close to you if it stays like this.", "Numb is one of the ways grief shows up first. Nothing has to be decided today — just keep eating and sleeping, and let someone know how you are."), "relief": ("Relief after a death is more common than people admit, and it does not cancel the grief. Say it to someone who will not judge it — that is usually enough to make it sit easier.", "Feeling relief does not make you cold. If they were ill for a long time it is a normal thing to feel, and it can sit alongside missing them.")}
+"^(?:hi+|hey+|hello+|hiya+|yo|howdy|morning|good morning|afternoon|good afternoon|evening|good evening|greetings)\\b[\\s,!.]*(?:(?:again|there|all|everyone|everybody|folks|you|mate|love|both)\\b[\\s,!.]*)*(?:(?:how are (?:you|things|you doing|you keeping)|how'?s it going|hows it going|how are we|you ok|you alright|hope you'?re well|its me)\\b[\\s,.!?]*)*$"
+("Hello again. I'm still here - how are you doing today?", "Hi. No need to say anything in particular - how are you holding up?", "Hello. I'm here whenever you want to talk about it, or about anything else.", "Hi again. How has the day been?")
+("The calendar is a poor measure of it. However long the gap is, it takes the time it takes.", "Dates like that come round whether you are ready or not. Whatever it is like on the day, it is allowed to be like that.", "Most people around you will have stopped counting long before you did. That is not you doing it wrong.", "However long it has been, this is not something you are meant to be over by now. Be as gentle with yourself about it as you would with anybody else.", "It tends to come back in waves rather than fade in a straight line. What has it been like for you lately?")
+("The calendar is not the measure of this. However long it has been, it is not a deadline you are behind on.", "Most people are still in pieces at this point and telling nobody. You are not late.", "It does not fade in a straight line, so a bad morning now does not mean you went backwards.", "Being able to say how long it has been is its own kind of progress, even on a day that hurts.", "However long it has been, you are allowed to still mind. That is not you doing it wrong.")
+"(?:he|she|they|my\\s+(?:wife|husband|partner|girlfriend|boyfriend|fiance|fiancee|ex|other\\s+half|missus|man|woman))"
+"\\b(?:broke\\s+up\\s+with|(?:i|we|they|he|she)\\s+(?:just\\s+|finally\\s+|recently\\s+)?broke\\s+up|break\\s+up|breaking\\s+up|split\\s+up|splitting\\s+up|dumped\\s+me|got\\s+dumped|divorced\\s+(?:me|him|her)|got\\s+divorced|getting\\s+divorced|walked\\s+out\\s+on\\s+me|"
+"\\s+left\\s+me|ended\\s+it\\s+with\\s+me|we\\s+are\\s+through|we\\s+are\\s+over)\\b"
+"\\b(?:how\\s+long|when\\s+will|(?:will|does|is|can)\\s+it(?:\\s+ever)?)\\b.{0,45}?\\b(?:feel|get|be|stop)\\s+(?:better|over\\s+it|myself\\s+again|back\\s+to\\s+normal|hurting|easier|normal|right|ok|okay)\\b"
+("The worst of it usually eases over a few weeks and then comes back in shorter waves. A bad day a month from now is part of it, not a step back.", "There is no set time, and anybody who gives you one is guessing. The mornings usually lift before the evenings do, and the odd day still catches you.", "Most people find the sharp edge goes within a few weeks and the flat days last longer than the crying ones. If months go by with no good day in them, that is worth talking to someone about.")
+"a|an|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|\\d{1,2}|few|couple|several"
+"\\b(?:(?:%s)(?:\\s+and\\s+a\\s+half)?\\s+(?:day|week|month|year)s?(?:\\s+and\\s+a\\s+half)?|half\\s+an?\\s+(?:day|week|month|year)s?)\\b"
+"\\b(?:a (?:long|good|fair) (?:time|while)|(?:quite )?a while)\\b"
+"\\b(?:been|nearly|almost|just over|over|about|only|coming up|nearly a|a year this week)\\b"
+"\\b(?:now|this week|today|on|ago|already|next week|coming up|marks?\\b|marking)\\b"
+"\\b(?:since|started|stopped|quit|gave up|off work|signed off|been doing|been on|sober|smoking|drinking|diet|gym|job|course|school|married|together|moved|live|living|rent|paying|treatment|therapy|sober)\\b"
+("Of course you do. It goes in waves, and the waves get further apart.", "The ones we miss are the ones who mattered. Say as much or as little as you like.", "That ache is real, and it doesn't keep office hours. Say more whenever you want to.", "Missing like that makes sense. Those days can be long ones — I'm around if talking would help.", "Some days the missing is louder than others. No need to do anything with it here; I'm just listening.")
+"(?:i|we|i'm|im|i've|ive|we're|were|we've|weve)"
+"\\s+(?:really\\s+|so\\s+much\\s+|just\\s+|properly\\s+)?(?:have\\s+|been\\s+|am\\s+|are\\s+)?(?:miss|missing)\\b|\\bmissing\\s+(?:my|our)\\b"
+("boyfriend", "girlfriend", "fiance", "fiancee", "twin", "twins", "stepdad", "stepmum", "ex", "husband", "wife", "partner", "mates", "flatmate", "roommate", "bestie")
+"\\b(?:my|our|his|her|their)\\s+(?:[a-z]+\\s+){0,2}(?:"
+"\\b(?:before|after|without|since|from|during|when|until|like|around|away)\\b"
+"^\\s*(?:$|[.,;:!?]|\\b(?:today|tonight|so much|a lot|loads|terribly|badly|every day|still|again|now|already|lots|heaps|more than ever|like mad|to bits|awfully)\\b|\\band\\b|\\bbut\\b|\\bso\\b)"
+"dog dogs cat cats puppy kitten rabbit hamster budgie parrot horse pony\npet pets tortoise ferret guinea"
+"walker walkers sitter sitters food bed beds bowl bowls lead leads\ncollar collars toy toys treat treats vet vets breeder breeders groomer groomers blanket blankets\nbasket baskets door doors lead name"
+"\\s+(?:really\\s+|so\\s+much\\s+|just\\s+)?(?:have\\s+|been\\s+|am\\s+|are\\s+)?(?:miss|missing)\\s+(?:him|her|them|mum|dad|nan|gran)\\b"
+"\\b(?:miss|missing)\\s+(?:having|being|doing|going|work|working|school|home|the|a|an|me|you)\\b"
+"^\\s*(?:do|does|will|would|did|are|is|have|has|can|could|should)\\b"
+("guilt", "guilty", "ashamed", "shame", "sad", "sadness", "angry", "anger", "furious", "rage", "numb", "relief", "relieved", "lonely", "empty", "hopeless", "anxious", "anxiety", "worried")
+"\\bhow (?:do|can|could|should) i (?:stop|deal with|cope with|get rid of|handle|manage)\\b|\\bi (?:just |really |still |keep )?feel(?:ing)?\\b"
+"how do does can could should would i me my im am is are was\nwhat when it this that the a an so really still just very much anymore again now bad worse better\nfeel feels feeling stop deal with cope get rid of handle manage about over like why"
+("he", "she", "him", "her", "hers", "they", "them", "their", "theirs", "his", "who")
+("hard", "hardest", "tough", "rough", "bad", "awful", "horrible", "heavy", "hurts", "hurt", "sleep", "sleeping", "sleepless", "slept", "bed", "nights", "night", "wake", "wakes", "woke", "tired", "exhausted", "weird", "strange", "stuck", "empty", "quiet", "silent", "silence", "coping", "cope", "eating", "appetite", "mornings", "morning", "struggling", "struggle", "breaking", "broken", "withdrawn", "shut", "drinking", "unbearable")
+("mum", "mom", "mam", "dad", "mother", "father", "brother", "sister", "son", "daughter", "wife", "husband", "partner", "nan", "nana", "grandad", "grandma", "grandpa", "granny", "gran", "uncle", "aunt", "auntie", "cousin", "family", "parents", "kids", "children", "baby")
+("i ", "i'", "im ", "ime ", "ive ", "id ", "some days", "some nights", "most days", "most nights", "every night", "at night", "lately", "these days", "it ", "it's ", "its ", "that ", "that's ", "this ", "they ", "we ", "we're ")
+("sleep", "night", "nights", "mornings", "mood", "head", "appetite", "grief", "sadness", "coping")
+("this", "last", "next", "tomorrow", "yesterday", "every", "one", "that")
+("is that normal", "is it normal", "is this normal", "does it get better", "will it get better", "does it ever stop", "when does it stop", "how long does it last", "does it get easier", "will it always", "feel lost", "so lost", "feel empty", "feel numb")
+"^(?:so\\s+|and\\s+|but\\s+)?(?:does|did|will|would|is|was|am|when\\s+(?:does|did|will|would|is|am)|how\\s+long\\s+(?:does|did|will|would|is|am))\\s+(?:it|that|this|i|things|the\\s+pain|the\\s+ache|this\\s+pain)\\b(?:\\s+(?:ever|always|still|really|actually|never|not))?\\s*(?:stop|end|ease|pass|fade|last|go\\s+away|let\\s+up|get\\s+easier|get\\s+better|feel\\s+better|feel\\s+normal|feel\\s+like\\s+myself|hurt|hurts|hurting|normal|better|easier|forever)(?:\\s+(?:hurting|aching))?\\b(?:\\s+(?:so|then|eventually|now|at\\s+some\\s+point|after\\s+a\\s+while|for\\s+ever|some\\s*day))?\\s*[.?!]*$"
+("without her", "without him", "without them", "her things", "his things", "the house", "the flat", "her room", "his room", "empty house", "quiet house")
+"\\b(?:him|her|them|his|hers|their)\\b"
+"^(?:what|how|where|which)\\b.*\\b(?:do|does|could|should|can|would|shall)\\b"
+("feelings", "grief", "loss", "small-talk", "sleep", "pets")
+"(?:him|her|them|he|she|they|hes|shes|theyre|his|hers|their|mum|mom|mam|dad|father|mother|nan|gran|granny|nana|grandad|granddad|grandma|grandpa|son|daughter|brother|sister|wife|husband|partner|baby|friend|uncle|aunt|cousin|dog|cat|puppy|kitten)"
+"\\b(?:keep|keeps|kept|still)\\s+(?:expecting|expect|looking|look|waiting|wait|listening|listen|hearing|hear|seeing|see|reaching|reach|thinking|think|setting|set|saving|saved)\\b[^.]{0,30}\\b"
+"\\b|\\b(?:habit|instinct|reflex|second nature)\\b|\\b(?:house|home|flat|kitchen|bed|place|room)\\s+(?:feels|felt|is|was)\\s+(?:so\\s+|too\\s+|very\\s+)?(?:empty|quiet|silent|big|strange|wrong)\\b|\\b(?:set|laid|lay|set out|lay out)\\s+(?:the\\s+|a\\s+)?table for (?:two|three|four)\\b|\\bfor(?:got|get|gets|getting)\\b[^.]{0,30}\\b(?:gone|dead|not here|isnt here|wouldnt be here)\\b|\\b(?:hear|hearing|smell|smelling)\\s+(?:his|her|their)\\b"
+"\\b(?:set|setting|lay|laying|laid)\\s+(?:out\\s+)?(?:the\\s+|a\\s+)?table\\s+for\\s+(?:two|three|four)\\b|\\b(?:lay|laying|laid|set|setting|put|putting)\\s+(?:out\\s+)?(?:\\w+\\s+){0,3}(?:place|places|bowl|bowls|plate|plates|cup|cups)\\b(?:\\s+\\w+){0,4}\\s+for\\s+(?:two|three)\\b|\\b(?:keep|keeps|still)\\s+(?:\\w+\\s+){0,2}(?:set|setting|put|putting|lay|laying|buy|buying)\\b[^.]{0,24}\\b(?:bowls?|places?|plates?|cups?|mugs?|glasses|food|biscuits?|treats?)\\b|\\b(?:keep|keeps|kept|still)\\s+(?:\\w+\\s+){0,3}(?:make|making|made|pour|pouring|poured|buy|buying|bought|cook|cooking|cooked|dish|dishing|fill|filling|cut|cutting|butter|buttering|boil|boiling)\\b[^.]{0,24}\\b(?:two|three|both)\\b|\\b(?:two|three|both)\\s+(?:cups?|mugs?|teas?|coffees?|plates?|bowls?|portions?|helpings?|sandwiches?|glasses)\\b[^.]{0,24}\\b(?:for (?:us|two|both of us)|still)\\b"
+"\\b(?:empty|quiet|silent)\\s+without\\s+(?:my|our|him|her|them)\\b"
+"\\b(?:cry|cries|cried|crying)\\s+(?:over|about|for)\\s+(?:my|our|him|her|them)\\b|\\b(?:cant|cannot|can'?t)\\s+stop\\s+(?:cry\\w*|think\\w*)\\s+(?:about|over|for)\\s+(?:my|our|him|her|them)\\b"
+"\\b(?:keep|keeps|kept|still)\\s+(?:\\w+\\s+){0,2}(?:looking|look|listening|listen|waiting|wait|reaching|reach|expecting|expect|setting|set)\\b[^.]{0,30}\\b(?:door|doorbell|phone|key|keys|ring(?:ing)?|places?|table|seat)\\b"
+"\\b(?:keep|keeps|kept|still)\\s+(?:\\w+\\s+){0,3}(?:expect\\w*|looking|look|waiting|wait|listening|listen|hearing|hear|seeing|see|reaching|reach|saving|saved)\\b[^.]{0,30}\\b"
+("The hands keep the routine for a while - the second bowl, the place at the table. That is muscle memory, not madness, and you can let it go when it stops being a comfort.", "Laying it out for them is the routine still running. Put it away when you want to, not because anyone says it is time.", "Half of it is the small jobs your hands still do. There is nothing wrong with any of them.")
+("The jobs you did for them do not stop on the day. The hands keep going for a while, and that is not a sign you are stuck.", "Some part of the day is still theirs. Doing the job anyway is how a lot of people get through the first year, and there is nothing wrong with it.", "A habit that was for them takes a while to notice as a habit. Do it, or stop, whichever comes first - neither is a betrayal of them.")
+("An empty house is the hardest part of the day to fill. It does get less loud, and the quiet is not a measure of anything.", "The quiet is the whole of it, and it is worst in the evenings. Nobody gets to tell you there is a timetable for that.", "A house with one fewer person in it feels wrong before it feels like anything else. Be slow with it.")
+("Crying over them, or thinking of nothing else, is the plainest way of saying they mattered. It comes in waves - let it, and be kind to yourself after.", "If that is all you can do today, it is enough for today. It eases, and it keeps its own timetable.", "That is grief doing its work, and it is not something to get on top of. I am here for as much of it as you want to say.")
+("Seeing them out of the corner of your eye is the habit outliving them. Most people who have lost someone do it for months, and it says nothing about how you are.", "Seeing them, hearing them, waiting for them - it is a habit that had years to set. It fades slowly, and it is not a sign you are losing them.", "That reflex is the shape of them still in your day. There is nothing to do about it, and it goes with how much of the day they were in.")
+"\\b(?:keep|keeps|kept|still)\\s+(?:\\w+\\s+){0,3}(?:make|making|pour|pouring|buy|buying|cook|cooking|dish|dishing|lay|laying|set|setting|put|putting|save|saving|leave|leaving|wash|washing|iron|ironing|fold|folding|call|calling|text|texting|ring|ringing|phone|phoning|greet|greeting|kiss|kissing|say|saying|check|checking|fill|filling|clean|cleaning|top|topping|pay|paying|paid|do|doing)\\b[^.]{0,30}\\b(?:his|her|their|him|them|hers|theirs)\\b"
+("I'm here. Take your time with it — tell me what it has been like, if you want to.", "There's no rush to talk about it. I'm here when you want to say more.", "That sounds heavy to be carrying. I'm listening, however much or little you want to say.", "I'm glad you said that out loud. Say as much or as little as you like — I'm here.")
+("miss", "missing", "cry", "crying", "cried", "tears", "numb", "sad", "lonely", "angry", "guilty", "guilt", "grief", "grieving", "mourning", "funeral", "ashes", "grave", "anniversary", "reminded", "memories", "remember", "shock", "shocked", "unreal", "bereaved", "gutted", "waves", "dream", "dreams", "dreamt", "dreamed", "dreaming", "voice", "smell", "doorbell", "photo", "photos")
+"\\b(?:the right (?:thing|call|decision)|did the (?:right|kindest|best) thing|for the best|the kindest thing|no other choice|(?:he|she|they) had a good (?:life|innings)|would(?:'ve| have) wanted|at peace|no more pain|not in pain|out of (?:his|her|their) pain|no longer suffering)\\b"
+"\\b(?:i|we)(?:'?m|'?ve|\\s+am|\\s+are|\\s+have|\\s+feel|\\s+feeling|\\s+felt)?\\s+(?:now\\s+|so\\s+|really\\s+|quite\\s+|a bit\\s+|more\\s+)*at (?:peace|rest)\\b"
+"\\bwould\\s+(?:have|ve)\\s+(?:been|turned)\\s+(?:\\d{1,3}\\b|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)"
+"\\b(birthday|birthdays|xmas|christmas|anniversary|anniversaries|mothers day|mothering sunday|fathers day|new year|new years|easter|the day itself|her day|his day|their day)\\b"
+"\\bwithout\\s+(?:my|our|his|her|them|him|mum|dad)\\b"
+"\\b(we always|always did|always had|every year|used to|tradition|same as always|instead|what do i do|dont know what to do|don t know what to do|nothing feels right)\\b"
+"\\b(?:should i|shall i|do you think i should|am i supposed to|is it (?:ok|okay|alright|wrong) (?:to|if i))\\s+still\\s+(?:do|have|bake|cook|make|put|keep|send|host|hang|light|set out|visit)\\b|\\bis it (?:ok|okay|alright|wrong) to (?:put up|put|do|keep|hang) (?:the|a|our) (?:tree|decorations|lights|wreath|cake|cards?)\\b"
+"\\b(cakes?|tree|dinner|lunch|meal|roast|turkey|cards?|presents?|gifts?|decorations|wreath|flowers|party|tradition|toast|grave|christmas|xmas|birthday|anniversary)\\b"
+"\\b(?:what|how)\\s+(?:should|do|can|could)\\s+(?:i|we)\\s+(?:do|mark|handle|spend|keep)\\b"
+"\\b(funeral|memorial|service|viewing|burial|cremation)\\b"
+"\\b(?:funerals|memorials|burials|cremations|crematoria|crematorium|graveside|gravesides)\\b"
+"\\b(?:tell|telling|explain|explaining|talk to|talking to)\\b([\\w\\s]{0,24}?)\\b(?:child|children|kid|kids|son|daughter|toddler|boy|girl|baby|teenager)\\b"
+"\\d+\\s*(?:year|yr)s?[\\s-]*old"
+"\\b(what (?:do|should|can|could) i|what (?:do|would) we|should i|shall i|how do i|how can i|should we|shall we|do we|would we|can we|could we|how do we|any ideas?|what to do|instead|nothing feels right|dont know|don t know|do you think|is it (?:ok|okay|alright|wrong)|am i supposed to)\\b"
+"^\\s*the\\s+(?:mornings?|nights?|evenings?|weekends?|days?)\\b"
+("and", "but", "or", "so", "too", "all", "at", "in", "on", "to", "with", "when", "since", "because", "today", "tonight", "now", "still", "lately", "already", "again", "yet", "just", "quite", "very", "really", "bit", "as", "like", "about", "for", "of", "that", "it", "i", "im", "i'm", "this", "these", "some", "most", "every", "days", "day", "weeks", "week", "months", "time", "times", "though", "honestly", "actually", "sometimes", "if", "than", "without", "after", "before", "anymore", "any", "more", "less", "enough")
+("eat", "eats", "ate", "eating", "appetite", "hungry", "food", "meal", "meals", "drink", "drinks", "drank", "drinking", "alcohol", "wine", "sleep", "sleeps", "sleeping", "slept", "weight", "cry", "crying")
+"\\b(?:i|im|i'm|me|my|myself)\\b"
+"^is (?:it|that) normal\\b"
+"^is (?:it|that|this) (?:normal|ok|okay|common|usual) to feel\\b"
+"\\bhow (?:much|many)\\b"
+("maths-and-numbers")
+("eat", "eats", "ate", "eating", "appetite", "hungry", "food", "meal", "meals", "drink", "drinks", "drank", "drinking", "thirsty", "sleep", "sleeps", "sleeping", "slept", "wake", "wakes", "waking", "woke", "awake", "insomnia", "tired", "weight")
+"\\b(?:he|she|him|her|they|them|his|hers|their|theirs)\\b|\\b(?:keep|keeps|kept|still|always|expect|expecting|used to|every (?:day|night|year)|last (?:week|month|year)|anniversary|birthday|that (?:day|night|song|photo|place))\\b"
+"^\\s*(?:(?:and|but|so|yeah|yes|oh|well|then|also|plus|too|god|honestly)\\b[\\s,]*)*(?:he|she|they|him|her|his|their|them|theyre|he's|she's|he'd|she'd|they'd|hes|shes)\\b"
+"\\b(?:miss|missed|misses|missing|cry|cried|crying|tears|sad|sadness|ache|aches|aching|keep|keeps|kept|still|always|expect|expecting|hard|hardest|heavy|hurts?)\\b"
+"\\b(\\w+)['\\u2019]?s\\s+(?=(?:dying|terminal|terminally|palliative|in\\s+(?:a\\s+)?hospice)\\b)"
+("she", "he", "they", "someone", "anyone", "everyone", "nobody", "who")
+"\\bdying\\s+to\\b|\\bdying\\s+for\\b|\\bdying\\s+of\\s+(?:boredom|embarrassment|laughter|curiosity|shame|excitement|a\\s+cold)\\b"
+("is", "was", "has", "does", "this", "its", "his", "hers", "ours", "theirs")
+"keys?|key ?ring|phone|mobile|wallet|purse|handbag|backpack|rucksack|bag|passport|tickets?|(?:(?:bank|debit|credit|travel|id|library) )?cards?|glasses|specs|headphones|earphones|earbuds|airpods|charger|laptop|tablet|mouse|umbrella|coat|jacket|scarf|glove|hat|shoes|trainers|book|file|documents?|parcel|package|remote|toy|teddy"
+"\\b(?:i|we|ive|i've|he|she|they|you|my [a-z]+|our [a-z]+)\\s+(?:have\\s+|had\\s+)?(?:lost|losing)\\s+(?:my|our|his|her|their|your|the|a|an)\\s+(?:"
+"\\b(?:(?:i|we|he|she|they)\\s+)?(?:can ?not|can't|cant|couldn't|could not)\\s+(?:find|see)\\s+(?:my|our|his|her|their|the|a|an)\\s+(?:"
+"\\b(?:i|we|he|she|they)(?:\\s+think i)?\\s+(?:left|forgot|lost track of)\\s+(?:my|our|his|her|their|the|a|an)\\s+(?:"
+"\\b(?:forgot|forget|can ?not remember|can't remember|cant remember|do not remember|don't remember|dont remember|no idea|not sure|no clue)\\s+where\\s+(?:i|we|he|she|they)\\s+(?:have\\s+|had\\s+)?(?:put|left|laid|placed)\\s+(?:my|our|his|her|their|the|a|an)\\s+(?:"
+"\\b(?:i|we)\\s+keep\\s+(?:losing|misplacing)\\s+(?:my|our|the)\\s+(?:"
+"\\b(?:my|our|his|her|their|the)\\s+(?:"
+")\\s+(?:keeps?|kept)\\s+(?:going\\s+missing|disappearing|vanishing|getting\\s+lost|walking)\\b"
+"\\b(?:my|our|his|her|their)\\s+(?:"
+")\\s+(?:is|are|has gone|have gone)\\s+(?:gone|missing|nowhere)\\b"
+"\\b(?:where(?:'s| is| are)|where has|where have|where did i (?:put|leave)|where have i put|have you seen|has anyone seen|did you see|any sign of)\\s+(?:my|our|his|her|their|the|a|an)\\s+(?:"
+"\\bwhere\\s+(?:did|have|has|had)\\s+i\\s+(?:put|leave)\\b(?:\\s+(?:my|our|his|her|their|the|a|an))?"
+("job", "jobs", "shift", "shifts", "foot", "feet", "finger", "fingers", "hand", "hands", "mind", "way", "place", "bins", "bin", "rubbish", "washing", "recycling", "ironing", "football", "weight", "effort", "record", "case")
+("out", "away", "back", "down", "off", "and", "but", "or", "so", "then", "i", "it", "was", "were", "is", "are", "that", "this", "for", "to", "in", "on", "at", "with", "from", "again", "somewhere", "before", "after", "today", "yesterday", "last", "now", "though", "honestly", "probably", "right", "anyway")
+"^\\s*(?:so |ok |okay |and |but )?where\\s+(?:my|our|his|her|their|the|a|an)\\s+(?:"
+")\\s*$"
+"\\b(?:locked out|lock(?:ed)? (?:me|myself|us) out|shut out of (?:the|my|our) (?:flat|house|home|car|van)|keys? (?:are |is )?(?:still )?(?:in|inside) (?:the|my) (?:door|lock|ignition)|lock(?:ed)? (?:my|the) keys? (?:in|inside) (?:the|my) (?:car|van|house|flat|boot|door)|no spare key)\\b"
+"\\b(?:account|email|e-mail|bank|banking|online|app|website|site|password|login|log in|profile|facebook|instagram|twitter|whatsapp|icloud|google|netflix|laptop|computer|phone|tablet|xbox|playstation|steam|psn|system|server|admin|router|wifi|cat|dog|puppy|kitten|pet|bird|hen|chicken|rabbit|hamster)\\b"
+"\\b(?:car|van|boot|ignition|keys? (?:are |is )?in the (?:car|van))\\b"
+"\\b(?:found (?:them|it|ours|his|hers|mine|my [a-z]+)|(?:it|they|he|she|my [a-z]+) (?:has |have )?(?:turned up|was in|were in|was under|were under|was behind|were behind|was on|were on|was at|were at|showed up))\\b"
+"\\s+(?:weight|fat|pounds|stone|belly|blubber|tummy|tummies|inches|waist|middle|kilos?|kilograms?)\\b"
+"\\b(?:dont|don't|do not|doesnt|doesn't|never|hope|hoping|hoped|scared|afraid|worried|worry|worrying|dread|dreading|if|unless|before|hate|bear)\\b[^.!?]{0,24}?\\b(?:lose|loses|losing)\\b"
+"\\b(?:died|dying|dead|dies|passed away|passed on|put down|put to sleep|euthanised|euthanized|pts)\\b"
+"\\bit\\s+(?:just\\s+|has\\s+|had\\s+|finally\\s+)?(?:died|dies)\\b"
+("be", "being", "been", "get", "gets", "getting", "got", "is", "was", "are", "were", "will", "to")
+("ashes", "body", "bodies", "coffin", "coffins", "casket", "caskets", "urn", "urns", "remains", "grave", "graves", "plot", "plots")
+("post", "posts", "fence", "fences", "fencing", "panel", "panels", "gate", "gates", "cable", "cables", "wire", "wires", "pipe", "pipes", "hose", "hosepipe", "drain", "drains", "treasure", "bulb", "bulbs", "seed", "seeds", "tank", "tub", "rubbish", "waste", "compost", "manure", "sand", "gravel", "rubble", "shed", "trampoline")
+"\\b(?:my|our)\\s+(?:son|sons|daughter|daughters|child|children|kid|kids|boy|girl|lad|lass|teenager|baby|toddler|stepsons?|stepdaughters?|stepchildren)\\b[^.]{0,40}\\b(?:his|her|their)\\s+(?:dad|daddy|mum|mummy|father|mother|parent|parents|brother|sister|grandad|grandads|granddad|grandma|grandmas|gran|grans|nan|nans|grandpa|grandparents)\\b"
+("Oh, that's hard on them. A {one} is family to the person who had it — say straight out that you're sorry, and ask how they're doing.", "That's a real loss for them, not a small one. Say it plainly (\"I'm so sorry about the {animal}\"), then check in again in a week or so.", "Pets are family, so treat it the way you would a family death for them: say you're sorry about the {animal}, and offer one concrete thing if you're close enough.")
+("That's sad. A {one} you only see over the fence is still part of the day, and the street is quieter without it.", "Sorry to hear that. You don't have to own a {one} to miss one — it's a real gap when one that was always about goes.", "Oh no. Even a neighbour's {animal} leaves a quiet patch behind it, and noticing that isn't silly.")
+(("guinea", "pig"), ("guinea", "pigs"))
+{"cats": "cat", "dogs": "dog", "rabbits": "rabbit", "bunnies": "bunny", "hamsters": "hamster", "budgies": "budgie", "parrots": "parrot", "horses": "horse", "ponies": "pony", "ferrets": "ferret", "rats": "rat", "tortoises": "tortoise", "snakes": "snake", "lizards": "lizard", "gerbils": "gerbil", "chinchillas": "chinchilla", "cockatiels": "cockatiel", "guinea pigs": "guinea pig", "puppies": "puppy", "kittens": "kitten", "fish": "fish", "mice": "mouse"}
+"\\b(?:died|dies|dying|dead|death|passed|put\\s+down|put\\s+to\\s+sleep|euthanised|euthanized|killed|pts|gone|loss|lost)\\b"
+"^(?:and|but|also|what\\s+about|how\\s+about|what\\s+(?:of|say)|and\\s+what\\s+about)\\b"
+"\\?|\\b(?:what|which|how|when|where|who|why|should|shall|can|could|do|does|did|is|are|was|were|will|would|must|have|has)\\b"
+"\\b(?:wear|wearing|put\\s+on|bring|brings|take|give|send|order|buy|cook|make|pack|choose|pick|pay|cost|costs)\\b"
+"\\b(?:doctor|doctors|gp|gps|consultant|nurse|nurses|vet|vets|hospice|hospital|carers?)\\b"
+"\\b(?:cruel|cruelty|unkind|wrong|selfish|unfair|mean|nasty)\\b[^.?!]{0,60}?\\b(?:keep|keeping|kept)\\b(?=[^.?!]{0,50}\\b(?:going|alive)\\b)|\\b(?:keep|keeping|kept)\\b(?:\\s+\\w+){0,4}\\s+(?:going|alive)\\b[^.?!]{0,50}?\\b(?:cruel|cruelty|unkind|wrong|selfish|unfair)\\b|\\b(?:cruel|cruelty|unkind|wrong|selfish|unfair)\\b[^.?!]{0,60}?\\b(?:put|putting|having\\s+(?:\\w+\\s+){0,3}put)\\b(?:\\s+\\w+){0,4}\\s+(?:down|to\\s+sleep)\\b|\\b(?:cruel|cruelty|unkind|wrong|selfish|unfair)\\b[^.?!]{0,60}?\\blet\\s+(?:\\w+\\s+)?go\\b"
+"^(?:(?:and|so|but|oh|god|honestly|now|then|ok|okay)\\s+)*(?:should|shall|ought|when|how|do|does|is|will)\\b(?![^.?!]{0,40}\\b(?:bed|bedtime|crate|kennel|lead|garden|room|downstairs|upstairs|outside|night|nights|nap|naps)\\b)[^.?!]{0,40}?\\b(?:put|putting|have\\s+(?:\\w+\\s+){0,3}put|let\\s+(?:\\w+\\s+)?go)\\b(?:\\s+\\w+){0,4}\\s+(?:down|to\\s+sleep)\\b|^(?:(?:and|so|but|oh|honestly|now|then)\\s+)*(?:when|how)\\b[^.?!]{0,30}?\\b(?:know|tell|decide|sure)\\b[^.?!]{0,30}?\\b(?:its|it's|the)\\s+(?:time|right\\s+time|end)\\b|^(?:(?:and|so|but|oh|honestly|now|then)\\s+)*is\\s+it\\s+(?:the\\s+|the\\s+right\\s+)?time\\b[^.?!]{0,20}\\b(?:to\\s+)?(?:let|put|say\\s+goodbye|stop|end)\\b"
+("Not cruel, no. Wanting to keep a pet with you is the ordinary way love behaves, and asking the question is what someone who is still looking after them does. What helps is a written week - did they eat, settle, sleep, enjoy one thing - because a change is easier to see over a fortnight than in one bad night.", "That is not selfish, and it is not a vote. Ask the vet what they would do with their own animal and ask them to be blunt about pain and appetite, then keep a note of the good days against the bad ones - most people find the answer is in that note rather than in the guilt.", "Asking it says most of what needs saying: you have not stopped looking after them. Whether keeping on is fair depends on the animal, not on you - eating, drinking, pain, one thing still enjoyed. Take that list to the vet and let them tell you what the next weeks look like, rather than working it out alone.", "No, not cruel. There is no scoreboard for this, and the person who is doing it for the animal's sake is usually the one who feels worst about it. The useful thing is the vet's honest view plus a normal week written down: food, drink, sleep, pain, one good thing a day.")
+("There is no single day, and waiting for a sign that everyone agrees on is what makes this the hardest part. What people use: more bad days than good, no interest in food or in the things they loved, pain the vet cannot get on top of. Ask the vet to go through a quality-of-life list with you - it turns a guess into something you can look at.", "Only you and the vet can say, and the vet has done this far more often than you have. Write down a normal day for the next week - eating, drinking, moving, sleeping, one thing they still enjoy - and take that to the appointment; a fortnight of it usually makes the call clearer than any single bad night.", "It is a judgement rather than a date, and the ones that go wrong are the ones made in a panic at 2am. Book a talk with the vet about quality of life and ask them plainly: would they wait, and what would make them stop waiting?")
+"\\b(?:say\\s+good\\s?bye|good\\s?bye\\s+to\\s+(?:him|her|them)|last\\s+words|what\\s+(?:do|should|can)\\s+i\\s+say\\b|what\\s+to\\s+say\\b|how\\s+(?:do|can)\\s+i\\s+say\\b)"
+"\\b(?:say|talk)\\s+to\\s+(?:(?:the|my|our|his|her|their|your)\\s+)?(\\w+)"
+("him", "her", "them", "himself", "herself", "themselves")
+"\\b(?:we (?:always|used to)|every year|her birthday|his birthday|their birthday|anniversary|(?:first )?(?:christmas|birthday|mothers day|fathers day) without)\\b"
+"\\b(?:her|his|their|mum|mom|mam|dad|mother|father|nan|nana|gran|granny|grandad|grandma|grandpa|husband|wife|partner|son|daughter|brother|sister|birthday|anniversary|christmas)\\b"
+"\\b(probate|grant of probate|letters of administration|estate|paperwork|solicitor|wills|(?:the|his|her|their|my|our|a) will|inheritance tax|death certificate|register (?:the |his |her |their )?death)\\b"
+"\\bwhat (?:to|should i|shall i|can i|could i|do i|would you|should we|can we|do we)\\s+(?:buy|bring|get|take|give|make)\\b|\\bwhat (?:do|would|could|should) you\\s+(?:buy|bring|get|take|give)\\b|\\b(?:dont|don't|do not|not)\\s+know what to\\s+(?:buy|bring|get|take|give)\\b|\\b(?:gift|present)\\s+(?:idea|ideas)\\b|\\b(?:a|any) gift\\b"
+"\\b(?:hospice|hospital|ward|icu|hdu|hospice bed)\\b"
+"\\b(funeral|funerals|wake|burial|cremation|memorial|service|church|grave|graveside|scattering)\\b"
+("safety")
+("greeting")

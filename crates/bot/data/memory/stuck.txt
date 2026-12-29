@@ -1,0 +1,66 @@
+" "
+""
+" ,;:.!?-—"
+"about"
+"turns"
+"bot"
+"’"
+"'"
+"\\d"
+":"
+"[a-z']+"
+"s"
+"user"
+"(?:\\s+(?:now|next|anymore|any more|at all))?"
+"(?:im|i am|were|we are)\\s+(?:just\\s+)?(?:so\\s+)?(?:lost|stuck)\\b(?:\\s+(?:in\\s+a\\s+rut|on|with|about)\\s+(?:this|it|that))?"
+"^\\W*(?:"
+")\\s*(?:\\?|\\.|!)*\\s*$"
+"(?:(?:and|but|so|well|oh|honestly|then|i mean|like|just|seriously|really)\\s+)*"
+"(?:(?:i|we)(?:'ve| have|'m| am)?\\s+(?:just\\s+|really\\s+|still\\s+|honestly\\s+|actually\\s+)*(?:dont|don'?t|do not|doesnt|does not)\\s+know\\s+what\\s+to\\s+do"
+"|(?:(?:i|we)(?:'ve| have|'m| am)?\\s+)?(?:got\\s+|have\\s+)?no\\s+idea\\s+what\\s+to\\s+do"
+"|(?:i|we)(?:'ve| have)?\\s+(?:just\\s+|really\\s+|honestly\\s+)*(?:dont|don'?t|do not)\\s+know\\s+where\\s+to\\s+(?:start|begin|turn)"
+"|(?:i|we)(?:'ve| have)?\\s+(?:no\\s+idea|dont|don'?t|do not)\\s+what\\s+(?:comes\\s+)?next\\b"
+"|what\\s+(?:do|should|shall|can|could)\\s+(?:i|we)\\s+do"
+"|what\\s+(?:am|are)\\s+(?:i|we)\\s+supposed\\s+to\\s+do"
+"|(?:"
+"))"
+"^\\W*"
+"\\s*(?:\\?|\\.|!)*\\s*$"
+"(?:^|[\\s,;:.!?\\u2014-]+)"
+"^(?:(?:oh|well|god|wow|yeah|ok|okay|hmm|blimey|cor|ah|yes|no)\\s+)*(?:that sounds|this sounds|that looks|this looks|that seems|that feels|that must be|that must have been|thats|that's|this is|that is|it is|its|it's|sounds|looks|seems|feels|that|this|it)\\s+(?P<about>(?:[a-z']+\\s*){1,3})$"
+"\\b(?:like|as|than|a|an|the|my|your|his|her|their|our|some|any|this|that|these|those|one|two|three)\\b"
+"\\b(?:died|dying|passed (?:away|on)|funeral|buried|cremat\\w*|death|widow\\w*|put (?:him|her|it|them)? ?down|euthanis\\w*|we lost (?:her|him|them|mum|dad|my))\\b"
+"(?!\\s+(?:a|an|the|my|your|his|her|their|our|some|this|that|these|those|no|one|two|three|four|five|another|all|[a-z]+ing)\\b)"
+"\\b(?:left me"
+"|walked out|threw me out|kicked me out|(?:broke|split) up"
+"|separated|divorc\\w*|she'?s gone|he'?s gone|affair|cheated)\\b"
+"\\b(?:lost my (?:job|work|business|contract)|redundant|redundancy|laid off|sacked|(?:got|been|were|was|im|i am|i'?m|getting|get|being)\\s+fired\\b(?!\\s+up\\b)|let (?:me|him|her|us|them) go|resigned|walked out of (?:my|the) job|contract not renewed|hours (?:were )?cut|(?:my|our|the|a)\\s+pay cut\\b|pay cut\\b[^.!?]*\\b(?:job|work|hours|salary|wage|boss|employer|shift|contract)\\b|\\b(?:job|work|hours|salary|wage|boss|employer|shift|contract)\\b[^.!?]*\\bpay cut)\\b"
+"(?:the |my |our )?(?:rent|bills?|payments?|mortgage|council tax|card|loan|gas|electric(?:ity)?|water|dues|money|everything|childcare|nursery|school meals?)"
+"\\b(?:in debt|arrears|behind on "
+"|behind with "
+"|can'?t afford|cannot afford|bailiffs|evicted|eviction|repossession|bankrupt|overdraft|credit cards? maxed|money is tight|low on (?:money|cash|funds|dosh)|short of money|skint|brokest|(?:i|we)(?:'ve| have)?\\s+no money|down to my last (?:\\d+|tenner|fiver|pound|quid|twenty|fifty))\\b"
+"\\b(?:im|i am|i'?m|we are|we'?re|were)\\s+(?:so\\s+|totally\\s+|completely\\s+|proper\\s+)?broke\\b"
+"\\b(?:diagnos\\w*|cancer|tumour|tumor|chemo\\w*|radiotherapy|biopsy|hospice|terminally ill|(?:had|having|a|another|suspected)\\s+stroke\\b(?!\\s+of\\b)|heart attack|dementia|alzheimers|parkinsons|multiple sclerosis|(?:has|have|got|with)\\s+ms\\b(?!\\s+(?:word|teams|office|excel|project|outlook|access|paint|edge|windows))|in (?:the )?hospital|intensive care)\\b"
+"\\b(?:im|i am|i'?m|i feel|i'?ve been|ive been|feeling)\\b(?:\\s+\\w+){0,4}\\s+(?:stressed|overwhelmed|exhausted|knackered|burnt out|burned out|anxious|panicking|depressed|miserable|drowning|struggling|at the end of my tether|spiralling|all over the place|low\\b(?!\\s+(?:on|in|down)\\b)|down\\b(?!\\s+to\\b)|flat\\b(?!\\s+(?:tire|tyre|battery|mate|screen|white|bread|out|packed))|blue\\b|rubbish|awful|hopeless|empty)\\b"
+"\\b(?:im|i am|i'?m|ive|i'?ve|i feel|i'?ve been|ive been|feeling)\\b(?:\\s+\\w+){0,4}\\s+(?:tired of (?:it all|everything|this|all this|life)|fed up|had enough|sick of (?:it|everything|all this)|worn out|worn down|running on empty|drained|no energy)\\b"
+"\\b(?:i want to|i wanna|im thinking of|i'?m thinking of|im going to|i'?m going to|i plan to|i'?d like to|i would like to|ive decided to|i'?ve decided to|we want to|we'?re thinking of)\\b"
+"\\b(?:cook|cooking|bake|baking|make|making|build|building|grow|growing|plant|planting|sew|sewing|knit|knitting|paint|painting|brew|brewing|roast|roasting|grill|grilling|barbecue|smoke|smoking|pickle|pickling|ferment|fermenting)\\b"
+"\\b(?:learn|learning|study|studying|studies|practi[cs]e|practi[cs]ing|take (?:it |that )?up|get (?:fit|fitter|healthier|stronger|in shape)|lose (?:some )?weight|start(?:ing)? (?:running|swimming|cycling|walking|yoga|pilates|climbing|the gym|going to the gym|lessons?|classes?)|guitar|piano|drums|violin|ukulele|singing|choir|running|swimming|cycling|yoga|pilates|climbing|tennis|football|rugby|drawing|sketching|painting|photography|pottery|write|writing|a book|a novel|a blog|code|coding|programming|a language|spanish|french|italian|german|welsh|uni|university|college|a course|a degree|an evening class|open university)\\b"
+("Nothing has to be decided today. When something does, it is usually one dull thing - a phone call, a form - so take whichever is in front of you and let the rest wait.", "There's no right order for this, and no rush to find one. Pick the smallest thing that has to happen this week and leave the rest of it.", "The next step is usually paperwork, and it keeps. If it helps more, tell me about them instead.")
+("Then start with tonight rather than the whole thing: somewhere to sleep, and what you say to the people who will ask.", "Nothing about the why has to be settled now. The next day or two is the only real question - where you stay, what you eat, who you ring.", "Take it in the order it hurts least: a roof and money first, the rest after. Is either of those already sorted?")
+("Money has dates, so start there: what the last pay and any notice money come to, and when they land.", "One small thing tomorrow, one the day after - a CV refreshed, a single application. Momentum does more than a plan here.", "First find out what you are owed and when: final pay, holiday, notice. Work out the next month before the next year.")
+("Start with whatever has a deadline - the rent, or the bill that is actually overdue - then ring the people owed it. They are used to that call.", "Free advice beats guessing: StepChange or Citizens Advice will work it out with you for nothing. Ring one of them this week.", "Do the sums in one sitting - what comes in, what has to go out, what is left - and ring whoever you owe before they ring you.")
+("The next thing is a question for the doctor rather than for you: what happens next, and what to do if. Write those two down before the appointment.", "Nothing has to be understood today. Take one practical thing - the appointment, the form, who drives you - and let the rest wait.", "Ask what the treatment is for and what it is meant to do, and take someone with you to write the answers down.")
+("Then take the smallest thing that would ease it - one call made, one thing dropped, half an hour of nothing. Which is easiest?", "You don't have to sort the whole week. Pick the one thing that would make today lighter and do only that.", "Start with the basics - food, sleep, one thing off the list - and let the rest wait until tomorrow.")
+("Then pick the smallest first move - one website, one phone call, one list - and do only that today.", "Start with the piece you can finish in an hour: a list of what it costs, or the one call you have been putting off.", "Do the boring first step, whatever it is - the form, the quote, the phone call. The rest gets clearer after it.", "Find one person who has done it and ask what their first week looked like. Then do the smallest thing off that list today.")
+("Then make the first go small enough to be easy: twenty minutes of it today, and nothing promised beyond that.", "Pick the beginner's version and do it once this week, badly. It gets clearer once there is something to improve.", "Start with the hour you would actually do it in, not the plan for it. What would that hour look like?")
+("One thing at a time, then. What is the smallest thing that would make today easier?", "You don't have to have a plan. Pick the single next step and ignore the rest of it for now.", "Start with whatever has a deadline, if anything does; if nothing does, start with eating something.")
+"\\b(?:dog|dogs|puppy|pup|cat|cats|kitten|pet|rabbit|bunny|hamster|guinea pig|horse|pony|budgie|parrot|ferret|tortoise|goldfish|fish)\\b"
+("Nothing has to be decided today, and nothing has to be tidied away either. What is the house like without them?", "There is no step to take today. If it helps, tell me about them - what they were like.", "The quiet is the hard part, and it takes the time it takes. Take today as slowly as it comes.")
+"\\b(?:999|911|112|111|a&e|a and e|casualty|ambulance|emergency department|out of hours|urgent care|walk-in cent(?:re|er))\\b"
+("The advice you just had is the first thing to do. Nothing else needs a plan until someone has seen you.", "What you were just told to do is the whole of the list today - the rest keeps until someone has seen you.", "Get seen first. Nothing on the list is worth doing before that, and it will all still be there afterwards.")
+"[.!?](?:\\s|$)"
+"\\b(?:if|unless|when|whether|in case)\\b"
+("Nothing looks like a first step when it is all in one heap. Say the situation in a line and we'll find the smallest piece of it.", "It is usually one thing pretending to be ten. What is the part that keeps coming back?", "The fog is normal with this much on. Name one thing that happened today and we will start there.")
+"start starts begin pick do try ask ring call phone write book get go take read\nwatch cook bake keep put set use buy check plan split choose make find look learn practice practise\nsend fill sign download join tell speak say warm rinse boil cut add mix stop ease slow wear walk run\n"
+"^\\W*(?:(?:so|and|but|well|oh|honestly|then|i mean|like|just|seriously|really|the thing is|see|look)\\s+)*(?:(?:(?:i|we)\\s+)?(?:(?:really|honestly|just|even|still)\\s+)*(?:(?:dont|don'?t|do not)\\s+(?:even\\s+)?know|dunno|(?:have\\s+)?no\\s+(?:idea|clue))\\s+where\\s+to\\s+(?:start|begin)|(?:where|how)\\s+(?:do|should|shall|can|could)\\s+(?:i|we)\\s+(?:even\\s+)?(?:start|begin)|where\\s+to\\s+(?:start|begin))(?:\\s+(?:now|first|today|at\\s+all))?\\s*(?:\\?|\\.|!)*$"

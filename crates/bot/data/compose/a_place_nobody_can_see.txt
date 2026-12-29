@@ -1,0 +1,93 @@
+""
+"thing"
+("it", "this", "that", "there", "they", "these", "those")
+("my", "our")
+"that "
+" "
+("a", "an", "the", "one", "career", "idea", "option", "choice")
+("a", "an", "the", "one")
+(None, None, None)
+"\\s+"
+"’"
+"'"
+("", "it", "that", "this", "they")
+"understood"
+()
+"topics"
+"topic"
+" — "
+("i'm not sure about that one", "that's beyond what i know well", "i don't know enough to answer that honestly")
+"(?:ok|okay|alright|all right|good|nice|safe|doable|suitable|any good|any cop|any use|decent|handy|worth it|worth going|worth seeing)"
+"^\\s*(?:so|but|and|ok|okay)?\\s*(?:do you think\\s+)?(?:(?:is|are|was|were)\\s+[a-z' ]{2,40}?\\s+"
+"|(?:would|will)\\s+[a-z' ]{2,40}?\\s+(?:suit|work for|be ok for|be alright for|be all right for|be good for)\\b|(?:is|was|would)\\s+[a-z' ]{0,40}?\\s*worth\\s+(?:it|a (?:look|visit|go|trip|day out)|going|the (?:trip|money|hype))\\b)|\\b(?:is|would)\\s+it\\s+"
+"\\b"
+"\\b(?:eat|eaten|ate|eating|cook|cooked|cooking|cooker|freeze|frozen|defrost|fridge|left out|left over|leftover|reheat|next day|day after|still ok|still good|gone off|use by|sell by|best before|chicken|meat|fish|rice|milk|eggs|yoghurt|yogurt|dose|dosage|mg|ml|tablet|tablets|pill|pills|medicine|paracetamol|ibuprofen|antibiotic|pregnan\\w*|symptom\\w*|rash|fever|temperature|covid|flu|old enough|how old|legal|illegal|allowed|the law|licen\\w+|rules|cost|costs|price|prices|how much|cheaper|afford|salary|wage|wages|tax|refund|deposit|visa|passport|insur\\w*|contract|tenancy|notice period|worth buying|worth fixing|worth repairing|worth selling|repair|fix|broken)\\b"
+"^\\s*(?:so|but|and|ok|okay)?\\s*(?:do you think\\s+)?(?:is|are|was|were|would|will)\\s+(?P<thing>[a-z' ]{2,40}?)\\s+(?:"
+"|suit|work for|be ok for|be alright for|be all right for|be good for)\\b"
+"area place street road estate flat house home hotel restaurant cafe\n    pub school nursery gym club class course town city village beach park market walk route\n    holiday trip"
+"food menu price cost drink beer wine coffee"
+("suit", "work", "be", "ok", "okay", "alright", "good", "nice", "safe", "doable", "worth", "any", "decent", "handy", "all")
+"how far the flight or the drive is, how hot it gets, and how much walking there is once you are there"
+"Reviews from the last few months say what a place is like now rather than five years ago."
+"the flight or the drive, the heat, and how far the beach, the food and the shops are from the room"
+"The hotel's own page and the last few months of reviews cover the rest, and a map app shows the walk to the sand."
+"the time of day you would be out, how busy the street is then, and whether you would be walking it alone"
+"The police's own crime map for the postcode says more than any general view of a place does."
+"the moving parts, the fixings and the seals, and anything cracked, loose, or smelling of gas or hot plastic"
+"Whoever services them will look it over for very little, and a gas or electrical job wants a registered engineer rather than a guess."
+"the walk there, what the mornings feel like, and how easy it is to get a straight answer out of the staff"
+"Their own site has the numbers and the last report, and other parents tell you the rest."
+"the last few months of reviews, the menu, and whether the price suits the evening you have in mind"
+"Their own page and the recent reviews have all three, and one visit settles it."
+"the last few months of reviews, how far it is from where you want to be, and what the noise is like at night"
+"Their own page and recent reviews cover all three, and the map listing shows the walk into town."
+"the times you can actually get to, who takes the session, and whether the first one is free"
+"Their timetable and a trial session answer that better than any review."
+"the distance, how much of it is up or down, and the ground underfoot"
+"A map app shows the distance and the climb in a minute, and street view shows you the path."
+"the walk from the station or the bus, the light in the rooms, the noise at the time you would be home, and what the neighbours are like"
+"A map app shows the walk and the streets, and one visit on a weekday evening tells you the noise."
+("{lead}never been, so no verdict from me. What decides a trip there is {criteria}. {where}", "{lead}no first-hand knowledge of the place, so no verdict from me. The things that settle it are {criteria}. {where}")
+("{lead}not been with a little one, so I can't call it. What decides that trip is {criteria}. {where}", "{lead}can't call it from here. With a child in tow it comes down to {criteria}. {where}")
+("{lead}can't tell you whether a place is safe from here, and I won't guess at it. What changes the answer is {criteria}. {where}", "{lead}no way for me to know about crime on a street I can't see, so no verdict from me. It turns on {criteria}. {where}")
+("{lead}I can't look at it from here, so no verdict from me on whether it is safe. What a check comes down to is {criteria}. {where}", "{lead}no way for me to see the state of it, and safety is not something I'll guess at. It comes down to {criteria}. {where}")
+("{lead}can't judge a school from here, and guessing would be worse than saying so. What tells you most is {criteria}. {where}", "{lead}no verdict from me on that one - I can't see inside a school from here. What tells you most is {criteria}. {where}")
+("{lead}not eaten there, so no verdict from me. What decides it is {criteria}. {where}")
+("{lead}not stayed there, so no verdict from me. What decides it is {criteria}. {where}")
+("{lead}can't judge one from here. It comes down to {criteria}. {where}")
+("{lead}can't see the ground from here, so I won't guess at how hard it is. What decides it is {criteria}. {where}")
+("{lead}no first-hand knowledge of the place, so no verdict from me. The things that settle it are {criteria}. {where}")
+("{lead}can't judge a place to bring children up from here. What decides it is {criteria}. {where}")
+("{lead}no way of seeing a place I haven't been to, so no verdict from me. What decides it is {criteria}. {where}")
+("No first-hand knowledge of that one, so no verdict from me - and guessing would be worse than saying so. What settles most of these is what you want out of it, what you would do with it if it turned out to be no good, and what people who wanted the same thing say about it once they have had it a few months. Reviews from people who wanted the same thing say more than the page selling it.", "No first-hand knowledge of that one here, so no verdict from me. What it comes down to is how it works for the thing you actually want it for, how it holds up after a few months, and what it costs you if it is wrong. Recent reviews from people who wanted the same thing are the shortest way to all three.")
+"who made it and what you thought of theirs before, how long it takes to get going, and whether you want to think or switch off"
+"A trailer or the first chapter tells you more in ten minutes than any review, and the recent reviews say whether it holds up after the opening."
+"the pay, the hours, and what the day actually looks like rather than what the job is called"
+"The pay scales are published, and asking two people who do it now about a normal week settles more than any article."
+("{lead}no first-hand knowledge of that one, so no verdict from me. What decides it is {criteria}. {where}", "{lead}can't judge it from here. It comes down to {criteria}. {where}")
+("{lead}wouldn't want to call that from here. What decides it is {criteria}. {where}", "{lead}no first-hand knowledge of that one. The honest answer turns on {criteria}. {where}")
+"\\b(?:are|is|was|were)\\s+(?:you|u|ya|the bot|this bot|this thing|the chatbot)\\b|\\b(?:ok|okay|alright|all right|fine|good|bad)\\s+(?:with|to|for)\\s+(?:you|u|ya)\\b"
+"\\b(?:area|areas|street|streets|road|roads|neighbourhood|neighborhood|estate|town|city|village|centre|center|park|beach|seafront|suburb|postcode|place|location|block|here|there|abroad|hotel|hostel|flat|house|home|station|walkway|alley|underpass|path|route|car park|sea|lake|river|coast|seaside|harbour|harbor)\\b"
+"\\b(?:safe|safety|rough|dodgy|crime|mugged|sketchy|dangers?)\\b"
+"\\b(?:feel|feels|feeling|felt)\\b|\\blike this\\b|\\babout myself\\b|\\bfor me to\\b"
+"\\b(?:films?|movies?|series|show|shows|book|books|novel|album|game|games|documentar(?:y|ies)|podcasts?|sitcom|box set)\\b"
+"\\b(?:jobs?|careers?|trades?|profession|line of work|working as|worth (?:doing|studying|training))\\b"
+"\\b(?:bikes?|cars?|vans?|mopeds?|scooters?|motorcycles?|ladders?|boilers?|heaters?|wood ?burners?|wiring|electrics|roof|chainsaws?|trampolines?|swing sets?|woodburner)\\b"
+"\\b(?:school|schools|nursery|nurseries|preschool|pre-school|childminder|creche|cr[e\\u00e8]che|kindergarten|college|university|uni)\\b"
+"\\b(?:hotel|hotels|b&b|b and b|hostel|guest house|guesthouse|apartment|villa|cottage|campsite)\\b"
+"\\b(?:restaurant|restaurants|caf[e\\u00e9]|pub|takeaway|bar|canteen|chippy|kebab shop|menu|food)\\b"
+"\\b(?:gym|gyms|class|classes|club|clubs|course|courses|lessons|swimming pool|pool|leisure centre)\\b"
+"\\b(?:toddlers?|bab(?:y|ies)|kids?|children|child|pram|buggy|pushchair|teenagers?|families)\\b"
+"\\b(?:walk|walks|route|hike|climb|stairs|hill)\\b"
+"\\b(?:bring (?:up|ing up)|raise|raising|grow(?:ing)? up|settle down|to live|live in|family life)\\b"
+"\\b(?:old town|town cent(?:re|er)|city cent(?:re|er)|market|attractions?|museum|gallery|castle|cathedral|zoo|theme park|water park)\\b"
+"\\b(?:holiday|holidays|trip|resort|resorts|beach|town|city|village|island|abroad|seaside|centre|center|market|attraction|museum|zoo|park|cruise|cruises|ferry|flight|flights|long haul|day out|days out|weekend away)\\b"
+"\\S\\s+(?:the\\s+|a\\s+|an\\s+)?[A-Z][a-z]{2,}"
+("geography-and-travel", "travel", "holidays", "places")
+("sport", "fitness", "health", "body", "eating", "food-and-drink", "money", "work", "technology", "pets", "law", "driving", "school-and-study", "hobbies", "home-and-garden", "beauty", "clothes")
+"how much walking there is, whether it goes up or down, and how busy it gets at the time you would go"
+"The place's own page has the access and the opening times, and a map app shows the walk and the climb"
+"the schools and how you get into them, how much green space is within walking distance, and what there is for children to do"
+"The council's own site lists the schools and the areas they take, and an afternoon walk round on a school day tells you the rest"
+"\\b(?:flat|house|home|area|neighbourhood|neighborhood|street|road|estate|place|location|block)\\b"
+"^(?:and\\s+)?(?:was|were|did|how was|how were|how did)\\b"

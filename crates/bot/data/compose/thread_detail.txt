@@ -1,0 +1,30 @@
+" "
+""
+"’"
+"'"
+()
+"user"
+"turns"
+" .,!?-"
+"limit"
+"attempt"
+"history"
+"?"
+",.?!"
+"(?:doesn'?t|does\\s+not|won'?t|will\\s+not|can'?t|cannot|isn'?t\\s+keen|not\\s+keen|hates?|allergic|refuses?|avoids?|no\\s+(?:meat|alcohol|drink|drinking|stairs|loud\\s+\\w+|sugar|gluten|dairy|fish|pork|nuts))\\b"
+"\\b(?:he|she|they|him|her|them|we|us|i|i'?m|im|i'?ve|you|one\\s+of\\s+us|somebody|someone|everybody|everyone|(?:my|our|his|her|their|your)\\s+(?:mum|mom|mother|dad|father|son|daughter|child|kid|baby|wife|husband|partner|boyfriend|girlfriend|brother|sister|friend|mate|nan|gran|grandad|grandma|aunt|uncle|cousin|boss|colleague|family|in-laws?|parents?|niece|nephew|flatmate|housemate|guests?))\\b"
+"\\b(?:boils?|starts?|charges?|connects?|turns?|shuts?|opens?|closes?|fires?|spins?|prints?|works?|drains?|heats?|pairs?|loads?|syncs?|boots?|scans?|locks?|rings?|beeps?|plays?|records?|downloads?|uploads?|updates?|runs?|shows?|detects?|responds?|freezes?|crashes?|drips?|flushes?|restarts?)\\b"
+"said|tried|asked|told|rung|rang|called|emailed|texted|written|complained"
+"(?:\\b(?:i|we|he|she|they|you)(?:'?ve|\\s+have|\\s+had)?\\s+(?:already\\s+|just\\s+)?(?:"
+")\\b|\\b(?:"
+")\\s+(?:that|it|him|her|them)\\b|\\b(?:already|just)\\s+(?:"
+")\\b|\\bi\\s+did\\s+that\\b|\\bsaid\\s+no\\b)"
+"(?:\\bwas\\s+(?:fine|ok|okay|all\\s+right)\\b|\\bused\\s+to\\b|\\bsince\\s+(?:last|the|march|april|may|june|july|august|september|october|november|december|january|february)\\b|\\bfor\\s+(?:\\d+|two|three|four|five|six|seven|eight|nine|ten|a\\s+few|years|months|weeks|days)\\b|\\bit\\s+started\\b|\\bstarted\\s+(?:in|last|when)\\b|\\bevery\\s+(?:day|week|morning|night|time)\\b)"
+{"limit": ("%s - is that a hard no, or just something to keep off the plan?", "%s, then. Does that rule the whole thing out, or only that part of it?", "%s - how far does the plan have to go round it?"), "attempt": ("%s - how did that go down?", "%s, so what did they say?", "%s - what came of it?"), "history": ("%s - how often is it happening now?", "%s, so something changed. What was it like just before that?", "%s - has anything else changed since?")}
+(("\\bi'?m\\b", "I'm"), ("\\bi'?ve\\b", "I've"), ("\\bi'?ll\\b", "I'll"), ("\\bi'?d\\b", "I'd"), ("\\bdont\\b", "don't"), ("\\bdoesnt\\b", "doesn't"), ("\\bdidnt\\b", "didn't"), ("\\bcant\\b", "can't"), ("\\bwont\\b", "won't"), ("\\bim\\b", "I'm"), ("\\bive\\b", "I've"), ("\\bhavent\\b", "haven't"), ("\\bisnt\\b", "isn't"), ("\\bwasnt\\b", "wasn't"), ("\\btheyre\\b", "they're"), ("\\bthats\\b", "that's"), ("\\bits\\b", "it's"), ("\\bi\\b", "I"))
+("january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december", "monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday")
+"\\b%s\\b"
+"^(?:and|but|so|also|well|ok|okay|oh|ah|right|yeah|yes)\\s+"
+"^(?:what|why|how|when|where|who|which|whose|is|are|was|were|do|does|did|can|could|should|would|will|shall|have|has|had|am|if)\\b"
+"\\b(?:bull(?:y|ied|ies|ying)|cancer|chemo|tumour|biopsy|died|dying|death|funeral|bereave\\w*|grief|grieving|abuse[ds]?|assault\\w*|miscarr\\w*|stillborn|self[-\\s]?harm|suicide|suicidal|custody|social\\s+services|evict\\w*|homeless|bankrupt\\w*|debt\\s+collector|depress\\w*|anxiety|panic\\s+attack|addict\\w*|drinking\\s+too\\s+much|hospital|sectioned)\\b"
+{"i": "you", "i'm": "you're", "i've": "you've", "i'll": "you'll", "i'd": "you'd", "im": "you're", "ive": "you've", "ill": "you'll", "id": "you'd", "my": "your", "mine": "yours", "me": "you", "myself": "yourself"}

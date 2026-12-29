@@ -1,0 +1,7 @@
+""
+"."
+"^\\W*(?:(?:and|so|but|ok|okay|oh|ah|right|well|yes|yeah|hi|hey|please|then|now|quick|sorry|also)\\W+)*(?:when|what\\s+time|what\\s+day|which\\s+day|what\\s+date|which\\s+date)\\s+(?:is|are|was|were|do|does|did|will|shall|have|has|am)\\b"
+"\\b(?:best|good|right|ideal|worst)\\s+time\\b|\\btime\\s+to\\s+(?:plant|sow|prune|book|go|start|take|give|use|apply|cut|paint|ring)\\b"
+"\\b(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|jun(?:e)?|jul(?:y)?|aug(?:ust)?|sep(?:t|tember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\\b"
+"\\b(?:at|by|around|about|from|until|till)\\s+\\d{1,2}(?::\\d{2})?\\s*(?:am|pm|a\\.m|p\\.m|o'?clock)?\\b"
+"\\b(?:mon|tues?|wed(?:nes)?|thur?s?|fri|sat(?:ur)?|sun(?:day)?)(?:day)?\\b|\\b(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\\b|\\b\\d{1,2}(?:st|nd|rd|th)\\b|\\b\\d{1,2}(?::\\d{2})?\\s*(?:am|pm|a\\.m|p\\.m|o'?clock)\\b|\\b(?:19|20)\\d{2}\\b"

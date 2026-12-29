@@ -1,0 +1,928 @@
+"[^a-z0-9 ]+"
+" "
+""
+"\\s+"
+"ing"
+"e"
+"s"
+" .,!?;:'’"
+("one", "ones")
+" .,!?;:'’“”"
+"|"
+" .,!?"
+"nothing"
+"sooner or later"
+" or "
+"\\b"
+","
+".,!?;:-|"
+".,!?;:-|\"'"
+"\\bi'?m\\b"
+"i am"
+"\\bi'?ve\\b"
+"i have"
+"my"
+("ed", "ing")
+".,!?;:-|'\""
+"ed"
+"is"
+("both", "all")
+"\\b\\s+(\\w+)"
+"’"
+"'"
+("my", "our", "the")
+".,!?'\""
+"heart"
+"hearts"
+"\\bhearts?\\b"
+"\\bbroken\\b"
+"'s"
+("is", "was", "this", "its", "us")
+("my", "our")
+("a", "an", "the")
+"^(?:i|im|i'm|ive|i've|we|we're|weve|we've|our)\\b"
+"\\b(?:her|his|their|your)\\b"
+".,!?;:-'\"|"
+("self", "other")
+".,!?;:-|\"'()"
+("i", "i'm", "im", "me", "my", "myself", "we", "our")
+"nt"
+("not", "never", "no")
+("me", "us")
+"aeiouy"
+".,!?;:'\"()"
+".,!?;:"
+".,!?;:'\""
+"\\b(?:"
+")"
+"worse"
+" worse"
+"sad"
+"me"
+(("who", "is", "this"), ("who", "am", "i", "talking", "to"), ("who", "am", "i", "speaking", "to"), ("who", "am", "i", "speaking", "with"), ("who", "am", "i", "chatting", "to"), ("who", "am", "i", "chatting", "with"), ("who", "am", "i", "talking", "with"), ("who", "was", "i", "talking", "to"), ("who", "was", "i", "speaking", "to"), ("who", "was", "i", "speaking", "with"))
+("who", "have", "i", "been")
+(6, 7)
+("to", "with")
+(("who", "did", "i"), ("who", "was", "i"), ("who", "am", "i"))
+(5, 6)
+"just"
+(("am", "i", "talking"), ("am", "i", "speaking"), ("am", "i", "chatting"))
+("a", "an")
+(("is", "this"), ("is", "it"))
+(3, 4, 5)
+"real"
+("where", "whereabouts")
+("are", "you")
+("do", "you")
+("live")
+("you", "live")
+("", " ")
+".,!?"
+" .!?"
+" | "
+"while"
+"keeping"
+"where"
+"identity"
+"warmth"
+"remember"
+("you", "your")
+"memory"
+"help"
+"model"
+"doings"
+("you", "u", "ya")
+("remember", "recall", "forget")
+"life"
+"are"
+"ly"
+"."
+("that", "this", "it")
+"year"
+"old"
+"other"
+"self"
+"thing"
+"same"
+"here"
+"also"
+"as"
+"well"
+"too"
+"so"
+"fed"
+"up"
+"\\b(?:run|ran|running) out of ([a-z]+)"
+"how"
+"many"
+"much"
+("you", "u", "ya", "your", "ur")
+("you", "u", "ya", "your", "ur", "yours", "yourself")
+("you", "your", "yourself", "yours")
+"from"
+"not"
+("not")
+("are", "is")
+"collaps"
+"fell"
+("asleep", "for", "into", "in", "behind", "out")
+("tripped", "slipped", "slipping", "stumbled", "stumbling")
+"temperature"
+("i", "we")
+"gave"
+"go"
+("tried", "swapped")
+"it"
+"the"
+("no", "nope", "nah", "never", "naw")
+("have", "do", "does", "did")
+"can"
+"cant"
+"one"
+"to"
+"clauses"
+" ,-"
+"do"
+"?"
+("do", "does", "did", "any")
+("have", "has")
+("you", "u", "anyone", "anybody", "any", "they")
+"asked"
+("tips", "hints", "pointers")
+" ?.!,"
+("any", "anything")
+()
+"with"
+"what"
+"at"
+"be"
+"right"
+("ing", "ed")
+("you", "u", "ya", "ur", "your")
+"been"
+("do", "doing")
+"busy"
+("keeps", "keeping")
+("up", "doing", "doin", "do", "at", "been")
+("up", "doing", "doin", "at", "been")
+("you", "u", "ya", "your", "yours")
+("doing", "do")
+("to", "much", "on")
+("going", "on")
+("did", "done", "been", "were", "was", "had")
+("have", "has", "been", "were", "was")
+("do", "does", "did", "done", "doing")
+("man", "woman")
+"for"
+("'s", "’s")
+"\\d"
+"\\s*s\\b"
+"recommend"
+"long"
+"how_long"
+"how_much"
+"often"
+"frequently"
+"how_often"
+("what", "why", "when", "where", "who", "which")
+"steps"
+"opinion"
+("vs", "versus")
+"compare"
+"definition"
+"%"
+("of", "each", "per", "split")
+"maths"
+(" or ")
+"choice"
+("list", "ideas", "options", "examples", "suggest")
+"list"
+("write", "word", "rewrite", "draft")
+"write"
+"question_coming"
+"y"
+"ies"
+("s", "sh", "ch", "x", "z", "o")
+"es"
+"norm"
+"signals"
+"question_mark"
+"text"
+"clean"
+"['’]"
+" %s "
+" not "
+"\\W*(?:am|is|are|was|were)\\s+(?:i|we|you|they|he|she)\\b"
+"words"
+"shape"
+"started"
+"doing"
+"back"
+"question"
+("has", "have")
+"who"
+"written"
+"rang"
+"see"
+("youre", "your")
+"about"
+"[^a-z0-9]+"
+"norm_text"
+"statement"
+"empty"
+("recommend")
+"greeting"
+"thanks"
+("yesno")
+"laughter"
+"laugh"
+"farewell"
+"about_bot"
+"meant"
+"mean"
+"correction"
+"smalltalk"
+"ack"
+("no", "nah", "nope", "never")
+"deny"
+"affirm"
+("help", "need", "want")
+"request"
+("tell", "explain", "show", "give", "write", "make")
+"i"
+"feeling"
+"news"
+("i", "me", "my", "we", "our")
+("think")
+"im"
+(None, "thing")
+"kind"
+"intent"
+"asks"
+"tag"
+"emotion"
+"state_owner"
+"shortage"
+"polarity"
+"short"
+"first_person"
+("i", "me", "my", "we", "our", "us", "myself")
+"asks_opinion"
+"asks_recommendation"
+"asks_steps"
+"help_ask"
+"asks_a_verdict"
+"about_bot_kind"
+"counts_the_bots_own_day"
+"replies_to_bot"
+("affirm", "deny", "ack", "laugh")
+"agrees_to_try"
+"wants_a_quiz"
+"agreement"
+"summons"
+"asks_back"
+"asks_what_was_meant"
+"excludes"
+"ruled_out"
+"constraint"
+"suggestion"
+"night"
+"late"
+"early"
+"your"
+"source"
+("statement", "news", None)
+"plain"
+"['\\u2019]"
+"bring"
+"carried"
+"\\b(?:my|our|your)\\s+([a-z][a-z-]*)"
+("shes", "hes", "she", "he", "they", "theyre")
+"\\b%s\\b"
+("husband", "father", "dad", "son", "brother", "uncle", "cousin", "grandad", "grandpa", "grandfather", "granddad", "partner", "boyfriend", "friend", "male friend", "nephew", "stepdad", "stepfather")
+"he"
+("wife", "mother", "mum", "mom", "daughter", "sister", "aunt", "gran", "granny", "grandma", "grandmother", "partner", "girlfriend", "friend", "niece", "stepmum", "stepmother", "nan", "nana", "mam", "mammy", "grannie", "mother-in-law", "sister-in-law", "daughter-in-law")
+"she"
+("kids", "children", "child", "parents", "friends", "mates", "mate")
+"they"
+("he", "hes")
+("she", "shes")
+("kids", "children", "parents", "friends")
+"guilt"
+"visiting"
+"moved"
+"in"
+"relation"
+"pronoun"
+" ,"
+"over_time"
+"followup"
+"over_time_what"
+(False, None)
+(None, None)
+("hours", "timetable", "event")
+("what is", "what are", "whats", "what's")
+" ?!.,"
+"i you we they he she it there that this these those one"
+"no nobody none nothing neither nor"
+("hi", "hello", "hey", "hiya", "morning", "good morning", "good afternoon", "good evening", "evening", "yo", "howdy", "good day", "greetings", "salutations")
+("bye", "goodbye", "see you", "see ya", "later", "night", "good night", "talk later", "take care", "ttyl", "gtg", "cya", "best wishes", "best regards", "kind regards", "warm regards", "ttfn", "cheerio", "laters", "adios", "night night", "nighty night", "ta ta", "see you later", "see you soon", "talk to you later", "speak later", "speak to you later", "catch you later", "bye for now")
+("thanks", "thank you", "thx", "cheers", "ty", "ta", "much appreciated", "appreciate", "appreciated", "appreciate it")
+"what why how when where who which whose"
+"advice tip tips idea ideas suggestion suggestions"
+"for on about with"
+"any need needs looking"
+"the your my our his her its their this that no"
+("what", "why", "how", "when", "where", "who", "which", "whose", "can", "could", "should", "would", "is", "are", "do", "does", "did", "will", "have", "has", "am", "was", "were", "may", "might", "shall")
+("what", "why", "how", "when", "where", "who", "which", "whose")
+"yes yeah yep yup yh yhh yhhh ye sure ok okay definitely absolutely correct right probably maybe perhaps likely true exactly indeed agreed fine cool great nice good perfect sounds works deal done sweet brilliant"
+"no nope nah never not nothing none neither"
+"ok okay cool nice great good fine sure right got understand understood thanks aha ah oh wow really hmm hm mmm alright k gotcha you me same maybe perhaps probably likely haha hehe lol fair true"
+"please pls plz ta mate"
+"recommend suggest recommendation suggestion advice idea ideas options option pick choose best better worth"
+"\\b(tips|hints|pointers|tip|hint|pointer)\\b"
+"\\b(?:any|some|a few|few|got|need|needs|wanted|looking for|share|send|give(?: me)?)\\s+(?:\\w+\\s+){0,2}$"
+"\\s+(?:for|on|about|when|to)\\s+\\w"
+"\\b(?:i|you|we|they|he|she|it|who|that|this|people|everyone|nobody|someone)\\s*$"
+"(?:\\d|%|\\b(?:a|the)\\s+\\w+\\s*%)\\s*$"
+"\\b(?:anything|something)\\s+(?:else\\s+)?(?:i|we|you)\\s+(?:can|could|should|might|would)\\s+(?:do|try|use|take|add|change)\\b|\\b(?:anything|something)\\s+(?:else\\s+)?(?:that|which)\\s+(?:helps|would help|might help|will help|works)\\s*[?.!]*\\s*$|\\bany\\s+(?:way|ways)\\s+(?:of|to|round)\\b|\\bis there any\\s+(?:way|ways|thing)\\s+(?:of|to|i|we|you|else)\\b"
+"\\b(?:is|was|are|were|seems|seemed|feels|felt|sounds|sounded|helps|helped|works|worked|suits|suited|fits|fitted|does|did|its|thats|im|youre|(?:would|will|might|must|could|can|may) be)\\b"
+"\\|\\s*\\w+\\s+\\w+"
+"\\b(?:no|not|isnt|isn't|wasnt|wasn't|arent|aren't|cant|can't|couldnt|couldn't|dont|don't|doesnt|doesn't|didnt|didn't|never|nothing|without|hardly)\\b"
+"\\b(?:my|our|his|her|their|your|the|a|an)\\s+[a-z]"
+"(?:and |so |but |ok |okay |also |sorry |oh |hmm )*(?:(?:is|was|are|were|does|do|did) (?:that|this|it)(?: all)?(?: (?:really|actually|very|too|that|so))?(?: (?:bad|normal|serious|dangerous|ok|okay|fine|safe|common|a|much of a) ?(?:problem|worry|issue|big deal)?| (?:going to|gonna) (?:get|be) worse| (?:going to|gonna) (?:spread|get worse))|(?:is|was) (?:that|this|it)(?: (?:going to|gonna))? (?:get worse|getting worse|spread|serious)|(?:is|was) (?:he|she|they) right|(?:are|were|is|was) (?:they|these|those) (?:safe|ok|okay|fine|normal|bad|a problem|a risk|any good)|(?:should|do|ought) i (?:be )?(?:worried|worry|worrying|bother)|does (?:that|this|it) matter|will (?:that|this|it) (?:get|be) (?:worse|ok|okay|fine))(?: then| though| honestly)?"
+"\\b(?:why|when|where|how|who|whom|whose|which|what)\\b"
+"no"
+"\\bno\\s+(?:more\\s+)?([a-z][a-z' -]*?)\\s*$"
+"\\bnothing\\s+([a-z][a-z' -]*?)\\s*$"
+"\\bnot\\s+(?:too|very|that|so|any)\\s+([a-z][a-z' -]*?)\\s*$"
+"not_the"
+"\\bnot\\s+the\\s+([a-z][a-z' -]*?)\\s+ones?\\s*$"
+"without"
+"\\bwithout\\s+(?:the\\s+|any\\s+)?([a-z][a-z' -]*?)\\s*$"
+"skip"
+"\\b(?:skip|hold|drop|minus|leave out)\\s+(?:the\\s+|any\\s+)?([a-z][a-z' -]*?)\\s*$"
+"dont"
+"\\bi\\s+(?:dont|do not|can't|cant|can not)\\s+(?:eat|drink|like|want|have)\\s+([a-z][a-z' -]*?)\\s*$"
+"allergic"
+"\\bi\\s+(?:am|m)\\s+allergic\\s+to\\s+([a-z][a-z' -]*?)\\s*$"
+"^(?:ok|okay|so|and|but|well|right|then|also|honestly|hmm|oh|ah|actually|btw)\\b[\\s,]*"
+"[\\s,]*(?:please|pls|thanks|thank you|then|though|tbh|honestly|lol|for me|this time|at all|i guess|i suppose|to be honest|as well|instead)\\s*$"
+"idea clue way sure bad good luck doubt joke point matter rush hurry\nwonder worries worry problem bother chance need thanks ta worries offence offense kidding\nquestion answer option options choice change pain help helps well right myself yourself self\nleft yet though either sorry wait enough much many more less quite finished still now bake\nsince until after before"
+"january february march april may june july august september october\nnovember december monday tuesday wednesday thursday friday saturday sunday today tomorrow\nyesterday morning afternoon evening night week weekend month year\none two three four five six seven eight nine ten eleven twelve twenty thirty forty fifty\nhundred thousand couple few half lot"
+"with without about for from by like not probably maybe wait sorry\nenough too very much many more less just only at all and or but so then also"
+"^(?:[a-z]{3,}(?:ed|ought|aught)|went|got|came|said|saw|made|took|gave|found|lost|left|ran|broke|fell|kept|met|paid|put|sent|sat|stood|thought|told|won|wrote|bought|brought|caught|chose|drove|flew|forgot|heard|held|hit|knew|ate|drank|slept|woke|bit|spoke|spent|built|burnt|burned|grew|threw|been|being)$"
+"works work helps help changes happens matters seems makes does goes\ncomes gets stops starts fixes fits runs moves shows feels looks sounds costs needs stays keeps turns\ngrows hurts adds counts means bothers lives takes gives brings appeals excites suits\nsatisfies interests improves settles lasts ends agrees sticks sorts arrives\n# The irregular pasts, which no ending rule reaches: \"nothing got sorted\", \"nothing came of it\",\n# \"nothing went right\", \"nothing did\". Each of those was answered with the answer described back\n# at the person - \"Nothing there was about got sorted, so the answer holds\" - so the verb is\n# listed in the tense it is said in as well as the one the list starts in.\ngot came went did was were"
+((3, "ing"), (1, "s"), (2, "ed"), (1, "d"))
+"i me my we you he she they it them us her him his hers its our\nours your yours their theirs mine whom is are was were be been\nam do does did have has had can could would should will just really very too so much any some\nthe a an of to for in on at and or but if that this these those there here what when where who\nsomething anything everything nothing other else matter way bit lot lots one ones thing things\nto"
+"\\b(?:not\\s+(?:a|an|the)|rather than\\s+(?:a|an|the)?|instead of\\s+(?:a|an|the)?)\\s+([a-z][a-z'’-]*(?:\\s+[a-z][a-z'’-]*){0,2})"
+"and but or so because if when then please though although actually\nreally either too now tonight today anyway for with in on at to of is are was were be been do does\ndid have has had can could would should will"
+"what about recommend recommends suggest show give find is are was\nwere do does did can could would should will you u ur me my i we us the a an of to for in on at\nand but or so if when then there here this that these those it its be been have has had any some\nplease thanks ok okays just also too more most than rather instead not no yes something anything\nanything"
+"\\b(?:actually|i mean|sorry|make that|on second thoughts?|rather|instead|no,|nope)\\b"
+("any good", "something good", "anything good", "worth watching", "worth reading", "what should i watch", "what should i read", "any ideas", "what would you recommend", "what do you recommend", "help me choose", "help me pick", "any suggestions")
+("what do you think", "what about you", "your favourite", "your favorite", "do you like", "do you prefer", "would you rather", "in your opinion", "what would you", "how about you")
+(" or ", "better than", "instead of", "vs", "versus")
+(("early", "late"), ("earlier", "later"), ("sooner", "later"), ("soon", "late"), ("hot", "cold"), ("warm", "cold"), ("big", "small"), ("large", "small"), ("long", "short"), ("high", "low"), ("good", "bad"), ("better", "worse"), ("wet", "dry"), ("sunny", "rainy"), ("fast", "slow"), ("quick", "slow"), ("cheap", "expensive"), ("busy", "quiet"), ("loud", "quiet"), ("full", "empty"), ("deep", "shallow"), ("heavy", "light"), ("thick", "thin"), ("wide", "narrow"), ("hard", "soft"), ("early", "on time"), ("in", "out"))
+"^\\s*(?:is|are|was|were|will|would|should|when|what|how|which|be)\\b"
+"^\\s*(?:no|not|never|without|neither)\\b|\\b(?:dont|don'?t|do not|doesnt|doesn'?t|didnt|didn'?t|wont|won'?t|wouldnt|wouldn'?t|cant|can'?t|cannot|shouldnt|shouldn'?t)\\s+(?:\\w+\\s+){0,2}?(?:want|wants|wanted|like|likes|love|eat|eating|have|having|drink|drinking|wear|do|doing|need|needs|use|fancy|stand|bother|manage)\\b|\\ballergic\\b|\\bhate\\b"
+("difference between", "different from", "compare", "which one", "or is it")
+"help need want trying wanna please tell show explain give write make how"
+("how do i", "how can i", "how should i", "what should i", "step by step", "walk me through", "get started", "how to")
+"\\bsteps\\b"
+("write", "word", "phrase", "say", "message", "text to", "email to", "letter", "poem", "speech", "bio", "caption", "wish")
+("worse")
+("empty", "flat", "hollow", "blank", "numb", "rubbish", "crap", "rotten", "rough", "lousy", "like a failure", "like a mess", "like rubbish", "like crap", "like a burden", "like a fraud", "a mess", "in a bad mood", "in a low mood", "in a foul mood", "in a mood", "in a state", "in a right state", "out of sorts", "off colour", "off form")
+("confused", "confusing", "confusion", "muddled", "baffled", "bewildered", "puzzled")
+("boring", "annoying", "tiring", "exhausting", "draining", "knackering", "frustrating", "depressing", "embarrassing")
+("worn thin", "worn to a thread", "at my limit", "at breaking point", "at my wits end", "at my wits' end", "beside myself", "at the end of my patience", "reaching the end of my rope", "worrying", "stressing", "stressed out", "overthinking", "obsessing", "spiralling", "spiraling", "worn down")
+"day days week weeks month months year years weekend weekends\nnight nights morning mornings afternoon afternoons evening evenings shift shifts term"
+"a an the one few couple of real proper whole entire bit those\nthese sort kind old long bad"
+"i we i've ive me today yesterday tonight"
+"and but because so though while if when than then that which\nwho whose after before since until"
+("mad", "flat", "dead", "mental", "wild", "slow", "heavy")
+("at my limit")
+"\\b(?:every|each|this|next|last|a|per)\\s+(?:(?:single|whole|full|other|coming|past|few|one|more)\\s+)*(?:month|week|fortnight|pay ?day|paycheck|wage)\\b|\\bmonthly\\b|\\bweekly\\b|\\bfortnightly\\b|\\bpay ?day\\b"
+"\\b(?:month|monthly)\\b|\\bpay ?day\\b"
+"\\b(?:rent|mortgage|bills?|electric(?:ity)?|gas|water|council tax|overdraft|credit card|loan|debt|debts|childcare|nursery fees|fees|fuel|heating)\\b"
+"\\b(?:with (?:the|my|our|their|his|her|these|those)\\s+(?:kids?|children|child|family|mum|mom|dad|parents|partner|husband|wife|boss|team)|at work|at school|at college)\\b"
+"(?:with\\s+|in\\s+)?(?:laughter|laughing|laughs|cracking up|stitches)\\b"
+("dead inside", "feel nothing", "like nothing matters", "not myself", "not feeling myself", "not been myself", "do not feel myself", "do not feel like myself", "have not felt myself", "have not been myself")
+"low awful hopeless worthless shattered wiped wasted spent tense pooped whacked zonked blue raging fuming seething incandescent"
+("upset", "low", "awful", "rough", "rotten")
+"\\bflat\\s+(?:out|broke)\\b|\\bflat as (?:a|an) \\w+|\\bcheap\\s+and\\s+cheerful\\b|\\bin (?:a|the) mood for\\b|\\b(?:bit of a|a bit of a|a right|a proper)\\s+(?:mad|weird|strange|funny|odd|daft|curious)\\s+one\\b"
+"(?:still|really|so|very|totally|completely|utterly|absolutely|just|all|now|quite|too|already|a bit|kind of|sort of)"
+"\\bheart(?:s|'s)?\\b(?:\\s+(?:is|was|feels|felt|seems|has|had|been))*(?:\\s+"
+")*\\s+(?:broken|shattered|torn|in pieces|aching|aches|breaks|heavy|breaking)\\b"
+"\\b(?:broken[\\s-]?hearted|heart[\\s-]?broken)\\b"
+"\\b(?:a|an|my|our|her|his|their|your)\\s+broken\\s+heart\\b"
+"\\b(?:broke|breaks|breaking|break)\\s+(?:my|our|her|his|their|your)\\s+heart\\b"
+("sad", "unhappy", "miserable", "gutted", "heartbroken", "cry", "crying", "tears", "disappointed", "devastated", "weepy", "tearful", "homesick", "rotten", "lousy", "meh", "rough", "crap", "rubbish", "fed up", "numb", "blue", "at my wits end", "at my wits' end", "at my limit", "at breaking point", "at the end of my patience", "reaching the end of my rope", "glum", "mopey", "teary", "downhearted", "despondent", "blah", "bleh", "low", "upset", "awful", "hopeless", "worthless", "grieving", "mourning", "despair", "despairing", "in a dark place", "emotional")
+"lonely"
+("lonely", "alone", "isolated", "left out")
+"angry"
+("angry", "annoyed", "furious", "cross", "irritated", "frustrated", "mad", "grumpy", "cheesed off", "cranky", "snappy", "tetchy", "ratty", "mardy", "livid", "seething", "fuming", "raging", "seeing red", "incandescent", "brassed off", "narked", "miffed", "in a strop")
+"anxious"
+("anxious", "worried", "nervous", "scared", "afraid", "stressed", "stress", "panic", "panicking", "overwhelmed", "dreading", "bricking it", "bricking myself", "shitting myself", "crapping myself", "shitting it", "crapping it", "cacking myself", "cacking it", "shitting bricks", "butterflies", "on edge", "nervous wreck", "worried sick", "freaking out", "petrified", "anxiety", "terrified", "panicky", "in bits", "restless", "jittery", "antsy", "edgy", "tense", "apprehensive", "beside myself", "worrying", "stressing", "stressed out", "overthinking", "obsessing", "spiralling", "spiraling")
+"tired"
+("tired", "exhausted", "knackered", "worn out", "drained", "no energy", "burned out", "burnt out", "shattered", "wiped out", "wiped", "zonked", "pooped", "whacked", "frazzled", "worn thin", "worn to a thread", "worn down", "fried", "think straight", "running on empty", "running on fumes", "head is mush", "heads mush", "keep my eyes open", "dead")
+"happy"
+("happy", "glad", "delighted", "thrilled", "pleased", "excited", "proud", "relieved", "chuffed", "awesome", "hopeful", "cheerful")
+"grateful"
+("grateful", "thankful", "appreciate")
+"bored"
+("bored", "boring", "nothing to do")
+"confused"
+("confused", "confusing", "confusion", "bewildered", "baffled", "muddled", "puzzled", "dont understand", "do not understand", "dont get it", "do not get it", "does not make sense", "makes no sense", "cant get my head round", "cant get my head around", "cant get my head straight", "cannot get my head round", "cannot get my head around", "can not get my head round", "can not get my head around", "cannot get my head straight", "can not get my head straight", "cant make head nor tail", "cannot make head nor tail", "can not make head nor tail", "cant make head or tail", "cannot make head or tail", "can not make head or tail", "struggling to understand", "struggling to follow")
+"unwell"
+("hungover", "hung over", "hangover", "under the weather", "run down", "worse", "run-down", "jet lagged", "jet-lagged", "cream crackered", "crackered")
+"condition"
+("bipolar", "schizophrenic", "anorexic", "bulimic", "narcoleptic", "psychotic", "infertile", "sterile", "paranoid", "transgender", "nonbinary", "hiv")
+("dead", "fried", "running on empty", "running on fumes")
+("think straight", "keep my eyes open")
+"dead"
+"\\bdead\\s+(?:set|right|against|certain|last|heat|giveaway|cert|keen|to me|to the world)\\b|\\bso dead\\b"
+"fried"
+"\\bfried\\s+(?:rice|chicken|egg|eggs|bread|onion|potatoes|tomatoes|fish)\\b"
+"think straight"
+"\\b(?:he|she|they|my|his|her|their|its)\\b[^.|]{0,20}\\bthink straight\\b"
+("happy", "grateful")
+"sad unhappy miserable gutted heartbroken cry crying tears disappointed\ndevastated lonely alone angry annoyed furious frustrated mad anxious worried nervous scared\nafraid stressed panic overwhelmed dreading tired exhausted knackered drained sick ill hurt\npain ache sore worse worst hate awful terrible horrible bad fail failed failing lost lose\nhate rubbish useless stupid annoyed upset"
+"happy glad delighted thrilled pleased excited proud relieved grateful\nthankful love loved lovely great good nice brilliant wonderful perfect amazing fantastic\nfun funny enjoy enjoyed success succeeded won win calm relaxed fine okay"
+"love mate pet hun honey sweetheart duck ducky flower sunshine\n    pal bud chick dear darling babe lass lad bella"
+"thanks thank cheers ta hello hi hiya hey morning afternoon\n    evening night bye goodbye yes no ok okay alright right please sorry"
+("ok", "okay", "okey")
+"alright alrighty grand sound chill content brill mint\n    sorted"
+"am is are was were feel feels feeling felt do does doing be been\n    seem seems look looking"
+("i just", "i finally", "today i", "yesterday i", "we got", "we are getting", "i got", "i have just", "i have just", "guess what", "big news", "i start", "i started", "i finished", "i passed", "i failed", "i moved", "we moved")
+("are you a bot", "are you real", "are you human", "are you an ai", "are you alive", "are you ok", "do you have feelings", "your name", "do you remember", "can you remember", "how old are you", "what are you called", "are you a chatbot", "are you a person")
+("what are you", "who are you", "what are you exactly")
+"bot chatbot robot ai human person machine program real alive"
+"male female man woman men women boy girl"
+"like love prefer fancy enjoy hate dislike"
+"data internet"
+"claude chatgpt gpt gemini copilot siri alexa bard"
+"then really though now huh yeah or not at all literally exactly still please pls tho"
+"you your yourself yours\nname called call\nmade make create created built build built trained train programmed program designed design\nwrote written\norigin creator\nhobbies hobby fun looking look looks\nplans plan\nbored busy tired awake\nfeel feelings dream dreams dreamt sleep eat\nreal alive human person bot robot ai chatgpt gpt claude gemini copilot siri alexa bard\nunderstand remember recall forget\nchat talking talk chats answering answer\ndoing get\nfrom tell\nheart soul souls emotion internet data male female man woman men women\nmodel models llm llms personality single married live learn learnt asleep\ncry laugh hungry drunk boy girl gender old young\nokay ok alright fine"
+"name called call made make create created built build trained train\nprogrammed program designed design wrote written origin creator hobbies hobby fun looking look\nlooks plans plan bored busy real alive human person bot robot ai chatgpt gpt claude gemini\ncopilot siri alexa bard understand\nremember recall forget get from tell heart soul souls emotion internet data\nmale female man woman men women personality single married live sleep eat dream dreams\nasleep cry laugh hungry drunk boy girl gender old young"
+"what why how who where when which whose is are was were am do does\ndid can could will would shall should have has had a an the any some your you yourself yours\ni me my at from about like of for to with now then today tonight ever actually really even\nstill just so much very both all or either on in by using up and so then ok okay"
+"you youre your u ur ya are is this it thats that"
+"you u ur ya your yourself yours"
+"can could will would do does did are is was were am have has had\n    should shall"
+"when whenever if once after before until till while since\n    as because unless though although"
+("what can you do", "what do you do", "how do you work", "what can you help", "how can you help", "how do you help", "what can i ask you", "what are you good at", "what are you for", "what kind of things can you help")
+"actually exactly really just still even then now here please mate pal though anyway so also else other and but oh yeah ok okay well um hmm"
+"\n    with for about me us at in on during here around then now any anything\n    a an the living this that these those next last another more some all\n    usually often\n    tonight today tomorrow later evening morning afternoon night week weekend\n    time times day days evening evenings night nights week weeks weekend weekends\n    month months year years hour hours minute minutes second seconds while bit\n    one two three four five ten fifteen twenty thirty sixty couple few half\n"
+("i meant", "i mean", "sorry i meant", "rather than", "not ", "actually i", "correction", "i said", "no wait", "wait no", "oops i meant", "scratch that")
+"tonight today tomorrow later week weeks weekend morning evening\n    night saturday sunday monday tuesday wednesday thursday friday now"
+"what whats u you ya r are is doing do up to too much been have\n    has lately now today tonight then at the moment anything something nothing going on this\n    week new else still with watcha whatcha wotcha watchu whatchu doin mate pal buddy love\n    lovey hon hun then friend"
+"yesterday today last night nights morning mornings afternoon afternoon\n    evening evenings weekend weekends week weeks day days these all the at over on in this since\n    so far lately recently"
+"did done been were was had doing do up where get got"
+"all whole day days night nights week weeks lately recently since far\n    these hiding"
+"tomorrow tonight later next"
+("how are you", "how is it going", "how's it going", "how is your day", "how's your day", "nice to meet you", "what's up", "how do you do", "lovely weather", "freezing", "raining", "sunny", "long week", "busy day")
+("how_long", "how_much", "how_many", "how_often", "what", "why", "how", "when", "where", "who", "which", "yesno", "choice", "recommend", "steps", "opinion", "compare", "definition", "write", "maths", "list")
+("not much", "nothing much", "same here", "me too", "you too", "no idea", "not really", "sort of", "kind of", "fair enough", "sounds good", "sounds great", "good idea", "will do", "i will", "i agree", "me neither", "makes sense", "got it", "for sure", "why not", "of course", "i guess", "that is fair", "no worries", "all good", "very funny", "so true", "not bad", "not a lot", "not a clue", "no bother", "i suppose", "guess so", "u too", "you as well", "same to you", "back at you", "hbu", "wbu", "nmu", "true that", "fair point", "good point", "my pleasure", "any time", "not really sure", "i think so", "hopefully", "probably", "definitely", "absolutely", "exactly", "agreed", "correct", "right", "true", "i dont know", "dont know", "i dunno", "dunno", "who knows", "no clue", "search me", "you know", "not sure", "no idea to be honest", "i do not know", "do not know", "not much", "how about you", "i know right", "you are welcome", "no problem", "same old", "same as always", "what about you", "not too bad")
+("tell me about it", "you are telling me", "do not i know it", "you can say that again", "you are not wrong", "preaching to the choir", "you and me both", "i know right", "i hear that", "amen to that")
+"asked told said got went started finished had was were just\ntoday yesterday tomorrow week weekend month year moved passed failed lost found bought sold\npaid booked applied interview job trip visit party birthday meeting doctor dentist school\nwork flat house car dog cat baby wedding holiday"
+"plus minus times divide divided percent percentage half double triple sum total average calculate equals"
+("what is a", "what is an", "what are", "what does", "difference between", "meaning of", "explain")
+"\\bwhat (?:is|are|r) (?:you|u|ya|we|us|they)\\b"
+"^\\s*(?:(?:and|but|so|then|ok|okay|right|oh|well|now|sorry|hi|hello|please)\\s+)*what(?:'s|s| is| are| was)?\\s+(?:is|are|was)\\s+([a-z][a-z'\\u2019-]{1,28})(?![^?]*\\b(?:like|for|worth|good|cheap|cheapest|easier|easiest|better|best|worse|worst|date|time|day|weather|price|cost|news|forecast|temperature|showing|playing|opening|score|length|size)\\b)"
+"a an the my your our his her their its this that these\nthose it i you we they he she there on in up out off about wrong going happening happened next\nnew best better missing too more most so all any some not just for to with from of at by under\nover behind inside between near against than left coming showing playing occurring eating cooking\nred one none something anything nothing everything someone anyone everyone two three four five\nsix seven eight nine ten half quarter third quarter percent percent cheapest easiest quickest\nlongest shortest biggest smallest largest worth nice easy good double triple eleven twelve thirteen fourteen fifteen sixteen seventeen\neighteen nineteen twenty thirty forty\nfifty sixty seventy eighty ninety hundred thousand million"
+" is"
+"love hun hunny hon dear darling duck pet chuck sweetheart sweetie\n    son sunshine mate mates friend friends guys folks"
+"\na an the for of in on out up there here it its is are was were be been am has\nand or so but then now again today tonight tomorrow lately already still very really too\nquite just all right well good fine bad ok okay not no thanks thank you thx ta cheers ty\nu ya mate mates friend friends guys folks everybody everyone hope your way doing going\ngetting had have last this week month day morning evening night long busy how what about\nwith us we i around yet even ever only mostly to at by from much appreciated appreciate\nmy your our their both all two\n"
+"at with about of by from for in on into onto upon out up down off\naway back over under than if as while since during after before until though although unless\naround through toward towards even again too also just still yet ever never always sometimes\noften usually mostly all any some every each both either neither most much more less least\nenough quite pretty really very so that when because and but or now today yesterday tonight\nthis these those tbh tho atm rn lol haha innit actually\ninside outside deep down lately\ntomorrow honestly though still lately recently afterwards anyway here there one\ni me my mine myself you your yours yourself he him his she her hers it its itself we us our\nours ourselves they them their theirs themselves who whom whose what why how where which\nwhether is are was were am be been being will would shall should can could may might must\nhave has had having do does did doing done dont didnt doesnt wont cant im ive ill id youre\ntheyre thats its gonna going gotta\nto as please pls thanks thank cheers sorry sick stiff silly rotten\nmate man bro dude guys folks everyone everybody buddy pal bud hon hun love sir madam team"
+"the a an this that these those my your his her its our their some\nany no every each another one"
+"went got came said saw made took gave found lost left ran broke fell\nkept met paid put sent sat stood thought told won wrote bought brought caught chose drove flew\nforgot heard held hit knew ate drank slept woke bit spoke spent built burnt burned grew threw"
+"is are was were am be been being will would shall should can\ncould may might must have has had having do does did doing not never just still already yet"
+"mood state spirits temper frame mind head shape form headspace\nmindset humour humor moodstate"
+"\\b(?:in|of)\\s+(?:a|an|such\\s+a|a\\s+right|a\\s+real|a\\s+proper|the|this|that)\\s*$"
+"\\bi (?:am|was|feel|felt|have been|had been|do feel|did feel|am feeling|was feeling|been feeling|have been feeling|had been feeling)$|\\bi(?: \\w+){1,3} (?:feel|feeling|felt)$|\\b(?:we|us) (?:are|were|feel|felt|have been|had been|do feel|did feel|are feeling|were feeling|been feeling)$|\\bwe(?: \\w+){1,3} (?:feel|feeling|felt)$|^were$"
+"morning evening ceiling building wedding pudding clothing shopping\n    offering meeting parking lighting heating bedding flooring roofing fencing bedding\n    thing something nothing anything everything king ring string spring wing sing bring swing\n    going being doing having making taking coming"
+"\n    act acting appear appearing arrive arriving become becoming come coming fall falling feel\n    feeling get getting go going grow growing keep keeping lie lying live living look looking\n    remain remaining rest resting rise rising run running seem seeming sit sitting sleep sleeping\n    sound sounding stand standing stay staying turn turning wait waiting walk walking work\n    working"
+"stomach tummy gut belly back leg legs arm arms head throat chest skin\neye eyes ear ears tooth teeth stomachs"
+"am is are was were be been being feel feels feeling felt still\nreally very so too pretty quite a bit little just now also always lately today tonight"
+"the a an my your his her their our this that these those\nanother every some any no"
+"this that these those every each"
+"after before since until when if and but so because though while\nthan then too also still now today tonight lately recently honestly about at in on of for to\nwith by from as like"
+"pooped"
+"im am is are was were be been being feel feels felt feeling\nget gets got gettin look looks looked seem seems seemed sound sounds sounded"
+"\\b(?:bad|crap|rubbish|rough|useless|hopeless|terrible|awful|lousy|poor|worse|worst)\\s+(?:at|with)\\b"
+"attack attacks episode episodes spell spells"
+("down")
+"for to on at"
+"a an bit little lot kind kinda sort so too very really quite pretty\n    just still always again now today totally honestly also either all more most less as\n    enough well"
+"am is are was were be been being feel feels feeling felt get gets\n    getting got seem seems seemed look looks looking sound sounds sounded"
+"feel feels feeling felt"
+"her his their your mum mom mother dad father son daughter husband\n    wife partner friend sister brother child kid boss neighbour neighbour's nan gran"
+"mum mom mother dad father son daughter husband wife partner\n    friend sister brother child kid boss neighbour nan gran"
+"^(?:he|she|they|him|them)\\b"
+"\\b(?:my|our|her|his|their|your|the|a|an)\\s+(?:\\w+'?s\\s+)?hearts?\\b"
+"\\b(?:i have|i've got|ive got|i got|i had)\\b[^.]{0,24}broken heart"
+("could be better", "could be better i suppose", "been better", "not so good", "not too good", "not so great", "not that good", "not that great", "so so")
+("i suppose", "suppose", "i guess", "guess", "ig", "i spose", "s'pose", "i gues")
+("ok", "okay", "fine", "alright", "all right", "good", "well", "grand", "not too shabby")
+"\n    im i am well yeh yeah yep oh ah eh hmm hm its it it's is honestly to be totally quite\n    thanks thank you ta tbh tbf lol ig i guess suppose today love mate and you you\n    honest really sure actually kinda sorta atm currently now very pretty\n"
+{"stresses": "anxious", "stressing": "anxious", "strains": "anxious", "straining": "anxious", "worries": "anxious", "worrying": "anxious", "worried": "anxious", "frets": "anxious", "fretting": "anxious", "drains": "tired", "draining": "tired", "drained": "tired", "tires": "tired", "tiring": "tired", "exhausts": "tired", "exhausting": "tired", "exhausted": "tired", "wears": "tired", "wearing": "tired", "wore": "tired", "worn": "tired", "annoys": "angry", "annoying": "angry", "annoyed": "angry", "irritates": "angry", "irritating": "angry", "irritated": "angry", "frustrates": "angry", "frustrating": "angry", "frustrated": "angry", "bugs": "angry", "bugging": "angry", "bugged": "angry", "bothers": "angry", "bothering": "angry", "bothered": "angry", "winds": "angry", "winding": "angry", "upsets": "sad", "upsetting": "sad", "depresses": "sad", "depressing": "sad", "depressed": "sad", "scares": "anxious", "scaring": "anxious", "scared": "anxious", "frightens": "anxious", "frightening": "anxious", "frightened": "anxious", "confuses": "confused", "confusing": "confused", "confused": "confused"}
+"so right really totally absolutely just always still all quite"
+"knee knees shoulder shoulders hip hips neck ankle\n    ankles wrist wrists hand hands finger fingers toe toes elbow elbows foot feet jaw tooth\n    teeth sinuses earache toothache headache migraine backache"
+"am is are was were be been being keep keeps kept get gets got\n    always every still just really totally so very all quite sometimes often daily"
+"\\b(?:im|i am|i feel|i felt)\\s+(?!not\\b|never\\b|no\\b)(?:(?:so|really|very|totally|proper|dead|well|quite|pretty|slightly|kinda|kind of|a bit|a little|a tad)\\s+)*([a-z]{4,})\\b"
+"of at in with about over by again today tonight now already too\n    as anymore stiff out"
+(("(?:stress|stresses|stressing|overwhelm|overwhelms|overwhelming|worry|worries|worrying|panic|panics|panicking)\\s+(?:me\\b|my head\\b)", "anxious"), ("(?:wear|wears|wearing|wore|tire|tires|tiring|exhaust|exhausts|exhausting|drain|drains|draining|kill|kills|killing|knacker|knackers|knackering)\\s+me\\b", "tired"), ("(?:get|gets|getting|got|bring|brings|bringing|brought)\\s+me\\s+(?:down|low)\\b", "sad"), ("(?:do|does|doing|done)\\s+my\\s+(?:head|brain|nut|swede)\\s+in\\b", "anxious"), ("(?:drive|drives|driving|drove)\\s+me\\s+(?:mad|crazy|nuts|mental|insane|up the wall|round the bend|round the twist)\\b", "angry"), ("(?:annoy|annoys|annoying|irritate|irritates|irritating|frustrate|frustrates|frustrating|bug|bugs|bugging|wind|winds|winding)\\s+me\\s+up\\b", "angry"))
+"\\b(?:lol|lmao|haha|hah|heh|jk|joking|kidding|honestly)\\b[\\s.!?]*$"
+"back neck knee knees feet foot leg legs arm arms hand hands shoulder shoulders hip hips ankle ankles wrist wrists elbow elbows joint joints muscle muscles tooth teeth jaw ear ears eye eyes head stomach chest ribs rib side spine sciatica period periods boob boobs tit tits throat shoulder-blade"
+"\\b(i'?m|i am)\\s+getting\\s+(worse)\\b"
+"\\bno\\s+better\\b"
+"\\b(?:no\\s+)?better\\s+off\\b|\\bworse\\s+off\\b"
+"\\b(?:cant|can\\s*not|couldnt|could\\s*not|dont|do\\s*not|didnt|did\\s*not|havent|have\\s*not|hasnt|has\\s*not|hadnt|had\\s*not|never|not)\\b[^.?!;]{0,40}?\\b(?:remember|remembered|felt|feel|feeling|been|be|was|were)\\b"
+"\\b(?:this|so|that|as)\\s+(?:happy|glad|pleased|excited|proud|relieved|good|great|well|content|calm|fine)\\b"
+"\\b(?:better|best)\\b"
+"about for with to in on"
+"this that these those it them"
+("what do you think of me", "what do you think about me", "what do you reckon of me", "what do you make of me", "do you like me", "do you love me", "do you care about me", "are you my friend", "are we friends", "am i your friend", "do you miss me", "would you miss me", "will you miss me", "do you hate me", "am i annoying you", "do you think about me", "do you think of me", "do you ever think about me", "are you annoyed with me", "do you like talking to me", "do you enjoy talking to me", "do you like chatting to me", "do you like me talking to you")
+("then", "though", "tho", "now", "honestly", "really", "lol", "haha", "tbh", "tbf", "ngl", "anyway", "still", "far", "so", "all", "at")
+("so", "ok", "okay", "oh", "yeah", "but", "well", "and", "honestly")
+"talk talking speak speaking chat chatting message messaging\n    text texting"
+"bot robot chatbot ai machine computer program human person"
+"then please pls anyway again"
+"from based located at out of exactly then now though really actually\n    please pls mate live living staying originally today currently"
+"\\b(?:how\\s+(?:do|should|would|can|might|to)\\s*(?:i|you|we)?|how\\s+to|what\\s+(?:do|should)\\s*(?:i|you|we)?)\\s*[^.?!]{0,20}?\\b(?:answer|say|reply|respond)\\b[^.?!]{0,40}?\\b(?:what|who|where|why|how|when|tell\\s+me|do\\s+you|are\\s+you|can\\s+you|your)\\b"
+"\\bhow\\s+long\\s+(?:can|could|may|might|will|would|do|does)\\s+(?:we|i|you|u|this)\\s+(?:[a-z]+\\s+){0,2}?(?:talk|chat|keep\\s+(?:going|talking|chatting)|carry\\s+on|go\\s+on)\\b|\\bhow\\s+long\\s+(?:have|has|do|does|did)\\s+(?:you|u)\\s+(?:got|have)\\b(?=\\s*(?:$|[.!?]|for\\s+(?:you|me|us|now|today)\\b|on\\s+you\\b|today\\b|now\\b|then\\b|and\\b|so\\b|to\\s+(?:talk|chat|keep\\s+going|carry\\s+on|go\\s+on)\\b)|\\s+left\\s*[.!?]?$)|\\bhow\\s+long\\s+(?:are|will)\\s+(?:you|u)\\s+(?:be\\s+)?(?:here|around|on)\\b|\\bhave\\s+(?:you|u)\\s+got\\s+(?:all\\s+day|time|much\\s+time)\\b|\\b(?:can|could|shall|should|may)\\s+we\\s+keep\\s+(?:talking|going|chatting|on)\\b|\\bdo\\s+(?:you|u)\\s+mind\\s+if\\s+i\\s+(?:keep|carry|ramble)\\b|\\bhow\\s+much\\s+time\\s+(?:have|has|do)\\s+(?:you|u|we)\\s+(?:got|have)\\b|\\bhow\\s+many\\s+(?:messages?|questions?|things)\\s+can\\s+i\\s+(?:send|ask|give)\\b|\\blimit\\s+(?:on|to)\\s+how\\s+long\\b[\\s\\S]{0,24}?\\b(?:talk|chat|go\\s+on|carry\\s+on|keep\\s+going)\\b"
+"\\bam i\\s+(?:boring\\s+(?:you|u)\\b|keeping\\s+(?:you|u)\\b|a\\s+bore\\b|boring\\b|(?:talking|talk|going\\s+on|rambling|wittering|waffling|droning)\\s+too\\s+much\\b|going\\s+on(?:\\s+(?:a\\s+bit|and\\s+on|too\\s+long|like\\s+this))?(?:\\s*[.!?]\\s*$|\\s*$)|rambling\\b|wittering\\b|waffling\\b|droning\\s+on\\b|wasting\\s+(?:your|ur)\\s+time\\b)|\\bis\\s+(?:this|it)\\s+(?:boring\\s+(?:you|u)\\b|boring\\b|dull\\b|too\\s+much\\s+detail\\b|going\\s+on\\s+a\\s+bit\\b)|\\bdo i\\s+(?:talk|go\\s+on|ramble|witter|waffle)\\s+too\\s+much\\b|\\bare (?:you|u)\\s+(?:bored\\s+(?:of|with)\\s+(?:me|us|this|it)\\b|sick\\s+of\\s+me\\b|fed\\s+up\\s+(?:of|with)\\s+me\\b|had\\s+enough\\s+of\\s+me\\b)|\\bdo you\\s+mind\\s+(?:me|my)\\s+(?:going\\s+on|talking|rambling|wittering)\\b|\\b(?:am i|are we|was i)\\s+wasting\\s+(?:your|ur)\\s+time\\b"
+"(?:(?:do|would)\\s+(?:you|u)\\s+want\\s+me\\s+to|(?:do|would)\\s+(?:you|u)\\s+like\\s+me\\s+to|(?:shall|should)\\s+i|(?:can|could)\\s+i)\\s+(?:stop|quit|shut\\s+up|leave\\s+it)(?:\\s+(?:now|then|talking|chatting|going\\s+on))?|(?:do|would)\\s+(?:you|u)\\s+(?:want|like)\\s+me\\s+to\\s+go(?:\\s+now)?"
+"so and but ok okay well now then sorry hmm erm um oh ah hey hi\nright alright just also btw honestly"
+"\nlow down rough tough hard heavy flat empty rubbish crap awful terrible horrible grim bad good\nfine better worse ok okay upset sad miserable unhappy disappointed gutted stressed anxious\nworried nervous scared frightened angry annoyed furious irritated frustrated bored tired\nexhausted knackered shattered drained wiped sleepy swamped overwhelmed snowed fed unwell\npoorly sick ill\nmad cross fuming livid seething raging irate miffed peeved riled\n"
+"\nday days week weeks month months year years night nights morning mornings evening weekend\nterm shift shifts sleep time times life mood work job school college uni class classes exam\nexams test deadline presentation interview head back leg legs arm arms hand hands shoulder\nshoulders knee knees foot feet ankle ankles neck chest stomach tummy hip hips throat eye eyes\near ears tooth teeth skin hair voice nerves body health\n"
+"\nhe she they him her them his hers their mum mom dad mother father son daughter kid kids baby\nbabies toddler toddlers child children infant newborn boy boys girl girls teenager teen lad\npartner husband wife boyfriend girlfriend friend friends brother sister family colleague boss\nneighbour neighbor uncle aunt cousin gran grandma grandad grandpa nan nana mate mates\ndog dogs puppy pup cat cats kitten doggy hamster rabbit rabbits guinea budgie parrot pet pets\n"
+"anxiety stress worry worries nerves mood depression grief sadness\nanger panic fear energy confidence motivation appetite sleep loneliness doubt\nhead brain mind memory concentration focus"
+"i im me us we myself ourselves nobody nothing everything things"
+"\nam is are was were be been being have has had having do does did feel feels feeling felt get\ngets getting got seem seems seemed look looks looked sound sounds sounded taste tastes tasted\na an the so very really quite pretty too bit little lot kind kinda touch just still always again now\n today honestly totally all as than and but then of at with about over on in for from by my your\nour their his its am i am not no never still even both either\nwill would shall should can could may might must wont cant cannot couldnt shouldnt wouldnt\nok okay right well cool sure yeah yep yes alright oh ah hmm hey hi so\n"
+("i")
+"of with about in at on"
+"since because when while until though although if after before whenever and but or yet"
+"\na an the bit little lot of kind kinda up down out off on at with about over in for from by my\nyour our their his its so very really quite pretty too just still always again now today\nhonestly totally all as than\n"
+"\nmorning afternoon evening night tonight noon midnight week weekend month year lately recently\nafterwards afterward yesterday tomorrow nowadays midweek\n"
+("to be honest", "if i am honest", "if im honest", "to be fair", "to tell the truth", "to be truthful", "to be blunt", "if anything", "i must say", "i suppose", "i guess")
+"tbh tbf ngl honestly though tho"
+"going go goes went want wants wanted need needs needed try tries\n    trying tried mean means meant promise promised learn learned learnt used rather hope hoping\n    hate hates love loves have has had like likes prefer plan planning"
+"down up out off in on"
+"ill"
+"flat"
+"low short"
+"on in of"
+"energy patience confidence motivation enthusiasm inspiration hope\n    sleep focus concentration attention steam willpower batteries charge ideas"
+"bit little lot kind sort very really so too pretty quite more most less\nas enough"
+"the a an my your our their his her its this that these those it them"
+"go goes going went gone walk walks walking walked wander wandering\n    head heads heading headed run runs running ran drive drives driving drove ride rides riding\n    rode cycle cycles cycling cycled pop pops popping popped come comes coming came hurry hurries\n    hurrying stumble stumbling jog jogs jogging climb climbing jump jumping fall falls falling\n    fell race racing rush rushing dash dashing nip nipping shuffle shuffling off"
+"week weeks month months year years morning mornings\n    afternoon evenings evening night nights weekend weekends time times term terms day days\n    while bit moment minute minutes hour hours"
+"turn turns turned turning keep keeps kept keeping put puts putting set\nsets setting hold holds holding let lets letting shut shuts shutting slow slows slowing calm\ncalms calming take takes taking bring brings bringing"
+"am is are was were be been being feel feels feeling felt get gets getting\ngot seem seems look looks sound sounds still very really quite pretty so too bit little a"
+"one two three four five six seven eight nine ten eleven twelve"
+"funeral christening wake christmas easter birthday wedding anniversary\nexam exams interview scan operation surgery birth labour induction move housewarming holiday\nholidays honeymoon funeral term semester deadline appraisal review probation"
+("that", "which", "who")
+"am is are was were"
+"so and but yet or then as well too also just same here yes\nme i we us im m"
+"\nfamily families kid kids child children son daughter mum mom mother father dad daddy parents\nparent brother brothers sister sisters sibling siblings gran grans grandma grandmas grandad\ngrandads grandpa grandparents grandparent uncle uncles aunt aunts auntie aunties cousin cousins\nniece nephews relatives relative partner husband wife girlfriend boyfriend friends friend\nhome house flat apartment town hometown address pets pet dog dogs cat cats kitten puppy hamster\nrabbit budgie garden\njob jobs work boss manager managers employer colleague colleagues coworker coworkers wages wage\nsalary paycheck pay paid money bank account mortgage bills rent\nbody face hands feet hair\nbirthday age born\nname nickname\ncar cars\n"
+"\na an any some the your you u ur yourself yours own much many really actually ever then now\nyet already also too about of for at in on like and or there both coming come came best\n"
+"\n    (?: (?:do|does|did)\\s+(?:you|u|ya)\\s+(?:have|has|got|get|own|need|want)\n      | (?:have|has)\\s+(?:you|u|ya)\\s+got\n      | (?:what|whats|what's|who|whos|who's|whose|which|how)\\s+\n        (?:is|are|was|were|s|does|do)?\\s*(?:your|ur)\n      | (?:are|is|was|were)\\s+(?:you|u)\\s+(?:a|an)\n      # \"were your mum and dad there\", \"was your brother there too\", \"are your parents\n      # coming\": the thing asked about is the bot's own family, said from the front with no\n      # \"do you have\" in it. Read as an ordinary question it reached the search hedge - \"I\n      # don't know enough to answer that honestly\" to somebody asking whether the bot's mum\n      # was at a party - when the bot knows the answer perfectly well: no family at all. The\n      # rest-gate below still has to pass, so \"is your shop open\" and \"were your prices\n      # online\" name something outside the bot's own life and are left alone.\n      | (?:are|is|was|were)\\s+(?:your|ur)\n    )\\s*\n"
+"\n    ^\\s*(?:so\\s+|ok\\s+|okay\\s+|ah\\s+|oh\\s+|and\\s+|but\\s+)*\n    (?: how\\s+(?:long|many\\s+years)\n      | how\\s+old\n      | since\\s+when\n    )\n    \\s+(?:have|has|did)\\s+(?:you|u|ya)\\s+(?:been|be|start|started|go|going|got|get)\n    \\b\n"
+"\ngoing around round about here there online alive running working doing this that it stuff\nthings talking chatting answering people folks folk to with us in on at now\n"
+"\n    ^\\s*(?:so\\s+|ok\\s+|okay\\s+|ah\\s+|oh\\s+|and\\s+|but\\s+)*\n    (?: when\\s+did\\s+you\\s+(?:start|begin|first\\s+start)\n      | when\\s+were\\s+you\\s+(?:made|built|started|made\\s+up)\n      | how\\s+long\\s+ago\\s+did\\s+you\\s+(?:start|begin)\n    )\n    \\b\n"
+"\ngoing out this that it stuff then today now here online working answering helping\n"
+"\ntalk talked talking speaks spoke spoken speaking chat chatted chatting answer answered\nanswering ask asked asking help helped helping heard listening sent send messages messaged\nmet meet meets\n"
+"\npeople person persons conversation conversations chat chats message messages question questions\nfolk folks\n"
+"so and but then also"
+"have has had having"
+"\nchat chats conversation conversations talk talks discussion discussions catch-up\n"
+"\nyou u ya yourself people person folk folks anyone anybody somebody someone everybody everyone\nthey customers users guests strangers visitors readers\n"
+"\nhave has had having do does did done been being be is are was were ever already just really\nalso still not never once yet actually even only so far before since\n"
+"^(?:(?:and|so|but|oh|well|ok|okay|right|hey|hi|yeah|actually|\nhonestly|just)\\s+)*(?:have|has|did|were|was)\\s+(?:you|u|ya)\\s+(?:ever|once)\\b"
+"\nbeen be being was were had have got get went gone go going done do did seen see saw felt feel\ntried try made make met meet ate eaten eat drank drunk smoked ridden rode driven drove worn wore\nlived live cry cried laugh laughed hurt love loved hate hated kiss kissed miss missed win won lose\nlost give gave given giving keep kept run ran swim swam cook cooked\nup down through ill sick unwell happy sad tired lonely scared frightened angry upset worried\nglad proud bored excited drunk lost\nday days night nights week weeks month months year years time times life lived world holiday\nholidays\nthing things something anything nothing one ones kind sort bit lot lots\nit them that this these those there before once ever really actually\nmyself yourself\n"
+"\nmy our me us mine ours happen happens happened occurring seems broken broke leaking dripping noisy\n"
+"family families kid kids child children son daughter mum mom mother father dad\n    daddy parents parent brother brothers sister sisters sibling siblings gran grans grandma\n    grandmas grandad grandads grandpa grandparents grandparent uncle uncles aunt aunts auntie\n    aunties cousin cousins niece nephews relatives relative partner husband wife girlfriend\n    boyfriend"
+"\\b(?:(?:was|were|are|is)\\s+(?:your|ur|yours)\\s+(?:"
+")|(?:do|does|did|have|has)\\s+(?:your|ur)\\s+(?:"
+"))\\b"
+"\\b(?:(?:what|how)\\s+about|and)\\s+(?:your|ur)\\s+(?:"
+")(?:\\s+(?:too|then|either|as\\s+well))?\\s*[?.!]*$"
+"\\b(?:how|what)\\s+many\\s+\\w+(?:\\s+\\w+)?\\s+(?:have|has|do|does)\\s+(?:you|u|ya)\\b"
+"\\b(?:what|whats|what's)\\b.*\\blike\\s+being\\s+(?:you|u|ya)\\b"
+"and"
+"boy girl son daughter child kid baby man woman\n    brother sister mum mom dad mother father friend wife husband partner"
+"learn learns learnt learned learning remember remembers\n    remembered recall recalls forget forgets pick picks take takes keep keeps"
+"have has had having got gets getting want wants wanted expecting\n    trying planning"
+"boy girl son daughter child kid kids baby babies twins"
+"your my our his her their"
+"made make makes making created create built build built trained programmed program designed wrote written"
+"^\\W*(?:(?:and|but|so|ok|okay|right|now|then|wait)[,. ]+)*(?:what|which|when|where)\\b[^.?!]*?\\bi\\b[^.?!]*?\\b(?:said|say|told|tell|mentioned|mention|asked|ask)\\b"
+"aw aww ah ahh oh ohh ooh awe ha haha um umm er hmm"
+"card cards letter letters message messages note notes mail\n    email emails text texts speech poem poem story banner sign tag tags gift gifts present\n    presents cake wine chocolates flowers box bag"
+"hurt hurts hurting hurt ache aches aching pain painful sore agony\n    worse worst not never wont cant cannot dont doesnt didnt isnt arent wasnt weren kept\n    killing killed\n    keeps stopped stops broken broke breaks leaking leaks leak stuck died dead die rash\n    swollen bleeding bled sick unwell slow noisy noise smells burning stings itches\n    problem problems wrong stuck rubbish awful terrible worried worrying scared"
+"\n    \\b(?:\n        (?!cache\\b)\\w*ache | fever(?:ish)? | cough(?:ing)? | dizzy | nauseous? | vomit(?:ing)?\n      | shiver(?:s|ing|y)? | chills | dehydrat\\w+\n      | (?:have|has|had|got|gotten|running|caught|catch|my|his|her|their|your)\n        \\s+(?:an?\\s+)?(?:high\\s+|slight\\s+|bit\\s+of\\s+a\\s+|touch\\s+of\\s+a\\s+)?temperature\n    )\\b\n"
+"blog article post page site website video photo picture recipe thread\n    comment question quiz idea story podcast episode book film answer deal bargain\n    mind"
+"across upon into through by away past"
+"fallen fainted"
+"fell fall falls falling tripped tripping slipped slipping\n    stumbled stumbling collapsed collapse"
+"there again all folks friends everyone everybody guys you your\n    mate quick question hope hopes hoping doing day today going well good thanks thank then\n    too also just so how are is it things up sup life ok okay alright fine here back"
+(("my", "name", "is"), ("the", "name", "is"), ("i", "am"), ("im"), ("call", "me"), ("this", "is"), ("its"))
+"then ok okay right well so all everyone everybody guys folks mates\n    now for to soon later tomorrow tonight night good xx xxx love hun"
+("sleep well", "sleep tight", "sleep good", "sweet dreams", "rest well", "night night")
+("called", "named", "name", "names")
+("that helps", "this helps", "that really helps", "this really helps", "that helps a lot", "that helps loads", "that helps so much", "that helped", "this helped", "that really helped", "this really helped", "that helped a lot", "that helped loads", "that helped so much", "thats helpful", "that is helpful", "that was helpful", "this is helpful", "this was helpful")
+"ok okay yeah yep yes ah oh right cool so"
+"actually tbh honestly really though tho anyway now then\n    mind cheers thanks"
+("to be honest", "to be fair", "if im honest", "if i am honest", "in all honesty", "to tell the truth")
+"that this it they them those these which"
+"better best glad happy pleased relieved easier lighter improved gone\n    tried try trying worked works"
+"you your yours u ya"
+"perfect great brilliant lovely delicious gorgeous superb spot amazing\n    excellent wonderful nice good marvellous marvelous fantastic smashing"
+"loved love loves liked like likes enjoyed enjoy enjoys adored\n    devoured demolished wolfed"
+"\\b(?:went|gone)\\s+down\\s+(?:well|a\\s+treat|great|nicely)\\b"
+"but though although except however"
+"cleared restarted rebooted reinstalled uninstalled deleted removed\n    emptied cleaned washed rinsed changed swapped reset updated charged plugged poured soaked\n    drained defrosted tried gave followed did put set"
+"put set did gave changed"
+"wrong mistake error errors failed fails broken broke wont cant\n    stopped worse nothing none no not still again"
+"\n    \\b(?:i'?m|im|i\\s+am|we'?re|were|we\\s+are)\\s+(?:off|away|going|turning\\s+in|heading)\\b\n    | \\b(?:good\\s*night|goodnight|bedtime|off\\s+to\\s+bed|turning\\s+in)\\b\n    | \\bnothing\\s+(?:else|more|left)\\b | \\bnothing\\s+to\\s+do\\b\n    "
+"it that this these those all so much very quite a an lot bit really\n    pretty good great fine nice cool ok okay lovely brilliant magic perfect spot better best\n    well helps helped works worked working doing do does is was been am are you your not no\n    too to and now enough still same here there just also then\n    love loved loving like liked liking righto alright ace grand decent pleased glad happy\n    kind kindest thoughtful generous sweet\n    one ones of"
+"bad half wrong shabby"
+"too that so very much all quite a an to even really feeling"
+"oh ah aha aah ahh ohh ooh aw aww mm mmm"
+"love mate pet hun duck sunshine hen flower chuck dear pal buddy\n    babes shug lovey"
+"\n    \\b(?:can|could|may|might)\\s+i\\s+ask\\s+(?:you\\s+)?(?:something|somethin|a\\s+question|one\\s+thing|advice|for\\s+advice|your\\s+advice)\\b\n  | \\b(?:i|ive)?\\s*(?:have|got|has)\\s+(?:a\\s+|one\\s+|quick\\s+)?question\\b\n  | \\bquick\\s+question\\b\n  | \\b(?:i|we)\\s+(?:need|want|would\\s+like|could\\s+use)\\s+(?:(?:some|a\\s+bit\\s+of)\\s+)?(?:your\\s+)?advice\\b\n  | \\b(?:can|could|would|will)\\s+you\\s+help\\s+me\\s+(?:with\\s+something|with\\s+a\\s+thing|with\\s+one\\s+thing|out\\s+with\\s+something)\\b\n  | \\bmind\\s+if\\s+i\\s+ask\\s+(?:you\\s+)?(?:something|a\\s+question)\\b\n  | \\bi\\s+(?:want|need)\\s+to\\s+ask\\s+you\\s+(?:something|a\\s+question)\\b\n"
+"can could may might i ask you something somethin a one thing\n    question quick have got has ive we need want would like use some bit of for your advice\n    help me with out will to if mind is it"
+"(?:vent|rant|moan|whinge|grumble|offload|unload)"
+"(?:\\s+(?:a\\s+bit|a\\s+minute|a\\s+sec|a\\s+moment|one\\s+thing|for\\s+a\\s+minute|for\\s+a\\s+bit|about\\s+something|about\\s+it|about\\s+this|to\\s+you|to\\s+someone|on\\s+you|here|first))*"
+"(?:(?:can|could|may)\\s+(?:i|we)|do\\s+you\\s+mind\\s+if\\s+i|would\\s+you\\s+mind\\s+if\\s+i|is\\s+it\\s+ok\\s+if\\s+i|is\\s+it\\s+okay\\s+if\\s+i)"
+"(?:i\\s+|we\\s+)?(?:just\\s+|really\\s+|honestly\\s+|properly\\s+)?(?:am\\s+|are\\s+)?(?:(?:want|wanna|need|have|got|gotta|planning|going|gonna)\\s+)?(?:to\\s+)?"
+"(?:can|could|may)\\s+(?:i|we)\\s+(?:just\\s+)?(?:have\\s+a\\s+)?"
+"(?:i\\s+|we\\s+)?(?:just\\s+)?(?:am\\s+|are\\s+)?(?:going\\s+to\\s+|gonna\\s+)?(?:(?:want|wanna|need|have|got|gotta)\\s+(?:to\\s+)?)?(?:have\\s+)?a\\s+(?:proper\\s+|good\\s+|quick\\s+|little\\s+)?(?:vent|rant|moan|whinge|grumble)"
+"(?:i\\s+)?(?:just\\s+)?(?:(?:want|wanna|need|have|got|gotta)\\s+(?:to\\s+)?|(?:can|could|may)\\s+i\\s+|let\\s+me\\s+)(?:get\\s+)?(?:something|somethin|this|it)\\s+off\\s+my\\s+chest"
+"(?:i\\s+|we\\s+)?(?:just\\s+|really\\s+)?(?:am\\s+|are\\s+)?(?:(?:want|wanna|need|have|got|gotta|going)\\s+(?:to\\s+)?|(?:can|could|may)\\s+(?:i|we)\\s+)talk"
+"(?:i\\s+)?(?:need|want|would\\s+like)\\s+(?:someone|somebody|anyone|anybody)\\s+to\\s+talk\\s+to"
+"(?:can|could|may)\\s+i\\s+(?:have\\s+a\\s+word)"
+"(?:i\\s+)?(?:need|want)\\s+a\\s+word"
+"\\s+(?:run|bounce|try|talk\\s+through)\\s+(?:something|somethin|this|that|it|an?\\s+idea|one\\s+thing|a\\s+couple\\s+of\\s+things|a\\s+few\\s+things|some\\s+ideas?)\\s+(?:by|past|off)\\s+you"
+"\\s+(?:pick\\s+your\\s+brains?|bend\\s+your\\s+ear)"
+"\\s+(?:tell\\s+you\\s+what\\s+happened|share\\s+(?:something|this|it)\\s+with\\s+you|have\\s+a\\s+second\\s+opinion|get\\s+a\\s+second\\s+opinion)"
+"right ok okay so look well honestly listen alright now then"
+(("to", "be", "honest"), ("if", "that", "is", "ok"), ("if", "thats", "ok"), ("now"), ("please"), ("then"), ("thanks"), ("right"), ("actually"), ("quickly"), ("quick"), ("mate"))
+"will wont would gonna going sall ill il id weve well lets let"
+"try give go see have take"
+"i we"
+("give it a go", "give it a try", "give that a go", "give that a try", "give it a shot", "have a go", "have a try", "give it a whirl", "try that", "try it", "try this")
+("let you know", "sounds like a plan")
+"might could may"
+("do that", "do it", "go for it", "ring them", "call them")
+("worth a try", "worth a go", "worth trying", "worth a shot", "cant hurt", "cannot hurt", "no harm in", "nothing to lose")
+"maybe probably suppose guess honestly"
+("i suppose", "i guess", "i think", "i reckon")
+"it its that this there"
+"you u ya your yourself yall"
+"anyone anybody somebody someone everyone everybody any1 some1\n    every1 evry1 no1"
+"anyone anybody any1"
+"where if how what which whether why who whom whose\n    a an any some"
+"know knows knew got have has had recommend recommends\n    suggest suggests tried try seen see use uses found find want wants need needs"
+"ideas idea thoughts thought advice tips tip suggestions suggestion\n    recommendations recommendation help pointers"
+"any some more your please a quick few"
+"thanks thank you ta cheers hi hello hey morning evening goodnight ok\n    okay right so well and but oh ah hmm um yeah yes no anyway alright lol haha lmao"
+"since because cos cause and but so if when while although\n    though as then also plus or with for to of in on at by from that it its this these those\n    there here neither nor either both too same me"
+"^(?: (?:and |but |oh |well |so |ok |okay |right |no )?(?:never mind|nevermind|i mean|i meant|you know what i mean|i dunno|dunno|not sure|no idea|honestly|sorry|one more thing|one thing|another thing|quick one|back to \\w+(?: \\w+){0,2}|of course|fair enough|me too|same here|no worries|anyway|just wondering|just asking|quick question|random question|random one|hi|hey|hello|hiya|good question)\\b(?: .{0,12})?)+$"
+"^(?:(?:hi|hiya|hey|hello|morning|evening|ok|okay|right|well|also|i mean|i meant|honestly|sorry|cheers|thanks|thank you|no worries|quick one|quick question|random question|random one|one more thing|another thing|just wondering|just asking|lol|haha|lmao|anyway|bit of a random one|bit random|random one|and|but|so)(?:[\\s,.-]+|$))+"
+"any some few got get need needs needed wanted looking look for\n    share send give me us please pls thanks thank you tips tip hints hint pointers pointer\n    advice a an the and or to on about this that it is are do have has i u my"
+"q qs question questions query queries"
+"ask asks asked asking"
+"about abt bout re regarding on with something anything"
+"a an and another ask asked asking but can could daft got have has\n    hey hi i ive just little may mind need one please pls quick random silly small sorry stupid\n    wanna want we would will"
+"asked told answered repeated mentioned"
+"what why how when where who which whose whether"
+"can could may might want wants wanted wanna need needs needed"
+"am is are was were im be been being just only still actually ever also\n    always"
+"you u something somethin anyone anybody"
+"give gives gave send sends sent throw throws threw chuck chucks\n    hit hits fire fires read reads bring brings brought pass passes offer offers ask asks quiz\n    quizzes test tests"
+"me us"
+"knowledge trivia quiz quizzes iq memory brain"
+"please pls plz kindly just maybe perhaps ok okay so and then now\n    also quick quickly"
+"can could will would should"
+"you u ya"
+"you u ya ur dya"
+"think reckon guess recommend suggest mind"
+"i we us ill im id it its that this these those she he they them\nthere my your our their should can could will would shall is are was were do does did if\nwhether what when where who which why how any anything something someone"
+"word words luck idea ideas chance chances\n    joy sign signs hint hints intel new else"
+"on about with from of for regarding concerning re"
+("idea", "ideas")
+"know knows knew recommend recommends suggest suggests\n    found find"
+("best", "better")
+("feel", "feels", "feeling", "felt", "do", "does", "did", "doing", "done", "get", "gets", "getting", "got", "look", "looks", "looking", "seem", "seems", "am", "is", "are", "was", "were", "be", "being", "been", "much", "any", "lot", "sleep", "sleeping", "slept", "eat", "eating", "ate", "cope", "coping", "manage", "managing")
+("thanks", "thank", "today", "tomorrow", "yesterday", "now", "tonight", "though", "again", "yet", "already", "honestly", "actually", "here", "since", "after")
+"\n    friend friends friend's friends' mate mates mate's pal pals man men woman women half buddy\n    bud fella lad matey mother father sister brother son daughter partner wife husband\n    wishes regards\n"
+"boss bosses manager managers colleague colleagues\n                      neighbour neighbours neighbor neighbors teacher teachers doctor\n                      doctors gp dentist dentist's"
+("my", "our", "his", "her", "your", "their", "me")
+"(?:\\s+or\\s+|\\bbetter than\\b|\\binstead of\\b|\\bversus\\b|\\bvs\\b)"
+("how about you", "what about you", "how about yourself", "what about yourself", "and you", "and yourself", "you yourself", "what about u", "how about u", "how about yours", "what about yours", "and yours")
+("so", "ok", "okay", "oh", "yeah", "but", "well")
+("then", "though", "now", "anyway", "huh", "eh")
+{"bout": "about"}
+"\n    how what whats is are was were am be been r u ya you your yours yourself yourselves the\n    things everything life day days week weekend evening morning night\n    going doing doin do been getting keeping saying say much\n    today tonight then now lately anyway mate love friend\n    all alright ok okay good fine well too so it have has having\n"
+"you u ya your yours yourself yourselves things everything\n    life day days week weekend evening morning night"
+"ok okay alright good fine well"
+"with about to for if when on at in"
+"you u ya your yours yourself yourselves"
+"what are is r you u ya saying say sayin then now there\n    mate all"
+"i me my mine you your yours he him his she her hers it its we us our\n    ours they them their theirs this that these those there here what who which whose\n    all any anything everything something nothing none both each either neither another\n    such same very quite too so just still even only also always never ever really pretty\n    probably maybe perhaps definitely certainly nearly almost exactly absolutely totally\n    completely obviously clearly simply possibly surely indeed actually basically honestly\n    literally truly about around much many more most less least enough not no yes yeah ok\n    okay right\n    is are was were am be been being do does did done have has had having can could will\n    would shall should may might must need ought feel feels felt look looks looked seem\n    seems seemed sound sounds sounded taste tastes tasted smell smells smelled get gets got\n    gotten go goes went gone keep keeps kept turn turns turned make makes made put puts set\n    sets work works worked\n    off on out up down in back over through round around at\n    fine ok okay alright good better worse ready done sorted"
+("right", "innit")
+"day days dinner lunch breakfast tea supper later soon\n    next"
+"one two three four five six seven eight nine ten eleven twelve\n    half"
+"should shouldnt shall can cant could couldnt will wont would wouldnt\n    may might must ought needs need gets said says told tells"
+("day", "weekend", "week", "evening", "morning", "night")
+("(?:how|what) about (?:your|ur) (?:{day})(?: (?:been|going|gone|so far))?", "(?:how|what) about yours", "and (?:your|ur) (?:{day})(?: (?:been|going|gone|so far))?", "and yours", "(?:how|what)(?:s|'s| is| was| are| were) (?:your|ur) (?:{day})(?: (?:been|going|gone|good|ok|okay|fine|busy|alright|so far))?", "(?:was|were|is|are|did) (?:your|ur) (?:{day})(?: (?:good|ok|okay|fine|busy|alright|nice))?", "(?:did|have|had) you have a (?:good|nice|ok|okay|busy|long|lovely|great) (?:{day})", "hope (?:you had|youre having|you are having) a (?:good|nice|lovely|great|ok|okay) (?:{day})")
+"anything something nothing owt"
+"\\b(?:how|what)\\b[^.]{0,24}?\\b(?:spend|spends|spending|fill|fills|filling|use|uses)\\b[^.]{0,20}?\\b(?:your|you)\\b[^.]{0,16}\\b(?:time|day|days|evening|evenings|hours?|life|nights?)\\b|\\b(?:what do|what does)\\s+you\\s+do\\s+(?:all\\s+)?(?:day|with your|during the|in the)\\b"
+"tonight tomorrow today later weekend weekends morning afternoon\n    evening night now soon week"
+"busy free"
+"i im id ive me my mine we us our"
+"up doing much keeps keeping"
+"what whats wats"
+"later tomorrow morning afternoon evening night weekend weekends\n    week weekdays this these days coming soon next"
+"watcha whatcha wotcha watchu whatchu watchya whatchya"
+"what whats wats is keeps keeping you u ya busy so then mate\n    today tonight now lately these days though anyway"
+"what whats is was has have u you ya your yours with in on going\n    happening been new anything something nothing else tell me us mate pal friend hey hi hello\n    so and now then lately world side day days weekend week"
+"new going happening been"
+"tonight tomorrow later next saturday sunday monday tuesday\n    wednesday thursday friday"
+"a an the all any some your his her their our my that this these\n    those lot lots loads much very so really again both few bit kind sort great good helpful\n    useful nice lovely brilliant ever indeed awfully terribly truly too help support"
+["and", "plus", ",", "&"]
+"any some what how which more another"
+"tips hints pointers tip hint pointer"
+"\\b\\d{1,2}(?:st|nd|rd|th)\\b|\\b\\d{1,2}\\s+(?:of\\s+)?(?:january|february|march|april|may|june|july|august|september|october|november|december)\\b|\\b(?:january|february|march|april|may|june|july|august|september|october|november|december)\\s+\\d{1,2}\\b"
+"in at near around from to"
+"i me my mine we our us myself your you it its he she they\n    there here that this"
+"is are was were am be been being have has had do does did done go goes\n    going went gone plan planning planned visit visiting visited stay staying live living work\n    working like love hate want need get got take took make made book booked fly flying drive\n    driving rent rented see saw seen eat ate eaten drink drank cook cooked watch watched play\n    played read come came coming think thought know knew say said tell told try tried start\n    started stop stopped leave left move moved should would could will can may might must"
+"do give get go try keep sort call tell know feel be been have wait\n    stop start find leave come put use take see say think love like want"
+("is", "are", "was", "were", "am", "be", "been", "being")
+("is", "are", "am", "be", "been", "being")
+"was were been had has have"
+"^\\W*(?:i\\s*m|im|i am|i\\s*ve|ive|i have|we\\s*re|were|we are|i\\s+got|we\\s+got)\\s+(?:really\\s+|so\\s+|very\\s+much\\s+|very\\s+|well\\s+|quite\\s+|now\\s+|also\\s+|totally\\s+|still\\s+)?(?:(?:getting|got|started)\\s+(?:back\\s+)?|back\\s+)?(?:into|in to)\\s+(?P<thing>[a-z' -]+?)\\s*[.!]*$"
+"not a an the this that these those some any my our his her their your\n    him her them us me you it fight fights argument arguments row rows trouble debt debts\n    hospital bed prison it him"
+"\\s+(?:at the moment|right now|now|these days|lately|recently|a lot|lots|again|too|as well|also|on\\s+(?:mon|tues|wednes|thurs|fri|satur|sun)days?|every\\s+(?:day|week|weekend|morning|evening|night|mon|tues|wednes|thurs|fri|satur|sun)days?|at\\s+the\\s+weekend|after\\s+work|in\\s+the\\s+evenings?)$"
+"\\b(?:got|getting|started)\\s+(?:back\\s+)?into\\b"
+"\\bback\\s+into\\b"
+"which who whom whose that"
+"sorry please oh ah well right yes no yeah yep nope hmm and so but also just"
+"anyone someone everyone nobody anybody somebody one"
+"not no never neither nor hardly barely cannot cant dont doesnt didnt\n    isnt arent wasnt werent wont wouldnt shouldnt couldnt aint nothing"
+"really very so too much quite pretty true honestly actually\n    totally completely absolutely seriously still even at all bit little kind sort feeling\n    feel felt a an the"
+"in at on for under any more most all about much\n    having had havent been being be am is are was were got get getting a an the"
+")\\b(?:\\s+(?:"
+")){0,4}\\s*$"
+"\nteacher teachers head headteacher headmaster headmistress school nursery college tutor lecturer\nboss manager supervisor employer hr payroll council housing landlord lettings letting agency\ndwp benefits tax hmrc bank gp doctor surgery dentist hospital consultant midwife police\nprobation court solicitor immigration ofsted office\n"
+("social services", "health visitor", "home office", "tax office", "job centre", "jobcentre", "letting agent", "letting agents", "the council", "the school", "the office", "the bank", "the head")
+("a word", "a quick word", "to see", "to talk", "a chat", "a meeting", "to meet", "to discuss", "to speak", "to come in", "asked me in", "called me in", "for a chat", "an appointment", "to interview")
+("written to me", "wrote to me", "sent me a letter", "sent a letter", "a letter from", "letter arrived", "letter came", "in writing")
+"got received had came come arrives arrived"
+"need needs wanted want wants asked ask asking sent send\n    sending wrote write writing expecting waiting chase chased requested requesting\n    wanting"
+"my his her their our"
+"letter letters note email reply"
+("rang me", "phoned me", "called me", "left a message", "rang about", "phoned about", "called about", "rang the house")
+"back today yesterday tonight morning afternoon evening\n    earlier already just then"
+"said says told tells explained apologised apologized asked confirmed"
+("want", "wants", "wanted", "needs", "needed", "asked", "asking", "would like", "requested", "told me")
+"written wrote rang phoned called sent\n    letter message"
+"not hasnt havent didnt doesnt dont wont never no still yet"
+"stomach stomachs tummy tummies belly bellies gut guts bowel bowels\n    insides"
+"upset"
+"you yourself u urself ya"
+"and about"
+("what", "how")
+"me us him her them i we my our your"
+"thanks cheers ta ok okay alright fine good great well grand sound\n    chill brill mint content lovely nice brilliant wonderful perfect amazing fantastic happy glad\n    relaxed calm not bad tired rough meh shattered knackered wrecked awful terrible so very\n    really doing feeling mate man\n    complain same always\n    working work busy off home out just finishing finishing up sorted done"
+"\\bfor\\s+(?:my|our)\\s+([a-z'\\u2019-]+)"
+"joke nightmare disaster shambles mess farce ripoff con\n    circus zoo mockery sham travesty letdown disappointment pain drag headache minefield\n    slog waste fiasco scandal pantomime horror"
+"is are was were am be being been becomes became"
+"a an the total complete absolute utter right proper real massive\n    huge bloody bit of on one big fat"
+"useless pointless hopeless rubbish crap shit shite garbage\n    trash pathetic"
+"it that this there he she they we i you"
+"what which who whom whose how why when where whatever whoever\n    whichever whenever wherever"
+"week weekend day month year morning evening night afternoon term\n    shift holiday trip time"
+"best better cheapest cheaper good great nice decent place places way ways\n    time times thing things option options spot spots area areas"
+"\\bto\\s+[a-z]+"
+"is are was were am im i'm its it's be been"
+"the a an any some and also best better cheapest cheaper good great\n    nice decent"
+"best better cheapest cheaper good great nice decent"
+"\\b(?:every (?:day|week|month|morning|evening|afternoon|night|weekend|other day)|every (?:mon|tues|wednes|thurs|fri|satur|sun)day|each (?:day|week|morning|evening)|most (?:days|weeks|mornings|evenings)|(?:once|twice|three times|four times|a few times) a (?:day|week|month)|on (?:a|an) (?:monday|tuesday|wednesday|thursday|friday|saturday|sunday)|at the weekend)\\b"
+"\\b(?:pain|pains|\\w*ache|\\w*aches|aching|hurts?|hurting|sore|sick|ill|unwell|worse|worst|worried|anxious|panic|cry|crying|cried|shout|shouting|shouted|argue|arguing|fight|fighting|bleed|bleeding|blood|swollen|rash|fever|cough|coughing|vomit|vomiting|dizzy|numb|sneeze|sneezing|stopped|stopping|wont stop|won't stop|leak|leaking|broken|broke|craving|crave)\\b"
+"\\b(?:used to|didn'?t use to|would (?:always |often )?\\w+|back then|years ago|in those days)\\b"
+"^\\s*(?:and\\s+|so\\s+|well\\s+|oh\\s+)?(?:i|i(?:'m|ve|d)|we|we(?:'re|ve))\\b"
+"\\b(?:(?:i|we|im|i'm|we're|were)\\s+)?(?:am|are|'m|'re|was|were)?\\s*(?:on|back on|working|work|doing|do)\\s+(?:the\\s+)?(?:lates|late shifts?)\\b|\\bon (?:the )?lates\\b|\\blates (?:all|this|next|every|for)\\b|\\blate shifts?\\b"
+"\\b(?:(?:i|we|im|i'm|we're|were)\\s+)?(?:am|are|'m|'re|was|were)?\\s*(?:on|back on|working|work|doing|do)\\s+(?:the\\s+)?(?:earlies|early shifts?)\\b|\\bon (?:the )?earlies\\b|\\bearlies (?:all|this|next|every|for)\\b|\\bearly shifts?\\b"
+"\\b(?:night shifts?|on nights|work(?:ing)? nights|nights this week)\\b"
+"\\b(?:said|says|say|told|tells|tell|reckons?|reckoned|thinks?|thought|suggests?|suggested|recommends?|recommended|advises?|advised|insists?|insisted|keeps? (?:saying|telling me)|wants? me to|wanted me to|nagged? me to|pushing me to|going on at me to)\\b"
+"\\b(?:i|we) (?:should|shouldnt|shouldn't|ought|need|needed|have) (?:to )?|\\b(?:told|asked|tells|asks|wants?|wanted|nagged|pushing|pushed) me to\\b|\\b(?:i would|id|i'd) (?:like|love|rather|be better|better off)\\b"
+"\\b(?:was|were|am|im|been|be|got) told to\\b"
+"\\b(?:shouldnt|shouldn't|should not|ought not|dont bother|don't bother|no point in|not worth (?:it|the|bothering)|wait and see|sit tight|hold off|hang on|leave it for now|think about it)\\b"
+"\\b(?:my|the|a|an|our|his|her|their) (?:[\\w'-]+ ){0,2}?(?:mate|friend|mum|mom|mam|mother|dad|father|sister|brother|wife|husband|partner|son|daughter|gran|nan|grandma|grandad|neighbour|neighbor|colleague|coworker|boss|manager|doctor|gp|nurse|physio|physiotherapist|consultant|surgeon|midwife|dentist|pharmacist|therapist|counsellor|counselor|trainer|coach|teacher|tutor|landlord|lads|girls|bloke|fella|chap|someone|somebody)\\b"
+"\\b(?:everyone|everybody|people|they|he|she)\\b"
+"\\b(?:in|into|at)\\s+(?:a|the)\\s+(?:care\\s+|nursing\\s+|residential\\s+)?home\\b"
+"\\b(?:work|works|working|worked|stay|staying)\\s+from\\s+home\\b|\\bhome\\s+(?:town|office|made|birth|baked)\\b"
+"nan nana mam mammy mate mates grannie grandaddy mother-in-law\n    father-in-law sister-in-law brother-in-law son-in-law daughter-in-law"
+"\\b(?:moved|moves|moving|went|goes|gone|going|put|puts|putting|decided|decision|agreed|arranged|sorted)\\b"
+"\\b(?:visit|visits|visiting|visited|see|seeing|saw|bring|brings|bringing|brought|take her|take him|take them)\\b"
+"\\b(?:guilt|guilty|selfish|should have|shouldve|my fault|blame|couldnt cope|could not cope|no choice|heartbroken|awful)\\b"
+"\\b(?:what|anything|something|whats|should i|shall i|can i|could i|do i|did i|is there anything)\\b"
+"\\b(?:bring|brings|bringing|take|takes|taking)\\b"
+"\\b(?:her|him|them|she|he|they)\\b"
+"\\b(?:price[sd]?|pricing|cost[s]?|costing|charge[sd]?|fare[s]?|fee[s]?|rent|rental|salary|salaries|wage[s]?|expensive|cheaper|cheapest|cheap|how\\s+much\\s+money)\\b"
+"\\bhow\\s+much\\s+(?:is|are|was|were|will|would|does|do|did|should|can|could|might|is\\s+it|do\\s+they|do\\s+you|do\\s+i|does\\s+it)\\b|\\bprice[sd]?\\s+(?:of|for|on)\\b|\\bcost\\s+of\\b|\\bwhats?\\s+(?:the\\s+)?(?:price|cost|charge|fare|fee|rent)\\b|\\bwhat\\s+(?:is|are)\\s+the\\s+(?:price|cost|charge|fare|fee|rent)\\b|\\bwhat\\s+(?:does|do|will|would|should)\\b[^?]{0,30}?\\b(?:cost|charge)\\b|\\bwhats?\\s+(?:it|that|this|they|one)\\s+worth\\b|\\bhow\\s+much\\s+(?:money|for)\\b|\\bcheapest\\b|\\bdeals?\\s+on\\b|\\bon\\s+offer\\b|\\bdiscount(?:s|ed)?\\b|\\b(?:anything|something|any|some)\\s+(?:a\\s+bit\\s+|much\\s+)?cheaper\\b|\\bis\\s+(?:there|that|it)\\s+cheaper\\b|\\bcheaper\\s+(?:than|option|ones?|deal)\\b|\\bprice\\s+match\\b|\\b(?:cheaper|more\\s+expensive|dearer|pricier|costlier|better\\s+value)\\b|\\b(?:going|market|typical|average|usual|standard|ballpark)\\s+(?:rate|price|cost|fee|charge)\\b"
+"\\bwho(?:s|\\s+is|\\s+are)?\\s+(?:the\\s+|our\\s+)?(?:prime\\s+minister|pm|president|chancellor|home\\s+secretary|first\\s+minister|mayor|mp|meps?|ceo|chief\\s+executive|head\\s+teacher|manager|coach|owner|chair(?:man|woman|person)?)\\b(?![^?]*\\b(?:of\\s+the\\s+year|ever|all\\s+time|alive|dead)\\b)"
+"\\bhow\\s+much\\s+(?:did|have|has|do)\\s+(?:i|we)\\s+(?:spend|spent|pay|paid|earn|earned|save|saved)\\b"
+"\\b(?:am|do|will|would|should|have|did|can)\\s+i\\s+(?:be\\s+)?(?:paying|charged|billed|spending|getting\\s+charged)\\b|\\bmy\\s+(?:own\\s+)?(?:bill|bills|subscription|subscriptions|account|card|statement|tariff|contract|plan|direct\\s+debit|standing\\s+order|invoice|receipt|payslip|quota|allowance)\\b"
+"\\b(?:dollars?|euros?|quid|cents?|yen|rupees?|pence|money|cash)\\b"
+"g|kg|kilos?|kilograms?|grams?|oz|ounces?|lbs?|pounds?|ml|l|millilit(?:re|er)s?|litres?|liters?|cups?|tbsp|tsp|tablespoons?|teaspoons?|celsius|fahrenheit|centigrade|degrees|stone|inches?|inch|cm|mm|metres?|meters?|feet|foot|ft|miles?|km|yards?|pints?|quarts?|gallons?"
+"g|kg|kilos?|kilograms?|grams?|oz|ounces?|lbs?|ml|l|millilit(?:re|er)s?|litres?|liters?|cups?|tbsp|tsp|tablespoons?|teaspoons?|celsius|fahrenheit|centigrade|degrees|stone|inches?|inch|cm|mm|metres?|meters?|feet|foot|ft|miles?|km|yards?"
+"\\b\\d+\\s*(?:"
+")\\b\\s+(?:of|in)\\b|\\b(?:a|an|one|two|three|half|quarter)\\s+(?:"
+")\\s+of\\b"
+"\\bhow\\s+(?:much|many)\\b[^?]{0,30}?\\b(?:\\d+)?\\s*(?:"
+")\\b\\s+(?:in|to|into)\\s+\\w"
+"\\bhow\\s+much\\s+(?:is|are|was)\\s+(?:a\\s+|an\\s+|one\\s+)?[\\d\\w\\s]{0,12}?\\b(?:"
+")\\b(?!\\s+of\\b)"
+"\\bwhat\\s+time\\s+is\\s+it\\b|\\bwhats\\s+the\\s+time\\b"
+"\\bhow\\s+much\\s+(?:\\w+\\s+){0,2}(?:does|do|is|are|will|would|should|must|can)\\b[^?]{0,60}?\\b(?:weigh|weighs|hold|holds|contain|contains|measure|measures|store|stores|sleep|sleeps|eat|eats|drink|drinks|feed|feeds|lift|lifts|take|takes|need|needs|use|uses|burn|burns|grow|grows|train|exercise|practise|practice|study|water|feed|give|have|put|add)\\b"
+"\\bhow\\s+much\\b[^?]{0,40}?\\b(?:enough|too\\s+much|too\\s+little|of\\s+it)\\b|\\bhow\\s+much\\s+of\\b"
+"\\bhow\\s+much\\s+(?:is|are)\\s+(?:there\\s+)?left\\b|\\bhow\\s+much\\s+(?:is|are)\\s+(?:in|left\\s+in)\\b|\\bhow\\s+much\\s+(?:\\w+\\s+)?in\\s+(?:a|an|one|the|\\d)\\b|\\bhow\\s+much\\s+(?:\\w+\\s+){0,2}for\\s+(?:\\d+|one|two|three|four|five|six|seven|eight|nine|ten|twenty)\\b[^?]{0,20}\\b(?:people|persons?|portions?|servings?|guests?|adults?|kids?)\\b|\\bhow\\s+much\\s+(?:\\w+\\s+){0,2}per\\s+(?:person|head|portion|serving)\\b"
+"\\bhow\\s+much\\s+(?:do|does|did)\\s+(?:you|i|we|he|she|they)\\s+(?:love|care|miss)\\b"
+"\\d\\s*(?:\\+|\\*|x|/|plus|minus|times|divided\\s+by|multiplied\\s+by)\\s*\\d|\\d\\s+-\\s+\\d|\\b(?:percent|per\\s?cent)\\b|\\d\\s*%|\\bwhats\\s+\\d+\\s*%|\\b(?:plus|minus|divided\\s+by|multiplied\\s+by)\\s+(?:\\d+|one|two|three|four|five|six|seven|eight|nine|ten|twenty|thirty|fifty|hundred|thousand)\\b"
+"\\d|\\b(?:one|two|three|four|five|six|seven|eight|nine|ten)\\b"
+"\\b(?:whats|what\\s+is|what\\s+was)\\s+the\\s+difference\\b|\\bdifference\\s+between\\b|\\bhow\\s+(?:do|does)\\s+\\w+\\s+differ\\b|\\bhow\\s+(?:is|are|was|were)\\b[^?]{0,40}?\\b(?:different|differs?|distinct)\\s+(?:from|to|than)\\b"
+"\\bdid\\s+you\\s+(?:see|hear|watch|read|catch|catch\\s+up\\s+on)\\b|\\bhave\\s+you\\s+(?:seen|heard|watched|read)\\b|\\bdid\\s+you\\s+know\\b"
+"^\\s*(?:(?:and|so|but|then)\\s+)?(?:the|whats\\s+the|what\\s+is\\s+the|which\\s+is\\s+the)?\\s*(?:biggest|largest|tallest|longest|smallest|deepest|highest|oldest|fastest|richest|most\\s+populous)\\b"
+"\\b(?:back\\s+)?in\\s+(?:1[0-9]{3}|20[0-2][0-9])\\b"
+"\\b(?:first|second|third|1st|2nd|world)\\s+world\\s+war\\b|\\bworld\\s+war\\s+(?:one|two|1|2|ii)\\b|\\bthe\\s+(?:great\\s+)?war\\b"
+"\\bhow\\s+(?:hot|cold|warm|deep|tall|high|heavy|big|large|long|wide|fast|strong)\\s+(?:is|are|was|were)\\s+(?!it\\b|outside\\b|today\\b|tonight\\b|this\\b|the\\s+weather\\b)"
+"\\btraffic\\s+lights?\\b"
+"\\b(?:the\\s+)?weather\\s+(?:plan|plans|permitting|dependent|depending)\\b"
+"\\b(?:is|will)\\s+it\\s+(?:be\\s+)?(?:going\\s+to\\s+)?(?:rain|snow|sunny|windy|hot|cold)\\b|\\bhow\\s+(?:hot|cold|warm|windy)\\s+(?:is|will)\\s+it\\b|\\b(?:today|tonight|tomorrow|this\\s+(?:week|weekend|morning|afternoon|evening)|outside|right\\s+now|at\\s+the\\s+moment)\\b"
+"\\bhow\\s+old\\s+is\\s+the\\s+(?:earth|world|universe|planet|sun|moon)\\b"
+"\\bhow\\s+much\\s+(?:is|are|was|were|will|would|does|do)\\b(?!\\s+(?:too|enough|of)\\b)"
+"\\bhow\\s+much\\s+for\\b"
+"\\b(?:shops?|stores?|supermarkets?|gyms?|pools?|librar(?:y|ies)|chemists?|pharmac(?:y|ies)|surger(?:y|ies)|doctors?|dentists?|banks?|garages?|stations?|offices?|centres?|centers?|clinics?|cafes?|pubs?|restaurants?|takeaways?|chippys?|markets?|museums?|halls?|churches?|schools?|colleges?|tips?|dumps?|post\\s+office|leisure\\s+centre|swimming\\s+pool|garden\\s+centre|car\\s+park)\\b"
+"(?=[^\\n]*"
+"(?![^\\n]*\\b(?:doors?|gates?|windows?|lids?|drawers?|eyes?|mouth|flaps?|valves?|caps?|tins?|jars?|boxes?)\\s+(?:open|opens|closed|closes|shut|shuts)\\b)"
+"(?:today|tonight|tomorrow|now|this\\b|on\\b|at\\b|until\\b|till\\b|late\\b|for\\s+the\\s+day|,)"
+"(?![^\\n]*\\b(?:open|opens)\\s+(?:to|for)\\s+(?!(?:today|tonight|tomorrow|now|late|the\\s+day|the\\s+weekend|the\\s+summer|christmas|easter)\\b))"
+"\\bopening\\s+(?:hours?|times?)\\b|\\bclosing\\s+time\\b|\\blate\\s+opening\\b|\\bbank\\s+holiday\\s+hours\\b|\\b(?:open|opens|closed?|closes|shuts?)\\s+(?:until|till|at|on|late|early)\\b|"
+"\\b(?:is|are|was|were|does|do|will)\\s+(?:[\\w']+\\s+){0,4}?(?:open|opens)\\s+(?:today|tonight|tomorrow|now|this\\s+\\w+)\\b|"
+"\\b(?:is|are|was|were)\\s+(?:[\\w']+\\s+){0,3}?(?:open|opens|closed|closes|shut|shuts)\\b(?=\\s*"
+")|"
+"\\b(?:is|are|was|were|does|do)\\s+(?:the\\s+|a\\s+)?(?:\\w+\\s+){0,2}?"
+"\\s+(?:open|opens|closed|closes|shut|shuts)\\b|"
+"\\s+(?:\\w+\\s+){0,2}?(?:open|opens|closed|closes|shut|shuts)\\b(?=\\s*"
+"\\b(?:is|are|was|were)\\s+(?:it|they|there(?:\\s+anywhere)?|(?:the|this|that|my|our|your|any)\\s+\\w+|\\w+)\\s+open\\b|\\bwhat\\s+times?\\s+(?:does|do|is|are|will)\\b|\\b(?:when|what\\s+times?)\\b[^?]{0,30}?\\b(?:open|opens|close|closes|closed|shut|shuts)\\b"
+"\\bweather\\b|\\bforecast\\b|\\bumbrella\\b|\\bhow\\s+(?:hot|cold|warm|windy)\\s+(?:is|will)\\s+it\\b|\\b(?:is|will)\\s+it\\s+(?:be\\s+)?(?:going\\s+to\\s+)?(?:rain|snow|be\\s+sunny|be\\s+windy|be\\s+stormy|be\\s+hot|be\\s+cold)\\b|\\bit\\s+(?:is|will|should|might)\\s+(?:be\\s+)?(?:rain|snow|sunny|windy|stormy)\\b|\\bheat\\s?wave\\b|\\bcold\\s+snap\\b|\\btemperature\\s+(?:today|tomorrow|outside)\\b"
+"\\bnews\\b|\\bheadlines?\\b|\\b(?:whats|what\\s+is|what\\s+was|anything|any|the\\s+latest|latest|breaking|got\\s+any)\\s+(?:the\\s+)?(?:news|headlines?)\\b|\\b(?:latest|update[s]?)\\s+(?:on|about)\\b|\\b(?:news|press|newspaper)\\s+stor(?:y|ies)\\s+(?:on|about)\\b|\\b(?:the|any|more)\\s+word\\s+(?:on|about)\\b|\\bwhats\\s+going\\s+on\\s+(?:in|at|with)\\s+the\\s+(?:world|news|country|city)\\b|\\bwhats\\s+(?:happened|happening)\\b|\\bwhat\\s+(?:is|was)\\s+happening\\b|\\belections?\\s+(?:today|tonight|this\\s+(?:week|year)|results?)\\b|\\bwho\\s+won\\b|\\bwho(?:s|\\s+is)\\s+winning\\b|\\bdid\\s+(?:\\w+\\s+){0,3}win\\b|\\bhas\\s+(?:\\w+\\s+){0,3}(?:won|finished|played)\\b|\\bthe\\s+score\\b|\\bwhats\\s+the\\s+score\\b|\\bleague\\s+table\\b|\\bthe\\s+table\\b|\\bmatch\\s+result\\b|\\b(?:the\\s+)?results?\\s+(?:of|from)\\s+the\\s+(?:match|game)\\b|\\btransfers?\\s+(?:news|today|latest)\\b"
+"\\b(?:in\\s+stock|stock\\s+levels?|available|availability|unavailable|sold\\s+out|vacanc(?:y|ies)|hiring|waiting\\s+list|bookings?\\s+(?:open|available|left|for)|(?:make|get|book|check|change|cancel|move|confirm)\\s+(?:a\\s+|my\\s+|the\\s+)?booking\\b|(?:tickets?|places?|spaces?|seats?|rooms?|jobs?|appointments?)\\s+(?:\\w+\\s+){0,2}(?:left|going|available|free)\\b)"
+"\\b(?:timetables?|next\\s+(?:train|bus|flight|boat|ferry|coach)|departures?|arrivals?|delay(?:s|ed)?|roadworks?|bus\\s+times?|train\\s+times?|flight\\s+times?|traffic\\s+(?:report|news|today|now|on\\s+the)|\\bare\\s+(?:the\\s+)?(?:trains|buses|tubes|flights|ferries|trams)\\s+running\\b|\\bis\\s+the\\s+(?:m\\d+|a\\d+|motorway|road|bridge|tunnel)\\s+(?:closed|open|blocked)\\b|what\\s+time\\s+(?:is|does)\\s+the\\s+(?:train|bus|flight))\\b"
+"\\b(?:trains?|buses?|bus|trams?|tubes?|underground|metro|flights?|ferry|ferries|coach(?:es)?|platform|departures?|arrivals?)\\b|\\bthe\\s+\\d{1,3}(?:[:.]\\d{2})?(?=\\s*(?:running|run|runs|leaves|leaving|departs?|departing|due|arrives?|arriving|go|goes|going|take|takes|train|bus|flight))"
+"\\b(?:today|tonight|tomorrow|yesterday|this\\s+(?:morning|afternoon|evening|weekend|week)|next\\s+(?:week|weekend)|monday|tuesday|wednesday|thursday|friday|saturday|sunday|weekends?|bank\\s+holiday|christmas|easter)\\b|\\b\\d{1,2}[:.]\\d{2}\\b|\\bo'?clock\\b|\\b\\d{1,2}\\s?(?:am|pm)\\b|\\bhalf\\s+past\\b|\\bhow\\s+often\\b"
+"\\b(?:trains?|buses?|bus|flights?|coach(?:es)?|ferry|ferries|trams?)\\b.{0,40}?\\b(?:late|delayed|cancell?ed|on\\s+time|on\\s+strike|diverted|full\\s+up)\\b"
+"\\b(?:interest\\s+rate[s]?|exchange\\s+rate[s]?|tax\\s+rate[s]?|inflation|mortgage\\s+rate[s]?|minimum\\s+wage|price\\s+cap|energy\\s+cap|national\\s+insurance\\s+(?:rate|contribution[s]?|percent|%)|stamp\\s+duty|vat|base\\s+rate)\\b"
+"\\b(?:whats\\s+on|what\\s+is\\s+on|anything\\s+on(?!\\s+(?:a|an|the|my|your|about|for)\\b)|events?\\s+on|gig\\s+guide|show\\s+times?|cinema\\s+times?|fixtures?|opening\\s+night|when\\s+is\\s+the\\s+\\w+\\s+on\\b)\\b"
+"\\b(?:latest|current|newest|most\\s+recent|up[\\s-]to[\\s-]date)\\s+(?!(?:on|about|of|in|from|at|with)\\b)"
+"rate"
+"price"
+"post"
+"timetable"
+"hours"
+"weather"
+"availability"
+"event"
+"\\bhow\\s+(?:do|does|did)\\b|\\bwhy\\s+(?:do|does|did)\\b|\\bwhat\\s+causes?\\b|\\bwhat\\s+caused\\b|\\bhow\\s+come\\b"
+"\\b(?:when|what\\s+time)\\s+(?:(?:should|shall|do|does|can|could|will|would|must|might|had\\s+better)\\s+)?(?:i|we|you)\\b(?!\\s+(?:open|opens|close|closes|shut|shuts|serve|serves|trade|trades)\\b)"
+"\\b(?:what|which)\\s+time\\s+(?:is|are|was|were|does|do|did|will|would)\\b.{0,25}?\\b(?:funeral|wake|meeting|appointment|interview|scan|operation|procedure|checkup|check-up|assessment|induction|shift|session|court|hearing|viewing)\\b"
+"\\b(?:today|tonight|tomorrow|right\\s+now|at\\s+the\\s+moment|this\\s+(?:morning|afternoon|evening|week|weekend)|currently|still)\\b"
+"\\bhow\\s+many\\b"
+"\\bhow\\s+many\\b|\\bhow\\s+far\\s+is\\b|\\bhow\\s+long\\s+is\\b|\\bhow\\s+much\\b"
+"\\bthe\\s+(?:biggest|largest|tallest|oldest|youngest|longest|shortest|highest|lowest|deepest|shallowest|fastest|slowest|smallest|richest|poorest|wealthiest|heaviest|lightest|widest|narrowest|thinnest|strongest|busiest|rarest|commonest|most\\s+common|most\\s+popular|most\\s+\\w+|least\\s+\\w+)\\b"
+"\\bwhat\\s+(?:is|are|was|were)\\s+(?:(?:a|an|the)\\s+)?(?!(?:latest|newest|current|best|worst|main|right|usual|cheapest|nearest|the|a|an|it|that|this|they|these|those)\\b)\\w+|\\bwhat\\s+does\\s+\\w+\\s+mean\\b|\\bwhat\\s+is\\s+the\\s+meaning\\b|\\bwhat\\s+does\\s+(?:a|an|the)?\\s*\\w+\\s+do\\b"
+"\\bhow\\s+(?:does|do)\\b.{0,40}\\bwork\\b|\\bwhy\\s+(?:does|do|is|are|did)\\b"
+"\\bwhen\\s+(?:was|were|did)\\b.*\\b(?:built|invented|discovered|founded|written|composed|painted|made|begin|began|start|end|ended|happen|happened|become)\\b|\\bwho\\s+(?:invented|discovered|founded|wrote|composed|built|painted)\\b|\\bhistory\\s+of\\b"
+"\\bhow\\s+(?:tall|high|deep|wide|long|heavy|big|far)\\s+is\\b|\\bhow\\s+far\\s+away\\b"
+"\\bmade\\s+(?:of|from|out\\s+of)\\b"
+"\\bhow\\s+to\\b|\\bhow\\s+(?:do|can|should)\\s+(?:i|you|we)\\b|\\bhow\\s+long\\s+(?:do|does|should|to)\\s+.*\\b(?:cook|boil|bake|roast|keep|last|take|soak|chill|freeze)\\b|\\bhow\\s+often\\s+should\\s+i\\b"
+"\\bwhat\\s+(?:does|do|did)\\b.{1,40}?\\bmean\\b\\s*[?!.]*\\s*$|\\bwhats?\\s+(?:is\\s+)?the\\s+meaning\\s+of\\b|\\bwhat\\s+is\\s+(?:the\\s+)?meaning\\b|\\bwhat\\s+is\\s+the\\s+definition\\s+of\\b|\\bwhat\\s+do\\s+you\\s+mean\\s+by\\b|\\bdefine\\b"
+("maths")
+"^\\s*(?:(?:and|but|so|then|also|ok|okay|right|oh|well|now|sorry|ta|hi|hello|excuse\\s+me)\\s+)*(?:what|whats|what's|when|whens|where|which|who|whose|why|how|hows|how's)\\b"
+"\\b(?:is|are|was|were|do|does|did|can|could|will|would|shall|should|am|have|has|had)\\s+(?:i|we|you|they)\\b"
+",\\s*(?:(?:and|but|so|then|also)\\s+)?(?:is|are|was|were|do|does|did|can|could|will|would|shall|should|am|have|has|had)\\s+(?:i|you|we|they|it|he|she|there|the\\s+\\w+)\\b"
+",\\s*(?:(?:and|but|so|then|also)\\s+)?(?:what|whats|when|whens|where|which|who|why|how|hows)\\b"
+"^(?:is|are|was|were|do|does|did|can|could|will|would|shall|should|has|have|had|any|anything|anyone|anyway|tell)\\b"
+"^\\s*(?:(?:and|but|so|then|also|well|oh|anyway)\\s+)*(?:i|we|they|he|she|everyone|someone)\\s+(?:already\\s+|still\\s+|just\\s+|now\\s+|never\\s+|definitely\\s+)?(?:know|knows|knew|told|tell|tells|said|says|explained|explains|mentioned|mentions|remember|remembers|reminded|found\\s+out)\\b"
+"^\\s*(?:(?:and|so|but|then|also|ok|okay|right|oh)\\s+|(?:what|how)\\s+about\\s+)?"
+"(?:the\\s+|any\\s+|got\\s+any\\s+)?(?:news|headlines?)\\b"
+"(?:the\\s+|any\\s+)?(?:opening\\s+(?:hours|times)|opening|closing\\s+time|bank\\s+holiday\\s+hours)\\b"
+"(?:the\\s+|any\\s+)?(?:delays?|roadworks?|traffic|bus\\s+times?|train\\s+times?|departures|arrivals|timetable)\\b"
+"(?:the\\s+|any\\s+)?(?:weather|forecast)\\b"
+"(?:the\\s+|any\\s+)?(?:price|prices|cost|costs|fares?|ticket\\s+prices?)\\b"
+"\\b(?:looks?|looked|seems?|seemed|sounds?|sounded|feels?|felt|was|were|is|are|has|have|had|said|says|told|hear|heard|got|get|gets|makes?|made|turns?|turned|went|goes|coming|comes|hit|hits|does|doesnt|did|didnt|wont|cant|helps?|ruined|spoils?)\\b"
+"^(?:for|on|at|in|this|next|today|tonight|tomorrow|now|here|there|please|pls|thanks|ta|anyone|anywhere)\\b"
+("", "the", "a", "an", "any", "your", "this", "our", "these")

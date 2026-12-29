@@ -1,0 +1,29 @@
+""
+"span"
+" ,;:-"
+"."
+" .!"
+("ing", "ed", "es", "s")
+()
+"turns"
+"user"
+"healing_at"
+"bot"
+" "
+"\\bhow long\\b[^.?!]{0,40}?\\b(?:heal|heals|healing|mend|mends|mending|recover|recovers|recovering|get better|gets better|getting better|get over|gets over|getting over|clear up|clears up|clearing up|go away|goes away|going away|die down|dies down|settle down|settles down|stop hurting|ease off|eases off|get well|be better|feel better|feels better|feel normal|back to normal|be like this|stay like this|stays like this|be gone|keep me off my feet|last|lasts|lasted)\\b"
+"\\bhow long (?:does|do|will|would|should|is|are|can|could)\\b"
+"\\b(?:ice it|ice for|rest it|rest the|raise it|keep it up|wrap it|press a clean|cool running water|paracetamol|ibuprofen|antihistamine|hydrocortisone|see a gp|ring the surgery|get it looked at|get it checked|have it looked at|ease off|keep it moving|keep moving|plenty of (?:fluids|water)|drink plenty|prop yourself up|a spoonful of honey|warm drinks|early night|stay off it)\\b"
+"(?:\\d+|an?|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|a couple of|a few|several)(?:\\s*(?:to|or|-)\\s*(?:\\d+|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|a few))?\\s*(?:hours?|days?|weeks?|fortnights?|months?|years?)"
+"\\b(?P<verb>settles?|settled|eases?|eased|heals?|healed|mends?|mended|recovers?|recovered|lasts?|lasted|clears? up|cleared up|fades?|faded|dies down|die down|goes away|go away|gets? better|get better|getting better|is properly better|are properly better|properly better|is better|are better|feels? normal|back to normal|takes|took|hangs? on|hang on|lingers?|settling|easing|healing|mending)\\b(?:[^.?!;:]{0,30}?)\\b(?:in|within|after|for|about|around)?\\s*(?P<span>"
+")"
+"^\\s*(?:about|around|roughly|usually)?\\s*(?P<span>"
+")\\s*[.!]?\\s*$"
+"^\\s*(?:about|around|roughly|usually)?\\s*"
+"\\s*[.!]?\\s*$"
+("I know what helps with it, but not how long it takes to mend - I'd rather not guess at a number. If it's no easier after a few days, that's the point to get it looked at.", "How long it takes is the part I would be guessing at. What I have is what helps in the meantime, and if there's no change in a few days, that's when to get it looked at.", "I'd rather say I don't have a time than make one up. Keep doing what's in the card above and give it a few days - if it's no better by then, get it looked at.")
+("{step} How long it takes is the part I would be guessing at.", "{step} I can't say how long it will take - the care is the part I know.", "{step} Past that I can't put a time on it, sorry.")
+"\\b(?:i'm not sure about that one|i don't know|beyond what i know|i'd rather not guess|a quick search|search online|can't put a time on|would be guessing at|up to date on that|beyond me)\\b"
+"(?<=[.!?])\\s+"
+"[a-z']+"
+("how", "long", "will", "would", "should", "could", "does", "take", "takes", "took", "get", "gets", "getting", "got", "heal", "heals", "healing", "mend", "mends", "mending", "recover", "recovers", "recovering", "better", "clear", "clears", "clearing", "away", "away", "goes", "going", "gone", "settle", "settles", "settling", "down", "ease", "eases", "easing", "time", "till", "until", "before", "after", "much", "many", "usually", "normal", "back", "stop", "feel", "feels", "well", "this", "that", "there", "then", "than", "them", "they", "their")
+"^(?:same as before|as i said|same again)\\s*[:,]?\\s*"

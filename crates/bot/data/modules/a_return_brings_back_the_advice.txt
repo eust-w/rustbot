@@ -1,0 +1,17 @@
+" "
+""
+"entry_answers"
+"entry_answer"
+"turns"
+"text"
+"bot"
+()
+"keys"
+"user"
+"?"
+"asks"
+("", "")
+"asked"
+("Back to {thing}: {advice}", "Back on {thing}: {advice}", "On {thing}, then: {advice}")
+"^(?:got it|noted|ok|okay|sure|right|you said|you've told me|you told me|that's right|that is right|makes sense|fair enough|understood|i'm not sure|i am not sure|that's beyond|that is beyond|no number for that|i can't|i cannot|i'd rather not|i would rather not|searching for it|a quick search)\\b"
+"(?<=[.!?])\\s+"

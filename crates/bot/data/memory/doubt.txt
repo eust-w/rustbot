@@ -1,0 +1,16 @@
+""
+"turns"
+"bot"
+" "
+"’"
+"'"
+" .,!?;:-"
+"\\bsense\\b"
+"wrong"
+"unclear"
+"\\b(?:that|this|it|you|youre|you're)\\s+(?:makes?|made|making|doesnt|doesn't|isnt|isn't|are|arent|aren't)\\s+(?:no|not|any)\\s+(?:sense|sensible)\\b|\\b(?:not|never) making (?:any )?sense\\b|\\b(?:doesnt|doesn't|didnt|didn't|wouldnt|wouldn't|wont|won't)\\s+(?:make|makes|made)\\s+(?:any\\s+)?sense\\b|\\bare you (?:sure|certain)\\b|\\byou sure\\b|\\b(?:that|this|it) (?:cant|can't|cannot|doesnt|doesn't|wont|won't) be right\\b|\\b(?:thats|that's|this is) (?:nonsense|rubbish|wrong|not right|a load of)\\b|\\b(?:youre|you're|you are|u r) (?:confusing|confused) me\\b|\\bi (?:dont|don't) follow\\b|\\bi (?:dont|don't) get (?:that|this|it)\\b"
+"\\b(?:cant|can't|cannot|doesnt|doesn't|wont|won't) be right\\b|\\b(?:nonsense|rubbish|not right|wrong|a load of)\\b|\\bare you (?:sure|certain)\\b|\\byou sure\\b"
+"at all though tho tbh really sorry mate love god no way innit like\n    ok okay then haha lol"
+("That is on me. Which bit was the muddled one?", "Fair enough. Say which part and I will put it another way.", "Let me try that again, plainer. Which bit lost you?")
+("Fair enough to check it. Which bit looks wrong, and I'll say where I got it.", "Then I may have it wrong. Say what you were expecting and we'll compare the two.", "It could be out of date, that is a real risk with these things. Point at the part and I will go through it.")
+"{"

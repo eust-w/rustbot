@@ -1,0 +1,45 @@
+""
+" ?!.,"
+" "
+"?.!,;:"
+("ies", "es", "s")
+" ?!."
+"[ ']"
+"'s\\b"
+"\\b(?:my|our)\\s+"
+"\\b"
+"user"
+"bot"
+"?,!"
+"?"
+"subject"
+"\\b(?:(a|an)\\s+)?"
+"aeiou"
+"an "
+"a "
+"\\b(\\w+)\\s+\\1\\b"
+"\\1"
+(2, 1)
+(True, False)
+"\\b(my|our)\\s+"
+"turns"
+"^\\W*(?:(?:ok|okay|right|so|yes|yeah|and)\\b[\\s,]*)*(?:(?:and|but|or)\\s+)?(?:(?:what|how)\\s+about|what\\s+of|and|also|plus)\\b[\\s,]*"
+"^\\W*(?:(?:no|nope|sorry|apologies|actually|wait|hold on|oops)[\\s,.!-]+)*(?:i\\s+(?:mean|meant|said)(?:\\s+to\\s+say)?|(?:you\\s+)?mean|i\\s+did\\s+mean)[\\s,.!-]+"
+"^\\W*(?:(?:no|nope|wait|hold on|or rather|scratch that|oops)[\\s,.!-]+)+"
+"\n    thanks thank thankyou ta cheers mate love hun pal duck fella sir madam\n    worries worry anyway anyhow though please fine alright ok okay all much\n    "
+"\\b(?:is|are|was|were|isnt|arent|wasnt|werent|does|did|do|doesnt|didnt|dont|has|have|had|hasnt|havent|hadnt|will|would|wont|wouldnt|can|cant|could|couldnt|should|shouldnt|must|im|ive|id|ill|weve|youre|its|thats|theres)\\b"
+"^(?:(?:a|an|the|some|any|another)\\s+)?([a-z][a-z' -]{0,24})$"
+"^(?:what|which|how|why|when|where|who|whose|whom)\\b|^(?:can|could|should|would|will|shall|do|does|did|is|are|was|were|have|has|had|am|may|might|must|need)\\s+(?:i|we|you|they|it|he|she)\\b"
+"[\\s,]*(?:\\b(?:too|as well|also|instead|then|now|though|please|thanks)\\b[\\s,.!?]*)+$"
+"[\\s,]*(?:\\b(?:probably|maybe|perhaps|possibly|definitely|likely|obviously|actually|really|sure|suppose|supposedly|hopefully|honestly|frankly)\\b|\\b(?:i|we)\\s+(?:think|guess|suppose|reckon|imagine|hope)\\b|\\bof course\\b|\\bfor now\\b|\\bright\\b|\\bok(?:ay)?\\b)[\\s,.!?]*$"
+("it", "its", "it's", "that", "this", "them", "they", "those", "these", "him", "her", "one", "ones", "the same", "same", "the other", "rest", "more", "less", "instead", "then", "now", "there", "here", "you", "me", "us", "my", "your", "mine", "yours")
+("a", "an", "the", "and", "or", "but", "if", "of", "for", "to", "in", "on", "at", "with", "about", "as", "by", "from", "into", "over", "after", "before", "than", "then", "so", "i", "im", "i'm", "me", "my", "we", "you", "your", "it", "its", "is", "are", "was", "were", "be", "am", "do", "does", "did", "done", "can", "could", "should", "would", "will", "shall", "may", "might", "must", "have", "has", "had", "get", "got", "give", "make", "much", "many", "long", "how", "what", "when", "where", "which", "who", "why", "any", "some", "good", "best", "better", "more", "most", "not", "no", "yes", "please", "there", "here", "that", "this", "these", "those", "them", "they", "he", "she", "his", "her", "him", "want", "need", "like", "one", "also", "just", "really", "very", "know", "tell", "think", "say", "said", "help", "idea", "ideas", "thing", "things", "anything", "something", "way", "ways", "time", "times", "kind", "kinds", "sort", "sorts")
+("how", "what", "when", "where", "which", "who", "why", "can", "could", "should", "would", "do", "does", "did", "is", "are", "was", "were", "will", "shall")
+("whats", "hows", "wheres", "whos", "whys", "whens", "whatre", "hows")
+"^\\W*(?:(?:ok|okay|right|so|yes|yeah|and)\\b[\\s,]*)*(?:(?:and|but|or)\\s+)?(?:(?:what|how)\\s+about|what\\s+of|and|also|plus)\\b[\\s,]*(?:something\\s+for|one\\s+for|a\\s+gift\\s+for|the\\s+same\\s+for|presents?\\s+for)?[\\s,]*"
+("for", "to", "about", "with", "then", "too", "also", "instead", "please", "thanks", "the", "a", "an", "get", "buy", "got", "them", "him", "her", "and", "as", "well", "his", "hers", "their", "birthday", "christmas", "present", "gift", "presents", "gifts")
+("my", "our", "your", "their", "his", "her", "the", "a", "an", "some", "this", "that")
+("my", "our", "your", "their")
+"the a an my your his her its their our this that these those some any\nanother"
+"in on at for with from by to near inside outside under over behind\nabove below beneath underneath between beside besides alongside around across along through\nagainst towards toward onto upon within without off out up down past opposite round via\nabout"
+"next close right just all the top bottom front back inside\noutside end side"

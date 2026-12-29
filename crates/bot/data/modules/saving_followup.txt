@@ -1,0 +1,10 @@
+""
+"understood"
+()
+"turns"
+"user"
+"£%s still to find: %s"
+","
+"£%s to find on top of the £%s you already have: %s"
+("money")
+"\\b(?:is|in|takes|takes\\s+about)\\s+(?:about\\s+)?(?:\\d[\\d,]*|a|an|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)\\s*(?:month|months|year|years|week|weeks)\\b|\\bone\\s+pay\\s+packet\\b"

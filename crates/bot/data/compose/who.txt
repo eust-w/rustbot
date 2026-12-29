@@ -1,0 +1,57 @@
+""
+"’"
+"'"
+"‘"
+"\\s+"
+" "
+" .!?"
+"keywords"
+"turns"
+"user"
+"bot"
+"(?<=[.!?]) "
+"\""
+" ,;:"
+(".", "!", "?")
+"."
+()
+"understood"
+"topics"
+"topic"
+": "
+"health visitor"
+"\\bhealth visitors?\\b"
+("ring them and they will talk it through with you today", "ring them and describe what you have seen: they would rather hear from you than not")
+"vet"
+"\\bvets?\\b|\\bvet's\\b|\\bveterinary\\b"
+("ring the practice and say how long it has been going and what you have already tried", "book an appointment and take a note of what you have seen and any treatment they are on")
+"dentist"
+"\\bdentists?\\b|\\bhygienist\\b|\\bdental (?:practice|surgery)\\b"
+("ring the practice and ask for the earliest appointment", "ring the practice and ask for an urgent slot")
+"GP"
+"\\bgp\\b|\\bgp's\\b|\\bdoctors?\\b|\\bfamily doctor\\b"
+("ring the surgery and ask for the earliest appointment", "book in and take a note of when it started and what makes it worse")
+"physio"
+"\\bphysios?\\b|\\bphysiotherapist\\b"
+("you can usually book with one directly, without going through a GP", "book an appointment and take a note of when the pain comes on")
+"optician"
+"\\bopticians?\\b|\\boptometrist\\b"
+("book an eye test, and say if anything has changed suddenly", "ring them and say what has changed, and they will say how soon to come in")
+"pharmacist"
+"\\bpharmacists?\\b|\\bchemist\\b"
+("they can advise today without an appointment", "ask at the counter, and take the packet of anything you already take")
+"midwife"
+"\\bmidwives?\\b|\\bmaternity unit\\b"
+("ring your midwife or the maternity unit and they will say how soon to be seen", "ring the maternity unit rather than waiting for the next appointment")
+"nurse"
+"\\bpractice nurse\\b|\\bnurse\\b"
+("ring the surgery and ask whether the practice nurse can see you", "ask at the desk for the practice nurse")
+{"health visitor": "Your health visitor", "vet": "A vet", "dentist": "A dentist", "GP": "Your GP", "physio": "A physio", "optician": "An optician", "pharmacist": "A pharmacist", "midwife": "Your midwife", "nurse": "The practice nurse"}
+"^(?:(?:and|so|ok|okay|but|right|then|well)\\s+)*(?:who\\s+(?:should|shall|do|can|could|would|must|might|am\\s+i)\\s+(?:i|we)\\s+(?:see|call|ring|contact|ask|book|speak\\s+to|talk\\s+to|go\\s+and\\s+see|go\\s+to|get\\s+in\\s+touch\\s+with|be\\s+seeing|need\\s+to\\s+see)|who\\s+(?:to\\s+(?:see|call|ring|ask|contact|speak\\s+to|talk\\s+to))|who\\s+do\\s+i\\s+need\\s+to\\s+(?:see|call)|which\\s+(?:doctor|dentist|vet|specialist|professional|person|one)\\s+(?:should|do|would)\\s+i\\s+(?:see|call|ring|go\\s+to)|where\\s+do\\s+i\\s+go\\s+for\\s+(?:it|that|this))(?:\\s+(?:about|for|with)\\s+(?:it|that|this|them|someone))?(?:\\s+(?:then|now|instead|first|please|again|next))?[\\s,.!?]*$"
+"(?:,\\s*(?:and|but|so)\\s+|;\\s*|\\.\\s+)"
+(("pets", "vet"), ("health", "GP"), ("feelings", "GP"))
+"\\btooth\\b|\\bteeth\\b|\\bgums?\\b|\\bdental\\b|\\bdentist\\b|\\bmolar\\b|\\babscess\\b|\\bbraces?\\b"
+"\\beyes?\\b|\\beyesight\\b|\\bvision\\b|\\boptician\\b|\\bblurry\\b|\\bblurred\\b|\\bcontact lenses?\\b"
+"\\bpregnan|\\bmidwife\\b|\\bmaternity\\b|\\bunborn\\b"
+("safety", "urgent", "grief", "loss")
+("health", "feelings", "family-and-parenting")

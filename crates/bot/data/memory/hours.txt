@@ -1,0 +1,18 @@
+"turns"
+"family"
+"turn"
+""
+" "
+"hours"
+{"nights": "nights", "early": "an early start like that", "late": "a finish that late", "long": "shifts that long", "spread": "a week laid out like that", "home": "working from home"}
+"\\b(?:does|do|will|would|is|did)\\s+(?:that|it|this|they)\\s+(?:ever\\s+|eventually\\s+)?(?:get|gets|be|become|gets)\\s+(?:any\\s+)?(?:easier|better|any easier)\\b|\\b(?:will|do)\\s+i\\s+(?:ever\\s+)?get (?:used to|over)\\s+(?:it|them|that)\\b|\\b(?:it|that|this|they)\\s+(?:ever\\s+)?gets?\\s+(?:any\\s+)?easier\\b|\\b(?:does|will) (?:that|it|this) (?:ever )?stop\\b"
+"\\b(?:i|we)\\s+(?:never|can'?t|cant|don'?t|dont|just can'?t)\\s+(?:ever\\s+)?(?:know when to stop|switch off|stop|wind down|log off)\\b|\\bhow do i (?:switch off|stop|wind down|log off)\\b|\\b(?:hard|impossible) to switch off\\b"
+"\\b(?:its|it is|it'?s|that is)\\s+(?:so\\s+)?hard to plan\\b|\\b(?:i|we)\\s+(?:can'?t|cant|never)\\s+plan\\b|\\bnever know my week\\b|\\bhow do i plan\\b|\\bimpossible to plan\\b"
+("It does, and the change is in the sleep rather than in the work: {hours} only start to sit right once the going to bed moves with them, and that takes a week or two rather than a night.", "Yes, in stages. The first fortnight with {hours} is the worst of it, and what is still hard a month in is worth taking to a doctor, because that part is not the adjustment any more.", "It gets easier. The body is not the slow part - the evenings are, and those only settle once they have a fixed edge at both ends.")
+("Then put the end on the clock rather than on the work: a time that finishes the day whatever is still undone, because the work never runs out by itself.", "Take the last hour back deliberately. It is easier to protect a slot than a mood, and a day with no end will take every open minute it is given.")
+("Plan less and keep it fixed: two or three things a week that cannot move is all a plan should hold, and the rest of the week is better left loose.", "Keep the sleep and one day off in the same place every week. Those two are what the rest of the week hangs on, and they hold even when the week moves under them.")
+"easier"
+"stop"
+"plan"
+"\\b(?:die|died|dies|dying|death|dead|kill|killed|suicide|funeral|hospital|ambulance|bleeding|blood|chest|breathless|sore|pain|hurts|aching|ill|sick|diagnosed|cancer|redundant|sacked|fired|dumped|divorce|miss|miss him|miss her)\\b"
+"\\b(?:sad|lonely|alone|awful|terrible|horrible|miserable|hopeless|worthless|hate myself|cant cope|can'?t cope|breaking down|crying|anxious|depressed|scared|worried sick)\\b"

@@ -1,0 +1,10 @@
+("not ", "wont", "won't", "wouldnt", "wouldn't")
+""
+"car_fault"
+"\\b(?:car|cars|van|vans|mot|mot'd|garage|garages|mechanic|mechanics|tyre|tyres|tire|tires|engine|gearbox|clutch|brakes|brake|exhaust|radiator|battery|alternator|starter|windscreen|bonnet|suspension|shock|absorber|wheel|wheels|hub|bearing|bearing's|jump\\s?start|service|serviced|motoring|audi|ford|vauxhall|toyota|honda|nissan|renault|peugeot|citroen|skoda|hyundai|kia|mazda|volvo|suzuki|bmw|mercedes|volkswagen|vw|fiat|tesla|dacia|chevrolet|chrysler|dodge|subaru|mitsubishi|lexus|saab|alfa|jeep|bentley|porsche|ferrari|lamborghini|aston|lada|daewoo|infiniti|acura|punto|corsa|clio|astra|mondeo|passat|micra|yaris|fabia|octavia|ibiza|qashqai|juke|captur|kadjar|sandero|duster|sprinter|picanto|zafira|insignia|vectra|laguna|megane|berlingo|picasso|cupra|leon|toledo|kamiq|karoq|kodiaq|tucson|sportage|camaro|impreza|forester|hilux|auris|avensis|prius|celica|supra|aygo|navara)\\b"
+"\\b(?:noise|noises|noisy|rattle|rattles|rattling|click|clicking|clicks|knock|knocking|grinding|squeal|squealing|squeak|squeaking|whining|humming|judder|juddering|wont start|won't start|wouldnt start|wouldn't start|not starting|cutting out|cuts out|stalls|stalled|warning light|engine light|light on|leak|leaks|leaking|leaked|smoke|smoking|overheating|overheated|misfire|misfiring|broken|broke|faulty|gone wrong|failed|failing|fail|puncture|punctured|flat|bald|locked up|seized|clunk|clunking|vibration|vibrating|pulling|sticking|jammed|rust|rusted|corroded|seized up|garage (?:says|said|thinks|reckons|quoted|quotes|wants|has had)|they quoted|needs? (?:a )?(?:new|replacing)|worn|knackered|shot)\\b"
+"\\b(?:lesson|lessons|learner|learners|instructor|instructors|provisional|theory|driving test|test booked|passed|pass|learn|learning|beginners?|tuition)\\b"
+"\\b(?:but|and|though|although|while|whereas|so|because|then|except)\\b|[;,.!?]"
+"\\b(?:not|no|never|isnt|isn't|arent|wasnt|wasn't|hasnt|hasn't|havent|haven't|dont|don't|cant|can't|fine|ok|okay|sorted|fixed|repaired|stopped|gone|better)\\b"
+"\\b(?:bike|cycle|bicycle|motorbike|motorcycle|scooter|mower|lawnmower|tractor|lorry|bus|train|plane|caravan|trailer)s?\\b"
+()

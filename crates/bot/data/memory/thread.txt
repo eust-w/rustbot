@@ -1,0 +1,179 @@
+"about_bot"
+"turns"
+"user"
+"reply"
+""
+"'"
+"[.,!?]+"
+" "
+"words"
+".,!?-—–()"
+".,!?"
+"farewell"
+"intent"
+" .!?,"
+"[a-z]+"
+("greeting", "memory")
+"kind"
+("about-the-bot", "memory")
+"topic_own"
+("about_bot", "greeting")
+"entities"
+"text"
+"norm_text"
+"s"
+"ss"
+("my", "our", "your", "his", "her", "their")
+"at"
+("my", "our", "your")
+"your"
+()
+"keywords"
+("place", "person", "name", "thing")
+"type"
+("person", "thing")
+"my "
+"your "
+"name"
+("your ", "a ", "an ", "the ")
+"the "
+("ing", "ed")
+("entity", "statement", "any")
+"entity"
+"statement"
+"question"
+"feeling"
+"feelings"
+"any"
+",.;:"
+"’"
+".,!?;:"
+"norm"
+("the", "a", "an")
+"asks"
+"you"
+" ,;:"
+"."
+("do", "does", "did")
+"'s"
+"?"
+","
+"\\d[\\d,]*(?:\\.\\d+)?"
+"clean"
+"focus"
+" | "
+"whether "
+"whether"
+"e"
+"d"
+"y"
+"aeiou"
+"ied"
+"ed"
+"did"
+"does"
+("s", "sh", "ch", "x", "z", "o")
+"es"
+"ies"
+"if "
+"what happens "
+"my"
+("thing", "person")
+".,!?;:\"'"
+", "
+" and "
+(True, False)
+" .!?"
+"thing"
+".,"
+"bot"
+"yes"
+"(?<=[.!?])\\s|;\\s|,\\s+(?:and|so|but)\\s"
+" .,;:"
+",;:"
+"w"
+"v"
+" ,;:-"
+" ?.!,"
+"how (?:did|was) (?:it|that|the|your)\\b.*\\bgo\\b"
+("ok", "okay", "k", "cool", "nice", "great", "good", "yeah", "yep", "yes", "no", "nah", "nope", "lol", "haha", "ha", "mm", "hmm", "right", "fair", "sure", "same", "true", "thanks", "thx", "ta", "cheers", "please")
+("night", "nite", "goodnight", "goodnite", "nighty", "bed", "bedtime", "bye", "byebye", "cya", "sleep")
+("right", "ok", "okay", "well", "anyway", "im", "i", "am", "we", "were", "re", "going", "gonna", "gotta", "off", "to", "the", "a", "now", "so", "then", "just", "time", "for", "up")
+"^(?:(?:"
+"|"
+")\\s+)*(?:"
+")$"
+("name", "time", "day", "week", "weekend", "month", "year", "thing", "lot", "bit", "way", "kind", "sort", "part", "place", "trip", "plan", "idea", "question", "answer", "chat", "talk", "conversation", "help", "advice")
+("before", "after", "again", "still", "just", "only", "maybe", "perhaps", "really", "nervous", "worried", "scared", "fine", "ok", "better", "worse", "best", "worst", "one", "ones", "two", "three", "first", "last", "next", "ask", "asked", "say", "said", "want", "need", "try", "trying", "started", "start", "stop", "make", "made", "get", "getting", "think", "thought", "going", "went", "come", "came", "much", "many", "more", "less", "all", "any", "some", "else", "something", "anything", "everything", "nothing", "remember", "recall", "forget", "said", "saying", "talked", "covered", "discussed", "meant", "rid")
+("by the way", "btw", "anyway", "anyways", "so", "and", "but", "ok", "okay", "well", "oh", "ah", "right", "great", "sorry", "also", "then", "now", "ha", "hmm", "just", "cool", "nice", "yes", "yeah")
+("would", "should", "will", "can", "could", "may", "might", "must", "shall", "ought")
+("am", "is", "are", "was", "were", "do", "does", "did", "have", "has", "had", "can", "could", "will", "would", "shall", "should", "may", "might", "must")
+("what", "why", "how", "when", "where", "who", "whom", "whose", "which")
+("i", "we", "you", "it", "they", "he", "she", "this", "that", "there", "the", "a", "an", "my", "our", "your")
+("people", "anyone", "someone", "everyone", "kids", "children")
+{"i": "you", "me": "you", "my": "your", "mine": "yours", "myself": "yourself", "we": "you", "us": "you", "our": "your", "ours": "yours", "ourselves": "yourselves", "i'm": "you're", "i've": "you've", "i'd": "you'd", "i'll": "you'll", "we're": "you're", "we've": "you've", "we'd": "you'd", "we'll": "you'll", "im": "you're", "ive": "you've", "am": "are"}
+("place", "name")
+"today tomorrow yesterday tonight morning afternoon evening night week\nweekend month year hour minute second monday tuesday wednesday thursday friday saturday sunday\njanuary february march april may june july august september october november december\nspring summer autumn winter christmas easter holidays"
+("it's", "that's", "there's", "they're", "we're", "he's", "she's", "you're", "i'm", "i've", "i'd", "i'll", "there", "it", "this", "that", "they", "these", "those", "here")
+"^(?:(?:hi|hiya|hey|hello|ok|okay|right|so|well|anyway)[,\\s]+)*(?:im|i am|iam|we are|were|we're)?\\s*back(?:\\s+(?:again|home|now|too|from\\s+(?:work|the\\s+\\w+|holiday|holidays|town|school|shopping|the\\s+shop|hospital|abroad|lunch|a\\s+break)))?[\\s.!?]*$"
+"\ngot it alright then will do ok okay right noted thanks thank you ta cheers sure cool great\nnice one lovely perfect brilliant grand fine fair enough no worries problem understood\nmakes sense course yes yeah yep yup mhm okay-doke done\n"
+"^(?:and |so |but |or |ok |okay |well |no |nah |yes |yeah |right |actually |sorry |please|how about |what about )*(?:(?:the )?same(?: one| thing)?(?: as (?:before|last time|last night|last week|last year|yesterday|the other day|the usual|usual|that|then|them|it|earlier))?|(?:just )?like (?:before|last time|last night|last week|yesterday|the usual|that|them|it)|(?:anything|something|what) else like (?:that|before|it|them)|the usual|as (?:we|i) (?:said|discussed|agreed)|(?:the )?(?:other|second|first|last) one|(?:that|this) one|(?:the )?(?:same|other) thing|(?:do |try |use )?what (?:you|we) said|the thing (?:you|we) said|(?:sorry )?(?:i|we) meant (?:the )?(?:other|that)(?: one| thing)?)(?: (?:then|please|again|really|though|now|too|instead))*$"
+"\\b(?:it|that|this|them|those|these|one|ones|there)\\b"
+"how what when where why which who whose do does did doing done can could\nshould would will shall am is are was were be been being have has had may may might must i you we\nme my our your it that this them those these there one ones a an the and or but so then again\nplease about for of in on at to with from much many long soon often far time worth better best\ngood right now just really any ok okay well hey hmm hm oh ah sorry up down off out back\naway over around through"
+"do does did make makes get gets take takes cost costs try use uses go goes\nwork works need needs start starts keep keeps put puts cook cooks buy buys fix fixes help helps\nworth better eat eats drink drinks say says"
+"\\bwhich\\b[^?]*\\b(?:should|better|best|instead)\\b|\\bshould i\\b[^?]*\\b(?:buy|choose|pick|go for)\\b"
+"\\bwhat (?:was|were) (?:it )?(?:i|we) (?:(?:was|were|am|are|had been) )?(?:worried|upset|angry|annoyed|sad|unhappy|thinking|saying)(?: (?:about|of))?\\b"
+("i", "we", "you", "they", "he", "she", "it", "not", "please", "lets", "let's", "who", "dont", "doesnt", "didnt", "cant", "wont", "wouldnt", "couldnt", "shouldnt")
+("a", "an", "the", "my", "your", "our", "their", "his", "her", "its", "this", "that", "these", "those", "some", "any", "many", "much", "no", "every", "each")
+"do give get go try keep sort call tell know feel be been have wait\n    stop start find leave come put use take see say think love like want look check help send\n    make book buy fix sort plan"
+"\nzero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen\nsixteen seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety\nhundred thousand million\n"
+{"how_long": ("how", "long"), "how_much": ("how", "much"), "how_many": ("how", "many"), "how_far": ("how", "far"), "how_often": ("how", "often")}
+{"you": "me", "your": "my", "yours": "mine", "yourself": "myself", "you're": "i am", "youve": "i have", "you've": "i have", "you'd": "i would", "you'll": "i will"}
+"I"
+("cant", "can't", "couldnt", "couldn't", "dont", "don't", "didnt", "didn't", "wont", "won't", "havent", "haven't", "hadnt", "hadn't", "wouldnt", "wouldn't", "shouldnt", "shouldn't")
+("am", "is", "are", "was", "were", "will", "might")
+{"am": ("you", "are"), "is": ("you", "are"), "are": ("you", "are"), "was": ("you", "were"), "were": ("you", "were")}
+{"are": "am", "were": "was", "is": "am", "am": "am"}
+{"i'm": "i am", "im": "i am", "i've": "i have", "i'd": "i would", "i'll": "i will", "it's": "it is", "that's": "that is", "there's": "there is", "what's": "what is", "we're": "we are", "they're": "they are", "you're": "you are", "he's": "he is", "she's": "she is", "don't": "do not", "doesn't": "does not", "didn't": "did not", "can't": "cannot", "won't": "will not", "isn't": "is not", "aren't": "are not", "wasn't": "was not", "weren't": "were not", "haven't": "have not", "hasn't": "has not", "couldn't": "could not", "wouldn't": "would not", "shouldn't": "should not"}
+("safe", "ok", "okay", "normal", "fine", "good", "bad", "better", "worse", "worth", "hard", "easy", "difficult", "available", "allowed", "legal", "dangerous", "broken", "working", "fixed", "cheap", "cheaper", "expensive", "possible", "true", "wrong", "open", "closed", "included", "covered", "needed", "sick", "ill", "dead", "alive", "serious", "urgent", "done", "ready", "likely", "fair", "free", "late", "busy", "hot", "cold", "warm", "healthy", "insured", "enough")
+("to", "for", "in", "on", "at", "with", "from", "by", "about", "of", "than", "after", "before", "during", "into", "over", "under", "out", "up", "down", "when", "if", "because", "as", "so", "like", "near")
+("pound", "pounds", "quid", "euro", "euros", "dollar", "dollars", "cent", "cents", "penny", "kilo", "kilos", "kilogram", "kilograms", "gram", "grams", "ounces", "ounce", "stone", "litre", "litres", "liter", "liters", "mile", "miles", "kilometre", "kilometres", "kilometer", "kilometers", "percent", "degree", "degrees", "minute", "minutes", "hour", "hours")
+("just", "ever", "already", "actually", "really", "first", "originally", "previously", "recently", "still", "also", "always", "never", "even")
+"([A-Za-z]+)(?:'s|\\u2019s)\\b"
+"it that this there here what who he she one everyone nobody\nsomebody anyone"
+{"say": "said", "tell": "told", "go": "went", "get": "got", "make": "made", "take": "took", "buy": "bought", "think": "thought", "see": "saw", "do": "did", "have": "had", "eat": "ate", "drink": "drank", "come": "came", "find": "found", "give": "gave", "know": "knew", "leave": "left", "pay": "paid", "put": "put", "read": "read", "run": "ran", "send": "sent", "sit": "sat", "speak": "spoke", "spend": "spent", "write": "wrote", "fly": "flew", "drive": "drove", "meet": "met", "hear": "heard", "feel": "felt", "keep": "kept", "sleep": "slept", "win": "won", "lose": "lost", "break": "broke", "choose": "chose", "begin": "began", "become": "became", "bring": "brought", "build": "built", "catch": "caught", "cost": "cost", "cut": "cut", "fall": "fell", "forget": "forgot", "hold": "held", "hit": "hit", "hurt": "hurt", "lend": "lent", "let": "let", "mean": "meant", "sing": "sang", "teach": "taught", "understand": "understood", "wear": "wore", "wake": "woke"}
+{"have": "has", "be": "is", "do": "does", "go": "goes", "say": "says"}
+("keep", "keeps", "kept", "do", "does", "did", "get", "gets", "got", "go", "goes", "going", "went", "want", "wants", "wanted", "need", "needs", "needed", "try", "tries", "tried", "make", "makes", "made", "start", "starts", "started", "stop", "stops", "say", "says", "said", "think", "thought", "happen", "happens", "happening", "thing", "things", "it", "something", "anything")
+"im i'm am is are was were been being feel feels felt feeling look looks\n    seem seems get gets got getting become"
+"a an the bit little very really so quite pretty too that this\n    honestly actually just totally proper still always kinda sorta dead well rather"
+"^\\s*(?:its|it's|it is|thats|that's|that is|theyre|they're|they are|hes|he's|she's|shes)\\s+"
+"^(?:(?:and|but|so|ok(?:ay)?|right|oh|hmm|well|then)[, ]+)*(?:(?:is|will|would|does|do|was)\\s+(?:that|it|this)(?:\\s+be)?|(?:that|it|this)(?:'s|s|\\s+is)?)\\s+(?:alright|all right|ok|okay|fine|safe|allowed|work|works)(?:\\s+for (?:me|us|him|her|them))?(?:\\s+(?:though|then|now))?|^(?:(?:and|but|so|ok(?:ay)?|right|oh|hmm|well|then)[, ]+)*(?:are|r)\\s+(?:you\\s+)?(?:really\\s+)?sure(?:\\s+(?:about|of)\\s+(?:that|it|this))?$|^(?:you\\s+)?(?:really\\s+)?sure(?:\\s+(?:about|of)\\s+(?:that|it|this))?$"
+"^(?:still\\s+(?:a\\s+)?)?(yes|no|afraid not|no, sorry|no, afraid not)\\s*[:\\u2014\\u2013-]\\s*(.+)$"
+("Afraid not — {reason}.", "Still a no — {reason}.", "No, sorry — {reason}.")
+("Yes — {reason}.", "Still yes — {reason}.")
+(("afraid not", 1), ("still a no", 2), ("no, sorry", 0))
+(("yes —", 1), ("still yes", 0))
+"^(?:(?:and|but|so|ok(?:ay)?|right|oh|hmm|well|then|thanks|ta|great|good|nice)[, ]+)*(?:(?:is|was|are)\\s+(?:that|it|this|they|those)(?:\\s+(?:really|actually|definitely|all|exactly|still))?\\s+(?:right|true|correct|accurate|the right (?:answer|thing)|how it works|what you meant)(?:\\s+(?:then|though|now|yeah|yes|or not|or what))?|(?:that|it|this)(?:'s|s|\\s+is)?\\s+(?:right|true|correct|accurate)|(?:right|correct|true))\\s*[?.!]*$"
+"^(?:i'm not sure|i am not sure|i don't know|i do not know|i'd rather not guess|that's beyond what i know|not something i know)"
+("That's right.", "Yes — that's the usual guidance.", "That is the answer I have, yes.", "That's how I understand it too.", "Yes — that's the standard advice.", "That's right, as far as I know.")
+"(?:^|\\b)(?:i'll remember|i will remember|noted\\b|got it\\b|alright then|sounds good|fair enough|i'm listening|say more|tell me more|back on the table)"
+"^(?:(?:so|and|then|but|well|ok|okay|right|oh|ah|hey|great|good|nice|hmm+|anyway|go on|aw+|yes|yeah)\\b[\\s,]*)*(?:how\\s+(?:did|does|has|have|was|were)?\\s*(?:it|that|things|everything)\\s*(?:go|gone|been|turn\\s+out|work\\s+out)?(?:\\s+(?:ok|okay|well|fine|alright|good|bad))?|how(?:'s|d|s)?\\s+(?:it|that)\\s+(?:go|gone|been|turn\\s+out)|how'd\\s+(?:it|that)\\s+go|did\\s+(?:it|that|things|everything)\\s+(?:go|turn\\s+out)(?:\\s+(?:ok|okay|well|fine|alright|good|bad))?|how\\s+(?:did|was|were)\\s+(?:the|your|my|that)\\s+(?P<thing>[a-z][a-z' -]{1,40}?)(?:\\s+(?:go|gone|turn\\s+out))?)(?:[\\s,]*(?:then|though|today|tonight|in the end|honestly|please|anyway|huh|so far))*[\\s?.!]*$"
+("day", "days", "week", "weeks", "weekend", "weekends", "evening", "evenings", "morning", "mornings", "afternoon", "night", "nights", "holiday", "holidays", "break", "time", "weather", "sleep")
+("baby", "birth", "stillbirth", "miscarriage", "loss", "death", "passing", "funeral", "news", "fall", "tumble", "panic", "attack", "seizure", "fit", "convulsion", "bleed", "bleeding", "symptom", "diagnosis", "result", "fever", "pain", "ache", "flu", "bug", "infection", "migraine", "headache", "period", "cramp", "rash", "shock", "scare", "fright")
+("day", "week", "night", "morning", "afternoon", "evening", "weekend", "holiday", "break", "time", "cold", "temperature", "argument", "row", "cry", "crying", "upset", "tiredness")
+("first", "second", "third", "last", "next", "final", "new", "other")
+("some", "any", "such", "really", "very", "quite", "rather", "proper", "bit", "lot", "few", "another", "little", "bad", "awful", "terrible", "rough", "dreadful", "horrible", "hard", "tough", "rotten")
+"\\b(?:today|tonight|this\\s+(?:morning|afternoon|evening)|last\\s+night|yesterday|earlier)\\b"
+"\\b(?:i|we)\\s+(?:had|went\\s+(?:for|to|on)|did|took|sat|attended|started|finished|gave)\\s+(?:an|a|my|our|the)?\\s*(?P<thing>[a-z][a-z' -]{1,40})"
+"\\bmy\\s+(?P<thing>[a-z][a-z' -]{2,40}?)\\s+(?:was|were|is|are)(?:\\s+(?:today|tonight|yesterday|this\\s+[a-z]+|last\\s+night|earlier))?(?:\\s*[,;]?\\s*(?:and|but|so)\\b.*)?\\s*$"
+("today", "tonight", "yesterday", "this", "last", "and", "but", "so", "then", "which", "because", "when", "where", "it", "that", "was", "were", "is", "at", "in", "on", "with", "for", "to", "after", "before", "earlier")
+("go", "try", "look", "glance", "peek", "chat", "talk", "word", "think", "laugh", "cry", "moan", "nag", "row", "argument", "argue", "fight", "lie", "bath", "shower", "wash", "rest", "nap", "snooze", "kip", "sleep", "sit", "drink", "bite", "cuddle", "listen", "wobble", "turn", "moment", "blip", "dip")
+("off", "out", "up", "down", "away", "back", "over", "round", "around", "through", "along", "about", "in", "on")
+("cut", "put", "set", "shut", "hit", "let", "cost", "hurt", "burst", "spread", "rid", "shed", "split", "stuck", "sent", "built", "frozen")
+("So how did the {thing} go? You'd know before I would.", "You tell me — how did the {thing} go?", "Go on then: how did the {thing} go?", "How did the {thing} go? I only know what you tell me.")
+("Then you'll have to tell me — how did it go?", "Go on then, how did it go?", "I can't see your day from here. How did it go?")
+("I've no way of seeing it from here — you'll have to tell me.", "Still yours to tell me: how did it go?", "I can't see it from where I am, so tell me how it went.")
+"\\b(?:it|that|they)\\s+(?:was|were|is|are)\\s+(?P<v>fine|good|great|ok|okay|all right|alright|lovely|brilliant|awful|terrible|horrible|dreadful|rubbish|a disaster|a nightmare)|\\bwent\\s+(?P<w>well|fine|badly|great|ok|okay|awful|terrible)"
+("fine", "good", "great", "ok", "okay", "all right", "alright", "lovely", "brilliant", "well")
+("Good — you told me it was {v}. That's the main thing.", "{V} is a relief, then. Tell me more if there's more in it.", "So it went {v}. Nothing for me to ask there.")
+("Sorry it went {v}. What happened?", "{V} — that's rough. Tell me the worst bit, if you want to.", "That's a rotten one to have had. What went wrong?")

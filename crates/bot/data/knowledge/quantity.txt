@@ -1,0 +1,7 @@
+"numbers"
+""
+"unit"
+"text"
+"clean"
+"\nkg kgs kilo kilos g gram grams gm gms lb lbs pound pounds st stone stones\nl litre litres liter liters ml cl cm mm m metre metres meter meters km\n"
+"\\b\\d+(?:[.,]\\d+)?\\s*(?:kg|kgs|kilo|kilos|g|gram|grams|gm|gms|lb|lbs|pound|pounds|st|stone|stones|l|litre|litres|ml|cl|cm|mm|metre|metres|km)\\b"

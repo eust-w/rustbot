@@ -1,0 +1,13 @@
+"[a-z]+"
+""
+"understood"
+"clean"
+"\\b(?:beats searching|a search (?:should|will)|quick search|searching for it will|quickest route to a straight answer|would rather not guess|beyond what i know|not sure about that one)\\b"
+"\\b(?:is there|are there|do they have|does (?:it|this|that|the [a-z]+) have|have they got)\\b"
+"(timetables? and listings|change by the hour|that is live|live, sorry|today's included|the current one, today)"
+"\\b(?:includes?|included|in with|comes? with|part of the price|on top|extra)\\b"
+"(?:comes from a quote or a listing|no list price|price the same description|ask two firms to price|compare what each one leaves out)"
+"\\b(?:rate|rates|charge|charges|price|prices|pricing|cost|costs|fee|fees|tariff|per hour|per day|per night)\\b"
+"\na an the is are was were be been being am do does did have has had having there here it this\nthat these those they them their theirs i me my mine we us our you your yours he him his she\nher hers who whom whose what which when where why how much many long far often any some all\nand or but if then than so not no yes can could will would should may might must shall to of\nin on at for with from by about into over under up down out off again more most very just\nonly also too own same other another such per each every both either neither nor as like\nget got gets getting go going goes went come comes came coming take takes took taken taking\none ones thing things still yet ever never always really quite rather bit lot\n"
+"keep keeping kept take taking taken away rid getting get gets\nthrow throwing leave leaving want wants wanted happen happens happened dispose disposal"
+()

@@ -1,0 +1,838 @@
+(2, 3, 4)
+"0"
+"."
+"\\d+(?:\\.\\d+)?"
+","
+""
+"\\b(?:what's|whats|what is|calculate|work out|how much is|how much does|please|tell me|the answer to)\\b"
+" "
+"\\b(?:how do i|how do you|how can i|how would i|how to|can you|could you|whats the answer to|what is the answer to)\\b"
+"\\bmultiplied by\\b|\\btimes\\b|\\bx\\b"
+"*"
+"\\bdivide\\b\\s+(\\d[\\d.]*)\\s+by\\s+(\\d[\\d.]*)"
+"\\1/\\2"
+"\\bdivided by\\b|\\bover\\b"
+"/"
+"\\bplus\\b|\\band\\b"
+"+"
+"\\bminus\\b|\\btake away\\b|\\bsubtract\\b"
+"-"
+"\\bsquared\\b"
+"**2"
+"\\bcubed\\b"
+"**3"
+"\\b(?:to the power of|to the power|raised to the power of|raised to the|raised to)\\b"
+"**"
+"^"
+"?"
+"[0-9+\\-*/().\\s]+"
+"\\d"
+"[+\\-*/]"
+"eval"
+"inf"
+"cube root"
+"fourth root"
+"(?:square root(?: of)?|sqrt|root(?: of)?)\\s*([\\d,.]+)"
+"A negative number has no real square root."
+"(square root|cube root)\\s*(?:of|is)?\\s*(-?[\\d,.]+)"
+"square root"
+"is\\s+(\\d+)\\s+(?:a\\s+)?prime"
+"%d %d/%d"
+"%d/%d"
+" of "
+"%s of %s is %s%s"
+"cup"
+"about %d"
+", which is %s tablespoons (%d ml)"
+": halve the top number and keep the bottom one."
+": multiply the tops and the bottoms."
+"\\b(\\d+)\\s*/\\s*(\\d+)\\s+of\\s+([\\d,.]+)"
+"\\b(a|an|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|\\d+)?\\s*(half|halves|third|thirds|quarter|quarters|fifth|fifths|sixth|sixths|eighth|eighths|tenth|tenths)\\s+of\\s+([\\d,.]+)"
+"a"
+"\\s*(?:g|grams?|kg|kilograms?|ml|litres?|liters?|pounds?|oz|ounces?|minutes?|hours?|miles?|km|metres?|meters?)\\b"
+("£", "$", "€")
+"[£$€]?\\s*([\\d,.]+)\\s*(?:pounds?|quid|euros?|dollars?)?\\s*(?:split|shared|divided|share)\\s+(?:it\\s+)?(?:equally\\s+)?(?:between|among|across)\\s+(?:the\\s+)?("
+")\\b"
+"(?:split|share|divide)\\s+(?:the bill of\\s+|the\\s+|it\\s+)?[£$€]?\\s*([\\d,.]+)\\s*(?:pounds?|quid|euros?|dollars?)?\\s*(?:equally\\s+)?(?:between|among|across)\\s+(\\d+)"
+"[£$€]?\\s*([\\d,.]+)\\s*(?:pounds?|quid|euros?|dollars?|bucks?)?\\s+between\\s+(?:the\\s+)?("
+")\\s+(?:of\\s+us|of\\s+them|people|friends|adults|ways)\\b"
+"\\b(?:split|splitting|share|sharing|divide|dividing)\\b"
+"("
+")\\s*(?:ways?|people|of us|friends|adults)"
+"([\\d,.]+)\\s*(?:pounds?|quid|euros?|dollars?|bucks?)"
+"[£$€]\\s*([\\d,.]+)"
+"(\\d+)\\s*in\\s*(\\d+)\\s*(?:as|to|into)\\s*(?:a\\s+)?(fraction|decimal|percentage|percent)"
+"percent"
+"decimal"
+"([\\d,.]+)\\s*(%|percent|per cent)\\s*(?:as|to|into)\\s*(?:a\\s+)?(fraction|decimal)"
+"%"
+" percent"
+"(\\d+)\\s*/\\s*(\\d+)\\s*(?:as|in|to)\\s*(?:a\\s+)?(decimal|percentage|percent)"
+"([\\d,.]+)\\s*(?:as|in|to)\\s*(?:a\\s+)?(fraction|percentage|percent)"
+"\\s+of\\s+[\\d,.]+"
+"fraction"
+(2, 5)
+"(-?\\d+)\\s*/\\s*(\\d+)"
+"(-?\\d+)\\s+(?:over|upon)\\s+(\\d+)"
+"/\\s*\\d+\\s*of\\s*([\\d,.]+)(?!\\s*/\\s*\\d)"
+"simplif(?:y|ies|ied)\\s+(?:the\\s+)?(?:fraction\\s+)?"
+"\\s*(?:in|to)\\s+(?:its\\s+)?(?:simplest form|lowest terms)"
+"\\s*(\\+|plus|and|minus|-)\\s*"
+"(?:add|subtract|take away)\\s+(?:the fractions\\s+)?"
+"\\s+(?:and|from|to)\\s+"
+("-", "minus")
+"subtract"
+"take away"
+"add the tops"
+"subtract the tops"
+", "
+" and "
+"common factor|common multiple|prime factor|factorise|factorize|factor tree|factor the|factor out|scale factor|conversion factor|factor of safety"
+"\\bis\\s+(\\d+)\\s*(?:,|\\bor\\b|\\band\\b|/)?\\s*(?:and\\s+)?(\\d+)?\\s+a\\s+factor\\s+of\\s+(\\d+)\\b"
+"s"
+"\\bis\\s+(\\d+)\\s+a\\s+multiple\\s+of\\s+(\\d+)\\b"
+"\\bfactors? of\\s+(\\d+)\\b(?!\\s*(?:and|&)\\b)"
+"the pairs do the rest: "
+"highest common factor|greatest common (?:factor|divisor)|\\bhcf\\b|\\bgcd\\b"
+"highest common factor"
+"lowest common multiple|least common multiple|\\blcm\\b"
+"lowest common multiple"
+"\\b(\\d+)\\b"
+"round\\s+(-?\\d+(?:\\.\\d+)?)\\s*(?:to|at)\\s*(?:the\\s+)?(\\w+)\\s*(decimal places?|places?|dp|significant figures?)"
+"round\\s+(-?\\d+(?:\\.\\d+)?)\\s*(?:up|down|off)?\\s*(?:to|at)\\s*(?:the\\s+)?nearest\\s+(\\w+)"
+"\\bround\\s+(-?\\d+\\.\\d+)\\s*$"
+"up"
+"down"
+"whole number"
+"figure"
+"circumference"
+"radius\\s*(?:of\\s*)?(\\d+(?:\\.\\d+)?)"
+"diameter\\s*(?:of\\s*)?(\\d+(?:\\.\\d+)?)"
+"volume"
+"(\\d+(?:\\.\\d+)?)\\s*(?:cm|m|mm|metres?|centimetres?|inches?|in\\b)?\\s*(?:by|x|\\*)\\s*(\\d+(?:\\.\\d+)?)\\s*(?:cm|m|mm)?\\s*(?:by|x|\\*)\\s*(\\d+(?:\\.\\d+)?)"
+"cm"
+"\\bmetres?\\b|\\bm\\b"
+"m"
+"3"
+"x"
+"(x)"
+"\\s+"
+"(?:^|\\s)([+-]?\\d*\\.?\\d*)\\s*\\*?\\s*x\\s*\\^\\s*2"
+"([+-])\\s*(\\d*\\.?\\d*)\\s*\\*?\\s*x(?![\\w^])"
+"([+-])\\s*(\\d*\\.?\\d*)"
+"="
+"[+-]?\\d+\\.?\\d*"
+("", "+")
+"^2"
+" Multiply the brackets out to check you get the equation back."
+"(?<![a-z])x(?![a-z])"
+("solve", "find x", "value of x", "what is x")
+"[\\s0-9x+\\-=*.]*"
+"([+-]?\\d*)\\*?x(?![a-z])\\s*([+-]\\s*\\d+(?:\\.\\d+)?)?\\s*=\\s*([+-]?\\d+(?:\\.\\d+)?)"
+("", "+", "-")
+"(?:%|percent|per cent)\\s*(?:tip|gratuity)\\b"
+"(?:costs?|priced at|is|are|was)\\s+(?:£|\\$)?([\\d,.]+)\\D.*?(\\d+(?:\\.\\d+)?)\\s*(?:%|percent|per cent)\\s*off"
+"(\\d+(?:\\.\\d+)?)\\s*(?:%|percent|per cent)\\s*(?:service(?:\\s+charge)?|tax|charge|vat)?\\s*(of|off|on(?:\\s+top\\s+of)?)\\s*(?:(?:my|our|the|a|an)\\s+)?(?:(?:bill|total|check|tab)\\s+of\\s+)?([\\d,.]+)"
+"what(?:'s| is)\\s*(\\d+(?:\\.\\d+)?)\\s*(of|off)\\s*([\\d,.]+)\\s*%"
+"off"
+"(?:percentage|percent)\\s+(?:increase|change|difference)\\s+from\\s+([\\d,.]+)\\s+to\\s+([\\d,.]+)"
+"increase"
+"decrease"
+"what (?:percentage|percent) of ([\\d,.]+) is ([\\d,.]+)"
+"what (?:percentage|percent) (?:is )?([\\d,.]+) (?:of|out of) ([\\d,.]+)"
+"([\\d,.]+)\\s+(?:is\\s+)?what\\s+(?:percentage|percent)\\s+of\\s+([\\d,.]+)"
+"([\\d,.]+) (?:out of|of) ([\\d,.]+) (?:as a |in )?(?:percentage|percent)"
+"([\\d,.]+) as a (?:percentage|percent) of ([\\d,.]+)"
+"exactly "
+"about "
+"()"
+"\\b(%s)\\s+in\\s+(%s)\\b"
+("how many (?:people |of them |would that be )?(?:are |is )?(?:in|of|out of|from|out of a)\\s+(\\d+)", "\\b(?:in|of|out of|from)\\s+(\\d+)\\s+(?:people|persons|students|adults|children|kids|men|women|workers|drivers|homes|households)", "\\b(?:out of|of|from)\\s+(\\d+)\\b")
+"%s in %s"
+"1 in %s"
+"\\b(increase|decrease|raise|reduce|lower|go up|go down|goes up|goes down)\\s+(?:of\\s+)?(?:£|\\$)?([\\d,.]+)\\s+by\\s+(\\d+(?:\\.\\d+)?)\\s*(?:%|percent|per cent)"
+("decrease", "reduce", "lower", "go down", "goes down")
+"decreased"
+"increased"
+"(\\d+(?:\\.\\d+)?)\\s*(?:%|percent|per cent)\\s+(?:on(?:\\s+top\\s+of)?|onto|added\\s+to)\\s+(?:£|\\$)?([\\d,.]+)"
+"(\\d+(?:\\.\\d+)?)\\s*(?:%|percent|per cent)\\s+(more|less|fewer|higher|lower)\\s+than\\s+(?:£|\\$|€)?\\s*([\\d,.]+)"
+("more", "higher")
+"(?:costs?|priced at|is|are|was)\\s+(?:£|\\$|€)?\\s*[\\d,.]+\\D.*?(?:\\d+(?:\\.\\d+)?)\\s*(?:%|percent|per cent)\\s*off"
+"(?:£|\\$|€)?\\s*([\\d,.]+)\\s*(?:pounds?|quid|euros?|dollars?|bucks?)\\s+(?:[a-z]+\\s+){0,3}?(?:with|at|minus|less)\\s+(\\d+(?:\\.\\d+)?)\\s*(?:%|percent|per cent)\\s*off\\b"
+"(?:add|increase)\\s+(?:a\\s+)?(\\d+(?:\\.\\d+)?)\\s*(?:%|percent|per cent)\\s*(?:tip|service|tax|charge)?\\s*(?:on|to|onto)\\s+(?:£|\\$)?([\\d,.]+)"
+"\\d+(?:\\.\\d+)?\\s*(?:%|percent|per cent)\\s*off\\s+(?:£|\\$)?[\\d,.]+"
+"(?:subtract|deduct|minus|take|taking|remove|knock|strip)\\s+(?:a\\s+|off\\s+)?(?:the\\s+)?(\\d+(?:\\.\\d+)?)\\s*(?:%|percent|per cent|per cent)\\s*(?:off|from|of)\\s+(?:£|\\$)?([\\d,.]+)"
+"([\\d,.]+)\\s*(?:minus|less|without)\\s*(\\d+(?:\\.\\d+)?)\\s*(?:%|percent|per cent)"
+"([\\d,.]+)\\s*(?:plus|and)\\s*(\\d+(?:\\.\\d+)?)\\s*(?:%|percent|per cent)"
+"([\\d,.]+)\\s*(?:plus|with|including|before)\\s+vat"
+"(?:add|plus)\\s+(?:(\\d+(?:\\.\\d+)?)\\s*(?:%|percent|per cent)\\s+)?(?:the\\s+)?vat\\s+(?:on|to|onto)\\s*(?:£|\\$)?([\\d,.]+)"
+"(?:take|takes|taking|remove|removing|strip|knock)\\s+(?:the\\s+)?vat\\s+(?:off|from|out of)\\s*(?:£|\\$)?([\\d,.]+)"
+"([\\d,.]+)\\s*(?:minus|less|without|excluding|ex)\\s+vat"
+"(\\d+(?:\\.\\d+)?)\\s*(?:%|percent|per cent)"
+"(?:£|\\$|€)?\\s*(\\d[\\d,]*(?:\\.\\d+)?)"
+"£$€"
+"\\b(?:%s)\\b"
+"turns"
+"\\d+(?:\\.\\d+)?\\s*(?:%|percent|per cent)"
+"user"
+"\\d[\\d,]*(?:\\.\\d+)?"
+"\\b(?:of|on)\\s+(?:that|it|this|those|them|the\\s+(?:rent|bill|price|salary|total|figure|number|amount|money))\\b"
+"\\b(?:off)\\s+(?:that|it|this|those|them)\\b"
+"\\b(?:be|come\\s+to|work\\s+out\\s+to)\\b[\\s?.!]*$"
+"(\\d+(?:\\.\\d+)?)\\s*(?:%|percent|per cent)\\s*(?:tip|service|gratuity)\\s*(?:on(?:\\s+top\\s+of)?|for|of)\\s*(?:(?:a|an|the|my|our)\\s+)?(?:(?:bill|total|check|tab)\\s+of\\s+)?(?:£|\\$|€)?\\s*([\\d,.]+)"
+"(?:tip|service|gratuity)\\s*(?:of\\s*)?(\\d+(?:\\.\\d+)?)\\s*(?:%|percent|per cent)\\s*(?:on|for|of)\\s*(?:£|\\$|€)?\\s*([\\d,.]+)"
+"(?:tip|service|gratuity)\\s*(?:on|for)\\s*(?:£|\\$|€)?\\s*([\\d,.]+)\\s*(?:at|of)\\s*(\\d+(?:\\.\\d+)?)\\s*(?:%|percent|per cent)"
+".00"
+"left"
+"bill"
+"£"
+"how long|how many (?:months|weeks|years)|when will"
+"(?:save|saving|put away|putting away|set aside|setting aside)\\s+(?:£|\\$|€)?\\s*([\\d,.]+)\\s*(?:a|per|each)\\s*(month|week|year)"
+"(?:to save|save up|reach|get to|hit|for)\\s+(?:£|\\$|€)?\\s*([\\d,.]+)"
+"€"
+"euro"
+"$"
+"dollar"
+"[.,]"
+"\\b(?:a|per|each|/)\\s*(?:year|annum)|\\bannual(?:ly)?\\b"
+"\\b(?:a|per|each|/)\\s*month|\\bmonthly\\b"
+"\\b(?:a|per|each|/)\\s*week|\\bweekly\\b"
+"\\b(?:an|a|per|each|/)\\s*hour|\\bhourly\\b"
+"hourly rate"
+"salary"
+"annual"
+"Divide your yearly salary by the hours you work in a year. At 40 hours a week that is 2,080 hours, so £30,000 is about £14.42 an hour."
+"([\\d,.]+)\\s*(miles?|km|kilometres?|kilometers?)\\b.*?(?:at|of)\\s*([\\d,.]+)\\s*(?:miles?|km|kilometres?|kilometers?)?\\s*(?:an hour|per hour|/hour|mph|kmh|km/h)"
+"num"
+"unit"
+"half"
+"\\band a half\\b"
+("km", "kilomet")
+"met"
+"an hour"
+"That is a short trip - easy to do every day."
+"That is a real part of the day, but plenty of people do it."
+"That is a long way to do every day - fine now and then, hard as a routine."
+"\\bhow long\\b|\\bhow many (?:minutes|hours)\\b|\\bhow much longer\\b"
+"\\bhow far\\b"
+"\\beach way\\b|\\bboth ways\\b"
+"A ride that short is well within reach, and it is the cheaper of the two."
+"\\b(?:in|within|for)\\s+(?:an?|one|1)\\s+hour\\b|\\ban hour\\b"
+"month"
+"amount"
+"period"
+(None, None)
+"bot"
+(None, None, None)
+"year"
+". Tell me the figure you are saving towards and I will work out how long it takes."
+("day", "week", "fortnight")
+"hour"
+"plans"
+"plan"
+"clean"
+"text"
+("the end of next month", "the end of this month", "the end of next week", "the end of this week", "the end of next year", "the end of this year", "the end of the year", "the end of the month", "the end of the week", "next summer", "next christmas", "next year", "next month", "next week", "the summer", "the winter")
+"the "
+"end of"
+"the end of "
+("next summer", "next christmas")
+(7, 1)
+"next "
+"easter"
+"next month"
+"next week"
+("the end of the month")
+("the end of the week")
+("the end of next month", "the end of this month")
+"next"
+("the end of next year", "the end of this year", "the end of the year")
+("the end of next week", "the end of this week")
+". Take it off the top on payday rather than saving what is left at the end."
+"count"
+"a "
+("need", "want", "should", "how much", "each", "per", "plan")
+"(?:save|saving|saved)\\s+(?:up\\s+)?[£$€]?\\s*([\\d,.]+)"
+"(?:in|over|within)\\s+(\\d+)\\s*(month|week|year)s?"
+"average(?: of)?\\s+(.+)"
+("speed", "month", "year")
+((1, 2), (3, 4), (5, 6))
+"floor"
+"square units"
+" by "
+"\\b(?:how many|how much)\\s+(?:\\w+\\s+){0,2}skirting\\b"
+("area", "how big", "how much space")
+"circle"
+"radius(?: of| is)?\\s*([\\d,.]+)"
+"diameter(?: of| is)?\\s*([\\d,.]+)"
+"The area of a circle is π × radius²: square the radius, then multiply by 3.14."
+"triangle"
+"The area of a triangle is ½ × base × height."
+"rectangle"
+"square"
+"The area of a rectangle is length × width."
+"\\bnext year\\b"
+"\\b(?:this year|this time)\\b"
+"\\b(?:in |of )?((?:19|20)\\d\\d)\\b"
+"february"
+"a leap year"
+"not a leap year"
+"February has 28 days in an ordinary year and 29 in a leap year. Leap years are divisible by 4, except centuries unless they divide by 400."
+"A leap year has 366 days: 29 February, and the rest of the year as usual. The rule is every four years, except centuries unless they divide by 400."
+"\\b(?:christmas|xmas) eve\\b"
+"Christmas Eve"
+"Christmas"
+"\\bnext (?:year|christmas)\\b"
+"\\bthis (?:year|christmas)\\b"
+"days"
+"sleep"
+"week"
+"unit2"
+"is it\\b"
+"shopping day"
+"Yes - it's Christmas Day today."
+"guess"
+"Christmas Day"
+"today"
+"%A"
+"\\b(20\\d{2})\\b"
+"\\bnext (?:year|easter)\\b"
+"day2"
+"day"
+"month2"
+"%B"
+" .!?"
+"(?:today|tonight|this day)"
+"tomorrow"
+"(?:the )?day after tomorrow"
+"the day after tomorrow"
+"(?:the|this) weekend"
+"the weekend"
+"next weekend"
+"next year"
+("sleep", "night")
+"sleeps"
+"rest2"
+"rest"
+("what(?:'s|s| is)? the (?:date|day) (?:(?:in|of) )?(?P<rest>.+)", "what date (?:is it|is|will it be) (?P<rest>.+)", "what day (?:is it|will it be) (?P<rest>.+)", "what date is it on (?P<rest>.+)")
+"\\b"
+"\\beaster\\b"
+"^(?:i|we)\\s+(?:go|am going|are going|'m going|'re going|leave)\\s+(?:on\\s+)?"
+"night"
+"(?:\\s+(?:please|thanks|now|yet))?"
+"\\bpay ?day\\b"
+" If it is a child waiting, a paper chain or a row of crosses on the calendar is the same count, and they can do one a night, which does more for the waiting than the number does."
+"how"
+"[a-z0-9]+"
+("left", "go", "remaining", "remain", "end")
+"weeks"
+"tax"
+"the tax year"
+"\\beve\\b"
+"\\bnew year(?:'s|s')? (?:day|eve)\\b|\\bnew year\\b"
+"New Year's Day"
+"Easter Sunday"
+"?.!"
+"A full-time week is usually 37.5 to 40 hours - 7.5 or 8 hours a day over five days. The law caps the average at 48 hours a week over 17 weeks unless the person signs to opt out, and part-time hours are usually written as a share of that full-time week."
+"A full-time day is usually 7.5 or 8 hours, and a break of 20 minutes after six hours is the legal minimum in the UK. Contracted hours are the ones that count for pay, so check the contract rather than the rota."
+"Five, for a full-time job - Monday to Friday - which is why a week off is five days of leave, not seven. Shift work and four-day weeks are the usual exceptions, and the contract says which one you are on."
+"how many (?:working|work|business) days? (?:in|per) a year"
+"About 253 working days in a year: 261 weekdays, less the 8 bank holidays in England and Wales. Leap years add one."
+"how many (?:working|work) hours? (?:in|per|to) (?:a|the) week"
+"A full-time week is usually 37.5 to 40 hours - 7.5 or 8 hours a day, five days. The law caps the average at 48 hours a week over 17 weeks unless the person signs to opt out, and part-time hours are usually written as a share of the full-time week."
+"how many weekends (?:in|per) a year"
+"104 weekend days in a year - 52 Saturdays and 52 Sundays - plus a day or two in most years, because 365 is not a whole number of weeks."
+"weekend"
+"\\b(?:the\\s+|this\\s+)?(year|month)\\b"
+"\\bmonth\\b"
+"\\beaster (?:sunday|day)\\b|\\beaster\\b"
+"\\bthis (?:year|easter)\\b"
+"was"
+"is"
+"early"
+"late"
+"|"
+"fixed"
+"this year"
+"^(?:the|my|our)\\s+"
+"\\s+(?:please|then|now|exactly|roughly|again|yet)$"
+"\\s+(?:start|starts|begin|begins|come|comes|arrive|arrives|get here)$"
+"\\b(?:holiday|holidays|break|term|half term|exam|exams|payday|pay day|deadline|due|start|starts|begin|begins|end|ends)\\b"
+"eve"
+"New Year's Eve"
+" New Year's Eve is the night before it."
+"(?:(?:the\\s+)?year\\s+)?(20\\d{2}|21\\d{2})"
+" next year"
+("th", "st", "nd", "rd")
+"th"
+"^(?:what|which)\\s+(?:day|date|weekday)\\s+(?:of\\s+the\\s+week\\s+)?(?:is|was|will)\\s+(?:it\\s+)?(?:be\\s+)?(?:on\\s+)?(?:the\\s+)?"
+"^what\\s+day\\s+does\\s+(?:the\\s+)?"
+"\\bwas\\b"
+"\\s+(?:fall|falls|land|lands)\\s+on$"
+"\\s+(?:in\\s+)?(20\\d{2})$"
+"\\s+(?:this|next)\\s+year$"
+"this month"
+"scotland"
+(("New Year's Day", 1, 1), ("2 January", 1, 2), ("St Andrew's Day", 11, 30), ("Christmas Day", 12, 25), ("Boxing Day", 12, 26))
+"northern ireland"
+(("New Year's Day", 1, 1), ("St Patrick's Day", 3, 17), ("the Battle of the Boyne", 7, 12), ("Christmas Day", 12, 25), ("Boxing Day", 12, 26))
+(("New Year's Day", 1, 1), ("Christmas Day", 12, 25), ("Boxing Day", 12, 26))
+"Good Friday"
+"Easter Monday"
+"the early May bank holiday"
+"the spring bank holiday"
+"the summer bank holiday"
+("england", "in England and Wales")
+"england"
+"\\bnext\\b"
+(None, None, False)
+"is (?:it|today) (?:still )?"
+"(?:how many (?:days?|sleeps?) (?:is it |are there |do i have )?(?:until|till|til|to go before|before|to) |how long (?:until|till|til|to) |what date is |what date is it on |what day is |what day is it on |which date is |what day does |what date does |what(?:'s|s| is) the date(?: of| on| next| this)? |what(?:'s|s| is) the (?:day|date) of |when(?:'s|s) |when is |when does )"
+"\\s*[,;]\\s*"
+"\\s*([^.;!?]{0,18})"
+"\\s*(?:a|per|each|every)\\s*year"
+"\\s*(?:a|per|each|every)\\s*month"
+"\\b(?:a year|per year|annual|annually|yearly|salary)\\b"
+" Take off any unpaid lunch break first: you are only paid for the hours you work."
+"\\b(?:hourly|hour rate|an hour|per hour)\\b"
+"Take the yearly salary and divide it by the hours you actually work: £30,000 over 37.5 hours a week for 52 weeks is £15.38 an hour, and over 40 hours it is £14.42. Do it before tax, drop any unpaid lunch break, and divide by 12 for the month."
+"(?<![\\w.])\\d+(?:\\.\\d+)?"
+"?.!,"
+"[a-z']+"
+"median"
+"mean"
+"difference"
+"mode"
+("clean", "norm_text", "text")
+"\\b\\d+\\b"
+"\\b(how|work out|check|test|tell|know)\\b"
+("maths-and-numbers")
+{"january": 31, "february": 28, "march": 31, "april": 30, "may": 31, "june": 30, "july": 31, "august": 31, "september": 30, "october": 31, "november": 30, "december": 31}
+"-?\\d+(?:[.,]\\d+)?"
+{"half": (1, 2), "halves": (1, 2), "third": (1, 3), "thirds": (1, 3), "quarter": (1, 4), "quarters": (1, 4), "fifth": (1, 5), "fifths": (1, 5), "sixth": (1, 6), "sixths": (1, 6), "eighth": (1, 8), "eighths": (1, 8), "tenth": (1, 10), "tenths": (1, 10)}
+{"a": 1, "an": 1, "one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10, "eleven": 11, "twelve": 12}
+"(a|an|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|\\d+)"
+"(half|halves|third|thirds|quarter|quarters|fifth|fifths|sixth|sixths|eighth|eighths|tenth|tenths|\\d+\\s*/\\s*\\d+)"
+"(\\d+(?:\\s+\\d+)?\\s*/\\s*\\d+|\\d+(?:\\.\\d+)?)"
+"(cups?|tbsp|tablespoons?|tsp|teaspoons?|grams?|g|kg|ml|litres?|liters?|ounces?|oz|pounds?|pints?|sticks?)"
+{"cups": "cup", "tablespoons": "tablespoon", "teaspoons": "teaspoon", "grams": "gram", "litres": "litre", "liters": "liter", "ounces": "ounce", "pounds": "pound", "pints": "pint", "sticks": "stick"}
+"\\b(?:(?:"
+")\\s+)?"
+"\\s+of\\s+(?:a\\s+|an\\s+)?"
+"(?:\\s+of)?\\s+(?:a\\s+|an\\s+)?"
+"\\s+of\\s+\\d+\\s*/\\s*\\d+\\b"
+"(?:\\d+|two|three|four|five|six|seven|eight|nine|ten)"
+{"two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10}
+"(\\d+)\\s*(?:/|over|upon)\\s*(\\d+)"
+{"one": 1, "two": 2, "three": 3, "1": 1, "2": 2, "3": 3, "a": 1}
+{"whole": 0, "unit": 0, "units": 0, "one": 0, "ten": -1, "tens": -1, "10": -1, "hundred": -2, "hundreds": -2, "100": -2, "thousand": -3, "thousands": -3, "1000": -3}
+(("(?<![a-z])x\\s*squared\\b|\\bxsquared\\b", "x^2"), ("\\bplus\\b", "+"), ("\\bminus\\b", "-"), ("\\bequals\\b|\\bequal\\s+to\\b", "="), ("\\bzero\\b", "0"), ("\\bnegative\\s+", "-"), ("\\b(?:find|work\\s+out|solve\\s+for)\\s+x\\b", "solve"))
+("solve", "solves", "root", "roots", "zero", "zeros", "factorise", "factorize", "factor", "factors", "find", "work", "value")
+("factorise", "factorize", "factor", "factors", "brackets")
+"(?:going|goes|went|gone|is|are)\\s+up|up\\s+by|rise|rises|rising|rose|increase|increases|increased|more|higher|extra|hike|hikes|hiked|jump|jumps|jumped|on\\s+top|raise|raises|raised"
+"(?:going|goes|went|gone|is|are)\\s+down|down\\s+by|drop|drops|dropped|fall|falls|fell|cut|cuts|slashed|reduce|reduced|less|cheaper|lower"
+("should i", "fair", "legal", "allowed", "normal", "refuse", "worth it", "can they", "can my landlord", "too much", "right", "negotiate", "accept")
+"\\b(?:rent|bill|price|salary|wage|wages|pay|cost|quote|fare|mortgage|charge|rate|total|fee|premium|budget|balance|deposit|pension|tax|income|earnings)\\b"
+"\\b(?:of|off|on)\\s+(?:that|it|this|those|them|the\\s+(?:rent|bill|price|salary|total|figure|number|amount|money))\\b|\\b(?:be|come\\s+to|work\\s+out\\s+to)\\b[\\s?.!]*$"
+"\\b(?:what|whats|what's|how\\s+much|how\\s+many|would|will|could|should|does|is|was)\\b"
+"(?:left|leave|leaving|gave|give|put down|tipped|tip)\\s+(?:£|\\$|€)?\\s*(?P<left>\\d[\\d,]*(?:\\.\\d+)?|a tenner|a fiver|a twenty)\\s*(?:pounds?|quid|euros?|dollars?|bucks?)?\\s*(?:on|for|towards)\\s+(?:a|an|the|our|my)?\\s*(?:£|\\$|€)?\\s*(?P<bill>\\d[\\d,]*(?:\\.\\d+)?)\\s*(?:pounds?|quid|euros?|dollars?|bucks?)?\\s*(?P<what>bill|check|tab|meal|dinner|lunch|round)\\b"
+"(?:left|leave|leaving|gave|put down|tipped)\\s+(?:£|\\$|€)?\\s*(\\d[\\d,]*(?:\\.\\d+)?|a tenner|a fiver|a twenty)\\s*(?:pounds?|quid|euros?|dollars?|bucks?)?\\s+(?:on|for|towards)\\s+(?:a|an|the|our|my)?\\s*(?:£|\\$|€)?\\s*(\\d[\\d,]*(?:\\.\\d+)?)"
+"\\b(?:bill|tip|meal|dinner|lunch|check|tab|round|service)\\b"
+{"a tenner": 10, "a fiver": 5, "a twenty": 20}
+"\\b(?:earn|earns|earning|wage|wages|salary|salaried|paid|pay|income|come to|comes to|coming to)\\b"
+"\\b(?:after tax|take home|take-home|national insurance|pension|student loan|miles? an hour|mph)\\b"
+"(?:£|\\$|€)?\\s*(\\d+(?:\\.\\d+)?)\\s*(?:pounds?|quid|euros?|dollars?|bucks?)?\\s*(?:an hour|a hour|per hour|hourly|/\\s*hours?|/\\s*hr|p/h)\\b"
+"(\\d+(?:\\.\\d+)?)\\s*(?:hours?|hrs?)\\s*(?:a|per|each|/)\\s*(?:week|wk)\\b"
+"(?:£|\\$|€)?\\s*(\\d+(?:[.,]\\d+)?)\\s*(k)?\\s*(?:pounds?|quid|euros?|dollars?|bucks?)?\\s*(?:a|per|/)?\\s*(?:year|annum|yr)\\b(?!\\s+olds?\\b)"
+"£|\\$|€|\\b(?:pounds?|quid|euros?|dollars?|bucks?|salary|salaried|wage|wages|income|earn|earns|earning|paid|pay|annum|per annum|pa)\\b"
+(("\\bwalk(?:s|ed|ing)?\\b|\\bon foot\\b|\\bby foot\\b|\\bpedestrian\\b", 3.0, "at walking pace", "20 minutes a mile", "on foot", "Allow a bit more for hills and a stop.", "A brisk one gets a little more, and hills and a bag take it back."), ("\\bcycl(?:e|es|ed|ing)\\b|\\bbikes?\\b|\\bbicycles?\\b|\\bpushbike\\b|\\bby bike\\b", 12.0, "on a bike", "five minutes a mile", "on a bike", "Allow a bit more for hills and a stop.", "A good day with the wind behind you gets a little more."), ("\\brun(?:s|ning)?\\b|\\bjog(?:s|ging)?\\b", 6.0, "at running pace", "10 minutes a mile", "running", "Allow a bit more for hills and a stop.", "A brisk one gets a little more, and hills take it back."), ("\\bdriv(?:e|es|ing)\\b|\\bby car\\b|\\bin the car\\b|\\bcar journey\\b", 50.0, "in the car", "a bit over a minute a mile", "in the car", "Motorway miles are quicker, A roads and a town slower, so treat it as the middle.", "Motorway miles get you further, a town and its traffic get you less."))
+"(?P<num>\\d+(?:\\.\\d+)?|a|an|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|half)\\s*(?P<unit>miles?|mile|km|kms|kilometres?|kilometers?|metres?|meters?)\\b"
+"\\bhalf (?:a|an|one)\\s*(?:mile|km|kilometre|kilometer)\\b"
+"\\b(?:to work|to the office|to my office|to the job|commute|commuting|into work|to the workplace)\\b"
+"^(?:(?:and|but|so|well|ok|okay|its|it'?s|it is|thats|that is|about|roughly|around|approximately|maybe|probably|just|only)\\s+){0,5}(?:a|an|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|half|\\d+(?:\\.\\d+)?)(?:\\s+and a half)?\\s*(?:miles?|km|kms|kilometres?|kilometers?)\\b[^.?!]{0,26}$"
+"\\bis (?:that|this|it) (?:too far|too much|too long|a lot|alright|ok|okay|doable)\\b|\\b(?:is|would) that be (?:too far|too much|a lot)\\b"
+"\\bhow long\\b|\\bhow many (?:months|weeks|years|fortnights)\\b|\\bhow soon\\b|\\bwhen (?:will|would|should|do|can|am) (?:i|we)\\b|\\bwhen do i\\b"
+"\\bwhat if (?:i|we)\\b|\\band if (?:i|we)\\b"
+"\\b(?:what|how) about\\b"
+"\\bo'?\\s?clock\\b|\\b\\d{1,2}\\s*(?:am|pm)\\b|\\b(?:morning|afternoon|evening|tonight|tuesday|wednesday|thursday|friday|saturday|sunday|monday)\\b"
+"takes (?:about |roughly |around )?(?P<amount>[\\d,.]+) (?P<period>days?|weeks?|fortnights?|months?|years?)\\b"
+"\\b(?:in|within|by|after)\\s+(?:\\d+|an?|[a-z-]+)\\s+(?:days?|weeks?|fortnights?|months?|years?)\\b|\\b\\d+\\s*(?:months?|years?|weeks?)\\s+(?:from now|time)\\b"
+"\\b(?:cook|roast|boil|bake|fry|grill|simmer|rest|leave|marinate|drive|walk|fly|cycle|ride|run|swim|wait|queue|charge|download|install)\\b"
+"(?P<amount>\\d[\\d,]*(?:\\.\\d+)?)\\s*(?:pounds?|quid|euros?|dollars?|grand|k\\b)?\\s*(?:(?:by|aside|away|back|to (?:one|the) side)\\s+)?(?:a|an|per|each|every|/)\\s*(?P<period>day|week|fortnight|month|year)\\b"
+"\\b(?:save|saves|saving|saved|spend|spends|spending|cost|costs|afford|budget|need|needs|want|wants|goal|target|total|price|deposit|pay|paying|put away|putting away|put by|putting by|earn|earning|owe|owing)\\b"
+"\\b(?:save|saves|saving|saved|put away|putting away|put by|putting by|set aside|setting aside|towards|toward|pay off|paying off|paid off|pay towards|paying towards|pay down|paying down|pay back|paying back|afford|spare|extra|repay|repaying|return)\\b"
+"[,;.]|\\band\\b|\\bbut\\b|\\bthen\\b|\\bso\\b"
+"\\b(?:save|saves|saving|saved|savings|put|puts|putting|put away|putting away|put by|putting aside|set aside|setting aside|stash|stashing|squirrel|towards|toward|into|pay off|paying off|paid off|pay towards|paying towards|paid towards|pay down|paying down|pay back|paying back|paid back|overpay|overpaying|give|gives|giving|gave|send|sends|sending|transfer|transfers|transferred|repay|repays|repaying|return|returning)\\b"
+"\\b(?:spend|spends|spending|spent|cost|costs|costing|rent|bills?|charges?|wage|wages|salary|earn|earns|earning|lose|losing|lost|burn|burns|burning|waste|wasting)\\b"
+"\\b(?:owe|owes|owed|owing|debt|debts|loan|loans|overdraft|mortgage|finance|financed|borrow|borrowed|borrowing|credit\\s*card|left\\s+on)\\b"
+"\\b(?:pay(?:ing)?\\s+(?:it\\s+|them\\s+)?off|clear(?:ing)?|repay(?:ing)?|gone|off|rid)\\b"
+"fortnight"
+"\\b\\d[\\d,]*(?:\\.\\d+)?\\s*(?:k|grand|thousand)?\\s*(?:pounds?\\s+)?(?:a|per|each|every|/)\\s*(?:month|week|fortnight|year|day)\\b"
+"£([\\d,]+)\\s+at\\s+£?[\\d,.]+\\s*(?:a|per|each)\\s+(?:month|week|fortnight|year)s?\\s+(?:is|takes|gives|comes to)\\s+(?:about\\s+|around\\s+|roughly\\s+)?\\d|\\bat\\s+£?[\\d,.]+\\s*(?:a|per|each)\\s+(?:month|week|fortnight|year)s?\\s*,\\s*(?:about\\s+)?£?([\\d,]+)\\s+takes\\s+(?:about\\s+|around\\s+|roughly\\s+)?\\d"
+{"ten": 10, "eleven": 11, "twelve": 12, "fifteen": 15, "twenty": 20, "thirty": 30, "forty": 40, "fifty": 50, "sixty": 60, "seventy": 70, "eighty": 80, "ninety": 90}
+"\\b("
+")\\s+(?:grand|thousand)\\b"
+"(?<![\\w.])(\\d+(?:\\.\\d+)?)\\s*(?:grand|thousand)\\b"
+"(?<![\\w.])(\\d+(?:\\.\\d+)?)\\s*k\\b"
+"£|\\bpounds?\\b|\\bquid\\b|\\beuros?\\b|\\bdollars?\\b|\\bsav(?:e|ing|ings)\\b|\\bcost(?:s|ing)?\\b|\\bpay(?:ing|s|day)?\\b|\\bmoney\\b|\\bbudget\\b|\\bprice\\b|\\bafford\\b|\\bdeposit\\b|\\bspen[dt]\\b|\\bowe[sd]?\\b"
+{"year": ("month", 12), "month": ("week", 4.345), "fortnight": ("week", 2), "week": ("day", 7), "day": ("hour", 24)}
+"\\b(?:save|saves|saving|saved|put by|put aside|set aside|put away|deposit|afford|owe|owes|owed|debt|debts|repay|repaying|pay off|paying off|towards|toward)\\b"
+"how much could you set aside each month?"
+"the figure you are saving towards"
+"^\\s*(?:no[, ]+|actually[, ]+|okay[, ]+|ok[, ]+|well[, ]+)?(?:say|lets say|let's say|make it|make that|call it|change it to|put it at)\\s+(?:i|we)?\\s*(?:need|needs|want|wants)?\\s*(?:about\\s+|around\\s+)?£?([\\d,.]+)\\s*(k|thousand|pounds?|quid)?\\s*[.!]*\\s*$"
+"how much (?:should|do|would|will|can|need|have) (?:i|we)\\b[^?]*\\b(?:day|week|month)\\b|how much\\b[^?]*\\b(?:put away|put by|set aside|put aside|save each|save per)\\b"
+"^\\s*(?:(?:and|so|ok|okay|right|but|then|well)\\b[\\s,]*)*(?:how\\s+much|what)\\b(?:\\s+(?:would|will|do|should|could|does|did)\\b(?:[\\s,]+(?:that|it|i|we|you)\\b)?(?:[\\s,]+(?:need|have|be|take|come\\s+to)\\b)?)?\\s+(?:a|per|each|every|once\\s+a)\\s+(?P<period>day|week|fortnight|month)\\b(?:\\s+(?:would|will|could|should)\\s+(?:that|it|this)\\s+be\\b)?[\\s?.!]*$"
+"\\b(?:each|a|per|every|once a)\\s+(day|week|fortnight|month)\\b"
+{"day": 365, "week": 52, "fortnight": 26, "month": 12}
+"\\b(?:by|before|until|till|in time for|ready for)\\s+(?:(?:the\\s+)?\\d{1,2}(?:st|nd|rd|th)(?:\\s+of)?\\s+)?(?:christmas|easter|summer|the summer|winter|the winter|next (?:week|month|year|summer|christmas|easter)|the end of (?:the |next |this )?(?:month|year|week|january|february|march|april|may|june|july|august|september|october|november|december)|january|february|march|april|may|june|july|august|september|october|november|december)\\b|\\bfor (?:christmas|the summer|summer|the holiday|our holiday)\\b"
+"\\b(?:save|saves|saving|saved|deposit|need|needs|want|wants|afford|cost|costs|price|budget|goal|target|towards|toward|for a|for the|owe|owes|owing|owed|debt|debts|repay|repaying|pay off|paying off)\\b"
+"\\b(?:in|within|inside|over|after)\\s+(?P<count>\\d+|an?|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|couple\\s+of|few)\\s*(?P<unit>days?|weeks?|fortnights?|months?|years?)\\b(?:\\s*(?:from now|time))?"
+{"a": 1, "an": 1, "one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10, "eleven": 11, "twelve": 12, "couple of": 2, "few": 3}
+"\\b(?:saved|spent|paid|lent|borrowed|bought|earned|received|got|took|have had|ago)\\b"
+{"christmas": (12, 25), "the end of the year": (12, 31), "the end of the month": None, "the end of the week": None, "next year": (1, 1), "next month": None, "next week": None, "easter": None, "summer": (7, 1), "the summer": (7, 1), "winter": (12, 1), "the winter": (12, 1)}
+{"january": 1, "february": 2, "march": 3, "april": 4, "may": 5, "june": 6, "july": 7, "august": 8, "september": 9, "october": 10, "november": 11, "december": 12}
+"^\\s*(?:(?:and|but|so|ok|okay|right|well|then)\\b[\\s,]*)*(?:i|we)\\s+(?:want|need|would\\s+like|have\\s+to\\s+have|must\\s+have|'d\\s+like)\\s+(?:it|that|them|this)\\b[^0-9]*\\b(?:by|before|in\\s+time\\s+for)\\b"
+"\\b(?:save|saves|saving|saved|put by|put aside|set aside|put away|pay in|paying in)\\b"
+"\\b(?:save|saves|saving|saved|put by|put aside|set aside|put away|need|want|afford|goal|target|towards|toward|budget)\\b"
+"\\b(\\d{1,2})(?:st|nd|rd|th)\\s+(?:of\\s+)?([a-z]+)\\b"
+{"m": "m", "metre": "m", "metres": "m", "meter": "m", "meters": "m", "cm": "cm", "centimetre": "cm", "centimetres": "cm", "centimeter": "cm", "centimeters": "cm", "mm": "mm", "millimetre": "mm", "millimetres": "mm", "millimeter": "mm", "millimeters": "mm", "ft": "ft", "foot": "ft", "feet": "ft", "in": "in", "inch": "in", "inches": "in", "yd": "yd", "yard": "yd", "yards": "yd", "km": "km", "kilometre": "km", "kilometres": "km", "kilometer": "km", "kilometers": "km"}
+"(?:m|cm|mm|km|ft|feet|foot|in|inch|inches|yd|yard|yards|metres?|meters?|centimetres?|centimeters?|millimetres?|millimeters?|kilometres?|kilometers?)"
+{"m": "square metres", "cm": "square centimetres", "mm": "square millimetres", "ft": "square feet", "in": "square inches", "yd": "square yards", "km": "square kilometres"}
+("area", "how big", "how much space", "square metres", "square meters", "square feet", "square foot", "m2", "sqm", "floor area", "carpet", "flooring", "laminate", "lino", "tiles", "tiling", "turf", "lawn", "patio", "decking", "shed base", "gravel", "bark", "chippings")
+("perimeter", "skirting", "edging", "border", "how much fence", "fencing", "how much beading", "trim for the edge", "goes all the way round")
+"\\b(?:rectangle|rectangular|oblong|triangle|triangular|circle|circular|square)\\b(?!\\s*(?:metres?|meters?|m|cm|mm|km|ft|feet|foot|inches?|yards?|yd)\\b)"
+(("square feet", "ft"), ("square foot", "ft"), ("sq ft", "ft"), ("square metres", "m"), ("square meters", "m"), ("square metre", "m"), ("square meter", "m"), ("m2", "m"), ("sqm", "m"), ("square yards", "yd"), ("square inches", "in"), ("square centimetres", "cm"), ("square centimeters", "cm"))
+{"m": 1.0, "cm": 0.0001, "mm": 1e-06, "km": 1000000.0, "ft": 0.09290304, "in": 0.00064516, "yd": 0.83612736}
+(("lawn", "lawn"), ("garden", "garden"), ("patio", "patio"), ("decking", "deck"), ("driveway", "driveway"), ("wall", "wall"), ("ceiling", "ceiling"), ("roof", "roof"), ("floor", "floor"), ("room", "room"), ("table", "table"), ("field", "field"), ("greenhouse", "greenhouse"), ("shed", "shed"), ("pond", "pond"), ("border", "border"))
+"(?:(?!\\b(?:i|we|you|they|he|she|it|to|do|does|did|should|could|would|can|will|may|might|must|shall|is|are|was|were|be|am|have|has|had|not)\\b)\\w+\\s+){0,3}"
+"\\bhow many\\s+"
+"(?:tiles?|rolls?|packs?|bags?|cans?|tins?|boards?|planks?|squares|lengths?|coats?|slabs?|bricks?|blocks?|panels?|posts?|sheets?)\\b"
+("gravel", "shingle", "chippings", "bark", "mulch", "woodchip", "topsoil", "soil", "compost", "manure", "sand", "slabs", "paving", "turf", "underlay", "grout", "tile adhesive", "adhesive", "concrete", "postcrete", "post mix", "ballast", "cement", "mortar")
+"\\bhow (?:much|many)\\b"
+"(?:\\s+(?:this year|next year|this time|again|now|already|exactly|in total|left|to go|please|though|then|anyway)|\\s+(?:19|20)\\d\\d|\\s*,\\s*[^.?!]{0,60}|\\s+(?:i|we)\\s+(?:always\\s+|never\\s+|keep\\s+)?(?:forget(?:ting)?|mix(?:ing)? (?:it|them) up|get\\s+(?:it|them)\\s+mixed up))*"
+"(?:\\s+(?:this year|next year|this christmas|next christmas|now|again|yet|already|exactly|left|to go|from now|from today|at the moment|please|then))*(?:\\s+(?:in|as) (?P<unit2>days?|weeks?|sleeps?))?(?:\\s+(?P<year>\\d{4}))?"
+"(?:christmas(?: day| eve)?|xmas(?: day| eve)?|crimbo)"
+"(?:(?:how many |how much longer |how long )?(?:shopping )?(?:more |still )?(?P<unit>days?|weeks?|months?|sleeps?) (?:is it |are there |are left |left |to go |still |have i got left |have i got )?(?:(?:are|is|there|left|to go|still|do we have|have we got|is it|was it|are they)\\s+){0,3}(?:until|'?till?|to|before) "
+"|(?:days|weeks) (?:until|'?till?|to|before) "
+"|how long (?:is it |have i got |has it been )?(?:until|'?till?|to|before) "
+"|how long (?:is it )?to go until "
+"|countdown to "
+"|(?:how many )?shopping days (?:are )?(?:left|to go)"
+"|is it (?:almost|nearly|close to) "
+"(?: yet)?|is it "
+"(?: (?:today|yet|this year))?|(?:the )?"
+" countdown)"
+"(?:whens|when(?:'s| is| will it be)|what date is|what day is|which day is|whats the date of)(?: christmas| xmas| christmas day|xmas day| christmas eve|xmas eve| christmas this year)?"
+("monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday")
+"(?:what day of the week (?:is|does) |what weekday (?:is|does) |which day of the week (?:is|does) )?"
+"(?: fall| falls| land| lands)?(?: on)?(?: this year| this christmas)?|is "
+"(?: this year| this christmas)? on a (?P<guess>"
+")"
+"(?:is it|is) (?:christmas|xmas)(?: day)?(?: today| yet| this year)?"
+"(?:is|was|is it|was it) (?:christmas|xmas)(?: day)?(?: this year| next year| this christmas)?\\s+(?:(?:early|late)\\s+or\\s+(?:early|late)|early|late)(?: this year| next year| this christmas)?"
+(("easter(?:\\s+(?:sunday|day))?", 0, "Easter Sunday"), ("good friday", -2, "Good Friday"), ("easter monday", 1, "Easter Monday"), ("palm sunday", -7, "Palm Sunday"), ("maundy thursday", -3, "Maundy Thursday"), ("(?:ash wednesday|lent)", -46, "Ash Wednesday"), ("(?:shrove tuesday|pancake day)", -47, "Shrove Tuesday"), ("ascension day", 39, "Ascension Day"), ("(?:whit sunday|pentecost)", 49, "Pentecost"))
+("January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December")
+"(?:when(?:'s| is| will it be| does)|what (?:date|day|days) (?:is|are)(?: it)?|which (?:date|day) (?:is|are)|whats the date of)"
+"(?:(?:\\s+(?:in\\s+)?20\\d{2})|\\s+(?:this year|next year|this easter|next easter|now|again|yet|exactly|left|to go))*"
+"(?:how many|how much longer|how long)?\\s*(?:more\\s+|still\\s+)?(?P<unit>days?|weeks?|months?|sleeps?|nights?)\\s+(?:is it\\s+|are there\\s+|are left\\s+|left\\s+|to go\\s+|have i got left\\s+)?(?:until|'?till?|to|before)\\s+(?P<rest>.+)|(?:how long(?:\\s+(?:is it|have i got))?|countdown)\\s+(?:to go\\s+)?(?:until|'?till?|to|before)\\s+(?P<rest2>.+)"
+"(?:(?:my|his|her|their|our|the)\\s+)?(?:little\\s+|big\\s+)?(?:birthday|holiday|holidays|wedding|anniversary|exam|exams|test|results day|due date|operation|op|flight|trip|cruise|driving test|interview|retirement|graduation|move|house move|scan|appointment|payday|pay day)(?:\\s+(?:on|in|to|for)\\s+(?P<when>.+))?"
+("january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december")
+{"jan": 1, "feb": 2, "mar": 3, "apr": 4, "jun": 6, "jul": 7, "aug": 8, "sep": 9, "sept": 9, "oct": 10, "nov": 11, "dec": 12}
+"(?:january|february|march|april|may|june|july|august|september|october|november|december|jan|feb|mar|apr|jun|jul|aug|sept|sep|oct|nov|dec)"
+"\\b(?P<day>\\d{1,2})(?:st|nd|rd|th)?\\s+(?:of\\s+)?(?P<month>"
+")\\b|\\b(?P<month2>"
+")\\s+(?P<day2>\\d{1,2})(?:st|nd|rd|th)?\\b"
+"(?:^|\\bthe\\s+|\\bof\\s+)(?P<day>\\d{1,2})(?:st|nd|rd|th)\\b(?:\\s+(?:now|please|thanks|again|yet))*\\s*$"
+{"a": 1, "an": 1, "one": 1, "couple of": 2, "a couple of": 2, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10, "eleven": 11, "twelve": 12}
+"(?:in\\s+)?(?P<num>\\d{1,3}|a couple of|couple of|a|an|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)\\s+(?P<unit>days?|weeks?|months?|years?)(?:\\s*'?s?\\s*time|\\s+from\\s+(?:now|today|tomorrow))?"
+"\nhow many much long day days week weeks are is left to go remaining remain in of until till the\nthis end month year tax now already exactly please today january february march april may june july\naugust september october november december jan feb mar apr jun jul aug sep sept oct nov dec\n"
+"\\b(?:month|year|tax year|january|february|march|april|may|june|july|august|september|october|november|december|jan|feb|mar|apr|jun|jul|aug|sep|sept|oct|nov|dec)\\b"
+"(?:how many\\s+(?P<unit>days?|weeks?)\\s+(?:has it been\\s+|have passed\\s+)?(?:since|ago\\s+was)|how long\\s+(?:has it been\\s+)?(?:since|ago\\s+was))"
+"\\b(?:was|is|it|the|on|of|now|already|today|date|day)\\b"
+"\\b(1[89]\\d{2}|20\\d{2})\\b"
+"(?P<count>how many\\s+(?:(?:working|work|business)\\s+days?|weekends?))\\s+(?:are there\\s+|are left\\s+|is it\\s+|do i have\\s+|left\\s+|to go\\s+)?(?:until|till|to|before)\\s+(?P<rest>.+)"
+"(?P<count>how many\\s+(?:(?:working|work|business)\\s+days?|weekends?))\\s+(?:are\\s+|is\\s+|have i got\\s+)?(?:left|to go)\\s+(?:in\\s+|of\\s+)?(?:the\\s+|this\\s+)?(?P<period>year|month)"
+"(?:how many|what is|whats|what's|what are) (?:the )?(?P<which>working|work) (?P<unit>hours?|days?)(?: in| per| to| into| a| of)?(?: a| the| one)? (?P<week>week|day|month)(?: is (?:full|normal) time)?(?: of work)?"
+((("valentines day", "valentine's day", "valentines"), ("fixed", 2, 14), "Valentine's Day", ""), (("halloween", "hallowe'en"), ("fixed", 10, 31), "Halloween", ""), (("bonfire night", "guy fawkes night", "guy fawkes"), ("fixed", 11, 5), "Bonfire Night", ""), (("christmas eve", "xmas eve", "day before christmas"), ("fixed", 12, 24), "Christmas Eve", ""), (("boxing day", "day after christmas"), ("fixed", 12, 26), "Boxing Day", ""), (("new years eve", "new year's eve", "hogmanay", "day before new year", "day before new years day", "day before new year's day"), ("fixed", 12, 31), "New Year's Eve", ""), (("new years day", "new year's day"), ("fixed", 1, 1), "New Year's Day", ""), (("mothering sunday", "mothers day", "mother's day"), ("easter", -21), "Mothering Sunday", " That is the UK date; the American Mother's Day is a Sunday in May."), (("fathers day", "father's day"), ("nth", 6, 6, 3), "Father's Day", ""))
+((("spring"), (3, 1), 5), (("summer"), (6, 1), 8), (("autumn", "fall"), (9, 1), 11), (("winter"), (12, 1), 2))
+"(?:\\s+(?:now|again|yet|please|roughly|this year|next year|20\\d{2}))*"
+("new year", "new years", "new year's", "the new year", "new year's day", "new years day", "new year's eve", "new years eve", "hogmanay")
+"(?:\\s+(?:in\\s+)?(?:england|wales|scotland|scottish|northern ireland|england and wales|the uk|the united kingdom|britain|edinburgh|glasgow|belfast|here|then|now|please|left|to go|coming up|off|in a row|weekend|in\\s+20\\d\\d|this year|next year))*"
+"\\b(monday|tuesday|wednesday|thursday|friday|saturday|sunday|mon|tues|tue|weds|wed|thurs|thur|thu|fri|sat|sun)\\b"
+"\\bscotland\\b|\\bscottish\\b|\\bedinburgh\\b|\\bglasgow\\b"
+"in Scotland"
+"\\bnorthern ireland\\b|\\bbelfast\\b|\\bderry\\b"
+"in Northern Ireland"
+("Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday")
+"(?:ok|okay|so|and|but|right|hi|hey|please|sorry|quick one|quick question|can you tell me|do you know|tell me|just wondering|i was wondering|wondering|out of interest)"
+"(?:please|for me|thanks|thank you|exactly|roughly|about|approximately|again|then|altogether|in total|by the way|actually)"
+(("monday|mon", 0, "Monday"), ("tuesday|tues|tue", 1, "Tuesday"), ("wednesday|weds|wed", 2, "Wednesday"), ("thursday|thurs|thur|thu", 3, "Thursday"), ("friday|fri", 4, "Friday"), ("saturday|sat", 5, "Saturday"), ("sunday|sun", 6, "Sunday"))
+"(?:what|whats|what's|which)\\s+(?:is\\s+)?(?:the\\s+)?(?:day|date)(?:\\s+of\\s+the\\s+week)?(?:\\s+(?:is\\s+)?(?:it|today|now))?|what\\s+day\\s+(?:is\\s+it|are\\s+we)(?:\\s+on)?(?:\\s+today)?|(?:what|whats|what's)?\\s*(?:is\\s+)?today[’']?s\\s+(?:date|day)|(?:what|whats|what's)\\s+is\\s+today\\b(?:\\s+(?:the\\s+)?(?:date|day))?|the\\s+(?:date|day)(?:\\s+today)?|any\\s+idea\\s+what\\s+day\\s+it\\s+is"
+{"second": ("second", "seconds", "sec", "secs"), "minute": ("minute", "minutes", "min", "mins"), "hour": ("hour", "hours", "hr", "hrs"), "day": ("day", "days"), "week": ("week", "weeks"), "month": ("month", "months"), "year": ("year", "years"), "ounce": ("ounce", "ounces", "oz"), "pound": ("pound", "pounds", "lb", "lbs"), "stone": ("stone", "stones"), "gram": ("gram", "grams", "g", "gr"), "kilogram": ("kilogram", "kilograms", "kilo", "kilos", "kg"), "centimetre": ("centimetre", "centimetres", "centimeter", "centimeters", "cm"), "inch": ("inch", "inches"), "metre": ("metre", "metres", "meter", "meters"), "foot": ("foot", "feet", "ft"), "mile": ("mile", "miles"), "pint": ("pint", "pints", "pt"), "millilitre": ("millilitre", "millilitres", "milliliter", "milliliters", "ml"), "litre": ("litre", "litres", "liter", "liters", "l"), "cup": ("cup", "cups"), "tablespoon": ("tablespoon", "tablespoons", "tbsp"), "teaspoon": ("teaspoon", "teaspoons", "tsp")}
+{("second", "minute"): "There are 60 seconds in a minute.", ("minute", "hour"): "There are 60 minutes in an hour.", ("hour", "day"): "There are 24 hours in a day.", ("day", "week"): "There are 7 days in a week, so a fortnight is 14.", ("hour", "week"): "There are 168 hours in a week: 7 days × 24 hours.", ("minute", "day"): "There are 1,440 minutes in a day: 24 hours × 60 minutes.", ("second", "day"): "There are 86,400 seconds in a day: 24 × 60 × 60.", ("second", "year"): "There are 31,536,000 seconds in an ordinary year (365 × 24 × 60 × 60), and 31,622,400 in a leap year.", ("minute", "year"): "There are 525,600 minutes in an ordinary year, and 527,040 in a leap year.", ("hour", "year"): "There are 8,760 hours in an ordinary year, and 8,784 in a leap year.", ("week", "year"): "There are 52 weeks and 1 day in an ordinary year (52 weeks and 2 days in a leap year), or about 52.14 weeks if you divide 365 by 7.", ("day", "year"): "An ordinary year has 365 days; a leap year has 366, with 29 February. Leap years come every four years, except most century years.", ("month", "year"): "There are 12 months in a year, from January to December.", ("ounce", "pound"): "There are 16 ounces in a pound, and 14 pounds in a stone.", ("pound", "stone"): "There are 14 pounds in a stone.", ("gram", "kilogram"): "There are 1,000 grams in a kilogram, and 1,000 kilograms in a tonne.", ("gram", "ounce"): "There are about 28.35 grams in an ounce, so 100g is about 3.5oz.", ("pound", "kilogram"): "There are about 2.2 pounds in a kilogram, so 70kg is about 154lb and 1lb is about 0.45kg.", ("centimetre", "metre"): "There are 100 centimetres in a metre, and 1,000 metres in a kilometre.", ("centimetre", "inch"): "There are 2.54 centimetres in an inch, so 30cm is just under 12 inches.", ("inch", "foot"): "There are 12 inches in a foot, and 3 feet in a yard.", ("foot", "mile"): "There are 5,280 feet in a mile, which is 1,760 yards.", ("millilitre", "litre"): "There are 1,000 millilitres in a litre.", ("millilitre", "cup"): "A US cup is about 240ml and a UK cup is 250ml, so half a cup is around 120ml.", ("gram", "cup"): "It depends what you're measuring: a cup is about 120g of flour, 200g of sugar, 225g of butter or 185g of rice.", ("millilitre", "tablespoon"): "A tablespoon is 15ml and a teaspoon is 5ml, so three teaspoons make a tablespoon.", ("millilitre", "pint"): "A UK pint is 568ml and a US pint is 473ml, so a UK pint is just over half a litre.", ("pint", "litre"): "There are about 1.76 UK pints in a litre, or 2.1 US pints.", ("teaspoon", "tablespoon"): "Three teaspoons make a tablespoon, and a tablespoon is 15ml against a teaspoon's 5ml."}
+"(?:how many|number of)\\s+([a-z']+)\\s+(.*)"
+("(?:are there |is there |are |is )?(?:in|to|per) (?:a |an |one |1 )?([a-z']+)(?: of .*)?", "(?:does|do) (?:a |an |one )?([a-z']+)(?: have| contain| make up)?", "(?:is|are) (?:a |an |one |1 )?([a-z']+)(?: of .*)?", "([a-z']+) (?:has|have)(?: how many)?")
+"how much (?:is |are )?(?:a |an |one |1 )?([a-z']+)(?: of [a-z]+)? (?:in|to) (?:a |an |one |1 )?([a-z']+)(?: of .*)?"
+{"stone": "A stone is 14 pounds, which is about 6.35kg: 10 stone is 63.5kg and 12 stone is about 76kg.", "stones": "A stone is 14 pounds, which is about 6.35kg: 10 stone is 63.5kg and 12 stone is about 76kg.", "pound": "A pound is 16 ounces, about 454g, and 14 pounds make a stone.", "pounds": "A pound is 16 ounces, about 454g, and 14 pounds make a stone.", "lb": "A pound is 16 ounces, about 454g, and 14 pounds make a stone.", "lbs": "A pound is 16 ounces, about 454g, and 14 pounds make a stone.", "ounce": "An ounce is about 28.35g, and there are 16 ounces in a pound.", "ounces": "An ounce is about 28.35g, and there are 16 ounces in a pound.", "oz": "An ounce is about 28.35g, and there are 16 ounces in a pound.", "kilo": "A kilo is 1,000 grams, which is about 2.2 pounds: 70kg is about 11 stone.", "kilos": "A kilo is 1,000 grams, which is about 2.2 pounds: 70kg is about 11 stone.", "kilogram": "A kilo is 1,000 grams, which is about 2.2 pounds: 70kg is about 11 stone.", "kilograms": "A kilo is 1,000 grams, which is about 2.2 pounds: 70kg is about 11 stone.", "kg": "A kilo is 1,000 grams, which is about 2.2 pounds: 70kg is about 11 stone.", "gram": "A gram is a thousandth of a kilo. A paperclip or a sachet of sugar is about a gram.", "grams": "A gram is a thousandth of a kilo. A paperclip or a sachet of sugar is about a gram.", "g": "A gram is a thousandth of a kilo. A paperclip or a sachet of sugar is about a gram.", "tonne": "A tonne is 1,000kg, which is about 2,205 pounds.", "tonnes": "A tonne is 1,000kg, which is about 2,205 pounds.", "ton": "A ton is 1,016kg in the UK and 907kg in the US; a tonne, spelled with the e, is 1,000kg.", "tons": "A ton is 1,016kg in the UK and 907kg in the US; a tonne, spelled with the e, is 1,000kg."}
+"(?:how (?:heavy|much) (?:is|does|do|are)|what (?:does|is)|how much does)\\s+(?:a |an |one |1 )?([a-z']+?)\\s*(?:weigh(?:s)?|weigh in at|in weight)?\\s*(?:in kilos|in kg|in pounds|in pounds and ounces|in lbs)?"
+"£?\\s*(\\d[\\d,]*(?:\\.\\d+)?)\\s*(k|grand|thousand)?"
+"\\s*(?:a|per|each|every|/)\\s*(?:month|week|fortnight|year|day|hour)\\b"
+("an hour", "per hour", "/hour", "/hr", "/h ", "a hour", "hourly rate of")
+"\\b(\\d{1,2}(?:\\.\\d+)?)\\s*(?:-|to)?\\s*(?:\\d{1,2}(?:\\.\\d+)?\\s*)?(?:hours?|hrs?)\\b"
+"\\b(?:hourly|hour rate|rate an hour|per hour|an hour)\\b"
+"\\b(?:salary|wage|wages|pay|paid|earn|earns|earning|get|gets|worth|job|offer|contract|work|year|annual|month)\\b"
+("what", "whats", "is", "are", "an", "a", "the", "how", "do", "does", "i", "you", "we", "work", "worked", "out", "working", "calculate", "find", "workout", "mean", "means", "average", "averages", "median", "mode", "difference", "between", "and", "define", "explain", "statistics", "vs", "in", "maths", "math", "to", "of", "that", "this", "for", "get", "tell", "me", "know", "it", "called", "please", "explanation", "definition", "set", "numbers", "number", "data", "list", "values", "value", "group", "series", "sequence", "sample", "figures", "bits")
+"The mean, which is what most people mean by an average, is the total shared out evenly: 4, 6 and 11 add to 21, and 21 ÷ 3 = 7, so the mean is 7. The median is the middle one once they are in order (6 above), and the mode is the value that appears most often."
+"The median is the middle one once the numbers are in order: 1, 4 and 11 is 4, and 1, 4, 6 and 11 is halfway between 4 and 6, so 5. It is the one to use when a few big numbers would drag a mean up, like house prices or wages. The mean is the total shared out evenly, and the mode is the value that appears most often."
+"The mode is the value that appears most often: in 2, 3, 3 and 7 it is 3, and if nothing repeats there is no mode at all. It is the one to use for the commonest answer rather than a middle one, like the most usual shoe size. The mean is the total shared out evenly, and the median is the middle one once the numbers are in order."
+("mean", "means", "meaning")
+("average", "averages", "mean", "means", "median", "mode", "statistics")
+("average", "averages", "median", "mode")
+("that", "this", "it", "these", "those", "you", "me", "we", "they", "he", "she", "them", "what", "whats", "how", "which")
+("come round", "came round", "coming over round", "go round", "went round", "walk round", "run round", "ran round", "drive round", "drove round", "crawl round", "crawling round", "show round", "look round", "turn round", "round the corner", "round the house", "round the garden", "round the shops", "round the floor", "round the back", "round the world", "round here", "year round", "all year round", "round for dinner", "round for tea", "round for lunch", "round to see", "round trip", "round of drinks", "round of golf", "round of applause", "rounds of", "boxing", "boxer", "boxers", "boxercise", "round of boxing", "rounds of boxing", "a fight", "fights", "sparring", "round the bath", "round the bath and", "round a bath", "round the shower", "round the sink", "round the basin", "round the window", "round the window frame", "round the door", "round the worktop", "round the edges", "round the tiles", "round the skirting", "round the tiles and", "round the bottom", "round the toilet", "round the outside")
+"\\brounds?\\s+(?:the|a|an|my|your|his|her|its|our|their|this|that)\\s+(?!(?:number|numbers|digit|digits|decimal|decimals|answer|answers|figure|figures|value|values|sum|total|result|nearest|whole|next)\\b)\\w+"
+"\\bround(?:s|ed|ing)?\\s+(?:a\\s+|the\\s+|off\\s+|up\\s+|down\\s+)?(?:number|numbers|decimal|decimals|figure|figures|digit|digits|whole|thousand|thousands|hundred|hundreds|ten|tens)\\b|\\b(?:number|numbers|decimal|decimals|figure|figures|digit|digits)\\s+(?:is\\s+|are\\s+)?round(?:s|ed|ing)?\\b|\\bround(?:ed|ing)?\\s+(?:up|down)\\s+(?:the\\s+|a\\s+|your\\s+)?(?:price|prices|cost|bill|total|number|figure|amount|sum|pence|penny|pennies|pounds|pound|decimal|decimals|digit|digits)\\b|\\brounding\\b|\\bdecimal places?\\b|\\bsignificant figures?\\b|\\bnearest\\s+(?:whole|ten|tens|hundred|hundreds|thousand|thousands|million|penny|pence|pound|pounds|decimal|digit|digits|number|numbers|integer|unit|one|\\d)\\b|\\bround(?:s|ed|ing)?\\s+(?:it\\s+)?(?:to|at)\\s+(?:the\\s+)?nearest\\b|\\bmaths?\\b|\\bmathematics\\b"
+("what can i do", "what should i do", "what do i do", "what to do", "shall i do", "should i do", "anything to do", "something to do", "things to do", "to kill", "kill an hour", "keep busy")
+"\\bhours?\\b|\\bminutes?\\b|\\bseconds?\\b"
+"\\b(?:pay|paid|pays|paying|salary|salaries|wage|wages|earn|earns|earning|rate|rates|hourly|take home|contract|overtime|per hour|a year|annual|annually|yearly|a month|monthly)\\b|\\d+(?:\\.\\d+)?\\s*(?:pounds?|quid|an hour|per hour)|\\bhow\\s+much\\s+(?:do|does|would|will|did)\\s+(?:i|you|we|they|it|that|he|she)\\s+(?:make|makes|get|take)\\b"
+"A prime number is a whole number greater than 1 that divides only by 1 and itself: 2, 3, 5, 7, 11 and so on. 1 is not prime, and 2 is the only even prime."
+" To test one, try dividing it by 2, 3, 5, 7, 11 and the rest of the primes up to its square root: if none of them goes in exactly, it is prime. So 97 needs only a check against 2, 3, 5 and 7, since 11 squared is past it. Anything that ends in 0, 2, 4, 5, 6 or 8, or whose digits add up to a multiple of 3, is not prime."
+"pi"
+("pi", ("what", "value", "number", "3.14", "3.14159"))
+"Pi (π) is about 3.14159: the circumference of any circle divided by its diameter. For most everyday sums, 3.14 is close enough."
+"prime-number"
+(("prime", "prime number", "prime numbers"), ("what", "number", "definition", "mean", "work out", "how", "check", "test", "tell", "know"))
+("wall", "walls", "wood", "woodwork", "paint", "painting", "painted", "primer", "undercoat", "metal", "gate", "gates", "door", "doors", "skirting", "ceiling", "plaster", "render", "mdf", "bare wood", "filler", "roller", "brush", "minis", "miniature", "prime minister", "amazon prime", "prime video", "prime day")
+("what", "define", "meaning", "explain", "how", "work out", "check", "tell")
+"percent-how"
+(("percentage", "percent", "percentages"), ("work", "calculate", "out", "how", "formula", "explain"))
+"To find a percentage of something, divide the amount by 100 and multiply by the percentage: 15% of 80 is 80 ÷ 100 × 15 = 12. To turn a fraction into a percentage, divide the top by the bottom and multiply by 100."
+("how", "what", "explain", "formula", "calculate", "work out")
+"quadratic-formula"
+(("quadratic", "quadratics", "quadratic equation", "quadratic equations", "quadratic formula"), ("solve", "solving", "formula", "method", "roots", "root", "factorise", "factorize", "factor", "how", "what", "work out", "explain", "equation", "equations"))
+"Arrange it as ax² + bx + c = 0, then put the numbers into x = (-b ± √(b² - 4ac)) / 2a. If b² - 4ac is positive there are two answers, zero means one answer, and negative means none without imaginary numbers. Try factorising first when the numbers are small: x² + 5x + 6 is (x + 2)(x + 3), so x is -2 or -3."
+("how", "what", "solve", "method", "explain", "roots", "formula")
+"bodmas"
+(("bodmas", "bidmas", "order of operations"), ("what", "maths", "mean", "rules"))
+"Work in this order: brackets, then powers or roots, then multiplication and division left to right, then addition and subtraction left to right. So 2 + 3 × 4 is 14, not 20."
+("what", "how", "order", "mean")
+"area-formula"
+(("area", "square metres", "square meters", "square footage", "square foot", "square feet", "m2", "sqm"), ("formula", "work out", "calculate", "how", "what", "many"))
+"For a rectangle, area = length × width; for a triangle, ½ × base × height; for a circle, π × radius². Keep all the measurements in the same unit. So a room 4m by 3m is 12 square metres, and an L-shaped floor is two rectangles added together."
+("turf", "grass", "lawn", "carpet", "carpets", "carpeting", "flooring", "floor", "tiles", "tiling", "gravel", "soil", "decking", "paint", "wallpaper", "border", "grout", "adhesive", "plasterboard")
+("how", "formula", "calculate", "work")
+"leap-year-why"
+(("leap year", "leap years", "leap day", "february 29", "29 february", "29th of february"), ("why", "reason", "exist", "needed", "needs", "happen", "happens", "extra", "added", "invented", "what is", "whats", "mean"))
+"A leap year is a year with 366 days and a 29th of February, because a year is really about 365 and a quarter: without the extra day the calendar would slip a day every four years. One correction keeps it exact, since the year is not quite a quarter longer - a century is only a leap year if it divides by 400, which is why 1900 was not one and 2000 was."
+("how many days", "how long", "how many weeks", "days in february")
+"fraction-decimal"
+(("fraction"), ("decimal", "convert", "change"))
+"To turn a fraction into a decimal, divide the top number by the bottom: 3/4 is 3 ÷ 4 = 0.75. Some fractions repeat for ever, like 1/3 = 0.333…"
+("how", "convert", "change", "decimal")
+"average-mean"
+(("average", "averages", "mean", "median", "mode", "statistics", "the mean", "the median", "the mode"), ("what", "how", "work out", "calculate", "find", "difference", "define", "explain", "vs"))
+("you mean", "i mean", "does that mean", "what do you", "that mean", "it mean", "this mean", "mean by", "portrait", "portrait mode", "bokeh", "selfie", "camera", "photo", "photos", "without being mean", "not being mean", "be mean", "being mean", "sound mean", "mean to", "mean about", "turn him down", "turn her down", "turn them down", "let him down", "let her down", "let them down")
+"vat-how"
+(("vat", "value added tax"), ("how", "work out", "calculate", "add", "take off", "remove", "price", "included", "charge", "deduct", "minus"))
+"VAT in the UK is 20%: add it by multiplying the price by 1.2, so £80 becomes £96, and take it off a VAT-inclusive price by dividing by 1.2, so £96 is £80 plus £16 of VAT. The VAT on a net price is simply a fifth of it."
+("number", "registration", "register", "refund", "return", "rebate", "what is vat", "what's vat")
+("how", "work out", "calculate", "add", "take off", "remove", "deduct")
+"hourly-rate"
+(("hourly rate", "hourly pay", "rate an hour", "rate per hour", "per hour", "an hour"), ("work out", "calculate", "from my salary", "salary", "annual", "yearly", "take home", "contract", "hours"))
+"Divide the yearly pay by the hours you are actually paid for: £30,000 over 37.5 hours a week is £30,000 ÷ (37.5 × 52) = about £15.40 an hour, and only the paid weeks count, so unpaid breaks or a term-time contract change the figure. Take-home hourly pay uses the figure after tax and pension, not the salary."
+("make with", "made with", "make using", "make from", "make out of", "what can i make", "what can i cook", "what should i make", "cook with", "cooking with", "fraction", "of an hour", "of a day", "hour and a half", "minutes", "seconds", "how long", "how many minutes", "electricity", "energy", "gas", "water", "parking", "charge", "charging", "battery", "kilowatt", "kwh", "boiler", "car", "van", "hire", "rent", "babysit", "childcare", "cleaner", "tradesman", "plumber", "electrician", "oven", "bake", "baked", "baking", "roast", "roasting", "roasted", "temperature", "gas mark", "fan oven", "simmer", "simmering", "boil", "boiling", "marinate", "marinade", "prove", "proving", "knead", "chill", "chilling", "fridge", "freezer", "recipe", "casserole", "cake", "bread", "biscuits", "pastry", "pasties", "batter", "dough", "garage", "garages", "mechanic", "mechanics", "labour", "clutch", "cambelt", "mot", "servicing", "bodywork")
+("how", "work out", "calculate", "what")
+"compound-interest"
+(("compound interest", "interest rate", "interest rates", "compound"), ("what", "how", "work out", "calculate", "means", "works", "worth", "better"))
+"Compound interest pays interest on the interest as well as on what you put in, so £1,000 at 5% is £1,050 after a year and £1,102.50 after two, because the second year pays 5% of £1,050. The rule of 72 is the shortcut: divide 72 by the rate to get the years it takes to double, so 5% doubles in about 14 years."
+("no interest", "not interested", "hobby", "hobbies", "common interest", "in common", "of interest", "good rate", "good interest", "best rate", "best interest", "decent rate", "decent interest", "what rate", "which rate", "highest rate", "savings")
+"half-of-a-number"
+(("half", "halve", "halves", "half of", "half of a number"), ("number", "numbers", "amount", "figure", "sum", "of a number", "work out", "find", "calculate", "how"))
+"Divide it by 2: half of 46 is 23, and half of 7 is 3.5. For a quarter, halve it twice; for 10 per cent divide by 10, and for 5 per cent halve that."
+("marathon", "5k", "10k", "race", "run", "running", "ran", "training", "train", "distance", "miles", "km", "kilometres", "kilometers", "an hour", "hour", "past", "term", "price", "half price", "a day", "a week", "pint", "recipe", "cooking", "bottle", "glass", "cup", "use up", "use it up", "using up", "used up", "leftover", "left over", "leftovers", "tin", "tins", "tin of", "can", "cans", "can of", "jar", "jars", "packet", "packets", "packet of", "carton", "carton of", "tub", "pots", "pot", "punnet", "bag", "bags", "bunch", "tray", "half a tin", "half a can", "half a jar", "half a packet", "dose", "doses", "dosage", "tablet", "tablets", "pill", "pills", "capsule", "capsules", "medication", "medicine", "medicines", "insulin", "steroid", "steroids", "inhaler", "inhalers", "antibiotic", "antibiotics", "statins", "painkillers", "antidepressants", "prescription")
+("how", "what", "find", "work out", "calculate", "of a number")
+"ratio-how"
+(("ratio", "ratios", "proportion", "proportions", "share in a ratio"), ("how", "work", "out", "share", "divide", "simplify", "what", "explain", "split", "mean", "means"))
+"Add the parts of the ratio first, then divide the amount by that: sharing £50 in the ratio 2:3 is 5 parts, so each part is £10 and the shares are £20 and £30. To simplify a ratio, divide both numbers by the same thing, so 10:15 becomes 2:3."
+("how", "what", "explain", "mean", "work", "share", "simplify")
+"standard-form"
+(("standard form", "scientific notation", "powers of ten", "powers of 10"), ("what", "how", "write", "maths", "explain", "mean", "convert", "big", "small", "number", "numbers"))
+"Standard form writes a number as something between 1 and 10 times a power of ten: 4,500 is 4.5 x 10³, and 0.0002 is 2 x 10⁻⁴. Count how many places the decimal point moves, and make it negative when the number is below 1. To multiply, multiply the front numbers and add the powers."
+("what", "how", "write", "explain", "convert", "mean")
+"simultaneous-equations"
+(("simultaneous equations", "simultaneous", "two equations", "equations with two"), ("solve", "how", "what", "method", "explain", "work", "find"))
+"Write one equation under the other and add or subtract them to lose a letter: 2x + y = 7 and x + y = 4 gives x = 3 straight away, then y = 1 from either one. If nothing cancels, multiply one equation until it does. Put both numbers back into both equations to check."
+("how", "what", "solve", "explain", "method")
+"factors-and-multiples"
+(("factor", "factors", "multiple", "multiples", "prime factor", "prime factors", "hcf", "lcm", "highest common factor", "lowest common multiple"), ("what", "difference", "how", "mean", "explain", "find", "vs", "between"))
+"A factor divides into a number exactly - 1, 2, 3, 4, 6 and 12 for 12 - and a multiple is in its times table: 12, 24, 36. A prime factor is a factor that is also prime, so 12 is 2 x 2 x 3. The highest common factor of two numbers is the biggest one they share; the lowest common multiple is the smallest one they both divide into."
+("what", "how", "difference", "mean", "explain", "find")
+"negative-numbers"
+(("negative number", "negative numbers", "minus number", "minus numbers"), ("what", "how", "add", "subtract", "multiply", "divide", "explain", "mean", "work"))
+"Use a number line: adding a negative moves you left, subtracting a negative moves you right, so 5 - (-3) is 8. Multiplying or dividing two negatives gives a positive, and one negative gives a negative: -2 x -3 is 6, and -6 / 2 is -3."
+("what", "how", "explain", "mean", "add", "subtract", "multiply", "work")
+"rounding-how"
+(("rounding", "round", "decimal places", "significant figures", "nearest"), ("how", "what", "rules", "explain", "mean", "number", "work"))
+"Look at the digit just after the place you are keeping: 5 or more rounds the last kept digit up, 4 or less leaves it. So 3.456 to two decimal places is 3.46 and to the nearest whole number it is 3. Round once, at the end of a sum, not at every step."
+("cold", "colds", "flu", "virus", "illness", "office", "park", "dog", "dogs", "paper round", "paper rounds", "newspaper round", "paperboy", "papergirl", "paper route", "deliver papers", "round of drinks", "round of golf", "in a round")
+("how", "what", "rules", "explain", "mean", "work")
+"triangle-angles"
+(("angle", "angles", "degree", "degrees"), ("triangle", "triangles", "add up", "add up to", "inside", "corner", "corners", "total", "sum", "180"))
+"The three angles inside any triangle add up to 180 degrees, so if you know two of them, take their total away from 180 for the third: 60 and 70 leaves 50. An equilateral triangle is 60 degrees each, and a right angle is 90. In a quadrilateral (a four-sided shape) the four angles add up to 360."
+("add up", "add up to", "total", "sum", "what", "how many", "inside")
+"reading-a-graph"
+(("graph", "graphs", "line graph", "bar chart", "bar graph", "axis", "axes"), ("read", "reading", "how", "what", "plot", "draw", "explain", "mean"))
+"Read what each axis is measured in first, including the units and the step between the numbers. To read a value, go up from the number you know to the line, then across to the other axis. A straight line means the same change each time; a curve means it changes faster or slower."
+("how", "what", "read", "explain", "mean")
+"fractions-how"
+(("add fractions", "adding fractions", "subtract fractions", "subtracting fractions", "common denominator", "fractions with different"), ("how", "add", "subtract", "different", "bottom", "denominator", "common", "explain"))
+"Give them the same bottom number first, then add or subtract the tops: 1/2 + 1/3 is 3/6 + 2/6, which is 5/6. Use the lowest bottom both numbers divide into, which is 6 here and 4 for 1/2 + 1/4, then cancel the answer down."
+("how", "add", "subtract", "explain", "different")
+"volume-how"
+(("volume", "cubic"), ("how", "work out", "calculate", "formula", "box", "cube", "cylinder", "what"))
+"For a box it is length x width x height, so 10cm by 5cm by 2cm is 100cm³. A cylinder is pi x radius² x height, and a sphere is 4/3 x pi x radius³. Put every measurement in the same unit before multiplying."
+("phone", "iphone", "android", "mobile", "tv", "television", "speaker", "speakers", "headphones", "airpods", "sound", "louder", "quieter", "quiet", "hear", "music", "podcast", "calls", "ringtone", "laptop", "computer", "telly", "soundbar", "sound bar", "radio", "earbuds", "turn up", "turn down", "mute", "volume up", "volume down", "the volume on")
+("how", "what", "calculate", "formula", "work")
+"circumference-how"
+(("circumference"), ("how", "work out", "calculate", "formula", "what", "circle", "mean"))
+"The circumference is pi times the diameter, or 2 x pi x radius: a circle with a radius of 5 has one of about 31.4. Pi is 3.14 to two decimal places. The area of the same circle is pi x radius², which is a different sum."
+("how", "what", "calculate", "formula", "work", "mean")
+"simplify-fraction-how"
+(("simplify a fraction", "simplifying fractions", "simplify fractions", "simplest form", "lowest terms", "cancel down", "cancel a fraction"), ("how", "what", "explain", "mean", "simplify", "fraction", "fractions"))
+"Divide the top and the bottom by the same number until nothing goes into both: 6/8 divides by 2 to give 3/4, and that is as far as it goes. The number to start with is the highest common factor of the two."
+("how", "what", "explain", "mean", "simplify")
+"decimals-how"
+(("decimal", "decimals", "decimal point", "decimal places"), ("multiply", "multiplying", "divide", "dividing", "how", "work", "explain", "times"))
+"Multiply as if the points were not there, then put the point back with as many decimal places as the two numbers had between them: 0.3 x 0.4 is 0.12. To divide, move both points the same number of places until the number you are dividing by is whole: 1.2 / 0.4 is 12 / 4, which is 3."
+("how", "explain", "work", "multiply", "divide", "times")
+("what is", "what's", "whats", "what are", "what does", "what do", "how does", "define", "definition", "meaning", "mean", "explain")
+"decimal-what"
+(("decimal", "decimals"), ("what", "whats", "is a", "are", "mean", "meaning", "definition", "explain", "number"))
+"A decimal is a way of writing a number using place values for tenths, hundredths and so on, with a point after the units: 0.75 means seven tenths and five hundredths, which is the same as 3/4. The digits after the point tell you the place value, so 0.5 is five tenths and 0.05 is five hundredths."
+("betting", "odds", "bookmaker", "currency", "exchange rate", "binary", "hexadecimal", "hex", "binary code", "timesheet", "invoice")
+"percentage-what"
+(("percentage", "percentages", "percent"), ("what", "mean", "meaning", "definition", "explain"))
+"A percentage is a fraction of 100: 25% means 25 out of every 100, or a quarter, and 100% is the whole thing. To turn a fraction into a percentage, divide the top by the bottom and multiply by 100, so 3/5 is 60%."
+("of", "increase", "decrease", "change", "off", "discount", "tip", "vat", "tax", "interest", "raise", "calculator", "how much")
+"area-what"
+(("area"), ("what", "mean", "meaning", "definition", "explain", "measured", "measure"))
+"Area is the amount of surface inside a shape, measured in square units: a room 4 m by 3 m has an area of 12 square metres. For a rectangle it is length times width, for a triangle half base times height, and for a circle pi times the radius squared."
+("of", "live", "living", "move", "moving", "neighbourhood", "neighborhood", "postcode", "safe", "rough", "nice", "local area", "catchment", "deprived", "crime", "in my area", "my area", "in our area", "our area", "in the area", "this area", "near me", "near us", "nearby", "nearest", "around here", "round here", "where i live", "gyms", "gym", "code", "codes", "dialling", "dialing", "zip", "51", "52", "area 51", "area 52", "place", "place name")
+"perimeter-what"
+(("perimeter"), ("what", "mean", "meaning", "definition", "explain", "measured", "measure"))
+"The perimeter is the distance all the way round the outside of a shape, found by adding the lengths of its sides: a room 4 m by 3 m has a perimeter of 14 m. Area is the surface inside; the perimeter is the edge round it."
+("of", "fence", "fencing", "security", "alarm", "guard", "patrol", "wall", "boundary", "camera", "sensor", "dog")
+"variable-what"
+(("variable", "variables"), ("what", "mean", "meaning", "definition", "explain", "maths", "math", "algebra"))
+"In maths a variable is a letter standing for a number you do not know yet, or one that can change, such as x in 3x + 4 = 19. You work with it as if it were a number, then solve to find what it must be."
+("weather", "speed", "wind", "temperature", "rate", "mortgage", "interest", "tariff", "energy", "salary", "income", "cost", "costs", "price", "prices", "mood", "quality", "signal", "power")
+"probability-what"
+(("probability"), ("what", "mean", "meaning", "definition", "explain"))
+"Probability is how likely something is, written as a number from 0 (impossible) to 1 (certain): a fair coin landing heads has a probability of 1/2, or 50%. You find it by dividing the number of ways the thing can happen by the number of equally likely outcomes."
+("of", "rain", "weather", "forecast", "rolling", "roll", "dice", "die", "coin", "cards", "lottery", "odds", "chance of")
+"square-number-what"
+(("square number", "square numbers", "perfect square", "perfect squares"), ("what", "mean", "meaning", "definition", "explain"))
+"A square number is what you get when a whole number is multiplied by itself: 1, 4, 9, 16, 25 and so on, because 4 × 4 = 16. It is called square because that many dots make a square grid, and it is always a whole number."
+("metre", "meter", "foot", "feet", "mile", "room", "floor", "roof", "garden", "tile", "tiles", "root")
+"numerator-denominator-what"
+(("numerator", "numerators", "denominator", "denominators"), ("what", "mean", "meaning", "definition", "explain", "fraction", "top", "bottom"))
+"In a fraction the numerator is the top number, the one being counted, and the denominator is the bottom number, the one that says how many equal pieces the whole is cut into. In 3/4 the numerator is 3 and the denominator is 4, so you have three of four equal pieces."
+("lowest common denominator", "common denominator", "idiom", "politics", "tv", "television", "film", "music", "audience")
+("what is", "what's", "what are", "what does", "what do", "how does", "how do", "how is", "how are", "why is", "why are", "why does", "explain", "tell me about", "define")
+"angle-what"
+(("angle", "angles"), ("what", "define", "definition", "mean", "meaning", "explain", "called", "maths", "mathematics", "number", "degrees", "degrees", "measure"))
+"An angle is the amount of turn between two lines that meet at a point, measured in degrees: a quarter turn is 90 degrees, a half turn 180 and a full turn 360. A right angle is exactly 90, an acute angle is less than that and an obtuse one is between 90 and 180."
+("camera", "photo", "photos", "photography", "shoot", "shooting", "best", "wrong", "fishing", "fish", "park", "parking", "at an angle", "an angle on", "of a roof", "roof", "roofs", "roof pitch", "of a wall")
+"integer-what"
+(("integer", "integers"), ("what", "define", "definition", "mean", "meaning", "explain", "called", "maths", "mathematics", "number", "numbers", "whole"))
+"An integer is a whole number - positive, negative or zero - with no fraction or decimal part. So 4, -7 and 0 are integers, while 2.5 and 1/3 are not; the integers are the counting numbers, their negatives, and zero."
+"power-maths-what"
+(("power", "powers", "power of", "exponent", "exponents"), ("what", "define", "definition", "mean", "meaning", "explain", "called", "maths", "mathematics", "number", "numbers", "squared", "index"))
+"In maths a power tells you how many times to multiply a number by itself: 3 to the power 4 means 3 x 3 x 3 x 3, which is 81. The small raised number is the exponent and the number being multiplied is the base; a square is a power of 2 and a cube is a power of 3."
+("electricity", "electric", "electrical", "solar", "nuclear", "wind", "battery", "outage", "cut", "cuts", "station", "plant", "political", "government", "prime", "minister", "president", "abuse", "corrupt", "money", "bank", "save", "saving")
+"expression-maths-what"
+(("expression", "expressions", "algebraic expression"), ("what", "define", "definition", "mean", "meaning", "explain", "called", "maths", "mathematics", "algebra", "number", "numbers", "equation"))
+"In maths an expression is a group of numbers, letters and operations with no equals sign, such as 3x + 4 or 2(a - b). It can be simplified or evaluated, but it is not a statement that two things are equal - that is an equation."
+("facial", "face", "faces", "art", "artistic", "creative", "freedom", "gene", "genes", "protein", "protein expression", "emotional", "feelings", "yourself", "myself", "of interest", "expression of interest", "of concern", "letter")
+"coefficient-what"
+(("coefficient", "coefficients"), ("what", "define", "definition", "mean", "meaning", "explain", "called", "maths", "mathematics", "algebra", "number", "numbers", "letter", "variable"))
+"A coefficient is the number multiplying a letter in an expression: in 3x the coefficient is 3, and in -5y squared it is -5. If a letter stands alone the coefficient is 1, because x means 1x."
+("drag", "lift", "friction", "correlation", "alpha", "beta", "regression")
+"term-maths-what"
+(("term", "terms", "like terms"), ("what", "define", "definition", "mean", "meaning", "explain", "called", "maths", "mathematics", "algebra", "expression", "equation", "number", "numbers", "add"))
+"In maths a term is one part of an expression, separated from the others by plus or minus signs: in 3x + 4y - 7 there are three terms, 3x, 4y and -7. Terms with the same letter part are like terms and can be added together, so 2x + 3x becomes 5x."
+("school", "school term", "term dates", "dates", "contract", "lease", "insurance", "loan", "mortgage", "pregnancy", "pregnant", "fixed term", "long term", "short term", "terms and conditions", "conditions", "half term", "autumn", "spring", "summer", "of endearment", "endearment", "of office", "of address", "term of")
+"symmetry-what"
+(("symmetry", "symmetrical", "line of symmetry", "lines of symmetry"), ("what", "define", "definition", "mean", "meaning", "explain", "called", "maths", "mathematics", "shape", "shapes", "line", "mirror", "turn"))
+"Symmetry is when a shape or object looks the same after a fold, turn or flip. A line of symmetry divides a shape into two halves that are mirror images - a square has four, a circle has infinitely many - and rotational symmetry is how many times it matches in a full turn."
+"polygon-what"
+(("polygon", "polygons"), ("what", "define", "definition", "mean", "meaning", "explain", "called", "maths", "mathematics", "shape", "shapes", "sides", "closed"))
+"A polygon is a closed flat shape made only of straight sides that do not cross. A triangle has 3 sides, a quadrilateral 4, a pentagon 5 and a hexagon 6; a circle is not a polygon because its edge is curved."
+"equation-what"
+(("equation", "equations"), ("what", "mean", "meaning", "definition", "explain", "difference", "expression"))
+"An equation says two things are equal, and the equals sign is the point: 3x + 4 = 19 is an equation. An expression such as 3x + 4 has no equals sign, so it can be simplified but not solved. Solving an equation means finding the number that makes both sides balance."
+("solve", "solving", "work out", "find x", "value of x", "simultaneous", "quadratic", "rearrange", "balance", "check", "steps")
+"algebra-what"
+(("algebra", "algebraic"), ("what", "mean", "meaning", "definition", "explain", "used", "use", "basic", "basics"))
+"Algebra is arithmetic with letters standing in for numbers, so a rule works for every number at once: if a notebook costs n pounds, three cost 3n. The letters are called variables, and the usual job is to rearrange an equation until the letter is alone."
+("solve", "solving", "simplify", "factorise", "factorize", "expand", "rearrange", "brackets", "simultaneous", "quadratic", "worksheet", "homework", "test", "exam")
+"ratio-what"
+(("ratio", "ratios"), ("what", "mean", "meaning", "definition", "explain", "difference", "proportion"))
+"A ratio compares two amounts by division, so a ratio of 2:3 means the second amount is one and a half times the first. A recipe using 2 cups of flour to 3 of milk is in the ratio 2:3, and scaling both numbers by the same amount keeps the ratio the same."
+("how", "work out", "share", "sharing", "split", "divide", "simplify", "calculate", "smoothie", "coffee", "paint", "mortar", "concrete", "cement", "dough", "bread", "rice", "porridge")
+"parallelogram-what"
+(("parallelogram", "parallelograms"), ("what", "mean", "meaning", "definition", "explain", "area", "shape"))
+"A parallelogram is a four-sided shape with both pairs of opposite sides parallel and equal, so its opposite angles are equal too. A rectangle is a special parallelogram with right angles. Its area is the base times the perpendicular height, not the slanted side."
+("parking", "park", "car", "road", "drive", "space", "space-saving", "shelf")
+"rhombus-what"
+(("rhombus", "rhombuses", "rhombi"), ("what", "mean", "meaning", "definition", "explain", "area", "shape", "diamond"))
+"A rhombus is a four-sided shape with all four sides the same length and both pairs of opposite sides parallel; a square is a rhombus with right angles, and a diamond shape is one too. Its area is half the product of its two diagonals."
+("ring", "engagement", "wedding", "jewellery", "jewelry", "diamond", "carat", "brilliant", "mine", "stone", "ring size")
+"trapezium-what"
+(("trapezium", "trapeziums", "trapezoid", "trapezoids"), ("what", "mean", "meaning", "definition", "explain", "area", "shape"))
+"A trapezium is a four-sided shape with exactly one pair of parallel sides; in the US the same shape is usually called a trapezoid. Its area is half the sum of the two parallel sides times the height between them."
+("bone", "wrist", "hand", "thumb", "carpal", "table", "desk", "garden", "land")
+"cube-what"
+(("cube", "cubes"), ("what", "mean", "meaning", "definition", "explain", "volume", "surface", "shape"))
+"A cube is a solid with six square faces of the same size, twelve edges and eight corners: a sugar lump and a die are cubes. Its volume is the side multiplied by itself three times, so a 2 cm cube holds 8 cm³, and its surface area is six times one face."
+("ice", "ice cube", "stock", "stock cube", "bouillon", "sugar cube", "rubik", "rubik's", "puzzle", "cube steak", "cubicle", "van", "van hire", "storage", "packing", "freezer", "whisky", "whiskey", "drink", "number", "numbers")
+"cuboid-what"
+(("cuboid", "cuboids"), ("what", "mean", "meaning", "definition", "explain", "volume", "surface", "shape"))
+"A cuboid is a box shape with six rectangular faces, like a brick or a cereal box. Its volume is length times width times height, and a cube is the special cuboid where all three are equal."
+("bone", "foot", "feet", "ankle", "toe", "wrist", "fracture", "tarsal")
+"sphere-what"
+(("sphere", "spheres"), ("what", "mean", "meaning", "definition", "explain", "volume", "surface", "shape"))
+"A sphere is the solid round shape where every point on the surface is the same distance from the centre, like a ball or a marble. Its volume is 4/3 times pi times the radius cubed, and its surface area is 4 times pi times the radius squared."
+("public", "social", "political", "private", "influence", "sphere of", "work", "home", "life", "music", "fashion", "media", "online", "dyson")
+"cylinder-what"
+(("cylinder", "cylinders"), ("what", "mean", "meaning", "definition", "explain", "volume", "surface", "shape"))
+"A cylinder has two flat circular ends and one curved side, like a tin or a tube. Its volume is pi times the radius squared times the height, and the curved surface is 2 times pi times the radius times the height."
+("gas", "oxygen", "gas bottle", "bottle", "lock", "brake", "hydraulic", "clutch", "engine", "boiler", "hot water", "mower", "car", "van", "propane", "butane", "co2", "compressed")
+"cone-what"
+(("cone", "cones"), ("what", "mean", "meaning", "definition", "explain", "volume", "surface", "shape"))
+"A cone has one circular base and a curved side that comes to a point, like a party hat or a road cone. Its volume is one third of the cylinder with the same base and height: 1/3 times pi times the radius squared times the height."
+("ice cream", "pine", "waffle", "nose", "hedge", "plant", "flower", "evergreen", "fir", "eye", "retina")
+"prism-what"
+(("prism", "prisms"), ("what", "mean", "meaning", "definition", "explain", "volume", "surface", "shape"))
+"A prism is a solid with the same cross-section all the way along, like a triangular prism or a long box. Its volume is the area of that cross-section times the length. A cube and a cuboid are prisms too."
+("political", "politics", "politic", "media", "public", "social", "through the prism", "prism of", "optics", "rainbow", "light", "camera", "lens", "glasses")
+"pyramid-what"
+(("pyramid", "pyramids"), ("what", "mean", "meaning", "definition", "explain", "volume", "surface", "shape"))
+"A pyramid has a flat base and triangular faces that meet at a point above it; the base can be any polygon, and a square-based pyramid is the one people picture. Its volume is one third of the area of the base times the height."
+("scheme", "schemes", "scam", "selling", "food", "diet", "egypt", "giza", "tomb", "pharaoh", "saqqara", "maya", "aztec", "chichen", "tour", "ticket", "hotel", "great pyramid", "pyramid of giza")
+"vertex-what"
+(("vertex", "vertices"), ("what", "mean", "meaning", "definition", "explain", "corner", "edge", "edges"))
+"A vertex is a corner where two or more edges meet: a cube has eight vertices and a triangle has three. The plural is vertices, and in a graph a vertex is a point with lines, called edges, joining it to other points."
+("shader", "graphics", "blender", "3d", "game", "engine", "computer", "software", "pharma", "pharmaceutical", "stock", "share", "nasdaq")
+"cube-number-what"
+(("cube number", "cube numbers", "cubed number", "cubed numbers"), ("what", "mean", "meaning", "definition", "explain"))
+"A cube number is what you get when a whole number is multiplied by itself three times: 1, 8, 27, 64, because 4 × 4 × 4 = 64. It is written 4³ and read as four cubed; a square number is the same idea with two multiplications."
+("solid", "shape", "sugar", "ice", "stock", "dice", "die", "rubik", "box", "volume", "faces", "root")
+"range-maths-what"
+(("range"), ("what", "mean", "meaning", "definition", "explain", "maths", "math", "statistics", "data", "numbers"))
+"In maths the range is the gap between the smallest and largest number: for 3, 7, 9 and 15 it is 15 - 3 = 12. Put the numbers in order first, then subtract the smallest from the largest."
+("cooker", "oven", "hob", "car", "electric", "driving", "mile", "miles", "mountain", "golf", "shooting", "rifle", "archery", "price", "product", "salary", "age", "temperature", "tide", "wave", "frequency", "radio", "wifi", "signal", "exercise", "motion", "kitchen", "range hood", "free range", "range rover", "long range")
+"place-value-what"
+(("place value", "place values"), ("what", "mean", "meaning", "definition", "explain"))
+"Place value is what a digit is worth because of where it sits: in 4,582 the 4 is four thousands, the 5 is five hundreds, the 8 is eight tens and the 2 is two ones. The same digit means different things in different columns, which is why 0.5 is five tenths and 0.05 is five hundredths."
+("parking", "park", "house", "market", "asset", "valuation", "property", "invest", "estate", "neighbourhood", "neighborhood", "area")

@@ -1,0 +1,38 @@
+" "
+""
+"turns"
+"bot"
+"(?<=[.!?]) "
+", but "
+"?"
+"? "
+" ."
+"."
+"{clause}"
+("", None)
+";"
+(",", ":", ";")
+" .;:,"
+("999", "911", "111", "112")
+"the "
+"\\s*(appointments?|visits?|checks?)\\b"
+"appointment"
+"an appointment"
+"a "
+"s"
+" them "
+"{person}"
+"{call}"
+"{call_lower}"
+"(?:do|should|shall|must|need|will|would|can|could|have)\\s+(?:i|we|you)\\s+(?:(?:need|have|got|want)\\s+to\\s+|really\\s+|actually\\s+|even\\s+|just\\s+)?(?:see|ring|call|visit|contact|speak\\s+to|talk\\s+to|go\\s+(?:to|and\\s+see)|get\\s+seen\\s+by|book\\s+(?:in\\s+with|an?\\s+appointment\\s+with)|get\\s+(?:an?\\s+)?appointment\\s+with)\\s+(?:somebody|someone|anybody|anyone|a\\s+professional|a\\s+(?:doctor|vet|dentist|nurse|gp|pharmacist|optician|midwife|lawyer|plumber|electrician|specialist)|the\\s+(?:doctor|vet|dentist|nurse|gp|pharmacist|optician))\\b\\s*[?.!]*$"
+"\\b(?:your|the|a|an|their|his|her)?\\s*(vet|doctor|gp|dentist|nurse|pharmacist|optician|midwife|health visitor|paramedic|physio(?:therapist)?|practice nurse|a&e|111|999)\\b"
+"(?:a&e|the\\s+emergency\\s+department|walk-?in\\s+centre|minor\\s+injuries(?:\\s+unit)?|urgent\\s+care|out\\s+of\\s+hours|999|911|111|112)\\b"
+("Yes - {person}. {call}", "Yes, {person} - {call_lower}", "The answer named one: {person}. {call}", "Yes: {person}. {call}")
+("Yes - {call_lower}", "{call}", "Yes, that one: {call_lower}")
+("{call}", "Yes - {call_lower}", "The answer said it plainly: {call_lower}")
+"\\b(?:if|unless|when|whenever|means|would\\s+mean|otherwise|in\\s+case)\\b"
+"\\b(?:someone|somebody|anyone|anybody|a\\s+professional)\\b"
+"\\b(?:see|ring|call|contact|visit|ask|speak\\s+to|talk\\s+to|say\\s+to|saying\\s+to|go\\s+to|book\\s+in\\s+with|appointments?\\s+with|with|to)\\s*$"
+("Not always. {clause}", "It depends. {clause}", "Go by this. {clause}", "Only if it comes to that. {clause}")
+"\\b(?:that|which|who)\\b"
+"\\b(?:worth|should|needs?|must|ring|call|see|speak|talk|book|get|go|make an appointment|appointment|check(?:ed)?|look(?:ed)? at)\\b"

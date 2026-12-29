@@ -1,0 +1,54 @@
+" "
+" .,!?;:"
+"for"
+"since"
+"all"
+"most"
+"the"
+""
+"caring"
+"queueing"
+"talking"
+"waiting_on_their_own"
+"waiting"
+"visiting"
+"effort"
+"?"
+"doing"
+" ,.;:"
+" and "
+"when"
+"visiting_somebody"
+()
+"{When}"
+"[a-z']+"
+"\\b(?:ive|i've|i\\u2019ve|i have|i had|weve|we've|we\\u2019ve|we have|i)\\s+been\\b(?P<doing>[a-z' ]{3,60}?)(?P<when>\\ball (?:day|night|morning|afternoon|evening|week|weekend|month|year|shift|term)\\b|\\b(?:most of the|the whole|the entire)\\s+(?:day|morning|afternoon|evening|week|weekend)\\b|\\bfor (?:ages|ever|hours|days|weeks|months|years|minutes|a while|half an hour|(?:a|an|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|twenty|thirty|forty|fifteen|\\d+)\\s*(?:hour|hours|minute|minutes|day|days|week|weeks|month|months|year|years))\\b|\\b(?:ever since|since (?:this |last |the )?(?:morning|afternoon|evening|night|week|weekend|month|year|monday|tuesday|wednesday|thursday|friday|saturday|sunday|january|february|march|april|may|june|july|august|september|october|november|december|christmas|easter|yesterday|noon|midnight|half (?:past )?(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|\\d+(?::\\d+)?\\s*(?:am|pm)?))\\b|\\b(?:hours|days|weeks|months|years|ages)\\s+now\\b\\s*)"
+("at this", "on this", "at it", "on it", "at that", "on that", "at these", "on these", "with this", "with it", "the thing")
+"\\b(?:ive|i've|i\\u2019ve|i have|i|weve|we've|we\\u2019ve|we have|we)\\s+(?:spent|wasted)\\b(?P<doing>[a-z' ]{0,40}?)\\s*(?P<when>\\ball (?:day|night|morning|afternoon|evening|weekend|week)\\b|\\b(?:most of the|the whole|the entire)\\s+(?:day|morning|afternoon|evening|weekend|week)\\b|\\bfor (?:ages|hours|days|weeks|months|years)\\b|\\b(?:hours|days|weeks|months|years)\\s+now\\b)"
+"\\b(?:this|that|it)(?:'s|s|\\u2019s|\\s+has|\\s+had)\\s+taken\\s+(?:me|us)\\s+(?P<when>\\ball (?:day|night|morning|afternoon|evening|weekend|week)\\b|\\b(?:most of the|the whole|the entire)\\s+(?:day|morning|afternoon|evening|weekend|week)\\b|\\bfor (?:ages|hours|days|weeks|months|years)\\b|\\b(?:hours|days|weeks|months|years)\\s+now\\b)"
+("at the hospital", "in hospital", "at hospital", "in the hospital", "at a&e", "in a&e", "at the a&e", "in the a&e", "at the clinic", "at the doctors", "at the doctor's", "at the surgery", "at the care home", "at the hospice", "at the nursing home", "at the vets", "at the vet")
+("finished", "finished it", "done it", "all done", "got it done", "sorted it", "sorted now", "got there", "finally done", "managed it", "got it finished", "its done", "it's done")
+("queueing", "queuing", "queued", "in a queue", "sat here", "standing here", "sat in the car", "waiting for the bus", "waiting for a bus", "waiting for the train", "waiting for a taxi", "waiting at the tip", "at the tip", "at the dump", "recycling centre")
+("with my mum", "with my mom", "with my mother", "with my dad", "with my father", "with my nan", "with my gran", "with my grandma", "with my grandad", "with my granny", "with my son", "with my daughter", "with my kids", "with my child", "with my husband", "with my wife", "with my partner", "with my sister", "with my brother", "with my friend", "with my mate", "at my mum's", "at my mom's", "at my dad's", "at my nan's")
+("waiting", "waited", "on hold", "in a queue", "queueing", "queuing", "on the phone")
+"\\bwait(?:ing|ed)?\\s+(?:for|on|by|at|with)\\b[^.]{0,24}?\\b(?:die|dying|death|pass|passing|go|wake|wake up|come round|come back|pull through|make it|breathe|survive)\\b|\\b(?:by|at|beside)\\s+(?:his|her|their|my (?:mum|mom|dad|nan|gran|son|daughter|wife|husband|partner|sister|brother|friend)'?s?)\\s+(?:bed|bedside)\\b|\\b(?:his|her|their)\\s+bedside\\b"
+("to get here", "to get there", "to drive", "to come", "to travel", "to walk", "the bus", "the train", "the traffic", "at work", "at the office", "in work", "at school", "at college", "at uni", "on a course")
+("waiting", "waited", "chasing", "chased", "chase", "ringing", "phoning", "phoned", "calling", "emailing", "emailed", "messaging", "queuing", "queueing", "queued", "hounding", "pestering", "chasing it", "on hold", "on the phone", "in a queue", "on a waiting list", "on a waiting list", "back and forth", "trying to get through", "trying to speak", "trying to cancel", "hunting", "searching", "applying", "job hunting")
+("looking after", "caring for", "sitting with", "nursing", "minding", "cleaning up after", "running after", "running round after", "feeding", "settling", "carrying")
+"\\bup with\\s+(?:my|her|his|their|our|the|a)\\s+\\w+|\\bup with\\s+(?:him|her|them|mum|dad|nan|gran|the kids|someone)\\b"
+("painting", "decorating", "wallpapering", "tiling", "plastering", "sanding", "stripping", "cleaning", "tidying", "sorting", "clearing", "hoovering", "vacuuming", "scrubbing", "washing", "ironing", "dusting", "unloading", "loading", "packing", "unpacking", "moving", "digging", "weeding", "mowing", "pruning", "building", "fixing", "mending", "repairing", "renovating", "assembling", "filing", "shredding", "decluttering", "boxing", "shifting", "polishing", "hanging", "hammering")
+("feeling", "felt", "low", "flat", "tired", "exhausted", "knackered", "shattered", "sleeping", "slept", "waking", "hurting", "aching", "sore", "sick", "puking", "vomiting", "throwing up", "bleeding", "coughing", "sneezing", "crying", "shaking", "dizzy", "worried", "anxious", "stressing", "stressed", "panicking", "missing", "thinking", "going over", "dreaming", "eating", "drinking", "smoking", "scratching", "itching", "out of breath", "breathless", "sweating", "on my feet", "in bed", "off work", "off sick", "off ill", "signed off", "on the sick")
+("{When} - that is a long time to be kept waiting. Has anyone given you an answer yet?", "{When} and still no answer - who is left to try?", "{When} chasing the same thing. Has it moved at all?", "{When} and it is all waiting on other people. Is there a name you can ask for?")
+("{When} - that is a lot of it on one job. How close is it to done?", "{When} and still at it - what is left of it?", "{When} - jobs like that always take longer than they look. What is left?", "{When} at the same thing - is the end in sight?")
+("{When} - that is a lot of looking after someone, on your own. Does anyone give you a break?", "{When} being needed and nothing else. Who is looking after you in it?", "{When} of somebody else's week taking yours. Have you got any help with it?")
+("{When} in a queue - did it move at all?", "{When} of it and no sign of it moving. Is there another way round it, or is this the only one?", "{When} of it with nothing to show for it. How much more of it is there?")
+("{When} in that place - those are mostly waiting about, whichever end of it you are on. How is it looking?", "{When}, and it is all waiting. How are things there?", "{When} of it. Nobody plans a day like that - how is it going?")
+("{When} sitting with somebody. That is a long day for you as well - is anyone spelling you?", "{When} and no let up - how are they doing, and how are you doing with it?", "{When} of it. Is there anyone sitting with them so you can get a break?")
+("with my mum", "with my mom", "with my mother", "with my dad", "with my father", "with my nan", "with my gran", "with my grandma", "with my grandad", "with my granny", "with my son", "with my daughter", "with my kids", "with my child", "with my husband", "with my wife", "with my partner", "with my sister", "with my brother", "with my friend", "with my mate", "to see my mum", "to see my mom", "to see my dad", "to see my nan", "to see my gran", "to see my son", "to see my daughter", "to see my wife", "to see my husband", "to see my partner", "to see my sister", "to see my brother", "to see my friend", "visiting my", "at my mum's", "at my mom's", "at my dad's", "at my nan's", "my mum is in", "my dad is in", "my nan is in", "my son is in", "my daughter is in", "my wife is in", "my husband is in", "my sister is in", "my brother is in", "my friend is in", "hes in hospital", "shes in hospital", "theyre in hospital", "with him", "with her", "with them")
+("my mum", "my mom", "my dad", "my nan", "my gran", "my son", "my daughter", "my kids", "my husband", "my wife", "my partner", "my sister", "my brother", "my friend", "my mate", "my lad", "my girl", "the kids")
+"\\b(?:for|on)\\s+(?:him|her|them)\\s+(?:to|about)\\b"
+("{When} waiting on somebody of your own. Have they been in touch at all?", "{When} of it, and no word. Is this how they usually are?", "{When} waiting on them. That is a long time to be kept hanging about.")
+("to talk to someone", "to talk to somebody", "to talk to anyone", "for someone to talk to", "for somebody to talk to", "to have someone to talk to", "to have somebody to talk to", "to speak to someone", "to speak to somebody", "someone to talk to", "somebody to talk to")
+"\\b(?:talk to|speak to|get through to|get hold of)\\s+(?:someone|somebody|a person)\\s+(?:at|from|in)\\b"
+("{When} with nobody to talk to. That is a long stretch to carry on your own - what have you been doing with it?", "{When} of it, and no company. What is the day like where you are?", "{When} waiting for someone to talk to - well, you have my attention now. What is on your mind?")
+("monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday", "january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december", "christmas", "easter")

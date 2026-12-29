@@ -1,0 +1,12 @@
+""
+"’"
+"'"
+"[^a-z0-9' ]+"
+" "
+"my"
+"your"
+"our"
+("that sounds rough", "ugh, that's a lot to carry", "i'm sorry — that's frustrating", "i'm sorry - that's frustrating", "i'm sorry, that's frustrating", "sorry to hear that", "i'm sorry to hear that", "i'm listening", "that's a lot to carry")
+"noted: "
+("got it — ", "got it - ", "got it, ", "got it: ")
+"same as before: "

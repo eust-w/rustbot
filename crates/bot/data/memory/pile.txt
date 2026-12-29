@@ -1,0 +1,14 @@
+" "
+""
+"thing"
+"?"
+"(?:i|we)(?:'ve|ve|\\s+have)"
+"(?:(?:\\s+|,\\s*)(?:only|just|still|already|now|got|have)){0,3}"
+"(?:\\d+|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|fifteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|a hundred|a dozen|hundred|thousand)"
+"^\\W*(?:(?:oh|well|but|and|so|yeah|yeh|yep|no|nah|ok|okay|god|blimey|honestly|honest)[,\\s]+)*(?:i|we)(?:'ve|ve|\\s+have)"
+"\\s+(?P<amount>too\\s+(?:many|much)|loads|plenty|lots|a\\s+lot|tons|hundreds|thousands|millions|dozens|(?:about|around|over|nearly|almost)\\s+"
+")(?:\\s+of\\s+(?:them|it|those|these|everything))?(?:\\s+(?P<thing>[a-z][a-z'-]*(?:\\s+[a-z][a-z'-]*){0,3}))?\\W*$"
+("", "them", "it", "those", "these", "everything", "of them", "of it", "of those", "of these", "of everything")
+"\\b(?:time|on|to\\s+do|going\\s+on|happening|to\\s+say|on\\s+my\\s+plate|on\\s+at\\s+work)\\b"
+"\\b(?:today|tonight|last night|yesterday|this morning|this afternoon|this evening|at the weekend|this weekend|last weekend|all day|all morning|the other day|done)\\b"
+("Then don't take the whole pile on: the handful that actually matter first, and the rest can wait until they do.", "Start with the ones you actually use and let the rest sit — a pile only gets smaller from the top. Which of it matters?", "That is more than anyone gets through in one go. Which of it would you miss if it went?", "Take the shortlist rather than the pile: what are the two or three that really count?")

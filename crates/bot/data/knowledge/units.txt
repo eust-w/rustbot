@@ -1,0 +1,492 @@
+"again"
+"component"
+"s"
+"measure"
+"cup"
+"food"
+"\\btoo\\s+(?:heavy|much)\\b"
+"\\bhow\\s+(?:much|heavy|many|big)\\b|\\bwhat(?:'s| is)?\\s+(?:the\\s+)?weight\\b"
+"\\b(?:cost|costs|price|prices|worth|sell|selling|buy|buying|allowance|allowed|limit|limits|maximum|max|can)\\b"
+"aeiou"
+"an"
+"a"
+"y"
+"ies"
+("o", "ch", "sh", "s", "x")
+"es"
+"|"
+"(?<![\\w.])(?:"
+")(?![\\w])"
+()
+"0"
+"."
+("a", "an", "one")
+","
+""
+"in"
+"about "
+"one "
+"time"
+"mass"
+"1"
+"is"
+"are"
+"(-?\\d+(?:\\.\\d+)?)\\s*(?:degrees?\\s*|°\\s*)?(?:c|celsius|centigrade)\\b.*?\\b(?:in|to|into|as)\\s*(?:degrees?\\s*)?(?:f|fahrenheit)\\b"
+"F"
+"(-?\\d+(?:\\.\\d+)?)\\s*(?:degrees?\\s*|°\\s*)?(?:f|fahrenheit)\\b.*?\\b(?:in|to|into|as)\\s*(?:degrees?\\s*)?(?:c|celsius|centigrade)\\b"
+"C"
+"°C"
+"°F"
+"Multiply the Celsius by 9, divide by 5 and add 32: 20°C is 68°F. The quick way in your head is to double it and add 30, which is close enough for the weather."
+"Take away 32, then multiply by 5 and divide by 9: 68°F is 20°C. The quick way in your head is to take away 30 and halve it."
+"gas\\s*mark\\s*(\\d)"
+"\\bfan\\b"
+"\\bgas\\b"
+"(-?\\d{2,3})\\s*(?:degrees?\\s*|°\\s*)?(c|celsius|centigrade|fan|f|fahrenheit)\\b"
+"\\b(how long|minutes?|hours?|mins)\\b"
+"(?<![\\d.])(\\d{2,3})(?![\\d.])"
+"\\b(what|which|how|convert|equivalent|set|change|turn|use)\\b"
+("f", "fahrenheit")
+"fan"
+"\\d\\s*(?:degrees?\\s*|°\\s*)?(f|fahrenheit)\\b"
+"butter"
+"\\bsticks?\\b"
+"\\b(grams?|g|oz|ounces?|cups?|tablespoons?|tbsp|teaspoons?)\\b"
+"\\b(?:how (?:much|many)|what is|whats|what's|weigh\\w*)\\b"
+"(half an?|a|an|one|\\d+(?:\\.\\d+)?)\\s+sticks?\\b"
+"\\bpounds?\\b"
+"\\bcups?\\b"
+"There are four sticks of butter in a pound, 450 g, so a stick is a quarter of one."
+"block"
+"A stick is 113 g, so a 250 g block is about two and a quarter sticks; butter sold in sticks is usually four to a 450 g block."
+"half"
+"\\bgrams?\\b|\\bg\\b"
+"One stick of butter is half a cup, which is 8 tablespoons or about 113 g."
+"A stick of butter is about 113 g, which is half a cup or 8 tablespoons."
+"Half a stick of butter is about 57 g, which is 4 tablespoons."
+"\\b(?:cost|costs|costing|price|prices|cheap|cheaper|expensive)\\b"
+"cream"
+"ice cream"
+(("ies", "y"), ("oes", "o"), ("ches", "ch"), ("shes", "sh"), ("ses", "s"), ("es", ""), ("s", ""))
+" "
+"piece"
+"box"
+"of"
+"liquid"
+"vessel"
+"size"
+"glass"
+("big", "large", "tall")
+"water"
+", which is 200 g"
+"\\b(?:cost|costs|price|prices|worth|sell|buy|buying|calories|protein)\\b"
+"volume"
+("cup", "tbsp", "tsp")
+"\\bmugs?\\b"
+"a mug"
+("chilli", "chili")
+" and "
+"tin"
+"tins"
+" Use a little more spice than the recipe says - a big batch tastes milder."
+"g"
+"\\bbetween\\s+us\\b"
+".,!?;:"
+"\\bhow (?:much|many|big|large)\\b|\\bwhat size\\b|\\bi (?:need|want)\\b|\\bi(?:'?m| am) (?:cooking|making)\\b"
+"\\b(?:minutes?|mins?|hours?|hrs?|seconds?)\\b"
+"\\bi (?:need|want)\\s+(?:a|an|one|some)\\b"
+"\\begg"
+"\\bhow (?:much|many)\\b"
+"\\bi (?:need|want)\\s+to\\b|\\bi(?:'?m| am) (?:cooking|making|baking|roasting|prepping)\\b"
+"\\bhow (?:much|many|big|large)\\b|\\bwhat size\\b"
+"\\bhow (?:big|large)\\b|\\bwhat size\\b"
+"each"
+"bottle"
+"half a bottle"
+"bottles"
+"ml"
+"%d"
+"%d and a half"
+"less than half a "
+"about two thirds of a "
+"about a "
+"a bit more than a "
+"about %s %s"
+"(\\d+(?:\\.\\d+)?)\\s*(?:of\\s+)?(?:an?\\s+)?$"
+"\\b"
+"\\s*(?:of\\s+)?(?:an?\\s+)?$"
+"area"
+"One "
+"%d %s"
+"%s %s"
+"%s is about %s square metres - %s"
+"garden"
+", which is a generous garden for a house"
+". "
+"\\d\\s*$"
+"\\b(?:two|three|four|five|ten|twenty)\\s+$"
+("cm", "m")
+"(\\d)\\s*(?:ft|foot|feet)\\s+(\\d{1,2})\\b"
+"(\\d)\\s*(?:'|’|ft|foot|feet)\\s*(\\d{1,2})\\s*(?:\\\"|''|in|inch|inches)?"
+"\\btall\\b"
+"thing"
+"(?<![\\w.])(\\d(?:\\.\\d{1,2})?)\\s*(?:m|metres?|meters?)(?!\\w)"
+"(?<![\\w.])(\\d{2,3}(?:\\.\\d)?)\\s*(?:cm|centimetres?|centimeters?)(?!\\w)"
+"mug"
+"tbsp"
+"tablespoon"
+"tsp"
+"teaspoon"
+"dessertspoon"
+"a "
+("tablespoon", "teaspoon", "dessertspoon")
+"\\b(grams?|g|oz|ounces?|kg)\\b"
+"It depends what is in "
+": flour is about 120 g, sugar about 200 g, butter 227 g. By volume a cup is 240 ml, which is 8 fluid ounces."
+"\\bhandfuls?\\b"
+"\\bhow much\\b"
+"\\b(?:cost|costs|costing|price|prices|priced|cheap|cheaper|expensive)\\b"
+"\\bhandfuls?\\s+(?:of\\s+)?(?!of\\b|it\\b|them\\b|these\\b|those\\b|that\\b)([a-z]+(?:\\s+[a-z]+)?)"
+"A handful is about a quarter of a cup, which comes to roughly 35 g of nuts, 30 g of raisins or 25 g of crisps."
+"\\b(?:grams?|g|kg|kilograms?|oz|ounces?|pounds?|lbs?)\\b"
+"one"
+"count"
+"unit"
+(1, 10, 100, 1000, 10000)
+"\\d+(?:\\.\\d+)?"
+"[a-z]+"
+"ounce"
+"fl oz"
+"(\\d)\\s*/\\s*(\\d)"
+(0.25, "a quarter")
+(0.5, "half")
+(0.75, "three quarters")
+"a third"
+"two thirds"
+(0.2, "a fifth")
+"a sixth"
+"an eighth"
+(0.125, "an eighth")
+"a teaspoon"
+" and a teaspoon"
+"word"
+"\\bof\\s*$"
+"\\b(?:cups?|tablespoons?|tbsp|teaspoons?|tsp)\\b"
+("cup")
+"Half a cup"
+": spoons are the easy way to cut a cup down."
+("tablespoon", "tbsp")
+"-"
+"(\\d+)\\s*/\\s*(\\d+)"
+"\\d*\\.\\d+"
+((1, 7, "a seventh"), (1, 9, "a ninth"), (2, 7, "two sevenths"), (1, 10, "a tenth"), (1, 12, "a twelfth"), (1, 24, "a twenty-fourth"), (5, 6, "five sixths"), (5, 8, "five eighths"), (3, 8, "three eighths"), (7, 8, "seven eighths"), (1, 20, "a twentieth"))
+"two"
+"three"
+"four"
+"five"
+"six"
+"seven"
+"eight"
+"nine"
+"ten"
+"eleven"
+"twelve"
+"an "
+"small"
+"amount"
+"hour"
+"minute"
+"day"
+"week"
+"second"
+"minutes"
+"hours"
+"seconds"
+"days"
+"whole"
+"rest"
+("a half", "half")
+"n"
+"\\bfractions?\\b"
+"span"
+"\\s*and\\s+a\\s+half\\b"
+" ?.!,andso"
+"turns"
+"user"
+"what is "
+" of "
+"\\b(half\\s+)?(?:a|an|one)?\\s*(kg|kilo|kilos|kilogram|kilograms|gram|grams|gramme|grammes)\\b"
+("k", "kilo")
+".5"
+" and a half"
+"how many"
+"\\b(?:one|1|a|an|the|single)\\s+(?:whole\\s+)?(?:\\d+(?:\\.\\d+)?\\s*kg\\s+)?"
+"\\b|\\bwhole\\s+(?:\\d+(?:\\.\\d+)?\\s*kg\\s+)?"
+"\\b(?:feed|feeds|serve|serves|enough for)\\s+(\\d{1,2}|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)\\b"
+"\\1 km"
+"how (?:many|much)\\s+$"
+"how (?:many|much)\\s+(?P<want>[a-z/'’ ]+?)\\s+(?:are there\\s+)?(?:in|to|into|is|as)\\s+(?P<rest>.+)$"
+"want"
+("cup", "tbsp", "tsp", "dessertspoon")
+"\\b(cups?|mugs?|tablespoons?|tbsp|teaspoons?|tsp|dessertspoons?|dsp)\\b"
+" ?.!,"
+"\\d"
+"\\b(\\d+(?:\\.\\d+)?)\\s*(kg|kilo|kilos|kilogram|kilograms|g|gram|grams|gramme|grammes)\\b"
+"kg"
+"a little more"
+"a little less"
+(0.25, 0.5, 0.75)
+"a quarter of"
+"three quarters of"
+"1 cup"
+"a half"
+"quarter"
+"a quarter"
+"three quarters"
+"(one|two|three|four) and a half"
+"A quarter of"
+"A third of"
+"Half"
+"Two thirds of"
+"Three quarters of"
+"One"
+{"length": [("mm", ("mm", "millimetre", "millimetres", "millimeter", "millimeters"), 0.001), ("cm", ("cm", "centimetre", "centimetres", "centimeter", "centimeters"), 0.01), ("m", ("m", "metre", "metres", "meter", "meters"), 1.0), ("km", ("km", "kilometre", "kilometres", "kilometer", "kilometers"), 1000.0), ("inch", ("in", "inch", "inches"), 0.0254), ("foot", ("ft", "foot", "feet"), 0.3048), ("yard", ("yd", "yard", "yards"), 0.9144), ("mile", ("mi", "mile", "miles"), 1609.344)], "mass": [("mg", ("mg", "milligram", "milligrams"), 0.001), ("g", ("g", "gram", "grams", "gramme", "grammes"), 1.0), ("kg", ("kg", "kilogram", "kilograms", "kilo", "kilos"), 1000.0), ("ounce", ("oz", "ounce", "ounces"), 28.349523125), ("pound", ("lb", "lbs", "pound", "pounds"), 453.59237), ("stone", ("st", "stone", "stones"), 6350.29318)], "volume": [("ml", ("ml", "millilitre", "millilitres", "milliliter", "milliliters"), 1.0), ("l", ("l", "litre", "litres", "liter", "liters"), 1000.0), ("tsp", ("tsp", "teaspoon", "teaspoons"), 5.0), ("tbsp", ("tbsp", "tablespoon", "tablespoons"), 15.0), ("dessertspoon", ("dsp", "dessertspoon", "dessertspoons"), 10.0), ("cup", ("cup", "cups"), 240.0), ("mug", ("mug", "mugs"), 250.0), ("fl oz", ("fl oz", "floz", "fluid ounce", "fluid ounces"), 28.4131), ("pint", ("pt", "pint", "pints"), 568.261), ("gallon", ("gal", "gallon", "gallons"), 4546.09)], "speed": [("km/h", ("kmh", "km/h", "kph", "kilometres an hour", "kilometers an hour", "kilometres per hour", "kilometers per hour"), 1.0), ("mph", ("mph", "miles an hour", "miles per hour"), 1.609344)], "time": [("second", ("s", "sec", "secs", "second", "seconds"), 1.0), ("minute", ("min", "mins", "minute", "minutes"), 60.0), ("hour", ("hr", "hrs", "hour", "hours"), 3600.0), ("day", ("day", "days"), 86400.0), ("week", ("week", "weeks"), 604800.0), ("fortnight", ("fortnight", "fortnights"), 1209600.0)], "area": [("sq m", ("sq m", "square metre", "square metres", "square meter", "square meters", "m2", "sqm"), 1.0), ("hectare", ("hectare", "hectares"), 10000.0), ("sq km", ("sq km", "square kilometre", "square kilometres", "square kilometer", "square kilometers", "km2", "sqkm"), 1000000.0), ("sq ft", ("sq ft", "square foot", "square feet", "sqft", "ft2"), 0.09290304), ("sq yd", ("sq yd", "square yard", "square yards", "sqyd", "yd2"), 0.83612736), ("acre", ("acre", "acres"), 4046.8564224), ("sq mile", ("sq mile", "square mile", "square miles", "sqmi", "mi2"), 2589988.110336)]}
+{"mm": "metric", "cm": "metric", "m": "metric", "km": "metric", "mg": "metric", "second": "metric", "minute": "metric", "hour": "metric", "day": "metric", "week": "metric", "fortnight": "metric", "g": "metric", "kg": "metric", "ml": "metric", "l": "metric", "tsp": "metric", "tbsp": "metric", "km/h": "metric", "inch": "imperial", "foot": "imperial", "yard": "imperial", "mile": "imperial", "ounce": "imperial", "pound": "imperial", "stone": "imperial", "mph": "imperial", "pint": "imperial", "gallon": "imperial", "fl oz": "imperial", "cup": "us", "sq m": "metric", "hectare": "metric", "sq km": "metric", "sq ft": "imperial", "sq yd": "imperial", "acre": "imperial", "sq mile": "imperial"}
+{"second": "seconds", "minute": "minutes", "hour": "hours", "day": "days", "week": "weeks", "fortnight": "fortnights", "mm": "mm", "cm": "cm", "m": "metres", "km": "km", "inch": "inches", "foot": "feet", "yard": "yards", "mile": "miles", "mg": "mg", "g": "grams", "kg": "kg", "ounce": "ounces", "pound": "pounds", "stone": "stone", "ml": "ml", "l": "litres", "tsp": "teaspoons", "tbsp": "tablespoons", "dessertspoon": "dessertspoons", "cup": "cups", "pint": "pints", "gallon": "gallons", "km/h": "km/h", "mph": "mph", "fl oz": "fl oz", "sq m": "square metres", "hectare": "hectares", "sq km": "square kilometres", "sq ft": "square feet", "sq yd": "square yards", "acre": "acres", "sq mile": "square miles"}
+{"second": "second", "minute": "minute", "hour": "hour", "day": "day", "week": "week", "fortnight": "fortnight", "inch": "inch", "foot": "foot", "yard": "yard", "mile": "mile", "ounce": "ounce", "pound": "pound", "stone": "stone", "cup": "cup", "pint": "pint", "gallon": "gallon", "tsp": "teaspoon", "tbsp": "tablespoon", "dessertspoon": "dessertspoon", "m": "metre", "fl oz": "fluid ounce", "l": "litre", "g": "gram", "km": "km", "kg": "kilogram", "ml": "ml", "mm": "mm", "mg": "mg", "cm": "cm", "km/h": "km/h", "mph": "mph", "sq m": "square metre", "hectare": "hectare", "sq km": "square kilometre", "sq ft": "square foot", "sq yd": "square yard", "acre": "acre", "sq mile": "square mile"}
+(("icing sugar", 120), ("brown sugar", 220), ("sugar", 200), ("flour", 120), ("cornflour", 120), ("oats", 90), ("butter", 227), ("margarine", 227), ("rice", 185), ("couscous", 175), ("lentils", 190), ("breadcrumbs", 110), ("milk", 240), ("water", 240), ("cream", 240), ("yogurt", 245), ("yoghurt", 245), ("honey", 340), ("oil", 220), ("jam", 320), ("peanut butter", 260), ("grated cheese", 100), ("cheese", 100), ("chocolate chips", 170), ("chocolate", 170), ("cocoa", 85), ("nuts", 140), ("almonds", 140), ("cashews", 140), ("peanuts", 145), ("walnuts", 100), ("raisins", 150), ("pumpkin seeds", 130), ("salt", 288), ("baking powder", 190))
+(("baking powder", 4), ("bicarbonate", 4), ("bicarb", 4), ("baking soda", 4), ("yeast", 3), ("salt", 6), ("cinnamon", 2.6), ("paprika", 2.4), ("cumin", 2.1), ("turmeric", 2.4), ("cayenne", 1.8), ("spice", 2.5), ("pepper", 2.3), ("sugar", 4.2), ("cocoa", 2.5), ("flour", 2.6), ("cornflour", 2.5), ("butter", 4.7), ("oil", 4.5), ("honey", 7), ("milk", 5), ("water", 5), ("oats", 3))
+(("clove of garlic", 5), ("garlic clove", 5), ("bulb of garlic", 45), ("garlic bulb", 45), ("slice of bread", 36), ("slice of ham", 20), ("slice of cheese", 20), ("slice of bacon", 25), ("rasher", 25), ("slice of cake", 60), ("slice of pizza", 100), ("slice of toast", 30), ("bread roll", 60), ("crumpet", 60), ("pancake", 40), ("chicken breast", 170), ("chicken thigh", 100), ("drumstick", 100), ("egg", 55), ("banana", 120), ("apple", 150), ("orange", 140), ("satsuma", 70), ("pear", 170), ("peach", 150), ("plum", 70), ("lemon", 100), ("lime", 70), ("avocado", 150), ("potato", 170), ("onion", 150), ("carrot", 80), ("tomato", 120), ("courgette", 200), ("pepper", 160), ("mushroom", 20), ("aubergine", 250), ("cauliflower", 700), ("broccoli", 400), ("swede", 900), ("cucumber", 300), ("butternut squash", 1000), ("sweet potato", 200), ("cabbage", 900), ("leek", 200), ("parsnip", 150), ("beetroot", 150), ("turnip", 250), ("head of celery", 400), ("head of broccoli", 400), ("head of cauliflower", 700), ("bunch of grapes", 400), ("punnet of strawberries", 300), ("bunch of spring onions", 100), ("bunch of spring onion", 100), ("bunch of parsley", 30), ("bunch of coriander", 30), ("bunch of mint", 30), ("bunch of basil", 30), ("bunch of dill", 20), ("bunch of thyme", 20), ("bunch of rosemary", 20), ("bunch of chives", 20), ("bunch of sage", 20), ("punnet of cherry tomatoes", 250), ("punnet of raspberries", 300), ("lettuce", 300), ("head of lettuce", 300), ("iceberg lettuce", 600), ("round lettuce", 200), ("punnet of blueberries", 200), ("fennel bulb", 250), ("red cabbage", 900), ("sausage", 60), ("strawberry", 12), ("sprout", 10), ("raspberry", 4), ("biscuit", 10), ("square of chocolate", 10))
+"\\s+(?:pie|pies|bread|soup|soups|sandwich|sandwiches|curry|curries|salad|salads|sauce|sauces|cake|cakes|tart|tarts|crumble|smoothie|smoothies|juice|juices|jam|chutney|toast|stew|stews|casserole|risotto|pizza|pizzas|burger|burgers|wrap|wraps|muffin|muffins|pancake|pancakes|batter|filling|topping|chips|mash|puree|dip|dressing|mayo|stock|broth|crisps|pickle|relish|ketchup|crust|pastry|dough|flour|powder|extract|oil|wine|cordial|squash|tea|coffee|milkshake|yoghurt|yogurt)\\b"
+"\\b(?:in|into)\\s+(?:cups?|ml|mls|millilitres?|milliliters?|litres?|liters?|pints?|fl\\s*oz|fluid ounces?)\\b"
+"\\b(?:heads?|bunch(?:es)?|punnets?)\\s+of\\s+"
+"\\b(?:tin|tins|can|cans|jar|jars|packet|packets|pack|packs|box|boxes|bag|bags|punnet|punnets|bunch|bunches|tub|tubs|carton|cartons|loaf|loaves|head|heads|handful|handfuls|scoop|scoops|bottle|bottles)\\b"
+"(?<![\\w.])(three[\\s-]quarters?|two[\\s-]thirds?|half|a\\s+half|quarter|a\\s+quarter|a\\s+third|(?:one|two|three|four)\\s+and\\s+a\\s+half|\\d+(?:\\.\\d+)?|a|an|one|two|three|four|five|six|seven|eight|nine|ten)(?:\\s+of)?(?:\\s+an?)?\\s+(?:(?:small|large|medium|big|whole|ripe|fresh|cooked|raw)\\s+)?$"
+{"cheese": "grated cheese", "chocolate": "grated chocolate", "cocoa": "cocoa powder"}
+"\\bhow (?:much|many)\\s+(?:of\\s+)?(?:grams?\\s+of\\s+)?(?:sugar|salt|fat|protein|fibre|fiber|carbs?|carbohydrates?|calories|kcal|alcohol|caffeine|sodium|calcium|iron|vitamins?)\\b"
+"\\b(?:weigh|weighs|weight|heavy|heavier)\\b"
+"\\bhow (?:much|many)\\s+(?:of\\s+)?(?:grams?\\s+of\\s+)?(?P<component>sugar|salt|fat|protein|fibre|fiber|carbs?|carbohydrates?|calories|kcal|alcohol|caffeine|sodium|calcium|iron|vitamins?)(?:\\s+(?:is|are)(?:\\s+there)?)?\\s+(?:in|per)\\s+(?:a|one|1|an)\\s+(?:level\\s+|heaped\\s+)?(?P<measure>teaspoons?|tablespoons?|tbsp|tsp|dessertspoons?|spoons?|spoonfuls?|cups?)(?:\\s+of\\s+(?P<again>[a-z]+))?\\s*[?.!]*$"
+"\\bhow (?:much|many)\\s+(?:of\\s+)?(?:grams?\\s+of\\s+)?(?P<food>icing sugar|brown sugar|cocoa powder|cocoa|cornflour|breadcrumbs|peanut butter|flour|jam|cream|yoghurt|yogurt|oats|rice|cheese|chocolate)(?:\\s+(?:is|are)(?:\\s+there)?)?\\s+(?:in|per)\\s+(?:a|one|1|an)\\s+(?:level\\s+|heaped\\s+)?(?P<measure>teaspoons?|tablespoons?|tbsp|tsp|dessertspoons?|spoons?|spoonfuls?|cups?)(?:\\s+of\\s+(?P<again>[a-z]+))?\\s*[?.!]*$"
+(("suitcase", 4000), ("cabin bag", 2500), ("holdall", 1500), ("backpack", 1200), ("rucksack", 1200), ("handbag", 800), ("briefcase", 1500), ("microwave", 12000), ("kettle", 1000), ("toaster", 1500), ("air fryer", 5000), ("slow cooker", 4000), ("washing machine", 70000), ("tumble dryer", 40000), ("dishwasher", 45000), ("fridge freezer", 80000), ("fridge", 70000), ("freezer", 40000), ("oven", 50000), ("hob", 10000), ("vacuum cleaner", 6000), ("hoover", 6000), ("iron", 1200), ("sewing machine", 8000), ("laptop", 1500), ("chromebook", 1300), ("tablet", 500), ("ipad", 500), ("phone", 200), ("iphone", 200), ("desktop", 8000), ("printer", 8000), ("monitor", 5000), ("television", 15000), ("games console", 4000), ("playstation", 4500), ("xbox", 4500), ("smart speaker", 700), ("router", 500), ("camera", 600), ("bicycle", 12000), ("bike", 12000), ("e-bike", 22000), ("scooter", 12000), ("mobility scooter", 40000), ("pram", 10000), ("pushchair", 8000), ("wheelchair", 15000), ("car seat", 7000), ("car battery", 18000), ("tyre", 8000), ("roof box", 15000), ("caravan", 1200000), ("motorhome", 2800000), ("trailer", 300000), ("piano", 200000), ("sofa", 50000), ("armchair", 25000), ("mattress", 25000), ("wardrobe", 80000), ("desk", 30000), ("dining table", 40000), ("bookshelf", 25000), ("chest of drawers", 30000), ("bed", 40000), ("cot", 20000), ("bunk bed", 50000), ("coffee table", 20000), ("laundry basket", 3000), ("trampoline", 40000), ("greenhouse", 50000), ("boiler", 30000), ("radiator", 10000), ("water butt", 20000), ("wheelie bin", 15000))
+"(?<![\\w.])(?:\\d+|a|an|one|two|three|four|five|six|my|your|our|his|her|their|the)\\s+$"
+((1, 140, 275), (2, 150, 300), (3, 170, 325), (4, 180, 350), (5, 190, 375), (6, 200, 400), (7, 220, 425), (8, 230, 450), (9, 240, 475))
+("in", "pt", "mi")
+"(?<![\\w.])(\\d[\\d,]*(?:\\.\\d+)?|a|an|one)(?![\\w])"
+"(?:to|in|into|as|->|=)\\s*$"
+"(\\d)\\s*k\\b"
+"(?<=\\d)(?=\\s*(?:kg|mg|ml|cm|mm|km|oz|lbs|lb|ft|in|st|pt|g|l|m|metres?|meters?)\\b)"
+("1", "4")
+("1", "2")
+("3", "4")
+("1", "3")
+("2", "3")
+"(?<![\\w.])(\\d)\\s*/\\s*(\\d)(?![\\d/])"
+"(?<![\\w.])(\\d|one|two|three|four|five)\\s+and\\s+a\\s+half\\b"
+{"a": 1, "an": 1, "one": 1, "two": 2, "three": 3, "four": 4, "five": 5}
+"(?<![\\w.])(?:(?P<count>\\d+|an?|one|two|three|four)\\s+)?(?P<unit>cups?|tablespoons?|tbsp|teaspoons?|tsp|ounces?|oz|pints?|quarts?|litres?|liters?|sticks?)\\s+and\\s+a\\s+half\\b"
+"(?<![\\w.])(\\d+)\\s+(\\d)\\s*/\\s*(\\d)(?![\\d/])"
+"\\bthree[\\s-]quarters?(?:\\s+of)?(?:\\s+an?)?\\b"
+"0.75"
+"\\btwo[\\s-]thirds?(?:\\s+of)?(?:\\s+an?)?\\b"
+"0.67"
+"\\b(?:one|an?)[\\s-]third(?:\\s+of)?(?:\\s+an?)?\\b"
+"0.33"
+"\\bhalf(?:\\s+of)?(?:\\s+an?)?\\b"
+"0.5"
+"\\ban?\\s+quarter(?:\\s+of)?(?:\\s+an?)?\\b"
+"0.25"
+{"week": ("day", 7.0), "day": ("hour", 24.0)}
+"\\bcelsius|\\bcentigrade|\\bdegrees? c\\b|°c\\b|\\bc\\b"
+"\\bfahrenheit|\\bdegrees? f\\b|°f\\b|\\bf\\b"
+"\\s*(?:convert\\s+)?(?:degrees?\\s+)?(?:c|celsius|centigrade|f|fahrenheit)\\s+(?:to|in|into)\\s*(?:degrees?\\s+)?(?:c|celsius|centigrade|f|fahrenheit)\\s*"
+(("chopped tomatoes", 400), ("plum tomatoes", 400), ("tomatoes", 400), ("baked beans", 415), ("kidney beans", 400), ("black beans", 400), ("cannellini beans", 400), ("beans", 400), ("chickpeas", 400), ("chick peas", 400), ("lentils", 400), ("sweetcorn", 340), ("tuna", 145), ("sardines", 120), ("coconut milk", 400), ("passata", 680), ("condensed milk", 397), ("butter", 250), ("cream", 300), ("honey", 340), ("jam", 340), ("marmalade", 340), ("peanut butter", 340), ("ice cream", 500), ("cheese", 400), ("cheddar", 400), ("feta", 200), ("soup", 400), ("tomato soup", 400), ("peaches", 410), ("pears", 410), ("pineapple", 435), ("peas", 400), ("corned beef", 340), ("yogurt", 500), ("yoghurt", 500), ("chicken breasts", 500), ("chicken breast", 500), ("mince", 500), ("bacon", 250), ("pasta", 500), ("spaghetti", 500), ("penne", 500), ("fusilli", 500), ("macaroni", 500), ("sausages", 400), ("flour", 1500), ("sugar", 1000), ("rice", 1000), ("crisps", 25), ("popcorn", 70), ("biscuits", 200), ("cereal", 375), ("salad leaves", 200), ("spinach", 200), ("salad", 200), ("carrots", 1000), ("chocolate", 100), ("bread", 800), ("potatoes", 2000), ("carrots", 1000), ("onions", 1000), ("cola", 330), ("coke", 330), ("lemonade", 330), ("toothpaste", 100), ("shampoo", 300), ("conditioner", 250), ("coffee", 200), ("grapes", 400), ("olive oil", 500), ("washing up liquid", 500), ("ketchup", 460), ("wine", 750), ("beer", 330), ("vinegar", 500))
+{"tuna": 112, "sweetcorn": 285, "sardines": 90, "peas": 285, "peaches": 220, "pears": 220, "pineapple": 250}
+("coconut milk", "cream", "ice cream", "cola", "coke", "lemonade", "shampoo", "conditioner", "olive oil", "washing up liquid", "wine", "beer", "vinegar")
+"\\b(?:tin|tins|can|cans|jar|jars|packet|packets|pack|packs|bag|bags|block|blocks|carton|cartons|tub|tubs|box|boxes|bar|bars|sleeve|sleeves|tube|tubes|loaf|loaves|punnet|punnets|bottle|bottles)\\b"
+"\\bgrams?\\b|\\bg\\b|\\bml\\b|\\bmls\\b|weigh|weighs|weight|ounces?|\\boz\\b|how\\s+(?:big|heavy)|what\\s+size|how\\s+many\\s+(?:grams?|ml|ounces?|oz)\\b"
+"\\bhow many\\s+(?P<piece>[a-z][a-z' -]{1,28}?)\\s+(?:are\\s+there\\s+|are\\s+|do\\s+you\\s+get\\s+|can\\s+you\\s+get\\s+|would\\s+you\\s+get\\s+|come\\s+|come in|go\\s+)?(?:in|into|per|to)\\s+(?:a|an|one|1)\\s+(?P<box>packet|pack|bag|box|tin|can|jar|punnet|tub|block|bar|loaf|sleeve|tube|carton)\\b(?:\\s+of\\s+(?P<of>[a-z][a-z' ]{1,45}?))?(?=[,.?!]|$)"
+{"egg": "A box is six or twelve - the box says which, and the twelve is a dozen.", "teabag": "A box is usually 80 or 160 tea bags, and a small box of 40 is common too.", "tea bag": "A box is usually 80 or 160 tea bags, and a small box of 40 is common too.", "gelatine": "A packet is usually 12 sheets, and one sheet sets about 100ml of liquid.", "stock cube": "A box is usually 10 or 12 cubes, and one cube makes about 450ml of stock."}
+{"slice": ("bread", "slice of bread"), "slices": ("bread", "slice of bread"), "squares": ("chocolate", "square of chocolate"), "square": ("chocolate", "square of chocolate")}
+"^(?:grams?|g|mls?|kilos?|kgs?|litres?|liters?|pints?|ounces?|oz|calories?|kcal|carbs?|sugars?|units?|prices?|costs?|servings?|portions?|people|persons?)\\b"
+(("knob of butter", "A knob of butter is about 10 g, a scant tablespoon."), ("squeeze of lemon", "A squeeze of lemon is about a teaspoon, 5 ml."), ("squeeze of lime", "A squeeze of lime is about a teaspoon, 5 ml."), ("squeeze of honey", "A squeeze of honey is about a teaspoon, 7 g."), ("shot of espresso", "A single shot of espresso is about 25 ml, a double 50 ml."), ("shot", "A single shot is 25 ml and a double 50 ml, 25 g and 50 g of a thin liquid."), ("glass of wine", "A small glass of wine is 125 ml, a medium 175 ml and a large 250 ml."), ("glass of milk", "A glass of milk is about 200 ml, which is roughly 205 g."), ("glass of water", "A glass of water is about 200 ml, which is 200 g, and a big one 250 ml."), ("mug of tea", "A mug of tea is about 250 ml."), ("wedge of lemon", "A wedge of lemon is about 15 g, and gives a teaspoon or two of juice."), ("wedge of lime", "A wedge of lime is about 15 g, and gives a teaspoon or two of juice."), ("pot of yogurt", "A small pot of yogurt is 150 g and a big one 500 g."), ("pot of cream", "A pot of cream is 300 ml, and a small one 150 ml."), ("glass of orange juice", "A glass of orange juice is about 200 ml, which takes two or three oranges."), ("glass of apple juice", "A glass of apple juice is about 200 ml."), ("glass of juice", "A glass of juice is about 200 ml."), ("glass of squash", "A glass of squash is about 200 ml, made up with water."), ("glass of cola", "A glass of cola is about 200 ml, which is most of a 330 ml can."))
+"\\bhow\\s+(?:much|many|big)\\b|\\bgrams?\\b|\\bg\\b|\\bml\\b|\\bmls\\b|weigh|weighs|weight|ounces?\\b|\\boz\\b|what\\s+size"
+"\\b(?:unit|units|alcohol|drink|drinking|pregnan\\w*|calorie\\w*|cost|costs|price|prices|cheap|expensive|drunk|drive|driving)\\b"
+"\\b(?P<liquid>water|milk|juice|squash|cola|wine)\\s+in\\s+(?:a|one)\\s+(?:(?P<size>small|medium|big|large|tall)\\s+)?(?P<vessel>glass|cup|mug|pint)(?!\\s+of\\b)"
+{"glass": 200, "cup": 250, "mug": 250, "pint": 568}
+(("milk", 1030), ("cream", 1010), ("honey", 1420), ("oil", 920), ("water", 1000))
+"\\bper\\s+(?:a\\s+|one\\s+|each\\s+)?(?:cups?|mugs?)\\b|\\bfor\\s+(?:a|one|each|every)\\s+(?:cups?|mugs?)\\b"
+("turkey", "turkeys", "chicken", "chickens", "duck", "ducks", "goose", "geese")
+("the dish", "cake")
+(("potato", "potatoes", "new potatoes", "mash"), 250, "g", "potatoes")
+(("chicken breast", "chicken breasts", "chicken thigh", "chicken thighs", "chicken"), 200, "g", "chicken")
+(("mince", "beef mince", "lamb mince"), 150, "g", "mince")
+(("steak", "steaks"), 200, "g", "steak")
+(("salmon", "salmon fillet", "salmon fillets"), 150, "g", "salmon")
+(("fish", "white fish", "cod", "haddock"), 150, "g", "fish")
+(("meat", "joint", "roast beef", "beef", "lamb", "pork"), 250, "g", "raw meat")
+("turkey", "turkeys")
+"turkey"
+("duck", "ducks")
+"duck"
+("goose", "geese")
+"goose"
+(("ham", "gammon", "gammon joint"), 250, "g", "ham")
+(("prawns", "prawn", "king prawns"), 150, "g", "prawns")
+(("cheese", "cheddar"), 50, "g", "cheese")
+(("sausage", "sausages"), 2, "each", "sausages")
+(("egg", "eggs"), 2, "each", "eggs")
+(("salad", "salad leaves", "lettuce", "rocket", "spinach"), 50, "g", "salad leaves")
+(("couscous", "bulgur", "bulghur"), 60, "g", "couscous")
+(("quinoa"), 60, "g", "quinoa")
+(("lentils", "red lentils", "green lentils", "dal", "dhal"), 75, "g", "dried lentils")
+(("prawns", "shrimp"), 150, "g", "prawns")
+(("wine", "red wine", "white wine", "rose", "prosecco", "fizz", "champagne"), 0.5, "bottle", "wine")
+(("chips", "oven chips", "fries", "french fries"), 150, "g", "chips")
+(("carrot", "carrots"), 1, "each", "carrot")
+(("sandwich", "sandwiches", "finger sandwiches", "rounds of sandwiches"), 3, "each", "sandwiches")
+(("sausage roll", "sausage rolls"), 3, "each", "sausage rolls")
+(("quiche", "quiches"), 150, "g", "quiche")
+(("food", "dish", "casserole", "pasta bake", "curry"), 300, "g", "the dish")
+(("cake"), 60, "g", "cake")
+(("stuffing"), 50, "g", "stuffing")
+(("gravy"), 150, "ml", "gravy")
+(("pigs in blankets", "pig in blankets"), 3, "each", "pigs in blankets")
+(("scone", "scones"), 2, "each", "scones")
+(("hummus", "houmous"), 50, "g", "hummus")
+(("porridge oats", "porridge", "oats"), 50, "g", "porridge oats")
+(("soup"), 300, "ml", "soup")
+(("meatballs", "meatball"), 4, "each", "meatballs")
+(("slices of bread", "slice of bread", "bread"), 2, "each", "slices of bread")
+(("sprouts", "brussels sprouts", "brussel sprouts"), 5, "each", "sprouts")
+(("yorkshire puddings", "yorkshire pudding", "yorkshires"), 2, "each", "yorkshire puddings")
+(("broccoli"), 80, "g", "broccoli")
+(("baked beans", "beans"), 150, "g", "baked beans")
+(("custard"), 100, "ml", "custard")
+(("coleslaw"), 75, "g", "coleslaw")
+(("pizza", "pizzas"), 3, "each", "slices of pizza")
+(("burger", "burgers"), 2, "each", "burgers")
+(("mince pie", "mince pies"), 2, "each", "mince pies")
+((("rice", "basmati", "long grain rice"), 75, "g", "dry rice"), (("pasta", "spaghetti", "penne", "fusilli", "macaroni", "tagliatelle"), 100, "g", "dry pasta"))
+((("chilli con carne", "chili con carne", "chilli", "chili", "chilli beef", "chilli mince"), ("mince"), ("rice"), True, True), (("spaghetti bolognese", "bolognaise", "bolognese", "spag bol"), ("mince"), ("spaghetti", "pasta"), True, False), (("lasagne", "lasagna"), ("mince"), None, True, False), (("shepherds pie", "shepherd's pie", "cottage pie"), ("mince"), ("potato"), False, False), (("tarka dal", "dhal", "dal"), ("lentils"), ("rice"), False, True), (("curry", "curries", "tikka masala", "korma", "bhuna", "jalfrezi"), ("chicken"), ("rice"), False, True), (("casserole", "stew"), ("meat"), ("potato"), False, False))
+"\\bhow (?:much|many) (?:red |green |small |big |hot )?chilli(?:es)?\\b"
+"\\s+(?:powder|powders|sauce|sauces|paste|pastes|oil|flakes|seeds|seasoning|spice|spices|mix|puree|ketchup|granules|extract|essence|leaf|leaves|plant|pepper|peppers)\\b"
+"\\bhow long\\b|\\bhow soon\\b|\\bwhat time\\b|\\bwhen\\b|\\bhow many (?:hours?|minutes?|mins?|days?)\\b"
+"\\b(?:bags?|packs?|packets?|tins?|cans?|jars?|boxes?|cartons?)\\b"
+"\\b(?:actually|no|nah|sorry|instead|make\\s+it|make\\s+that|change\\s+it|change\\s+that|now)\\b"
+"\\b(?:per\\s+(?:person|head)|an?\\s+person|an?\\s+head(?!\\s+of\\b)|people|persons?|of\\s+us|of\\s+you|guests|adults?|between\\s+us|party|table\\s+for|we(?:'re|\\s+are)\\s+\\d{1,3}\\b|there\\s+are\\s+\\d{1,3}\\b|expecting\\s+\\d{1,3}\\b|each\\s+(?:person|head|guest|adult|of\\s+us|one)|family\\s+of)\\b|\\beach\\b"
+"\\bfor\\s+(?:\\d{1,2}|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)\\b"
+("it", "them", "that", "this", "one", "some", "oven")
+"(?!\\s*(?:minutes?|mins?|hours?|hrs?|days?|weeks?|months?|years?|slices?|meals?|dinners?|lunches?|kg|kilos?|g|grams?|litres?|liters?|ml|pints?|cans?|tins?|packs?|batches?|portions?|servings?|kms?|kilometres?|kilometers?|k|miles?|metres?|meters?|m|ft|feet|foot|yards?|steps?|laps?|lengths?|rounds?|times?|degrees?))"
+"\\b(?:for|between)\\s+(\\d{1,2}|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)\\s+(?:people|persons?|guests|adults|of\\s+us|of\\s+you|heads)\\b|\\b(\\d{1,2})\\s+(?:people|persons?|guests|adults|heads)\\b|\\bfamily\\s+of\\s+(\\d|one|two|three|four|five|six|seven|eight|nine|ten)\\b|\\bfor\\s+(one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|\\d{1,2})\\b"
+"|\\b(?:we(?:'re|\\s+are)|there(?:'s|\\s+are))\\s+(\\d{1,3}|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)\\b"
+"|\\b(\\d{1,3}|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)\\s+of\\s+us\\b|\\b(?:party|table|group|booking|buffet)\\s+(?:of|for)\\s+(\\d{1,3}|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)\\b|\\b(\\d{1,3}|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|a dozen)\\s+coming\\b|\\b(\\d{1,3}|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)\\s+(?:of\\s+us\\s+)?(?:for|at)\\s+(?:dinner|lunch|supper|christmas|the\\s+weekend)\\b"
+"\\b(?:calories|kcal|carbs?|protein|sugar|fat|fibre|fiber|cost|costs|price|prices|worth|budget|alcohol|units|feed|feeds|plant|planting|grow|growing|seeds?|leftover|spend|spending|money|pay|paid|shop|shopping|dressing|sauces?|mayo|mayonnaise|stock|dips?|cream\\s+sauces?|salad\\s+cream|chutney|left\\s+over|weigh|weighs|weight|heavy|boards?|cheeseboards?|platters?|powders?|spices?|seasoning|ground|flakes|granules|extracts?|essence|herbs?)\\b"
+"\\b(?:cake|cakes|sponge|cupcakes?|batter|meringues?|pavlova|yorkshire|pancakes?|crepes?|pastry|dough|loaf|loaves|bread\\s+and\\s+butter)\\b"
+"\\bhow many (?:portions|servings|slices|pieces|bits|helpings)\\b"
+"\\bportions?\\b|\\bservings?\\b"
+{1: "one", 2: "two", 3: "three", 4: "four", 5: "five", 6: "six", 7: "seven", 8: "eight", 9: "nine", 10: "ten", 11: "eleven", 12: "twelve"}
+{"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10, "eleven": 11, "twelve": 12}
+"\\b(\\d{1,3}|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|a dozen)\\s+(?:adults?|grown[\\s-]?ups?|pensioners?|teenagers?|kids?|children|child|toddlers?|babies|baby|guests?|people|persons?|heads|of\\s+us)\\b"
+{"a dozen": 12}
+"\\b(\\d{1,3}|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)\\b"
+"\\bin the (?:morning|afternoon|evening)\\b|\\bat night\\b|\\bo ?clock\\b|\\b[ap]\\.?m\\.?\\b"
+{"acre": "An acre is 4,047 square metres, or 4,840 square yards: a square about 64 metres on each side, a little under half a hectare, and roughly half a football pitch.", "hectare": "A hectare is 10,000 square metres: a square 100 metres on each side, two and a half acres, or about one and a half football pitches.", "sq mile": "A square mile is 2.59 square kilometres, or 640 acres.", "sq km": "A square kilometre is a square 1 kilometre on each side: 100 hectares, or about 0.39 of a square mile.", "sq m": "A square metre is a square 1 metre on each side, about 10.8 square feet.", "sq ft": "A square foot is 144 square inches, or about 0.09 square metres: a square 30cm on each side.", "sq yd": "A square yard is 9 square feet, or about 0.84 square metres: a square 91cm on each side."}
+"\\bhow (?:big|large|long|wide)\\b|\\bsize of\\b|\\bwhat size\\b|\\bwhat(?:'s| is)\\b|\\bhow much (?:land|ground|space)\\b"
+(("parking space", "parking spaces", 12.5), ("doubles tennis court", "doubles tennis courts", 260.0), ("football pitch", "football pitches", 7140.0))
+("three quarters", 0.75)
+("three quarters of", 0.75)
+"two thirds of"
+("a quarter", 0.25)
+("a half", 0.5)
+("half", 0.5)
+("quarter", 0.25)
+"third"
+"\\b(?:big|large|small|huge|tiny|sizeable|decent|reasonable|enough)\\b|\\bhow much (?:land|ground|space)\\b|\\bis that a lot\\b"
+"\\b(?:feet|foot|ft|tall)\\b"
+"\\b(?:i'?m|i am|im|my height is|my height's|my height)\\b"
+"(?<![\\w.])([2-7])\\s*(?:'|\\u2019|ft|foot|feet)\\s*(\\d{1,2})\\s*(?:\\\"|''|in|inch|inches)?(?!\\w)"
+"(?<![\\w.])([2-7])\\s*(?:ft|foot|feet)\\s+(\\d{1,2})\\b"
+"\\b(?:away|from|apart|long|wide|deep|of rope|of wood|of cable|of string|of pipe|of cord)\\b"
+"\\b(?:what|which|where|who|whose|should|shall|could|would|can|need|needs|looking for|look for|recommend|suggest|ideas|advice|buy|buying|wear|choose|pick|worth|fit|fits)\\b"
+"\\b(?:cm|centimetres?|centimeters?|m|metres?|meters?|feet|foot|ft|inches?|inch|tall|height|that|this|it|in|convert|converted)\\b"
+"\\b(?:hurt|hurts|hurting|ache|aches|aching|achy|sore|pain|painful|kills?|killing|blister|blisters|swollen|numb|too (?:small|tight|big|long|short|loose)|doesn'?t fit|don'?t fit|does not fit|do not fit|rubbed|rubbing)\\b"
+"\\bhow\\s+(?:many|much)\\s+(?P<thing>[a-z]+)"
+("hand", "hands", "pace", "paces", "span", "spans")
+("in", "is", "are", "of", "for", "grams", "gram", "g", "kg", "oz", "ounce", "ounces", "lb", "lbs", "cups", "cup", "ml", "litre", "litres", "per", "weight", "weigh", "weighs", "cost", "costs", "price", "prices", "each", "person", "people", "portion", "serving", "worth")
+"(?:£\\s*\\d|\\b\\d+(?:\\.\\d+)?\\s*(?:pounds?|quid|pence|p\\b|gbp))[^.?!]*?\\b(?:a lot|lot for|expensive|cheap|cheaper|cheapest|dear|dearer|overpriced|rip.?off|worth it|worth the|too much|reasonable|fair|good price|bad price|a rip|what price)"
+"(?:how\\s+do\\s+i|how\\s+to|how\\s+can\\s+i|how\\s+do\\s+you|convert|change|work\\s+out|turn)\\b"
+("to", "in", "into", "as", "convert", "converting", "how", "do", "i", "many", "much", "is", "are", "there", "and", "the", "a", "an", "what", "s")
+"\\b(should|shall|can|could|will|would|may|might|must|need|needs|needed|do|does|did|don't|doesn't|didn't|have to|has to|had to|ought|supposed to|allowed|is it|is that|are there|enough|normal|healthy|safe|too much|too many|until|till)\\b"
+"\\b(?P<word>three[\\s-]quarters?|two[\\s-]thirds?|one[\\s-](?:third|quarter|half)|a[\\s-](?:third|quarter|half|fifth|sixth)|half|\\d\\s*/\\s*\\d)\\s*(?:of\\s+)?(?:an?\\s+)?(?P<unit>cups?|tablespoons?|tbsp|teaspoons?|tsp)\\b"
+"three quarter"
+"three-quarters"
+"three-quarter"
+"two third"
+"two-thirds"
+"two-third"
+"one third"
+"one-third"
+"one quarter"
+"one-quarter"
+"one half"
+"one-half"
+"a-third"
+"a-quarter"
+"a-half"
+"a fifth"
+"a-fifth"
+"a-sixth"
+"\\b(?:three[\\s-]quarters?|two[\\s-]thirds?|one[\\s-](?:third|quarter|half)|a[\\s-](?:third|quarter|half|fifth|sixth)|half|\\d\\s*/\\s*\\d)\\b"
+{"three quarters": "three quarters", "three-quarter": "three quarters", "two thirds": "two thirds", "two-third": "two thirds", "one third": "a third", "one-quarter": "a quarter", "one half": "half", "half": "half"}
+"\\b(?:what\\s+is|whats|what's|how\\s+much\\s+is|how\\s+much|how\\s+many|how\\s+big\\s+is)\\b"
+"\\bgrams?\\b|\\bg\\b|\\bml\\b|\\bmillilitres?\\b|\\bmilliliters?\\b|\\blitres?\\b|\\bliters?\\b|\\bounces?\\b|\\boz\\b|\\bpounds?\\b|\\blbs?\\b|\\bpints?\\b|\\bquarts?\\b|\\bcelsius\\b|\\bfahrenheit\\b|\\bdegrees?\\b|\\bcalories?\\b"
+{"hour": (60, "minutes"), "minute": (60, "seconds"), "day": (24, "hours"), "week": (7, "days")}
+{"hour": "an hour", "minute": "a minute", "day": "a day", "week": "a week"}
+{"hour": "hour", "hours": "hour", "hr": "hour", "hrs": "hour", "second": "second", "seconds": "second", "sec": "second", "secs": "second", "minute": "minute", "minutes": "minute", "min": "minute", "mins": "minute", "day": "day", "days": "day", "week": "week", "weeks": "week"}
+{"a": 1, "an": 1, "one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10, "eleven": 11, "twelve": 12, "fifteen": 15, "twenty": 20, "thirty": 30, "forty": 40, "fifty": 50}
+{"half": 2, "halves": 2, "third": 3, "thirds": 3, "quarter": 4, "quarters": 4, "fifth": 5, "fifths": 5, "sixth": 6, "sixths": 6, "eighth": 8, "eighths": 8, "tenth": 10, "tenths": 10, "twelfth": 12, "twelfths": 12, "twentieth": 20, "twentieths": 20, "twenty-fourth": 24, "twenty-fourths": 24}
+"(?:(?:a|an|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|\\d+)[\\s-]+(?:halves?|thirds?|quarters?|fifths?|sixths?|eighths?|tenths?|twelfths?|twentieths?|twenty[\\s-]fourths?)|half|\\d+\\s*/\\s*\\d+|\\d*\\.\\d+)"
+"(?<![\\w.])(?P<word>"
+")\\s*(?:of\\s+)?(?:an?\\s+|one\\s+)?(?P<unit>hours?|hrs?|minutes?|mins?|days?|weeks?)\\b"
+"\\b(?P<whole>a|an|one|two|three|four|five|six|seven|eight|nine|ten|\\d+(?:\\.\\d+)?)\\s+(?P<unit>hours?|hrs?|days?|weeks?)\\s+(?:and\\s+)?(?P<rest>a\\s+half|half|(?P<n>\\d+|one|two|three|four|five|six|seven|eight|nine|ten|fifteen|twenty|thirty|forty|forty five|fifty)\\s+(?P<small>minutes?|mins?))\\b"
+")\\s*(?:of|out\\s+of)\\s+(?P<span>.+)$"
+"\\b(?P<whole>a|an|one|two|three|four|five|\\d+)\\s+and\\s+a\\s+half\\s+(?P<unit>hours?|hrs?|days?)\\b"
+"\\b(?:what|which|how\\s+much)\\s+(?:a\\s+)?fraction\\s+of\\s+(?:an?\\s+|one\\s+)?(?P<unit>hour|day|week|minute)\\s+(?:is|of)\\s+(?P<amount>\\d+(?:\\.\\d+)?|a|an|one)\\s*(?P<small>minutes?|mins?|hours?|hrs?|seconds?|secs?|days?)\\b"
+"\\b(?P<amount>\\d+(?:\\.\\d+)?|a|an|one)\\s*(?P<small>minutes?|mins?|hours?|hrs?|seconds?|secs?|days?)\\s+(?:as\\s+)?(?:a\\s+)?fraction\\s+of\\s+(?:an?\\s+|one\\s+)?(?P<unit>hour|day|week|minute)\\b"
+"\\b(?:what\\s+is|whats|what's|how\\s+much|how\\s+many|how\\s+long|how\\s+big)\\b"
+"\\b(?:what(?:s|'s)?|which|how\\s+much|how\\s+many)\\b"
+"\\b(?:in|to|into)\\s+(?:minutes?|mins?|seconds?|secs?|hours?|hrs?|days?|weeks?)\\b"
+"\\b(?:how\\s+many|how\\s+much|in|to|into)\\s+(?:a\\s+|an\\s+|one\\s+)?(minutes?|mins?|seconds?|secs?|hours?|hrs?|days?|weeks?)\\b"
+{"second": 1, "minute": 60, "hour": 3600, "day": 86400, "week": 604800}
+{"second": "seconds", "minute": "minutes", "hour": "hours", "day": "days", "week": "weeks"}
+"^\\s*(?:how\\s+long\\s+is|how\\s+long's|what\\s+is|what's|whats)\\s+(?:an?|one|1)\\s+(?P<unit>hours?|days?|weeks?|minutes?)\\s*$"
+"\\b(?P<word>three[\\s-]quarters?|two[\\s-]thirds?|one[\\s-](?:third|quarter|half)|a[\\s-](?:third|quarter|half|fifth|sixth)|half)\\s+(?:of\\s+)?(?:that|it|the same)\\b"
+"^(?:and|so|then|ok|okay|what|how|about|much|is|whats|what's)\\b"
+"\\bportions?\\b|\\bservings?\\b|\\bserves?\\b|\\bfeed(?:s|ing)?\\b|\\benough for\\b|\\bi need\\b|\\bi've got\\b|\\bi have\\b(?!\\s+to\\b)|\\bi bought\\b|\\bhow many\\b|\\bfor how many\\b"
+"\\b(\\d+)\\s+(?:\\w+\\s+){0,2}?(?P<food>[a-z][a-z' ]*)\\b"
+((("chicken", "chickens"), "about 1.8 to 2kg", 4, 6, "two 1.5 to 1.8kg birds rather than one big one: they cook evenly and fit a normal tin", 500, "500g a person on the bone", ", and the picked frame gives another two meals' worth"), (("duck", "ducks"), "about 2kg", 4, None, "two birds", 500, "500g a person on the bone", ""), (("leg of lamb", "lamb leg", "leg of mutton"), "about 2kg", 6, 8, "a leg and a shoulder", 300, "300g a person on the bone", ""), (("shoulder of lamb", "lamb shoulder"), "about 1.75kg", 6, 8, "a shoulder and a leg", 250, "250g a person on the bone", ""), (("gammon joint", "ham joint", "gammon", "whole ham"), "about 1.5kg", 8, 10, "two 1kg joints, or a bigger one for sandwiches after", 200, "200g a person", ", and the end of it sandwiches the week"), (("whole salmon", "side of salmon"), "about 1.5kg", 8, None, "two sides, or a side and a couple of fillets", 180, "180g a person", ""))
+"\\b(?:breasts?|thighs?|wings?|drumsticks?|fillets?|nuggets?|strips?|tenders?|mince|sausages?|joints?\\s+of\\s+meat|chops?|steaks?)\\b"
+"\\benough\\b|\\bfeed(?:s|ing)?\\b|\\bserves?\\b|\\bgo(?:es)?\\s+round\\b|\\bhow\\s+far\\b|\\bdo\\s+for\\b|\\bhow\\s+many\\s+(?:people|persons?|of\\s+us|adults?|guests?)\\b"
+"\\b(?:how long|how do i|how to|temperature|oven|roast it|bake|reheat|fridge|freezer|freeze|keep|keeps|lasts?|calories|kcal|protein|carbs?|fat|healthy|cost|costs|price|cheap|expensive|buy|shopping|shopping list|defrost|thaw|stuffing|recipe|meals?)\\b"
+"\\b(?:hens?|coop|run|pellets|layers?|laying|eggs?|broody|cockerel|chicks?|feed my|keeping chickens?)\\b"
+"\\b(\\d+(?:\\.\\d+)?)\\s*(kg|kilo|kilos|kilogram|kilograms)\\b"
+{13: "thirteen", 14: "fourteen", 15: "fifteen", 16: "sixteen", 17: "seventeen", 18: "eighteen", 19: "nineteen", 20: "twenty"}
+"\\b(how many|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|\\d{1,2})\\s+(?:whole\\s+)?("
+")\\b"
+"\\s+(?:then|please)\\s*$"
+"^(?:and\\s+(?:then\\s+|what\\s+about\\s+|how\\s+about\\s+)?|what\\s+about\\s+|how\\s+about\\s+|or\\s+|then\\s+|also\\s+|how\\s+much\\s+|how\\s+many\\s+)"
+"how\\s+(?:many|much)\\s+(?P<want>[a-z]+)"
+("in", "to", "of", "a", "an", "the", "one", "and", "so", "what", "about", "how", "many", "much", "then", "big", "size", "is", "that", "it", "same", "for", "per", "please", "s", "gram", "grams", "g", "ml", "mls", "litre", "litres", "ounce", "ounces", "oz", "pound", "pounds", "lb", "lbs", "kilo", "kilos", "kilogram", "kilograms", "kg", "cup", "cups", "mug", "mugs", "tablespoon", "tablespoons", "tbsp", "teaspoon", "teaspoons", "tsp", "dessertspoon", "dessertspoons", "dsp", "pint", "pints", "fl", "fluid")
+"^(?:for\\s+)?(?P<count>\\d{1,3}|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)(?:\\s+(?:people|persons?|guests|adults|heads|of\\s+us))?$"
+"\\b(?:i meant|i mean|sorry|actually|no wait|make that|on second thoughts|i said|not\\s+\\d)"
+"^(?:and\\s+|ok\\s+|okay\\s+|so\\s+|but\\s+)?(?:(?:can|could)\\s+you\\s+)?(?:(?:make|change|do|set|use)\\s+(?:it|that|them|this)\\s+(?:to\\s+|at\\s+|as\\s+)?|what\\s+about\\s+|how\\s+about\\s+|and\\s+)?(?P<amount>(?:\\d+(?:\\.\\d+)?)\\s*(?:kg|kilo|kilos|kilogram|kilograms|g|gram|grams|gramme|grammes)|half\\s+a\\s+(?:kilo|kg)|a\\s+(?:kilo|kg)|one\\s+(?:kilo|kg))(?:\\s+(?:instead|then|please|now|of\\s+that))?$"
+"^(?:so |ok |okay |and |but |then )*(?:how much|how many|what about|and)(?: of (?:it|that|them|those|these))?(?: now| then| again)?$"
+"a quarter cup"
+"half a cup"
+"three quarters of a cup"
+"a third of a cup"
+"two thirds of a cup"
+"one and a half cups"
+"two and a half cups"
+"\\b(gas mark|fan oven|fan|cooking|recipe|stick of butter|sticks? of butter)\\b"
+{2: "Two", 3: "Three", 4: "Four", 5: "Five", 6: "Six"}

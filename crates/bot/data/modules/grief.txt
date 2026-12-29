@@ -1,0 +1,131 @@
+""
+"’"
+"'"
+".,!?;:\"'()"
+" "
+"your "
+"s"
+(None, False)
+"own"
+"who"
+"pet"
+"turn"
+"turns"
+"ahead"
+"loss"
+"module"
+"replied"
+"user"
+"0"
+"\\b"
+"\\b(?:your )?pets?\\b"
+"{who}"
+"{Who}"
+"{animal}"
+"{Age}"
+"One"
+"Two"
+"Three"
+"Four"
+"Five"
+"Six"
+"Seven"
+"Eight"
+"Nine"
+"Ten"
+"Eleven"
+"Twelve"
+"Thirteen"
+"Fourteen"
+"Fifteen"
+"Sixteen"
+"Seventeen"
+"Eighteen"
+"Nineteen"
+"Twenty"
+"That"
+"understood"
+"?"
+"topic"
+"text"
+"reply"
+"vet"
+("feelings", "grief", "loss")
+"\\b(?:my|our|his|her|their)\\s+$"
+"\\b(?:sudden|suddenly|out of the blue|no warning|shock|shocked)\\b"
+"\\b(?:it was expected|was expected|we knew (?:it|this) was coming|we saw it coming|long illness|not a surprise|no surprise|been ill for (?:a|years|months))\\b"
+"\\b(?:cant|can'?t|couldnt|couldn'?t|cannot|unable to|barely|hardly|not|never)\\s+(?:sleep|sleeping|slept|stay asleep|get to sleep|get any sleep)\\b|\\b(?:havent|haven'?t|hasnt|hasn'?t|hadnt|hadn'?t|didnt|didn'?t)\\s+(?:slept|been sleeping|had (?:any |much |much of any )?sleep)\\b|\\b(?:keep|kept|still)\\s+waking\\b|\\bwaking (?:up )?(?:at|every|in the)\\b|\\bwoke (?:up )?at\\b|\\bawake (?:at|all|most of the)\\b|\\b(?:insomnia|sleepless|lying awake)\\b|\\b(?:3|4|5)\\s?am\\b"
+"\\b(?:should have|should've|shouldnt have|blame myself|my fault|regret|if only|wish i (?:had|could|was there)|didn'?t visit|didn'?t go|guilty (?:about|that|for)|so guilty i|more time with)\\b"
+"\\b(?:it|that|yesterday|today|this morning|the day|last night)\\s+(?:was|is|has been|'s been)\\s+(?:so |really |very |pretty |just )?(?:hard|tough|awful|horrible|brutal|rough|difficult|shit|hell|the worst)\\b"
+"\\b(?:cry|crying|cried|tears|sobbing)\\b|\\bi broke down\\b"
+"\\b(?:cant|can't|couldnt|couldn't|could not|dont|don't|do not|not able to|not ready to|struggl\\w* to|hard to|too (?:hard|painful|raw|much) to)\\s+(?:really\\s+|even\\s+|ever\\s+)?talk(?:ing)?\\s+(?:about|of)\\s+(?:it|him|her|them|that|this|any of it|any of that)\\b"
+"|"
+"\\b(?:miss (?:her|him|them)|i miss my (?:"
+")|think about (?:her|him|them)|(?:the|her|his|their) birthday|anniversary|dreamt? about (?:her|him)|photos? of (?:her|him|them))\\b"
+"\\b(?:talk|talking|speak|speaking)\\s+(?:to|with)\\s+(?:"
+"|my|our|the|his|her|a|an)\\b|\\babout (?:it|that|this)\\s+(?:with|to)\\s+(?:"
+"|my|our|the|his|her|a|an)\\b"
+"\\b(?:i|we)\\s+(?:still\\s+|just\\s+|really\\s+)?(?:cant|can't|couldnt|couldn't|cannot|won't|wont|dont|don't|do not|wouldnt|wouldn't|am not|not)\\b[^.!?]{0,24}\\b(?:talk|talking|speak|speaking|say|saying)\\b[^.!?]{0,16}\\b(?:about (?:it|that|this|him|her|them)|yet|now|today)\\b|\\b(?:its|it's|that's|thats)\\s+(?:too\\s+(?:soon|raw|early|fresh)|too hard)\\b|\\bnot ready to talk\\b|\\bcan we not talk about\\b|\\blets not talk about\\b"
+"(?:still|keep) (?:look|looking|listen|listening|wait|waiting|expect|expecting) for (?:her|him|them)|(?:still|keep) (?:expect|expecting) (?:her|him|them)|(?:still|keep) (?:talk|talking|say|saying|tell|telling)\\b[^.]{0,20}?\\b(?:her|him|them)\\b|think(?:ing)? i (?:see|hear) (?:her|him)|half expect|hear (?:her|him) voice"
+"\\b(?:he|she|it|they)\\s+was\\s+\\d{1,2}\\b(?!\\s*(?:degrees|miles|kilos|kg|pounds|quid|minutes|hours|days|weeks|months|years|per cent|%))|\\baged\\s+\\d{1,2}\\b|\\bin (?:her|his) (?:70s|80s|90s)\\b"
+"\\b(?:he|she|it|they)\\s+was\\s+(\\d{1,2})\\b|\\baged\\s+(\\d{1,2})\\b|\\bin (?:her|his) (\\d)0s\\b"
+{"dog": 12, "puppy": 12, "cat": 15, "kitten": 15, "rabbit": 8, "bunny": 8, "hamster": 2, "guinea": 6, "budgie": 8, "parrot": 40, "horse": 25, "pony": 25, "ferret": 8, "rat": 2, "fish": 5, "tortoise": 60, "snake": 15, "lizard": 10, "gerbil": 3, "chinchilla": 10, "cockatiel": 15, "guinea pig": 6}
+"\\b(?:her|his|their|the)\\s+(?:things|stuff|clothes|belongings|flat|house|room|wardrobe|shed)\\b|\\bpack(?:ing)? (?:it|them|her|his) up\\b|\\bclear(?:ing)? (?:out|it|them)\\b|\\bempty(?:ing)? (?:it|them|the)\\b"
+"\\b(?:write|writing|wrote|draft|drafting|help|how|start|starting|opening|open|begin|length|long|words|minutes|structure|template|examples?|what do i say|say)\\b"
+"\\b(?:eulogy|eulogies)\\b"
+"\\b(?:funeral|burial|cremation|eulogy|coffin|undertaker|funeral director|headstone|graveside|cemetery|order of service)\\b"
+"\\b(?:register (?:the|her|his) death|registration|register office|registrar|death certificate|medical certificate)\\b"
+"\\b(?:cost|costs|price|prices|priced|how much (?:does|is|will|do|are)|expensive|afford|cheap\\w*|quote|pay for)\\b"
+("You don't owe anyone the details. \"{Who} died on Tuesday, I won't be in this week\" is enough for the first message, and a work friend can pass it round so you are not saying it again and again.", "Going back is often harder than the days before it. Ask for a phased return, a shorter week to start with, and one person to go to when it gets too much: most managers would rather you asked than quietly struggled.", "It is fine to say \"I'd rather not talk about it, but thank you\" and leave it there. People ask because they care and then run out of words, so give them the line and they will use it.")
+("Ask your manager in writing and keep it plain: what has happened, and how many days you need. Most employers have a bereavement leave policy, and HR has to give you it in a sentence if you ask.", "You don't owe anyone the details. \"{Who} died on Tuesday, I won't be in this week\" is enough for the first message, and a work friend can send it if a phone call is too much.", "Work can wait a week. Say what you can cover before you go and who is picking it up, then let the rest go - people cover for each other, and this is what that is for.")
+"\\b(?:probate|grant of probate|letters of administration)\\b"
+("Probate is the court's permission to deal with the estate: you apply to HMCTS with the will and the death certificate. A straightforward application is usually decided within a few weeks, and a solicitor takes it on when the estate is large or the family expect a disagreement.", "How long probate takes depends on the estate. One bank and a house is often a few months from applying to the grant; shares, a business or a dispute take longer. Ask the solicitor for the likely date in writing at the first meeting, so you have something to plan around.", "Not everything needs probate. Joint accounts and anything held in trust usually pass without it, and banks often release small balances on the certificate alone. The rule of thumb is a house, or more than one bank, or a will that is not clear - then apply.")
+"\\b(?:solicitor|paperwork|(?:the|her|his|their) will|(?:her|his|their) (?:bank|pension|insurance|accounts)|bereavement|the estate)\\b"
+"\\b(?:wear|wearing|outfit|clothes|suit|dress|shoes|tie|music|songs?|hymns?|flowers?|wreath|bouquet|buffet|sandwiches|catering|reception|wake|drink)\\b"
+"\\b(?:brother|sister|dad|mum|stepdad|stepmum|uncle|aunt|nan|grandad|family|relatives|in-laws|siblings)\\b[^.]{0,40}?\\b(?:argue|arguing|argument|row|rows|rowing|fight|fighting|falling out|fell out|not talking|won'?t talk)\\b"
+"\\b(?:who (?:do|should|must|would) (?:i|we) (?:have to |need to |ought to )?(?:tell|notify|inform|ring|contact)|who (?:needs? to know|needs? to be told|has to know|should (?:know|be told))|who to (?:tell|notify|inform)|(?:do|should) (?:i|we) (?:have to |need to )?(?:tell|notify|inform|ring) (?:everyone|everybody|anyone|people|the (?:council|bank|pension|tax office|dwp|hmrc|authorities|employer))|tell us once|who do i inform)\\b"
+"\\bhow do i (?:tell|say|break)\\b|\\bhow to tell\\b|\\b(?:do|should) i tell\\b|\\bwhat (?:do|should|can) i tell\\b|\\bhow do i let .{0,20} know\\b"
+"\\bwhat (?:do|should|can) i say\\b|\\bwhat to say\\b"
+"\\b(?:bereavement leave|compassionate leave|leave from work|(?:ask|tell|ring|call|email) (?:my|the) (?:boss|manager|work|employer|hr)\\b|\\btell work\\b|\\bwhat do i tell work\\b)"
+"\\b(?:work|job|boss|manager|office|shift|shifts|colleagues?|team|employer|hr)\\b"
+"(?:(?=.*"
+").*?\\b(?:back to work|off work|cant face|can't face|cant go back|can't go back|dread|too much|(?:keep|keeps|are) asking|everyone (?:keeps )?asking)\\b|\\b(?:people|everyone|folks|the team) at work\\b)"
+"\\b(?:paperwork|the papers|(?:a|any|one|the|that) forms?|filling in|fill in|(?:his|her|their|the) (?:bank|banks|accounts?|pension|pensions|insurance|policies|policy|passport|driving licence|licence|mobile|phone contract|utilities|bills?|mortgage|tenancy|landlord|affairs)|council tax|(?:his|her|their) (?:benefits?|tax credits)|universal credit|hmrc|the dwp|the tax office|dvla|the council|(?:cancel|close|stop|sort out|sorted out|sorted|deal with|notify|inform|tell)\\b[^.]{0,36}?\\b(?:subscription\\w*|direct debits?|accounts?|pension|insurance|policy|doctor'?s (?:surgery|practice)|dentist|the vet|employer|the council|the bank|the tax office|his phone|her phone|the phone|the house|the mortgage|the tenancy)\\b)\\b"
+("None of it has to be done this week, and it goes faster by phone than by letter. The bank, the pension and the council each have a bereavement team: ring one a day, ask them to stop the letters, and write the reference number down on a single sheet as you go.", "One call does most of it: Tell Us Once tells the tax office, the council, the passport office and the DVLA in one go, and the register office sets it up when the death is registered. The bank and any pension are their own two calls.", "Do it in the order it hurts least: the bank first, because the account keeps running, then the pension, then the bills. As next of kin you can do all of it on their behalf, and you don't need probate to tell anybody anything.")
+"\\bmy (?:baby|boy|girl|son|daughter|kid|child|toddler|teenager|husband|wife)\\b|\\b\\d{1,2} year old\\b"
+"\\b(?:wont wake|cant wake|can'?t wake|unresponsive|not breathing|ambulance|999|911|chest pain|a and e|a&e|temperature|floppy|seizure|overdose|suicidal|bleeding|collapsed)\\b"
+("Sudden is the hardest kind — nothing gets you ready for it. It comes in waves for weeks, so don't be surprised when a good hour turns into a bad one.", "That kind of shock takes ages to settle, and there's no doing it faster. Go as slowly as you can, and let people do the small things for you.")
+("Even when you know it's coming, it still lands hard — knowing and being ready are two different things. There's nothing wrong with being knocked sideways by it.", "Expected doesn't make it easier, it just means you spent a long time watching it happen. That takes it out of you too, so rest when you can.")
+("Sleep is the first thing to go with this. Don't lie there fighting it: get up, warm drink, something dull, and go back when you're sleepy.", "Hardly sleeping is the usual pattern after a loss, and it does ease. Keep the room cool and dark, get up rather than lie there, and catch up in the day if you can.")
+("That guilt is a very common part of this, and it is almost never deserved. If it helps, say out loud what you'd want {who} to say to you now.", "Everyone finds something to blame themselves for afterwards. {Who} would not want you carrying that.")
+("It is, and there's no getting round how hard it is. Do less today than you think you should, and let people bring you things.", "It's allowed to be that hard. Nothing about the first days is normal, so don't measure yourself against anyone else getting through it.")
+("You don't have to. Say as much or as little as you want, and I'm here for the parts that aren't words.", "That's alright. Nothing has to be said here - tell me when you want to, and not before.")
+("Crying is the pressure valve, not a setback. Let it come, then get outside for ten minutes if you can.", "That's normal, and better out than held in. It gets further apart, not gone.")
+("That's a big miss, and it doesn't fade quickly. The stories keep {who} close, so go on telling them.", "The dates are the hard ones — the birthday, Christmas, the day itself. Doing one small thing for {who}, a photo out or a meal they liked, can take the edge off.")
+("That's alright, you don't have to — not now, not with me. I'm here whenever it helps, and we can talk about anything else in the meantime.", "Then we won't. Say as much or as little as you want, and we can leave {who} out of it for now.", "Fair enough. Nothing to explain, and no rush: tell me about something ordinary instead if that's easier today.")
+("That's one of the strangest parts — the house keeps the shape of {who}. It eases on its own, slowly, so don't talk yourself out of it.", "Keep going if it helps. Saying goodnight, or talking out loud, is how a lot of people get through the first year, and it isn't daft.")
+("That's a long time together. It's the routines that catch you out more than the big days: the same chair at the same time, nobody in it.", "A good long life still leaves a big hole. Be as sad as you need to be about it.")
+("{Age} is a good age for a {animal}, and it still isn't enough. Be as sad as you need to be about {who}.", "That's a long life for a {animal}. It doesn't make the house any quieter, and it isn't meant to.")
+("{Age} is no age for a {animal}. Nothing about it is fair, and it's alright to say so out loud.", "{Who} should have had years more than that. It was far too soon, and there is no sense to be made of it.")
+("That's far too young, and there is no sense to be made of it. You don't have to try tonight.", "{Who} should have had years more than that. Nothing about it is fair, and it's alright to say so out loud.")
+("Do a little at a time, and don't do it alone: one drawer with someone there, then stop. Nothing has to go this week.", "You don't have to sort {who}'s things to be doing it right. Pick one small thing, give the rest a few months, and keep anything you're not sure about.")
+("The death is registered at the local register office, usually within five days. The hospital or the funeral director tells you which one; take the medical certificate, and get several copies of the death certificate while you're there.", "You do that at the register office for the area where it happened. Book first, take the medical certificate, and buy a few extra certificates — every bank and pension will want one.")
+("Ask two funeral directors for a written, itemised quote — the coffin and the cars are where it adds up, and a cremation with no service costs a fraction of a full funeral. Nothing has to be decided on the first call.", "Say what you actually want before they price it: a simple coffin, no cars, family carrying it. If money is tight there's a funeral expenses payment from the DWP, and the council will help as a last resort.")
+("Ring the funeral director first — they do the rest of it. Take someone with you to the meeting, and ask about costs up front.", "For the day itself: be early, sit near the back if you might need air, and don't feel you have to talk to everyone.")
+("The bank and the council want the death certificate, and most places have a bereavement line that does the telling once. Ask them to do that rather than ringing round yourself.", "Probate is only needed if there's a house, savings over the limit or shares. A solicitor will do a free first call, and it can wait a few weeks.")
+("That happens in nearly every family, and it's the grief talking as much as anything — everyone is at a different speed. Split the jobs so you're not doing the same one: you take the house, they take the paperwork.", "It's worth naming it out loud, once, when nobody's tired: \"we're going to snap at each other and that's fine, but let's not do it over the house\". Then give each other room.")
+("Keep it plain, and say the name: \"{who} died on Tuesday\" is kinder than a soft way round it. Then let them talk, and don't be afraid to say you don't know what to say either.", "Say it once, plainly, and then be quiet with them for a bit. People remember being told kindly far longer than the exact words.")
+("You don't need the right words. Ask about {who}, and let them talk as long as they want; that does more than anything you could say.", "Say the true things: that you're sorry, that you miss {who} too, and that you're around. Then follow their lead - if they want to laugh about something, laugh.", "Ask what the day has been like, and take the answer however it comes. Not filling the silence is a kindness in itself.")
+("Tell Us Once does most of it in one go — the passport, driving licence, HMRC and the council. The bank and any pension want their own call, and their bereavement line is the quickest way in.", "Start with the people who need to act this week: the employer, the bank, the landlord if there is one. Everything else can wait until you've had a few days.")
+("I'm here. Say as much or as little as you like about {who}.", "No need to be all right about it with me. If you'd rather talk about something else for a while, that's fine too.")
+"^(?:and |so |ok(?:ay)?,? )?(?:is (?:that|this|it) (?:bad|ok(?:ay)?|all right|alright|wrong|weird|odd|a bad sign)|is that how it (?:goes and works|goes|works))(?: then)?[\\s?.!]*$"
+"^(?:and |so |ok(?:ay)?,? )?(?:am i (?:ok(?:ay)?|all right|alright|normal|going mad|going crazy|losing it|losing my mind)|does that make me (?:weird|mad|crazy))(?: then)?[\\s?.!]*$"
+("It is not a bad sign, and there is nothing here you have to fix today. The part worth keeping an eye on is eating and sleeping.", "Not that, no. Grief is not an illness and it does not run to a timetable - the waves get further apart, they do not stop.", "That is grief doing its work, not a weakness. It comes in waves, and the waves get further apart as time goes on - they do not stop.", "It eases slowly, and it does not go in a straight line - a better day is not a setback.")
+("Nothing about that is wrong with you. Grief is not an illness and it does not run to a timetable - the waves get further apart, they do not stop.", "No, you are not losing it. This is what a death does to a person, and it comes in waves rather than a straight line down.", "You are allowed to be like this. If you are not sleeping or eating at all after a couple of weeks, that is the point to say it to your GP.", "It is not something to be good at. If it helps, the thing to hold on to is that a bad hour does not undo a good one.")
+"^(?:so |and |ok(?:ay)?,? )?(?:(?:what|where) (?:do|should|can|could|shall) (?:i|we) (?:do|start|begin|go from here|take on)(?: now| next| first| today)?|what now|now what|what happens now|what next|where do i (?:start|begin)(?: from here)?|how do i (?:get through|deal with|cope with) (?:this|today|it|the day)|(?:i |we )?(?:don'?t|dont|do not) know what to (?:do|say)(?: now| next| first| today)?|(?:i |we )?(?:don'?t|dont|do not) know where to (?:start|begin))(?:\\s+then)?\\s*[.?!]*$"
+("Nothing big, today. Eat something, drink some water, and let one person who knows be with you. The rest can wait until tomorrow.", "Keep it small. One phone call, one meal, and say yes to anybody who offers to help - nobody expects you to hold it all at once.", "You do not have to work anything out today. Take the offers that come, and leave the decisions until you have slept.", "When you have a quiet hour, write down the things only you know about {who}. The admin can wait a week; the small details are the ones that go.", "Pick the one thing that would make tomorrow easier, do that, and let the rest be someone else's job for now.", "Slow is fine. Do the next necessary thing, and if there is someone who can sit with you, ask them to.")
+"^(?:ok(?:ay)?[,.!]?\\s*)?(?:(?:thanks|thank you|thankyou|ta)(?:\\s+(?:for|so much|very much)\\s*(?:listening|talking|that|the chat|your help)?)?|(?:im|i'm|i am)\\s+(?:ok|okay|fine|alright)(?:\\s+now)?|ok(?:ay)?)[.!, ]*$"
+("loss", "grief")
+("None of that applies to {who}: nothing gets registered and there is no estate to deal with. Ring the vet who saw them - they arrange the cremation or the burial, and they will tell you what it costs.", "A pet leaves no estate and no paperwork. The vet is the one who arranges the cremation or the burial, and they will give you the options and the price in one call.", "There is nothing official to do for {who}. Tell the vet you would like them to arrange it, and ask about the ashes and the cost while you are on the phone.")
+("how", "what", "who", "when", "where", "which", "should", "can", "do", "does", "is", "are", "could", "would", "any", "am")
+"\\b(?:die[ds]?|dying|death|dead|passed away|put (?:down|to sleep)|euthan\\w*|cremat\\w*|ashes|urn|casket|coffin|burial|bur(?:y|ied|ies)|body|remains|paw print|lock of fur|last (?:visit|day)|goodbye)\\b"

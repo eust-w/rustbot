@@ -1,0 +1,18 @@
+"ies"
+"y"
+"es"
+"s"
+""
+(4, 3, 2)
+" "
+"[a-z']+"
+"|"
+"\\s+"
+{"labrador": "dog", "lurcher": "dog", "greyhound": "dog", "whippet": "dog", "terrier": "dog", "spaniel": "dog", "retriever": "dog", "collie": "dog", "poodle": "dog", "beagle": "dog", "bulldog": "dog", "pug": "dog", "husky": "dog", "chihuahua": "dog", "dachshund": "dog", "dalmatian": "dog", "mastiff": "dog", "rottweiler": "dog", "doberman": "dog", "dobermann": "dog", "alsatian": "dog", "corgi": "dog", "staffie": "dog", "mongrel": "dog", "cockapoo": "dog", "labradoodle": "dog", "cavapoo": "dog", "pomeranian": "dog", "papillon": "dog", "schnauzer": "dog", "weimaraner": "dog", "vizsla": "dog", "samoyed": "dog", "akita": "dog", "shar pei": "dog", "lhasa apso": "dog", "afghan hound": "dog", "basset hound": "dog", "border collie": "dog", "cocker spaniel": "dog", "golden retriever": "dog", "labrador retriever": "dog", "jack russell": "dog", "german shepherd": "dog", "shih tzu": "dog", "staffordshire bull terrier": "dog", "bull terrier": "dog", "yorkshire terrier": "dog", "westie": "dog", "west highland terrier": "dog", "siamese": "cat", "ragdoll": "cat", "moggy": "cat", "tabby": "cat", "tortoiseshell": "cat", "sphynx": "cat", "maine coon": "cat", "british shorthair": "cat", "scottish fold": "cat"}
+"\nmoney quid tenner tenners grand odds punter winnings bet bets betting stake stakes\n"
+"the a an that these those this"
+"\nbus buses coach coaches station stations line lines service services depot depots ticket\ntickets terminal terminals timetable timetables racing race races derby stadium track kennel\nkennels club breeder breeders rescue glasses frames sunglasses sofa sofas rug rugs curtains\nupholstery twin twins person people\n"
+"my our his her their the a an another this that these those\ngot get gets have has had having keep keeps kept kept buy buys bought take takes took rescue\nrescued adopt adopted rehome rehomed"
+"^[a-z][a-z'-]*$"
+"\\b(?:"
+")(?:s|es)?\\b"

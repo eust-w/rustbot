@@ -1,0 +1,6 @@
+"turns"
+""
+"user"
+"bot"
+" "
+"\\b(?:broke|broken|splitting|split|breaking)\\s+up\\b|\\bdivorce\\w*\\b|\\bseparation\\b|\\bseparated\\b|\\bwalked\\s+out\\b|\\bleft\\s+(?:me|him|her|them)\\b|\\bsplit\\b"

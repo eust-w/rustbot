@@ -1,0 +1,24 @@
+" "
+""
+"’"
+"'"
+".,!?;:-"
+"{"
+"turns"
+"module"
+"bot"
+"greeting"
+"?"
+"memory_store"
+"(?<=[.!?]) "
+("greeting")
+"loss"
+"hard"
+("and", "then", "and then", "the rest", "and the rest")
+("ok", "okay", "right", "well", "so", "yes", "yeah", "and", "but", "then", "alright", "cool", "great", "thanks", "ta", "ah", "oh")
+("sorry to hear", "so sorry", "i'm sorry", "im sorry", "that sounds", "awful", "that's tough", "thats tough", "that's such", "thats such", "how awful")
+("That's the lot of it from me on that one. Say if you want to go back over any part of it.", "That's everything I have on it, and it is all above. Which bit do you want to unpick?", "That's the whole of it as far as I know. Is there a part of it you are unsure about?", "Nothing more from me on that one - it is all said. Anything in it worth going over?", "That's as far as I can take it. Say the word and we will go back over a piece of it.")
+("No rush on any of it. If you want to say more about them, I am here for that.", "Take your time - nothing here needs finishing. Say more about them whenever you like.", "That's all from me, and there is no hurry. I am still here if you want to talk about them.")
+("No rush with it. I am still here if you want to say more about how things are.", "Nothing to finish here - take your time. Say more whenever you want to.", "That's all from me for now, and no hurry at all. I am here if you want to keep going.")
+("loss", "grief")
+("safety", "urgent")

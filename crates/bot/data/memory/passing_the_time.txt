@@ -1,0 +1,35 @@
+"turns"
+"user"
+""
+" "
+"’"
+"'"
+"^\\s*(?:(?:oh|aw+|ah|ha+|hi|hey|tbh|honestly|ok|okay|well|and|but|so|yeah|anyway|still|currently|right now|not much|nm|just|im|i'm|iam|i am)[,\\s]+)*"
+"(?:\\s+(?:today|tonight|now|at the moment|right now|lately|this morning|this afternoon|this evening|lol|ha+|haha|tbh|honestly))*"
+"\\s*(?:[.!]+|lol|ha+|haha|tbh|honestly)*\\s*$"
+"(?:wait(?:ing)? (?:at|for|in|on) \\w+(?: \\w+){0,3}|wait(?:ing)? in (?:a|the) (?:queue|line|waiting room)|in (?:a|the) (?:queue|line|waiting room)(?: (?:at|for) \\w+(?: \\w+){0,3})?|queu(?:e|ing) (?:at|for) \\w+(?: \\w+){0,2}|on hold(?: with \\w+(?: \\w+)?)?)"
+"(?:on (?:the|a|my) (?:bus|train|tube|tram|coach|ferry|plane|flight|boat)|on (?:the|a) (?:bus|train|tube|tram) (?:home|in|back|to \\w+(?: \\w+)?)|on my way (?:home|in|back|there|to \\w+(?: \\w+)?))"
+"(?:in (?:the|my) car|driving(?: (?:home|back|up|down|to \\w+(?: \\w+)?))?|on the motorway(?: to \\w+(?: \\w+)?)?|stuck in traffic)"
+"(?:hav(?:e|ing) (?:a|an) (?:lazy|quiet|slow|cosy|couch|pyjama|relaxing|easy|chill) (?:one|day|morning|afternoon|evening|night|sunday|weekend)|(?:it'?s|its)(?: been)?(?: a)?(?: (?:really|very|proper|nice|lovely))? (?:lazy|quiet|slow|cosy|relaxing|easy) (?:one|day|morning|afternoon|evening|sunday)|(?:lazy|quiet|slow|chilled) day(?: (?:today|here|at work|so far))?|nothing much (?:on|planned|doing)(?: (?:today|here|planned))?|not much (?:on|planned)(?: (?:today|here))?|nothing on (?:today|this afternoon|this morning)|(?:took|taking|having) (?:the|a|my) day off(?: work)?(?: today)?)"
+"(?:(?:still |back |lying |sat |sitting |laying )?in bed|(?:lying|laying|sat|sitting) in bed|back to bed)"
+"(?:(?:lying|sat|sitting|slouched|curled up) on the (?:sofa|settee|couch)|curled up (?:with a book|in front of the tv)|having (?:a|another) (?:cup of tea|brew|cuppa|coffee)|chill(?:ing|in)(?: out)?(?: (?:now|at home))?|taking it easy)"
+"(?:on (?:my|a|the) (?:lunch|dinner|tea|coffee) ?(?:break|hour)|on (?:my|a) break|taking (?:a|my) (?:lunch )?break)"
+"(?:(?:at|back at) (?:work|the office)|in (?:the )?office|at (?:my|the) desk|on (?:shift|shifts|nights|days|the clock)|working)"
+"(?:(?:at|in) the gym|working out|lifting|lifting weights|on the treadmill|doing (?:a|my) (?:workout|session|class))"
+"(?:(?:at|in|outside) (?:the |a )?(?:hospital|a&e|ae|casualty|clinic|surgery|doctors|doctor's|gp|dentist|orthodontist|pharmacy|chemist|walk in centre)|at the doctors waiting)"
+"(?:(?:at|over at|down at|round at|up at|outside|near) (?:the |a |my |our |me )?[a-z][\\w'&]*(?: [a-z][\\w'&]*){0,2}|at home)"
+"\\b(?:limit|limits|loss|a loss|breaking point|end of my tether|wits end|wit's end|fault|risk|peace|war|odds|best|worst|least|most|first|last|standstill|stretch|push|glance|crossroads|disadvantage|loggerheads|pains|ease|large|hand|that age|my age|this|that|it|stage|point|end|end of my rope|loose end|again|once|twice|funeral|wake|christening)\\b"
+("Queues are the worst of it. This is as good a way to spend one as any.", "Nothing to do but wait, then. What are you waiting on?", "That kind of wait always runs longer than they tell you. Hope it moves.", "Hope it goes quickly. I'm here if you want company while it does.")
+("A journey is a good place for a chat. What's on your mind?", "Nothing like a ride for thinking things through. Ask away.", "Journeys are mostly waiting with a view. Where are you off to?", "Mind how you go - I'll be here when you get there.")
+("Eyes on the road - I'll be here when you stop.", "No reading and driving. Park up and I'll answer anything you like.", "I'll keep. Get where you're going first, then ask me whatever it is.")
+("Then take it slow. That is what those days are for.", "A lazy day with nothing in it is a good day. Enjoy it.", "A slow one can be a good one. What would make it better?", "Quiet days are underrated. I'm here if you want something to fill it.")
+("No rush to get up. What is the rest of the day looking like?", "Enjoy the duvet. Anything on your mind?", "A warm bed and nowhere to be. Fair enough.", "Five more minutes is always the right answer. I'm here when you're up.")
+("That sounds like the right place to be. I'm here when you want something.", "Nothing wrong with taking it easy. Ask away if something comes up.", "Comfortable, then. Anything you want a hand with while you're there?", "A slow afternoon done properly. What are you thinking about?")
+("Break earned. What are you doing with it?", "Enjoy it — half an hour goes faster than you think.", "A proper break, then. Anything you want a second opinion on?")
+("Work can wait for this. What is it?", "Right, you're on the clock. What do you need?", "Go on — I'll keep it short.")
+("Good stuff. Cardio or the weights?", "Nice. What are you working on today?", "Go on then — what do you need between sets?", "Better than sitting down. What's the question?")
+("Waiting rooms are the worst of it. What do you need while you're there?", "That's a long morning whatever it's for. How long have you been there?", "Hope it goes quickly. What's on your mind?", "Hospital or not, I'm here. What do you need?")
+("What are you up to there?", "Noted — what do you need while you're there?", "Right you are. Anything you want a second opinion on?", "I'll let you get on. What's on your mind?")
+"\\b(?:died|dying|death|funeral|passed away|kill myself|killing myself|suicide|suicidal|end it all|take my own life|hurt myself|hurting myself|self harm|self-harm|cut myself|overdose|miscarriage|stillborn|terminal|beat me|beats me|hit me|hits me|hurts me|hurting me|threatened me|abused? me|assaulted|not safe|scared of|afraid of|can'?t stop crying|can not stop crying|crying|in tears|so upset|upset about|devastated|heartbroken|at the end of my tether)\\b"
+"\\b(?:all|every|each|most|whole) (?:day|days|week|weeks|night|nights|morning|evening|time|summer|winter|year)|these days|most days|all the time|\\d+ (?:days|weeks|hours) a week\\b"
+"\\b(?:tomorrow|next (?:week|month|year|monday|tuesday|wednesday|thursday|friday|saturday|sunday)|on (?:monday|tuesday|wednesday|thursday|friday|saturday|sunday))\\b"

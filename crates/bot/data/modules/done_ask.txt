@@ -1,0 +1,18 @@
+" "
+""
+"clean"
+"words"
+()
+"turns"
+"bot"
+"topics"
+"text"
+"topic"
+"key"
+"understood"
+"domain"
+"?.! "
+"norm_text"
+"\\b(?:how (?:will|would|do|can|should) (?:i|you) (?:know|tell)|when (?:will|do) (?:i|you) know|when (?:is|will) it(?: be)?|is it|are they|will it be|how long (?:do|should) (?:i|you) (?:cook|leave|bake|roast|boil|fry|grill|simmer))"
+"\\b(?:done|dones|cooked|uncooked|overdone|undercooked|overcooked|ready)\\b"
+("done", "cooked", "cooked through", "ready", "how can i tell", "how do i tell", "how do you tell", "when is it done", "when its done", "temperature", "temp", "thermometer")
