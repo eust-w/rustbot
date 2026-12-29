@@ -1,0 +1,17 @@
+# 日本語/別の書き方=英語、…
+りんご/林檎=apple、みかん/蜜柑=mandarin orange、オレンジ=orange、バナナ=banana、ぶどう/葡萄=grape、いちご/苺=strawberry、桃/もも=peach、すいか/西瓜=watermelon、梨/なし=pear、レモン=lemon、さくらんぼ=cherry
+野菜=vegetable、果物/くだもの=fruit、肉=meat、魚/さかな=fish、卵/たまご/玉子=egg、牛乳/ミルク=milk、水/みず=water、お茶=tea、コーヒー=coffee、パン=bread、ご飯/米=rice、塩=salt、砂糖=sugar、醤油/しょうゆ=soy sauce、豆腐=tofu
+じゃがいも=potato、玉ねぎ/たまねぎ=onion、にんじん/人参=carrot、トマト=tomato、きゅうり=cucumber、なす/茄子=eggplant、かぼちゃ=pumpkin、大根=daikon radish、キャベツ=cabbage、きのこ=mushroom
+犬/いぬ=dog、猫/ねこ=cat、鳥/とり=bird、馬/うま=horse、牛/うし=cow、豚/ぶた=pig、羊/ひつじ=sheep、うさぎ/兎=rabbit、ねずみ/鼠=mouse、象/ゾウ=elephant、ライオン=lion、虎/トラ=tiger、熊/くま=bear、猿/さる=monkey、きつね/狐=fox、たぬき/狸=raccoon dog、鹿/しか=deer、蛇/へび=snake、亀/かめ=turtle、蛙/かえる=frog、くじら/鯨=whale、いるか/イルカ=dolphin、ペンギン=penguin、虫=insect、蝶/ちょうちょ=butterfly、蚊=mosquito
+空/そら=sky、海/うみ=sea、山/やま=mountain、川/かわ=river、森=forest、花/はな=flower、木=tree、桜/さくら=cherry blossom、草=grass、葉/葉っぱ=leaf、太陽=sun、月=moon、星/ほし=star、雨/あめ=rain、雪/ゆき=snow、風/かぜ=wind、雲/くも=cloud、雷/かみなり=thunder、虹/にじ=rainbow、地震=earthquake、台風=typhoon、津波=tsunami
+春=spring、夏=summer、秋=autumn、冬=winter、朝=morning、昼=noon、夕方=evening、夜=night、今日=today、明日=tomorrow、昨日=yesterday、週末=weekend、年=year、時間=time
+赤/赤色=red、青/青色=blue、黄色=yellow、緑/緑色=green、白/白色=white、黒/黒色=black、茶色=brown、紫/紫色=purple、ピンク=pink、灰色=gray、金=gold、銀=silver
+父/お父さん=father、母/お母さん=mother、兄/お兄さん=older brother、姉/お姉さん=older sister、弟=younger brother、妹=younger sister、祖父/おじいさん=grandfather、祖母/おばあさん=grandmother、家族=family、友達/友だち=friend、子供/子ども=child、赤ちゃん=baby、先生=teacher、学生=student、医者=doctor、看護師=nurse、警察=police
+家/いえ=house、部屋=room、台所=kitchen、窓/まど=window、ドア=door、机/つくえ=desk、椅子/いす=chair、本/ほん=book、辞書=dictionary、紙=paper、鉛筆/えんぴつ=pencil、傘/かさ=umbrella、時計=clock、鍵/かぎ=key、電話=telephone、財布=wallet、靴/くつ=shoes、服=clothes、帽子=hat、眼鏡/めがね=glasses、鞄/かばん=bag
+学校=school、図書館=library、病院=hospital、駅=station、空港=airport、銀行=bank、郵便局=post office、公園=park、会社=company、美術館=art museum、神社=shrine、寺/お寺=temple、店=shop、町=town、国=country、世界=world
+電車=train、車/自動車=car、自転車=bicycle、飛行機=airplane、船=ship、バス=bus、地下鉄=subway、新幹線=bullet train、道=road、橋=bridge
+頭=head、顔=face、目=eye、耳=ear、鼻=nose、口=mouth、歯=tooth、手=hand、足=foot、指=finger、心=heart、体=body
+大きい=big、小さい=small、高い=high、低い=low、新しい=new、古い=old、暑い=hot、寒い=cold、美しい=beautiful、かわいい/可愛い=cute、おいしい/美味しい=delicious、楽しい=fun、悲しい=sad、嬉しい/うれしい=happy、難しい=difficult、簡単=easy、忙しい=busy、面白い/おもしろい=interesting、強い=strong、弱い=weak、速い/早い=fast、遅い=slow
+食べる=eat、飲む=drink、行く=go、来る=come、見る=see、聞く=listen、話す=speak、読む=read、書く=write、寝る=sleep、起きる=wake up、走る=run、歩く=walk、泳ぐ=swim、買う=buy、売る=sell、作る=make、使う=use、待つ=wait、笑う=laugh、泣く=cry、考える=think、学ぶ=learn、働く=work、遊ぶ=play
+愛=love、夢=dream、平和=peace、自由=freedom、希望=hope、健康=health、幸せ=happiness、友情=friendship、勇気=courage、歴史=history、文化=culture、科学=science、数学=mathematics、音楽=music、映画=movie、旅行=travel、天気=weather、お金=money、仕事=job、宿題=homework、試験/テスト=exam、質問=question、答え=answer、言葉=word
+ありがとう=thank you、こんにちは=hello、おはよう=good morning、こんばんは=good evening、おやすみ/おやすみなさい=good night、さようなら=goodbye、すみません=excuse me、ごめんなさい=I'm sorry、はい=yes、いいえ=no、お願いします=please、おめでとう=congratulations、乾杯=cheers、頑張って/がんばって=good luck、いただきます=let's eat

@@ -7,10 +7,9 @@ license.workspace = true
 
 [dependencies]
 pyrt = { path = "../pyrt" }
+rules = { path = "../rules" }
 chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
 num-bigint = "0.4"
 num-integer = "0.1"
 num-rational = "0.4"
 num-traits = "0.2"
-unicode-general-category = "1.1"
-unicode-normalization = "0.1"

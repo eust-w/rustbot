@@ -41,8 +41,32 @@ dependencies = [
  "num-rational",
  "num-traits",
  "pyrt",
- "unicode-general-category",
+ "rules",
+]
+
+[[package]]
+name = "bot_intl"
+version = "0.1.0"
+dependencies = [
+ "chrono",
+ "num-bigint",
+ "num-traits",
+ "pyrt",
+ "rules",
  "unicode-normalization",
+]
+
+[[package]]
+name = "bot_ja"
+version = "0.1.0"
+dependencies = [
+ "chrono",
+ "num-bigint",
+ "num-integer",
+ "num-rational",
+ "num-traits",
+ "pyrt",
+ "rules",
 ]
 
 [[package]]
@@ -293,13 +317,30 @@ dependencies = [
 ]
 
 [[package]]
+name = "rules"
+version = "0.1.0"
+dependencies = [
+ "chrono",
+ "num-bigint",
+ "num-integer",
+ "num-rational",
+ "num-traits",
+ "pyrt",
+ "unicode-general-category",
+ "unicode-normalization",
+]
+
+[[package]]
 name = "rustbot"
 version = "0.1.0"
 dependencies = [
  "bot",
  "bot_cn",
+ "bot_intl",
+ "bot_ja",
  "mimalloc",
  "pyrt",
+ "rules",
  "rustyline",
 ]
 

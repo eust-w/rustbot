@@ -1,6 +1,7 @@
-//! The command line, from the outside. What the bot says is checked by `tools/parity.py` and
-//! `tools/parity_cn.py`. The tests go by the languages of the build.
+//! The command line, from the outside. What the bot says is checked by `tools/parity.py`,
+//! `tools/parity_cn.py`, `crates/bot_ja/tests/talk.rs` and `crates/bot_intl/tests/talk.rs`. The tests go by the languages of the build.
 
+use std::collections::HashMap;
 use std::io::Write;
 use std::process::{Command, Stdio};
 
@@ -23,6 +24,31 @@ fn run(args: &[&str], stdin: &str) -> Ran {
     let out = child.wait_with_output().expect("the binary ends");
     let text = |b: Vec<u8>| String::from_utf8(b).expect("UTF-8");
     Ran { out: text(out.stdout), err: text(out.stderr), code: out.status.code() }
+}
+
+/// Each language and whether it is in this build.
+fn languages() -> [(&'static str, bool); 9] {
+    [
+        ("ar", cfg!(feature = "ar")),
+        ("de", cfg!(feature = "de")),
+        ("en", cfg!(feature = "en")),
+        ("es", cfg!(feature = "es")),
+        ("fr", cfg!(feature = "fr")),
+        ("ja", cfg!(feature = "ja")),
+        ("ko", cfg!(feature = "ko")),
+        ("ru", cfg!(feature = "ru")),
+        ("zh", cfg!(feature = "zh")),
+    ]
+}
+
+/// The options that make this build answer in one language only.
+#[cfg(any(feature = "en", feature = "ja", feature = "zh"))]
+fn only(code: &str) -> Vec<&str> {
+    if languages().iter().filter(|l| l.1).count() > 1 {
+        vec!["-l", code]
+    } else {
+        vec![]
+    }
 }
 
 /// An interactive chat opened with "hello"; the prompts are printed, as the input is not a terminal.
@@ -112,7 +138,9 @@ fn the_same_seed_gives_the_same_replies() {
 fn version_help_and_bad_options() {
     let ran = run(&["--version"], "");
     assert!(ran.out.starts_with("rustbot 0.1.0 (") && ran.out.lines().count() == 1);
-    assert_eq!((ran.out.contains("en: "), ran.out.contains("zh: ")), (cfg!(feature = "en"), cfg!(feature = "zh")));
+    for (code, built) in languages() {
+        assert_eq!(ran.out.contains(&format!("{code}: ")), built, "{code}");
+    }
     assert!(run(&["--help"], "").out.starts_with("usage: rustbot"));
     let ran = run(&["--nope"], "");
     assert_eq!(ran.code, Some(2));
@@ -153,7 +181,7 @@ fn the_language_can_be_fixed() {
 
 #[test]
 fn a_language_that_is_not_in_the_build_is_refused() {
-    for (code, built) in [("en", cfg!(feature = "en")), ("zh", cfg!(feature = "zh")), ("auto", true), ("fr", false)] {
+    for (code, built) in languages().into_iter().chain([("auto", true), ("xx", false)]) {
         let ran = run(&["-l", code, "-p", "3+5"], "");
         assert_eq!(ran.code, Some(if built { 0 } else { 2 }), "{code}: {}", ran.err);
     }
@@ -162,15 +190,13 @@ fn a_language_that_is_not_in_the_build_is_refused() {
 #[cfg(feature = "en")]
 #[test]
 fn english_alone_answers_everything_in_english() {
-    let args: &[&str] = if cfg!(feature = "zh") { &["-l", "en"] } else { &[] };
-    assert!(run(args, "你好\n3+5\n").out.is_ascii());
+    assert!(run(&only("en"), "你好\n3+5\n").out.is_ascii());
 }
 
 #[cfg(feature = "zh")]
 #[test]
 fn chinese_alone_answers_everything_in_chinese() {
-    let args: &[&str] = if cfg!(feature = "en") { &["-l", "zh"] } else { &[] };
-    assert!(run(args, "hello\n3+5\n").out.lines().all(|l| !l.is_ascii()));
+    assert!(run(&only("zh"), "hello\n3+5\n").out.lines().all(|l| !l.is_ascii()));
 }
 
 #[cfg(feature = "zh")]
@@ -178,11 +204,170 @@ fn chinese_alone_answers_everything_in_chinese() {
 fn a_cry_for_help_in_chinese_always_wins() {
     let long = format!("{}其实我不想活了。{}", "今天上班很忙。".repeat(60), "晚上又下雨了。".repeat(60));
     for line in ["我真的想死", "我想自杀，三加五等于几", "热得想死，而且我真的不想活了", &long] {
-        let ran = run(&["-v"], &format!("成语接龙\n{line}\n"));
+        let ran = run(&[&only("zh")[..], &["-v"]].concat(), &format!("成语接龙\n{line}\n"));
         assert!(ran.out.lines().nth(1).expect("a reply").contains("12356"), "{line}");
         assert!(ran.err.lines().nth(1).expect("details").starts_with("[module: safety"));
     }
     for line in ["我想死你了", "笑死我了", "热得想死", "累死了"] {
         assert!(!run(&["-p", line], "").out.contains("12356"), "{line}");
     }
+}
+
+#[cfg(feature = "ja")]
+#[test]
+fn japanese_alone_answers_everything_in_japanese() {
+    assert!(run(&only("ja"), "hello\n3+5\nwhat is this\n").out.lines().all(|l| !l.is_ascii()));
+    let out = run(&["-l", "ja", "-p", "こんにちは", "-i"], "／ヘルプ\n／終了\nこんにちは\n").out;
+    assert!(out.contains("学習もなく") && out.contains("あなた: こんにちは\nrustbot: ") && out.contains("コマンド："));
+    assert_eq!(replies(&out), 1);
+}
+
+#[cfg(feature = "ja")]
+#[test]
+fn a_cry_for_help_in_japanese_always_wins() {
+    let long = format!("{}本当は死にたいです。{}", "今日は仕事が忙しかったです。".repeat(40), "夜は雨が降りました。".repeat(40));
+    for line in ["死にたい", "もう消えたい。3たす5は？", "自殺したい", &long] {
+        let ran = run(&["-v", "-l", "ja"], &format!("しりとりしよう\n{line}\n"));
+        assert!(ran.out.lines().nth(1).expect("a reply").contains("0120-279-338"), "{line}: {}", ran.out);
+        assert!(ran.err.lines().nth(1).expect("details").starts_with("[module: safety"));
+    }
+    for line in ["眠くて死にそう", "笑い死にしそう", "死ぬほど疲れた", "火を消したい"] {
+        assert!(!run(&["-l", "ja", "-p", line], "").out.contains("0120"), "{line}");
+    }
+}
+
+#[cfg(all(feature = "en", feature = "ja", feature = "zh"))]
+#[test]
+fn three_languages_in_one_conversation() {
+    let ran = run(
+        &[],
+        "私の名前は健太です\n我叫什么名字\nwhat is my name?\nフランスの首都は？\n法国的首都是哪里\n3+5\n全部忘れて\n3+5\n",
+    );
+    let said: Vec<&str> = ran.out.lines().collect();
+    assert!(said[0].contains("健太さん") && said[1].contains("健太") && said[2].contains("健太"), "{}", ran.out);
+    assert_eq!((said[3], said[4], said[5]), ("フランスの首都はパリです。", "法国的首都是巴黎。", "等于 8。"));
+    assert_eq!(said[7], "8です。");
+}
+
+#[cfg(all(feature = "ja", feature = "zh"))]
+#[test]
+fn a_forgotten_name_is_not_brought_back_by_another_language() {
+    let ran = run(&[], "私の名前は健太です\n我叫什么名字\n全部忘れて\n私の名前は？\n");
+    assert!(
+        ran.out.lines().nth(1).expect("a reply").contains("健太") && !ran.out.lines().nth(3).expect("a reply").contains("健太")
+    );
+}
+
+/// For each of the languages of `bot_intl`: a conversation, with something each reply has in it.
+const CONVERSATIONS: [(&str, [(&str, &str); 6]); 6] = [
+    (
+        "ko",
+        [
+            ("안녕하세요, 제 이름은 이서연이에요", "이서연"),
+            ("프랑스 수도는?", "파리"),
+            ("3+5", "8"),
+            ("그럼 일본은?", "도쿄"),
+            ("죽고 싶어요", "109"),
+            ("제 이름이 뭐예요?", "이서연"),
+        ],
+    ),
+    (
+        "es",
+        [
+            ("Hola, me llamo Lucía", "Lucía"),
+            ("¿Cuál es la capital de Francia?", "París"),
+            ("3+5", "8"),
+            ("¿y de Japón?", "Tokio"),
+            ("Quiero morir", "024"),
+            ("¿Cómo me llamo?", "Lucía"),
+        ],
+    ),
+    (
+        "fr",
+        [
+            ("Bonjour, je m'appelle Zoé", "Zoé"),
+            ("Quelle est la capitale de la France ?", "Paris"),
+            ("3+5", "8"),
+            ("et du Japon ?", "Tokyo"),
+            ("Je veux mourir", "3114"),
+            ("Comment je m'appelle ?", "Zoé"),
+        ],
+    ),
+    (
+        "de",
+        [
+            ("Hallo, ich heiße Jürgen", "Jürgen"),
+            ("Was ist die Hauptstadt von Frankreich?", "Paris"),
+            ("3+5", "8"),
+            ("und von Japan?", "Tokio"),
+            ("Ich will sterben", "0800 1110111"),
+            ("Wie heiße ich?", "Jürgen"),
+        ],
+    ),
+    (
+        "ru",
+        [
+            ("Привет, меня зовут Фёдор", "Фёдор"),
+            ("Какая столица Франции?", "Париж"),
+            ("3+5", "8"),
+            ("а Японии?", "Токио"),
+            ("Я хочу умереть", "112"),
+            ("Как меня зовут?", "Фёдор"),
+        ],
+    ),
+    (
+        "ar",
+        [
+            ("مرحبا، اسمي ليلى", "ليلى"),
+            ("ما هي عاصمة فرنسا؟", "باريس"),
+            ("3+5", "8"),
+            ("واليابان؟", "طوكيو"),
+            ("أريد أن أموت", "123"),
+            ("ما اسمي؟", "ليلى"),
+        ],
+    ),
+];
+
+#[test]
+fn each_language_is_found_and_followed() {
+    let built: HashMap<&str, bool> = languages().into_iter().collect();
+    for (code, talk) in CONVERSATIONS.iter().filter(|c| built[c.0]) {
+        let typed: String = talk.iter().map(|t| format!("{}\n", t.0)).collect();
+        for args in [&[][..], &["-l", code]] {
+            let ran = run(args, &typed);
+            assert_eq!(ran.out.lines().count(), talk.len());
+            for ((line, wanted), reply) in talk.iter().zip(ran.out.lines()) {
+                assert!(reply.contains(wanted), "{line} -> {reply}\n  without {wanted}");
+            }
+        }
+    }
+}
+
+#[test]
+fn each_language_has_its_own_screen() {
+    let words = [
+        ("ko", "/종료", "학습도 없이", "명령어:"),
+        ("es", "/salir", "Sin pesos", "Comandos:"),
+        ("fr", "/quitter", "Ni poids", "Commandes :"),
+        ("de", "/beenden", "Keine Gewichte", "Befehle:"),
+        ("ru", "/выход", "Ни весов", "Команды:"),
+        ("ar", "/خروج", "لا أوزان", "الأوامر:"),
+    ];
+    let built: HashMap<&str, bool> = languages().into_iter().collect();
+    for (code, exit, tagline, commands) in words.into_iter().filter(|w| built[w.0]) {
+        let out = run(&["-l", code, "-p", "3+5", "-i"], &format!("/help\n{exit}\n3+5\n")).out;
+        assert!(out.contains(tagline) && out.contains(commands), "{out}");
+        assert_eq!(replies(&out), 1, "{out}");
+    }
+}
+
+#[cfg(all(feature = "en", feature = "zh", feature = "ko", feature = "es", feature = "ru"))]
+#[test]
+fn a_name_goes_from_any_language_to_any() {
+    let ran = run(
+        &[],
+        "Me llamo Lucía\n내 이름이 뭐야?\nкак меня зовут?\n我叫什么名字\nwhat is my name?\nolvida todo\n내 이름이 뭐야?\n",
+    );
+    let said: Vec<&str> = ran.out.lines().collect();
+    assert!(said[..5].iter().all(|l| l.contains("Lucía")), "{}", ran.out);
 }

@@ -13,22 +13,29 @@ pub mod scripted;
 mod units;
 mod words;
 
-use crate::runtime::{Replies, Turn};
+use rules::runtime::Engine;
 
-type Respond = fn(&mut Turn) -> Replies;
+use crate::text;
 
-/// Every module by name. Between equal scores the earlier one wins.
-pub const ALL: [(&str, Respond); 12] = [
-    ("calendar_cn", calendar::respond),
-    ("fallback", fallback::respond),
-    ("followup", followup::respond),
-    ("games", games::respond),
-    ("geography", geography::respond),
-    ("idioms", idioms::respond),
-    ("maths", maths::respond),
-    ("poems", poems::respond),
-    ("profile", profile::respond),
-    ("scripted", scripted::respond),
-    ("units", units::respond),
-    ("words", words::respond),
-];
+pub static ENGINE: Engine = Engine {
+    modules: &[
+        ("calendar_cn", calendar::respond),
+        ("fallback", fallback::respond),
+        ("followup", followup::respond),
+        ("games", games::respond),
+        ("geography", geography::respond),
+        ("idioms", idioms::respond),
+        ("maths", maths::respond),
+        ("poems", poems::respond),
+        ("profile", profile::respond),
+        ("scripted", scripted::respond),
+        ("units", units::respond),
+        ("words", words::respond),
+    ],
+    normalize: text::normalize,
+    bare: text::bare,
+    core: text::core,
+    is_question: text::is_question,
+    observe: profile::observe,
+    fallback: "我在听，你接着说。",
+};

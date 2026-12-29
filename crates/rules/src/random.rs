@@ -1,4 +1,4 @@
-//! Draws from the generator the two engines share, in the same way as Python's `random`.
+//! Draws from the generator the engines share, in the same way as Python's `random`.
 
 use num_bigint::{BigInt, BigUint};
 use num_traits::{One, Zero};

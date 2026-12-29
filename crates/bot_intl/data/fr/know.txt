@@ -1,0 +1,135 @@
+[knowledge 200]
+T cuisson des œufs
+? \b(?:oeufs?)\b & \b(?:cuire|cuit\w*|cuis|cuisson|durs?|coque|mollet|combien de temps)\b
+= Dans l’eau déjà bouillante : 3 minutes pour un œuf à la coque, 6 pour un œuf mollet, 10 pour un œuf dur. Passe-les ensuite sous l’eau froide, ils s’écalent mieux.
+T cuire du riz
+? \briz\b & \b(?:cuire|cuisson|eau|faire|combien)\b
+= Un volume de riz pour un volume et demi à deux d’eau salée. À ébullition, baisse le feu, couvre 12 à 15 minutes sans remuer, puis laisse reposer 5 minutes.
+T recette des crêpes
+? \bcrepes?\b
+= 250 g de farine, 4 œufs, un demi-litre de lait, une pincée de sel et 50 g de beurre fondu. Mélange, laisse reposer 1 heure si possible, et cuis dans une poêle bien chaude, 1 minute par face.
++ care | Pour éviter les grumeaux, verse le lait petit à petit. La première crêpe est toujours ratée, c’est normal.
+T recette de la vinaigrette
+? \bvinaigrette\b
+= Une cuillère de vinaigre, trois d’huile, un peu de moutarde, sel et poivre. Dissous le sel dans le vinaigre avant d’ajouter l’huile.
+T pourquoi l’oignon fait pleurer
+? \boignons?\b & \b(?:pleure\w*|larmes|yeux|couper)\b
+= En le coupant, on libère un gaz qui irrite les yeux. Mets-le 15 minutes au frais, prends un couteau bien aiguisé et coupe près de la hotte.
+T faire un bon café
+? \bcafe\b & \b(?:faire|preparer|cafetiere|bon)\b
+= Compte environ 60 g de café par litre, moulu juste avant, avec de l’eau à 92–96 °C, donc pas bouillante.
+T ne pas mélanger la javel
+? \b(?:javel)\b & \b(?:melanger|melange|vinaigre|ammoniaque|avec)\b ! avale|\bbu\b
+= Ne mélange jamais la javel avec du vinaigre, de l’ammoniaque ou un autre nettoyant : cela dégage des gaz toxiques. Si c’est fait, sors, aère et, si tu respires mal, appelle le 15.
+T tache de vin rouge
+? \btaches?\b & \bvin\b
+= Éponge sans frotter, verse de l’eau gazeuse ou froide et couvre de sel quelques minutes. Puis eau froide et un peu de lessive, et en machine selon l’étiquette.
+T tache de sang
+? \btaches?\b & \bsang\b
+= Toujours à l’eau froide, car la chaleur fixe la tache. Frotte au savon, ou à l’eau oxygénée à 3 % sur du blanc, rince et lave.
+T enlever le calcaire
+? \b(?:calcaire|tartre)\b
+= Vinaigre blanc tiède et eau à parts égales, 30 minutes, puis rince. Pas sur le marbre, et jamais avec de la javel.
+T dégraisser la cuisine
+? \b(?:graisse|gras|degraisser)\b & \b(?:cuisine|hotte|four|nettoyer|enlever|degraisser)\b
+= Eau très chaude et liquide vaisselle ou bicarbonate, 10 minutes d’attente, puis une éponge. Les filtres de hotte se nettoient en trempant.
+T se débarrasser des cafards
+? \b(?:cafards?|blattes?)\b
+= Pose du gel appât derrière le frigo et sous l’évier, bouche les fissures et ne laisse ni nourriture ni eau la nuit. S’il y en a en plein jour, appelle un professionnel.
+T j’ai un rhume
+? \b(?:rhume|enrhumee?|grippe|nez qui coule)\b
+= Repose-toi, bois et aère la chambre. Les antibiotiques ne servent à rien contre un rhume. Vois un médecin si tu respires mal, si la fièvre dure plus de 3 jours ou si ça empire après une amélioration.
+T j’ai de la fièvre
+? \bfievre\b
+= Bois beaucoup, couvre-toi peu et repose-toi. Consulte au-delà de 39 °C, après 3 jours, ou tout de suite avec une nuque raide, une confusion, des taches sur la peau ou du mal à respirer. Un bébé de moins de 3 mois à 38 °C doit être vu en urgence.
+T j’ai mal à la tête
+? \b(?:mal a la tete|maux? de tete|migraines?)\b
+= Bois de l’eau, repose-toi dans le noir et laisse les écrans. Appelle le 15 si c’est la pire douleur de ta vie, si elle est venue d’un coup, ou avec fièvre et nuque raide, faiblesse ou trouble de la parole.
+T j’ai mal au ventre
+? \b(?:mal|douleurs?)\b & \b(?:ventre|estomac|bide)\b
+= Repose-toi, bois par petites gorgées et mange léger. Va aux urgences si la douleur est très forte, si elle se fixe en bas à droite, si le ventre est dur, s’il y a du sang ou si tu es enceinte.
+T j’ai la diarrhée
+? \b(?:diarrhee|gastro)\b
+= Le plus important est de ne pas se déshydrater : une solution de réhydratation de la pharmacie, par petites gorgées. Riz, banane, pain grillé. Consulte s’il y a du sang, une forte fièvre, si ça dure plus de 2 ou 3 jours, ou pour un petit enfant ou une personne âgée.
+T je n’arrive pas à dormir
+? \b(?:insomnies?|(?:arrive pas|n arrive pas) a (?:dormir|m endormir)|mieux dormir|dors mal)\b
+= Lève-toi toujours à la même heure, pas de café après midi, pas d’écran la dernière heure. Si le sommeil ne vient pas en 20 minutes, lève-toi et fais quelque chose de calme. Au-delà d’un mois, parles-en à un médecin.
+T gueule de bois
+? \bgueule de bois\b
+= De l’eau, un repas léger et du repos ; seul le temps agit. Évite le paracétamol après l’alcool. Si quelqu’un ne se réveille pas ou respire très lentement, appelle le 15.
+T combien d’heures dormir
+? \bheures\b & \b(?:dormir|sommeil)\b
+= Un adulte a besoin de 7 à 9 heures, un adolescent de 8 à 10, un enfant d’école primaire de 9 à 12.
+T plus haute montagne du monde
+? \b(?:montagne|sommet)\b & \bplus haute?\b & \bmonde\b
+= L’Everest, entre le Népal et la Chine : 8 849 mètres.
+T plus haute montagne de France
+? \b(?:montagne|sommet)\b & \bplus haute?\b & \bfrance\b
+? \bmont blanc\b & \b(?:hauteur|altitude|metres|haut)\b
+= Le mont Blanc, à un peu plus de 4 800 mètres ; son sommet de glace change légèrement d’une mesure à l’autre.
+T plus long fleuve du monde
+? \bfleuve\b & \bplus long\b & \bmonde\b
+= On cite en général le Nil, environ 6 650 km ; certaines mesures placent l’Amazone devant, et c’est de loin le plus puissant.
+T plus long fleuve de France
+? \bfleuve\b & \bplus long\b & \bfrance\b
+= La Loire, un peu plus de 1 000 km.
+T plus grand pays du monde
+? \bpays\b & \bplus grand\b
+= La Russie, environ 17 millions de kilomètres carrés.
+T plus petit pays du monde
+? \bpays\b & \bplus petit\b
+= Le Vatican, moins d’un demi-kilomètre carré.
+T la tour Eiffel
+? \btour eiffel\b
+= Construite pour l’Exposition universelle de 1889 par l’entreprise de Gustave Eiffel, elle mesure 330 mètres avec ses antennes.
+T la Révolution française
+? \brevolution\b & \b(?:francaise|1789|quand)\b
+= Elle commence en 1789. La prise de la Bastille a lieu le 14 juillet, et la République est proclamée en septembre 1792.
+T Napoléon
+? \bnapoleon\b
+= Né à Ajaccio en 1769, empereur des Français de 1804 à 1814, puis pendant les Cent-Jours en 1815. Il est mort à Sainte-Hélène en 1821.
+T qui a écrit Les Misérables
+? \bles miserables\b
+= Victor Hugo, en 1862.
+T qui a peint la Joconde
+? \b(?:joconde|mona lisa)\b
+= Léonard de Vinci, au début du XVIe siècle. Le tableau est au Louvre.
+T pourquoi le ciel est bleu
+? \bciel\b & \bbleu\b
+= L’air disperse beaucoup plus la lumière bleue que la rouge, qui nous arrive donc de partout. Au couchant, la lumière traverse plus d’air, perd son bleu et devient rouge.
+T vitesse de la lumière
+? \bvitesse\b & \blumiere\b
+= 299 792 458 mètres par seconde dans le vide, presque 300 000 km/s.
+T distance de la Lune
+? \b(?:distance|loin|kilometres)\b & \blune\b
+= Environ 384 400 km en moyenne.
+T planètes du système solaire
+? \bplanetes\b
+= Huit, depuis le Soleil : Mercure, Vénus, la Terre, Mars, Jupiter, Saturne, Uranus et Neptune.
+T la photosynthèse
+? \bphotosynthese\b
+= Grâce à la lumière, les plantes transforment l’eau et le dioxyde de carbone en sucre, et rejettent de l’oxygène.
+T théorème de Pythagore
+? \bpythagore\b
+= Dans un triangle rectangle, le carré de l’hypoténuse est la somme des carrés des deux autres côtés : a² + b² = c². Par exemple 3, 4 et 5.
+T aire d’un cercle
+? \b(?:aire|surface)\b & \b(?:cercle|disque)\b
+= π × rayon². Pour un rayon de 3 cm, environ 28,27 cm².
+T accord du participe passé
+? \bparticipes? passes?\b
+= Avec « être », il s’accorde avec le sujet : elles sont parties. Avec « avoir », seulement avec le complément d’objet direct placé avant : les pommes que j’ai mangées.
+T « ça » ou « sa »
+? \bca\b & \bsa\b
+= « Sa » se remplace par « ma » (sa voiture) ; « ça » se remplace par « cela » (ça va).
+T téléphone tombé dans l’eau
+? \b(?:telephone|portable|smartphone)\b & \b(?:eau|mouille\w*)\b
+= Éteins-le, ne le charge pas, enlève la coque et la SIM, essuie-le et laisse-le 1 ou 2 jours au sec et à l’air. Le riz n’aide pas vraiment.
+T le wifi ne marche pas
+? \b(?:wi ?fi|internet|la box)\b & \b(?:marche (?:pas|plus)|connecte pas|lent)\b
+= Éteins la box 30 secondes puis rallume-la, essaie avec un autre appareil et rapproche-toi. Si rien ne marche, appelle ton opérateur.
+T un bon mot de passe
+? \bmots? de passe\b
+= Long et unique : quatre ou cinq mots au hasard conviennent bien. N’utilise pas le même partout, prends un gestionnaire de mots de passe et active la double authentification.
+T c’est quoi Rust
+? \brust\b & \b(?:quoi|langage|qu est ce)\b
+= Un langage de programmation rapide qui empêche les erreurs de mémoire dès la compilation, sans ramasse-miettes. Je suis écrit en Rust.

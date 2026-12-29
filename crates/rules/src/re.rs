@@ -39,6 +39,7 @@ impl Caps {
 }
 
 /// A pattern compiled on first use. Each `%s` is replaced by the next argument.
+#[macro_export]
 macro_rules! re {
     ($pattern:expr $(, $part:expr)* $(,)?) => {{
         static RE: std::sync::LazyLock<$crate::re::Re> =

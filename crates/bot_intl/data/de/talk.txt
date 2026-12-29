@@ -1,0 +1,142 @@
+[identity 260]
+T wer bist du
+? ^(?:und )?(?:wer bist du|wer sind sie|was bist du)$|\bwie heisst du\b|\bwie ist dein name\b|\bstell dich vor\b
+= Ich bin RustBot, ein Programm, das nur mit handgeschriebenen Regeln redet: kein Modell, kein Training, keine Internetverbindung.
+T bist du eine ki
+? \b(?:bist du|sind sie) (?:eine? )?(?:ki|kuenstliche intelligenz|roboter|maschine|bot|mensch|echt|chatgpt|echter mensch)\b
+= Ich bin ein Programm, kein Mensch und auch kein Sprachmodell: Ich antworte mit handgeschriebenen Regeln.
+T was kannst du
+? \b(?:was kannst du|was koennen sie|was machst du so|wobei kannst du (?:mir )?helfen|wozu bist du da)\b|^hilfe$
+= Ich kann rechnen, Einheiten umrechnen, Daten und Feiertage nennen, Hauptstädte und einfache Vokabeln, einige Fragen zu Haushalt und Gesundheit beantworten, Witze erzählen, Rätsel stellen und mir merken, was du mir im Gespräch erzählst. Probier mal „wie viele Tage sind es bis Weihnachten“.
+T wer hat dich gemacht
+? \bwer hat dich (?:gemacht|erschaffen|programmiert|entwickelt|gebaut)\b
+= Meine deutschen Regeln wurden von Hand für RustBot geschrieben, die Rust-Version von PyBot, einem Chatbot von Hugging Face.
+T wie alt bist du
+? \b(?:wie alt bist du|wann bist du geboren|wann hast du geburtstag)\b
+= Programme haben keinen Geburtstag. Sagen wir: Ich bin so alt wie mein letzter Kompiliervorgang.
+T speicherst du das gespräch
+? \b(?:speicherst|speichert|zeichnest|sendest|teilst)\b & \b(?:gespraech|daten|das|chat|auf)\b
+= Nein. Was du mir erzählst, bleibt im Speicher dieses Programms und ist weg, wenn du es beendest. Ich sende nichts ins Internet.
+T hast du gefühle
+? \bhast du (?:gefuehle|emotionen|eine seele|ein bewusstsein|hunger|eine freundin|einen freund)\b|\blebst du\b
+= Nein, ich fühle nichts, ich folge Regeln. Aber wie es dir geht, interessiert mich.
+[chat 100]
+T hallo
+? ^(?:hallo|hallihallo|hi|hey|moin|moin moin|servus|gruezi|gruess gott|guten tag|tag|na)(?: (?:hallo|du|zusammen|rustbot|na))*$
+= Hallo! Wie geht es dir?
+= Hi! Worüber möchtest du reden?
+T guten morgen
+? ^(?:schoenen )?guten morgen
+= Guten Morgen! Gut geschlafen?
+T guten abend
+? ^(?:schoenen )?guten abend
+= Guten Abend! Wie war dein Tag?
+T gute nacht
+? ^gute nacht|\bich gehe (?:jetzt )?(?:schlafen|ins bett)\b|^schlaf gut
+= Gute Nacht! Schlaf gut.
+T tschüss
+? ^(?:tschuess|tschues|tschau|ciao|bis (?:bald|dann|spaeter|morgen)|auf wiedersehen|mach s gut|bye|ich muss los)\b
+= Tschüss! Ich bin da, wenn du mich brauchst.
+T wie geht es dir
+? \b(?:wie geht(?: es|s| s)? (?:dir|ihnen|euch)|wie gehts|wie geht s|alles klar|alles gut bei dir|was geht)\b
+= Sehr gut, danke: Alle Regeln sind an ihrem Platz. Und dir?
+T mir geht es gut
+? ^(?:mir geht(?: es| s|s)? |ganz |sehr )*(?:gut|prima|super|bestens)(?: danke)?(?: und dir)?$
+= Das freut mich. Was war heute das Schönste?
+T danke
+? ^(?:vielen |tausend |ok |super )?(?:danke|dankeschoen|dank)\b
+= Gern geschehen!
+= Kein Problem.
+T entschuldigung
+? ^(?:entschuldigung|sorry|tut mir leid|verzeihung|es tut mir leid)$
+= Macht nichts. Reden wir weiter.
+T ja
+? ^(?:ja|jap|jo|klar|ok|okay|natuerlich|genau|stimmt|einverstanden|gerne?)$
+= Schön. Erzähl mir mehr.
+T nein
+? ^(?:nein|nee|noe|niemals|auf keinen fall|nein danke)$
+= Gut. Reden wir über etwas anderes?
+T haha
+? ^(?:ha){2,}h?$|^(?:hi){2,}$|^lol$
+= Schön, dass du lachst! Noch ein Witz?
+T erzähl einen witz
+? \b(?:witze?|bring mich zum lachen|etwas lustiges|was lustiges)\b
+= Treffen sich zwei Jäger. Beide tot.
+= Was ist orange und geht über die Berge? Eine Wanderine.
+= Warum können Geister so schlecht lügen? Weil man durch sie hindurchsieht.
+= Was macht ein Pirat am Computer? Er drückt die Enter-Taste.
+= Geht ein Cowboy zum Friseur. Kommt er raus, ist sein Pony weg.
+T etwas interessantes
+? \b(?:etwas interessantes|was interessantes|fun ?fact|wusstest du|unnuetzes wissen)\b
+= Kraken haben drei Herzen und blaues Blut.
+= Honig verdirbt nicht: In ägyptischen Gräbern fand man jahrtausendealten.
+= Auf der Venus dauert ein Tag länger als ein Jahr.
+T wie wird das wetter
+? \b(?:wetter|regnet es|wird es regnen|temperatur draussen)\b
+= Ich bin nicht mit dem Internet verbunden und sehe das Wetter nicht. Schau aus dem Fenster oder beim Wetterdienst deines Landes nach.
+T was gibt es neues in der welt
+? \b(?:nachrichten|schlagzeilen|neues in der welt)\b
+= Ich bin nicht mit dem Internet verbunden, also kenne ich die Nachrichten nicht. Erzähl mir lieber, was es bei dir Neues gibt.
+T mir ist langweilig
+? \b(?:langweilig|langeweile|was soll ich (?:heute )?machen)\b
+= Spielen wir etwas: Sag „Rätsel“, „denk dir eine Zahl“ oder „etwas Interessantes“.
+T ich liebe dich
+? ^(?:ich liebe dich|ich mag dich|heirate mich|ich hab dich lieb)\b
+= Wie lieb! Ich habe nur Regeln, aber die widme ich dir alle.
+T du bist toll
+? \bdu bist (?:echt |so |sehr |wirklich )?(?:toll|super|klug|schlau|nett|lustig|cool|der beste|genial|klasse)\b|^(?:gut gemacht|bravo|sehr gut)$
+= Danke! Das freut alle meine Regeln.
+T du bist dumm
+? \bdu bist (?:echt |so |sehr |wirklich |ein |eine )?(?:dumm|bloed|doof|idiot|nutzlos|schlecht|scheisse)\b|\bhalt (?:die klappe|den mund|s maul)\b
+= Tut mir leid, dass ich nicht helfen konnte. Fragst du es noch einmal anders?
+T sprichst du deutsch
+? \b(?:sprichst du|verstehst du|sprechen sie|kannst du) (?:deutsch|englisch|andere sprachen)\b|\bwelche sprachen\b
+= Ja, ich rede direkt auf Deutsch, ohne Umweg über eine Übersetzung.
+T frohe weihnachten
+? ^(?:frohe weihnachten|frohes fest|froehliche weihnachten|frohes neues(?: jahr)?|guten rutsch|frohe ostern)
+= Danke, dir auch! Hab eine schöne Zeit mit deinen Lieben.
+T ich habe geburtstag
+? \b(?:ich habe (?:heute )?geburtstag|alles gute zum geburtstag|mein geburtstag ist heute)\b
+= Alles Gute zum Geburtstag! Wie feierst du?
+T was soll ich kochen
+? \b(?:was soll ich (?:heute )?(?:kochen|essen)|was koche ich|was esse ich|was gibt es zu essen|ich habe hunger)\b
+= Wie wäre es mit Bratkartoffeln, Spiegelei und Gurkensalat? Eine Pfanne, 25 Minuten.
+= Linsensuppe, Nudeln mit Tomatensoße oder ein Ofengemüse: einfach und gut.
+T empfiehl mir ein buch
+? \b(?:empfiehl\w*|empfehl\w*|welches buch|welchen film)\b
+= Bücher: „Der Vorleser“, „Die Verwandlung“ oder „Momo“. Filme: „Good Bye, Lenin!“ oder „Das Leben der Anderen“. Lieber lachen oder nachdenken?
+[comfort 270]
+T ich bin traurig
+? \b(?:ich bin|fuehle mich|ich fuehle mich) (?:so |sehr |ein bisschen |heute )?(?:traurig|schlecht|deprimiert|niedergeschlagen|ungluecklich|elend)\b|\bmir geht(?: es|s| s)? (?:nicht (?:so )?gut|schlecht|mies)\b|\bkoennte heulen\b
+= {name}das tut mir leid. Magst du erzählen, was los ist? Manchmal hilft es schon, es in Worte zu fassen. Dauert es länger als zwei Wochen, sprich mit einer Ärztin oder einem Arzt.
+T ich bin einsam
+? \b(?:einsam|keine freunde|fuehle mich allein|so allein)\b
+= Einsamkeit wiegt schwer. Gibt es jemanden, dem du lange nicht geschrieben hast? Ein „Wie geht es dir?“ genügt oft. Bis dahin bin ich hier.
+T ich bin müde
+? \bich bin (?:so |sehr |total |echt )?(?:muede|erschoepft|kaputt|fertig|erledigt)\b
+= Klingt nach einem langen Tag. Ruh dich aus, und wenn es zehn Minuten ohne Bildschirm sind. Was hat dich so geschafft?
+T ich bin gestresst
+? \b(?:gestresst|stress|nervoes|aufgeregt|ich habe angst|panik|sorgen|unruhig|ueberfordert)\b ! was ist
+= Versuch es so: 4 Sekunden einatmen, 4 halten, 6 ausatmen, fünfmal. Dann sag mir: Was von deinen Sorgen kannst du heute selbst ändern?
+T ich bin wütend
+? \b(?:wuetend|sauer auf|bin sauer|genervt|es nervt|zornig)\b
+= Wut ist normal. Geh eine Runde, bevor du jemandem antwortest. Was ist passiert?
+T ich bin glücklich
+? \bich (?:bin|freue mich)(?: (?:so|sehr|echt|total))?(?: (?:gluecklich|froh|zufrieden))?$
+? \bich bin (?:so |sehr |total |echt )?(?:gluecklich|froh|zufrieden)\b
+= Wie schön! Erzähl, was dich so freut.
+T wir haben uns getrennt
+? \b(?:schluss gemacht|uns getrennt|hat mich verlassen|trennung|liebeskummer)\b
+= Das tut mir leid. Es darf wehtun, und es muss nicht gleich wieder gut sein. Iss, schlaf und stütz dich auf deine Freunde. Magst du davon erzählen?
+T ich habe bestanden
+? \b(?:habe bestanden|pruefung bestanden|job bekommen|befoerdert|habe es geschafft|stelle bekommen)\b
+= Herzlichen Glückwunsch! Das hast du dir verdient. Wie feierst du?
+T ich bin durchgefallen
+? \b(?:durchgefallen|gekuendigt worden|nicht bestanden|habe versagt|gescheitert|gefeuert)\b
+= Mist, das tut mir leid. Ein Rückschlag sagt nichts darüber, wer du bist. Wenn du magst, suchen wir später den nächsten kleinen Schritt.
+T ich habe eine prüfung
+? \bich habe (?:morgen |bald |heute )?(?:eine |ein )?(?:pruefung|klausur|vorstellungsgespraech|examen)\b
+= Viel Erfolg! Wiederhole das Wichtigste, schlaf heute gut und sei früh da. Schlaf hilft mehr als eine durchgemachte Nacht.
+T mein haustier ist gestorben
+? \b(?:ist (?:heute |gestern )?gestorben|ist tot|verstorben)\b & \b(?:mein|meine|unser|unsere)\b
+= Das tut mir sehr leid. Magst du mir von einer schönen Erinnerung erzählen?

@@ -6,20 +6,22 @@ use num_bigint::BigInt;
 use num_integer::Integer;
 use num_traits::{One, Signed, ToPrimitive, Zero};
 
-use crate::number::{decimal, float, int, replace_numbers, show, to_number, Number, NUM};
+use rules::sums::{calculate, factors, CalcError::*, Refused};
+
+use crate::number::{int, replace_numbers, show, to_number, Number, NUM};
 use crate::re::Caps;
 use crate::runtime::{Replies, Reply, Turn};
 
-const TOO_BIG: &str = "这个数太大了，我就不写出来了。";
-
-#[derive(Debug, PartialEq)]
-enum CalcError {
-    /// Something the user should be told.
-    Bad(&'static str),
-    /// Not a sum after all.
-    NotASum,
+/// What the user is told of a sum that has no answer.
+fn refusal(why: Refused) -> &'static str {
+    match why {
+        Refused::DividedByZero => "0 不能做除数，这个算式没有意义。",
+        Refused::ZeroToNegative => "0 没有负数次方。",
+        Refused::PowerOfNegative => "负数开方得不到实数。",
+        Refused::RootOfNegative => "负数开平方得不到实数。",
+        Refused::TooBig => "这个数太大了，我就不写出来了。",
+    }
 }
-use CalcError::{Bad, NotASum};
 
 /// 八折 is 0.8, and both 八五折 and 85折 are 0.85.
 fn discount(word: &str) -> Number {
@@ -53,139 +55,6 @@ fn rewrite(text: &str) -> Option<String> {
     let s = replace_numbers(&s, |n| format!("({n})"));
     let is_sum = re!(r"(?:sqrt|[\d.+\-*/()])+").full(&s).is_some() && re!(r"[+\-*/]|sqrt").is_match(&re!(r"^\(?-").remove(&s));
     is_sum.then_some(s)
-}
-
-/// A small recursive evaluator for + - * / ** () and sqrt.
-struct Parser {
-    tokens: Vec<String>,
-    at: usize,
-}
-
-type Calc = Result<Number, CalcError>;
-
-impl Parser {
-    fn peek(&self) -> &str {
-        self.tokens.get(self.at).map_or("", String::as_str)
-    }
-
-    fn take(&mut self, token: &str) -> bool {
-        let found = self.peek() == token;
-        self.at += usize::from(found);
-        found
-    }
-
-    fn sum(&mut self) -> Calc {
-        let mut value = self.product()?;
-        loop {
-            if self.take("+") {
-                value += self.product()?;
-            } else if self.take("-") {
-                value -= self.product()?;
-            } else {
-                return Ok(value);
-            }
-        }
-    }
-
-    fn product(&mut self) -> Calc {
-        let mut value = self.signed()?;
-        loop {
-            if self.take("*") {
-                value *= self.signed()?;
-            } else if self.take("/") {
-                let below = self.signed()?;
-                if below.is_zero() {
-                    return Err(Bad("0 不能做除数，这个算式没有意义。"));
-                }
-                value /= below;
-            } else {
-                return Ok(value);
-            }
-        }
-    }
-
-    fn signed(&mut self) -> Calc {
-        if self.take("+") {
-            self.signed()
-        } else if self.take("-") {
-            Ok(-self.signed()?)
-        } else {
-            self.power()
-        }
-    }
-
-    fn power(&mut self) -> Calc {
-        let base = self.atom()?;
-        if !self.take("**") {
-            return Ok(base);
-        }
-        let up = self.signed()?;
-        if base.is_zero() && up.is_negative() {
-            return Err(Bad("0 没有负数次方。"));
-        }
-        if !up.is_integer() {
-            if base.is_negative() {
-                return Err(Bad("负数开方得不到实数。"));
-            }
-            return Number::from_float(float(&base).powf(float(&up))).ok_or(NotASum);
-        }
-        let digits = |n: &BigInt| n.magnitude().to_string().len();
-        let size = digits(base.numer()).max(digits(base.denom()));
-        if up.abs() * int(size as i64) > int(400) {
-            return Err(Bad(TOO_BIG));
-        }
-        Ok(base.pow(up.to_integer().to_i32().ok_or(NotASum)?))
-    }
-
-    fn atom(&mut self) -> Calc {
-        if self.take("(") {
-            let value = self.sum()?;
-            return if self.take(")") { Ok(value) } else { Err(NotASum) };
-        }
-        if self.take("sqrt") {
-            let value = self.atom()?;
-            if value.is_negative() {
-                return Err(Bad("负数开平方得不到实数。"));
-            }
-            let (top, below) = (value.numer().sqrt(), value.denom().sqrt());
-            if &(&top * &top) == value.numer() && &(&below * &below) == value.denom() {
-                return Ok(Number::new(top, below));
-            }
-            return Number::from_float(float(&value).sqrt()).ok_or(NotASum);
-        }
-        let value = decimal(self.peek()).filter(|_| !self.peek().is_empty()).ok_or(NotASum)?;
-        self.at += 1;
-        Ok(value)
-    }
-}
-
-fn calculate(text: &str) -> Calc {
-    let tokens: Vec<String> = re!(r"\d+\.?\d*|\*\*|sqrt|[+\-*/()]").find_all(text).iter().map(|m| m.text().to_string()).collect();
-    if tokens.concat() != text {
-        return Err(NotASum);
-    }
-    let mut parser = Parser { tokens, at: 0 };
-    let value = parser.sum()?;
-    if parser.peek().is_empty() {
-        Ok(value)
-    } else {
-        Err(NotASum)
-    }
-}
-
-fn factors(mut n: u64) -> Vec<String> {
-    let (mut out, mut d) = (Vec::new(), 2);
-    while d * d <= n {
-        while n.is_multiple_of(d) {
-            out.push(d.to_string());
-            n /= d;
-        }
-        d += 1;
-    }
-    if n > 1 {
-        out.push(n.to_string());
-    }
-    out
 }
 
 const LESS: &str =
@@ -291,7 +160,7 @@ fn about_integers(text: &str) -> Option<Reply> {
         return reply("只有自然数才有阶乘。".into());
     }
     if value > int(30) {
-        return reply(TOO_BIG.into());
+        return reply(refusal(Refused::TooBig).into());
     }
     let n = value.to_integer().to_u32()?;
     let product = (1..=n).fold(BigInt::one(), |product, i| product * i);
@@ -320,42 +189,15 @@ pub fn respond(turn: &mut Turn) -> Replies {
     if let Some(formula) = rewrite(&text) {
         let value = match calculate(&formula) {
             Ok(value) => value,
-            Err(Bad(why)) => return Reply::new(600, why).only(),
+            Err(Bad(why)) => return Reply::new(600, refusal(why)).only(),
             Err(NotASum) => return Ok(vec![]),
         };
         if value.abs() > Number::from(BigInt::from(10).pow(60)) {
-            return Reply::new(600, TOO_BIG).only();
+            return Reply::new(600, refusal(Refused::TooBig)).only();
         }
         let shown = show(&value);
         let reply = if shown.starts_with('约') { format!("{shown}。") } else { format!("等于 {shown}。") };
         return Reply::new(600, reply).last_number(value.to_string()).only();
     }
     Ok(story(&text).map(|s| Reply::new(590, s)).into_iter().collect())
-}
-
-#[cfg(test)]
-mod tests {
-    use super::*;
-    use crate::number::ratio;
-
-    #[test]
-    fn sums_that_would_never_end_are_refused() {
-        for formula in ["9**9**9", "10**100000", "(2**300)**300"] {
-            assert_eq!(calculate(formula), Err(Bad(TOO_BIG)));
-        }
-    }
-
-    #[test]
-    fn sums_are_exact() {
-        for (formula, value) in [
-            ("0.1+0.2", ratio(3, 10)),
-            ("(1+2)*3", int(9)),
-            ("2**-2", ratio(1, 4)),
-            ("sqrt(9/4)", ratio(3, 2)),
-            ("-2**2", int(-4)),
-        ] {
-            assert_eq!(calculate(formula), Ok(value));
-        }
-        assert_eq!(calculate("(1+2"), Err(NotASum));
-    }
 }

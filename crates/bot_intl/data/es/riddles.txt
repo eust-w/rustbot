@@ -1,0 +1,11 @@
+# question | answer | what is right | why
+Oro parece, plata no es. ¿Qué es? | el plátano | platanos?|bananas? | Lo dice la propia rima: «plata no es».
+Blanca por dentro, verde por fuera; si quieres que te lo diga, espera. ¿Qué es? | la pera | peras? | «Es-pera» lo dice sola.
+Tiene agujas y no sabe coser, tiene números y no sabe leer. ¿Qué es? | el reloj | reloj(?:es)? | Las agujas son las que marcan la hora.
+Cuanto más grande es, menos se ve. ¿Qué es? | la oscuridad | (?:la )?oscuridad | Cuanta más hay, menos vemos.
+Tiene dientes y no come, tiene cabeza y no es hombre. ¿Qué es? | el ajo | ajos? | Tiene cabeza y dientes.
+Sube llena y baja vacía; si no se da prisa, la sopa se enfría. ¿Qué es? | la cuchara | cucharas? | Sube a la boca llena y vuelve vacía.
+Cuanto más me quitas, más grande soy. ¿Qué soy? | el agujero | agujeros?|hoyos?|huecos? | Al quitar tierra, el agujero crece.
+Cuanto más seca, más se moja. ¿Qué es? | la toalla | toallas? | Al secarnos, se moja ella.
+Vuela sin alas y llora sin ojos. ¿Qué es? | la nube | nubes? | Vuela con el viento y llora lluvia.
+Tiene ciudades sin casas, ríos sin agua y bosques sin árboles. ¿Qué es? | el mapa | mapas? | En él todo está solo dibujado.

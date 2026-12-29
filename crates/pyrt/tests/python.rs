@@ -81,3 +81,24 @@ fn calls_stop_at_pythons_depth() {
     assert!(deeper().is_err());
     assert!(rt::enter().is_ok());
 }
+
+#[test]
+fn floats_are_written_as_python_writes_them() {
+    let cases = [
+        // As near to .3 as to .2, and as short: Python takes the even one.
+        (1456952492777443.0 + 0.25, "1456952492777443.2"),
+        (1456952492777443.0 + 0.75, "1456952492777443.8"),
+        (0.1 + 0.2, "0.30000000000000004"),
+        (5e-324, "5e-324"),
+        (1e16, "1e+16"),
+        (123456789012345680.0, "1.2345678901234568e+17"),
+        (1e15, "1000000000000000.0"),
+        (-0.0001, "-0.0001"),
+        (0.00001, "1e-05"),
+        (-2.5, "-2.5"),
+        (3.0, "3.0"),
+    ];
+    for (f, text) in cases {
+        assert_eq!(repr(&V::Float(f)), text);
+    }
+}

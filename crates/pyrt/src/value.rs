@@ -506,17 +506,23 @@ pub fn float_repr(f: f64) -> String {
     if f == 0.0 {
         return if f.is_sign_negative() { "-0.0".into() } else { "0.0".into() };
     }
-    let sci = format!("{f:e}");
-    let (digits, exp) = sci.split_once('e').unwrap_or((&sci, "0"));
+    let shortest = format!("{f:e}");
+    let (digits, exp) = shortest.split_once('e').unwrap_or((&shortest, "0"));
     let exp: i32 = exp.parse().unwrap_or(0);
+    let places = digits.trim_start_matches('-').len().saturating_sub(2);
+    // Of two numbers as short and as near, Rust writes the larger and Python the even one, as an
+    // exact format does: 1456952492777443.25 is ….2.
+    let even = |text: String, shortest: String| if text.parse() == Ok(f) { text } else { shortest };
     if (-4..16).contains(&exp) {
-        let s = format!("{f}");
-        if s.contains('.') {
-            s
+        let decimals = usize::try_from(places as i32 - exp).unwrap_or(0);
+        if decimals == 0 {
+            format!("{f}.0")
         } else {
-            s + ".0"
+            even(format!("{f:.decimals$}"), format!("{f}"))
         }
     } else {
+        let sci = even(format!("{f:.places$e}"), shortest);
+        let digits = sci.split_once('e').map_or(sci.as_str(), |(digits, _)| digits);
         format!("{digits}e{}{:02}", if exp < 0 { '-' } else { '+' }, exp.abs())
     }
 }

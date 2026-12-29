@@ -4,18 +4,22 @@
 //!     rustbot -p "your message"        one reply, then exit
 //!     echo "your message" | rustbot    one reply per input line
 //!
-//! English is answered by the `bot` crate and Chinese by `bot_cn`, each a feature of this crate; `router`
-//! picks one for each line.
+//! English is answered by the `bot` crate, Chinese by `bot_cn`, Japanese by `bot_ja` and the others by
+//! `bot_intl`. Each language is a feature of this crate, and `router` picks one for each line.
 //! This file only adds the command line.
 
 use std::io::{self, BufRead, IsTerminal, Write};
 use std::process::ExitCode;
 use std::time::{Duration, Instant};
 
+mod language;
 mod router;
+mod screen;
 
+use language::{Lang, LANGUAGES};
 use pyrt::builtins::seed;
-use router::{Bot, Lang, Memory, LANGUAGES};
+use router::{Bot, Memory};
+use screen::{command, screen, Screen};
 
 /// The rules make and drop small values all the time, which the system allocator is slow at.
 #[global_allocator]
@@ -27,49 +31,7 @@ const LOGO: &str = r"    ____             __  ____        __
  / _, _/ /_/ (__  ) /_/ /_/ / /_/ / /_
 /_/ |_|\__,_/____/\__/_____/\____/\__/";
 
-/// The words around the chat.
-struct Screen {
-    tagline: &'static str,
-    hint: &'static str,
-    help: &'static str,
-    new: &'static str,
-    user: &'static str,
-}
-
 const BOT_PREFIX: &str = "rustbot: ";
-#[cfg(feature = "en")]
-const ENGLISH: Screen = Screen {
-    tagline: "A chatbot written in plain Rust. No weights, no training, just rules.",
-    hint: "Type a message and press Enter. /reset starts a new conversation, /exit quits.",
-    help: "Commands:
-  /reset   clear the screen and start again (RustBot forgets what was said)
-  /help    show this help
-  /exit    quit (Ctrl+D works too)",
-    new: "New conversation.",
-    user: "user: ",
-};
-#[cfg(feature = "zh")]
-const CHINESE: Screen = Screen {
-    tagline: "纯 Rust 写的聊天机器人。没有权重，没有训练，只有规则。",
-    hint: "输入一句话按回车。/重置 重新开始，/退出 离开。",
-    help: "命令：
-  /重置   清屏并重新开始（RustBot 会忘掉说过的话），也可以输入 /reset
-  /帮助   显示这段帮助，也可以输入 /help
-  /退出   退出，也可以输入 /exit 或按 Ctrl+D
-不知道聊什么就输入「你会什么」。",
-    new: "新的对话开始了。",
-    user: "你: ",
-};
-
-/// The words in the language the user has fixed, or else in the first of this build.
-fn screen(lang: Option<Lang>) -> Screen {
-    match lang.unwrap_or(LANGUAGES[0].lang) {
-        #[cfg(feature = "en")]
-        Lang::En => ENGLISH,
-        #[cfg(feature = "zh")]
-        Lang::Zh => CHINESE,
-    }
-}
 
 fn codes(separator: &str) -> String {
     LANGUAGES.iter().map(|l| l.code).collect::<Vec<_>>().join(separator)
@@ -245,13 +207,6 @@ fn opening(out: &mut impl Write, screen: &Screen) -> io::Result<()> {
     writeln!(out, "{LOGO}\n\n{}\n{}\n", screen.tagline, screen.hint)
 }
 
-/// A line as the commands are written. Chinese input methods may type them in full width.
-fn command(text: &str) -> String {
-    #[cfg(feature = "zh")]
-    let text = &bot_cn::text::normalize(text);
-    text.trim().to_lowercase()
-}
-
 /// An interactive conversation. `/reset` clears it, and in a terminal wipes the screen too.
 fn chat(bot: &Bot, args: &Args) -> io::Result<()> {
     let screen = screen(args.lang);
@@ -274,11 +229,10 @@ fn chat(bot: &Bot, args: &Args) -> io::Result<()> {
                 None => return writeln!(out),
             },
         };
-        match command(&text).as_str() {
-            "" => continue,
-            "/exit" | "/quit" | "/bye" | "/退出" | "/再见" => return Ok(()),
-            "/help" | "/帮助" => writeln!(out, "{}\n", screen.help)?,
-            "/reset" | "/重置" | "/重新开始" => {
+        match command(&text) {
+            Some(screen::Command::Exit) => return Ok(()),
+            Some(screen::Command::Help) => writeln!(out, "{}\n", screen.help)?,
+            Some(screen::Command::Reset) => {
                 memory = Memory::default();
                 if let Some(n) = args.seed {
                     seed(n);
@@ -291,7 +245,8 @@ fn chat(bot: &Bot, args: &Args) -> io::Result<()> {
                     writeln!(out, "{}\n", screen.new)?;
                 }
             }
-            _ => {
+            None if text.trim().is_empty() => continue,
+            None => {
                 let (reply, module, took) = answer(bot, &text, &mut memory);
                 writeln!(out, "{BOT_PREFIX}{reply}")?;
                 if args.verbose {
@@ -370,7 +325,7 @@ mod tests {
 
     #[test]
     fn bad_options_are_refused() {
-        for line in [&["--nope"][..], &["-p"], &["-s", "x"], &["-l", "fr"], &["hello"], &["--verbose=1"]] {
+        for line in [&["--nope"][..], &["-p"], &["-s", "x"], &["-l", "xx"], &["hello"], &["--verbose=1"]] {
             assert!(args(line).is_err(), "{line:?}");
         }
     }

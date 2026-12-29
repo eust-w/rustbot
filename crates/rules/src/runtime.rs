@@ -5,11 +5,9 @@
 
 use chrono::{Local, NaiveDateTime};
 
-use crate::modules::{self, profile::Fact};
+use crate::random;
 use crate::re::Re;
-use crate::{random, text as reading};
 
-const FALLBACK: &str = "我在听，你接着说。";
 /// How much of each end of a very long line is read closely, in characters.
 const EDGE: usize = 150;
 
@@ -127,6 +125,41 @@ pub struct User {
     pub notes: Vec<String>,
 }
 
+impl User {
+    /// Someone's name, by who they are to the user.
+    pub fn set_other(&mut self, who: &str, name: &str) {
+        match self.others.iter_mut().find(|o| o.0 == who) {
+            Some(other) => other.1 = name.into(),
+            None => self.others.push((who.into(), name.into())),
+        }
+    }
+}
+
+/// Add a value to a list that has each only once.
+pub fn add(values: &mut Vec<String>, value: &str) {
+    if !values.iter().any(|v| v == value) {
+        values.push(value.into());
+    }
+}
+
+/// Something learned from a line.
+#[derive(Debug, Clone, PartialEq)]
+pub enum Fact {
+    Name,
+    Surname(String),
+    Age(u32),
+    City(String),
+    Home(String),
+    Job(String),
+    Birthday(String),
+    Other(String, String),
+    Pet(String),
+    Like(String),
+    Dislike(String),
+    Allergy(String),
+    Note(String),
+}
+
 #[derive(Debug, Clone, PartialEq)]
 pub struct Said {
     pub user: String,
@@ -168,8 +201,28 @@ impl Memory {
     }
 }
 
+type Respond = fn(&mut Turn) -> Replies;
+
+/// A language: how its lines are read, and the modules that answer them.
+pub struct Engine {
+    /// Every module by name. Between equal scores the earlier one wins.
+    pub modules: &'static [(&'static str, Respond)],
+    /// One form for everything that can be written in several ways, with punctuation.
+    pub normalize: fn(&str) -> String,
+    /// The words alone, without punctuation and spaces.
+    pub bare: fn(&str) -> String,
+    /// Also without politeness and particles.
+    pub core: fn(&str) -> String,
+    pub is_question: fn(&str) -> bool,
+    /// Learns from a line before any module answers it.
+    pub observe: fn(&mut Turn),
+    /// The reply when no module has one.
+    pub fallback: &'static str,
+}
+
 /// The line as the modules see it.
 pub struct Turn<'a> {
+    engine: &'static Engine,
     pub raw: String,
     /// Normalized, with punctuation.
     pub n: String,
@@ -188,20 +241,21 @@ pub struct Turn<'a> {
 }
 
 impl<'a> Turn<'a> {
-    pub fn new(raw: &str, memory: &'a mut Memory, now: NaiveDateTime, again: bool) -> Turn<'a> {
+    pub fn new(engine: &'static Engine, raw: &str, memory: &'a mut Memory, now: NaiveDateTime, again: bool) -> Turn<'a> {
         let chars: Vec<char> = raw.chars().collect();
         let n = if chars.len() <= 2 * EDGE {
-            reading::normalize(raw)
+            (engine.normalize)(raw)
         } else {
             let ends = chars[..EDGE].iter().chain(&['。']).chain(&chars[chars.len() - EDGE..]);
-            reading::normalize(&ends.collect::<String>())
+            (engine.normalize)(&ends.collect::<String>())
         };
         Turn {
+            engine,
             raw: raw.into(),
-            t: reading::bare(&n),
-            core: reading::core(&n),
-            full: reading::bare(&reading::normalize(raw)),
-            question: reading::is_question(&n),
+            t: (engine.bare)(&n),
+            core: (engine.core)(&n),
+            full: (engine.bare)(&(engine.normalize)(raw)),
+            question: (engine.is_question)(&n),
             n,
             now,
             memory,
@@ -232,15 +286,34 @@ pub fn pick<'a, S: AsRef<str>>(options: &'a [S], memory: &Memory) -> &'a str {
 }
 
 /// Every module's proposals, the best first.
-pub fn propose(turn: &mut Turn) -> Vec<Reply> {
+fn propose(turn: &mut Turn) -> Vec<Reply> {
     let mut found = Vec::new();
-    for (name, respond) in modules::ALL {
+    for (name, respond) in turn.engine.modules {
         if let Ok(replies) = respond(turn) {
             found.extend(replies.into_iter().map(|r| Reply { module: r.module.or(Some(name)), ..r }));
         }
     }
     found.sort_by_key(|r| std::cmp::Reverse(r.score));
     found
+}
+
+/// The last question again, about something else.
+pub fn ask_again(turn: &mut Turn, new: &str) -> Replies {
+    let Some(slot) = turn.memory.slot.clone().filter(|_| !turn.again) else {
+        return Ok(vec![]);
+    };
+    let is_year = slot.old.chars().all(|c| pyrt::text::decimal_value(c).is_some());
+    let new = if is_year { new.strip_suffix('年').unwrap_or(new) } else { new };
+    let asked = slot.question.replacen(&slot.old, new, 1);
+    if asked == slot.question {
+        return Ok(vec![]);
+    }
+    // The question is asked as if there had been none before it.
+    turn.memory.slot = None;
+    let found = propose(&mut Turn::new(turn.engine, &asked, turn.memory, turn.now, true));
+    turn.memory.slot = Some(slot);
+    let best = found.into_iter().find(|r| r.score >= 450 && r.sets_slot().is_some());
+    Ok(best.map(|r| Reply::new(430, r.text.as_str()).set_slot(r.sets_slot().cloned().flatten())).into_iter().collect())
 }
 
 /// What a turn came to.
@@ -250,18 +323,20 @@ pub struct Answer {
     pub candidates: Vec<Reply>,
 }
 
-/// One turn. Updates the memory in place.
-pub fn turn(text: &str, memory: &mut Memory) -> Answer {
-    turn_at(text, memory, Local::now().naive_local())
-}
+impl Engine {
+    /// One turn. Updates the memory in place.
+    pub fn turn(&'static self, text: &str, memory: &mut Memory) -> Answer {
+        self.turn_at(text, memory, Local::now().naive_local())
+    }
 
-/// [`turn`], with the clock given.
-pub fn turn_at(text: &str, memory: &mut Memory, now: NaiveDateTime) -> Answer {
-    let mut turn = Turn::new(text, memory, now, false);
-    modules::profile::observe(&mut turn);
-    let candidates = propose(&mut turn);
-    let best = candidates.first().cloned().unwrap_or_else(|| Reply::new(0, FALLBACK));
-    memory.apply(best.effects);
-    memory.turns.push(Said { user: text.into(), bot: best.text.clone(), module: best.module });
-    Answer { reply: best.text, module: best.module, candidates }
+    /// [`Engine::turn`], with the clock given.
+    pub fn turn_at(&'static self, text: &str, memory: &mut Memory, now: NaiveDateTime) -> Answer {
+        let mut turn = Turn::new(self, text, memory, now, false);
+        (self.observe)(&mut turn);
+        let candidates = propose(&mut turn);
+        let best = candidates.first().cloned().unwrap_or_else(|| Reply::new(0, self.fallback));
+        memory.apply(best.effects);
+        memory.turns.push(Said { user: text.into(), bot: best.text.clone(), module: best.module });
+        Answer { reply: best.text, module: best.module, candidates }
+    }
 }

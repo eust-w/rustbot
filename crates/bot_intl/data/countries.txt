@@ -1,0 +1,85 @@
+# continent | ko | es | fr | de | ru | ar        name:capital, each with its own pattern after ~ where needed
+# continents: 0 Europe, 1 Asia, 2 Africa, 3 North America, 4 South America, 5 Oceania, 6 Europe and Asia
+1 | 대한민국~대한민국|한국|남한:서울 | Corea del Sur~corea(?! del norte):Seúl | la Corée du Sud~coree(?! du nord):Séoul | Südkorea~suedkorea|korea:Seoul | Южная Корея~южн[а-я]+ коре[а-я]+|(?<!северная )(?<!северной )коре[яию]:Сеул | كوريا الجنوبية~كوريا(?! الشمالية)( الجنوبية)?:سيول
+1 | 북한:평양 | Corea del Norte:Pionyang | la Corée du Nord:Pyongyang | Nordkorea:Pjöngjang | Северная Корея:Пхеньян | كوريا الشمالية~كوريا الشمالية:بيونغ يانغ
+1 | 일본:도쿄 | Japón:Tokio | le Japon:Tokyo | Japan:Tokio | Япония:Токио | اليابان:طوكيو
+1 | 중국:베이징~베이징|북경 | China:Pekín~pekin|beijing | la Chine:Pékin | China:Peking | Китай:Пекин | الصين:بكين
+1 | 인도~인도(?!네시아):뉴델리 | India:Nueva Delhi | l’Inde:New Delhi | Indien:Neu-Delhi~neu delhi | Индия:Нью-Дели~нью дели | الهند:نيودلهي
+1 | 인도네시아:자카르타 | Indonesia:Yakarta | l’Indonésie:Jakarta | Indonesien:Jakarta | Индонезия:Джакарта | إندونيسيا:جاكرتا
+1 | 베트남:하노이 | Vietnam:Hanói | le Vietnam:Hanoï | Vietnam:Hanoi | Вьетнам:Ханой | فيتنام:هانوي
+1 | 태국:방콕 | Tailandia:Bangkok | la Thaïlande:Bangkok | Thailand:Bangkok | Таиланд~таи?ланд[а-я]{0,2}:Бангкок | تايلاند:بانكوك
+1 | 필리핀:마닐라 | Filipinas:Manila | les Philippines:Manille | die Philippinen:Manila | Филиппины:Манила | الفلبين:مانيلا
+1 | 말레이시아:쿠알라룸푸르 | Malasia:Kuala Lumpur | la Malaisie:Kuala Lumpur | Malaysia:Kuala Lumpur | Малайзия:Куала-Лумпур~куала лумпур[а-я]{0,2} | ماليزيا:كوالالمبور
+1 | 싱가포르:싱가포르 | Singapur:Singapur | Singapour:Singapour | Singapur:Singapur | Сингапур:Сингапур | سنغافورة:سنغافورة
+1 | 몽골:울란바토르 | Mongolia:Ulán Bator | la Mongolie:Oulan-Bator~oulan bator | die Mongolei:Ulaanbaatar | Монголия:Улан-Батор~улан батор[а-я]{0,2} | منغوليا:أولان باتور
+1 | 파키스탄:이슬라마바드 | Pakistán:Islamabad | le Pakistan:Islamabad | Pakistan:Islamabad | Пакистан:Исламабад | باكستان:إسلام آباد
+1 | 방글라데시:다카 | Bangladés~banglades[h]?:Daca | le Bangladesh:Dacca | Bangladesch~bangladesc?h:Dhaka | Бангладеш:Дакка | بنغلاديش:دكا
+1 | 네팔:카트만두 | Nepal:Katmandú | le Népal:Katmandou | Nepal:Kathmandu | Непал:Катманду | نيبال:كاتماندو
+1 | 아프가니스탄:카불 | Afganistán:Kabul | l’Afghanistan:Kaboul | Afghanistan:Kabul | Афганистан:Кабул | أفغانستان:كابل~كابل|كابول
+1 | 이란:테헤란 | Irán:Teherán | l’Iran:Téhéran | der Iran:Teheran | Иран:Тегеран | إيران:طهران
+1 | 이라크:바그다드 | Irak:Bagdad | l’Irak:Bagdad | der Irak:Bagdad | Ирак:Багдад | العراق:بغداد
+1 | 사우디아라비아~사우디(?:아라비아)?:리야드 | Arabia Saudita~arabia saudit?a|arabia saudi:Riad | l’Arabie saoudite:Riyad | Saudi-Arabien~saudi arabien:Riad | Саудовская Аравия:Эр-Рияд~эр рияд[а-я]{0,2} | السعودية:الرياض
+1 | 아랍에미리트:아부다비 | Emiratos Árabes Unidos~emiratos(?: arabes(?: unidos)?)?:Abu Dabi | les Émirats arabes unis~emirats(?: arabes unis)?:Abou Dabi | die Vereinigten Arabischen Emirate~vereinigten? arabischen? emirate|vae:Abu Dhabi | ОАЭ~оаэ|(?:объединенн[а-я]+ )?арабски[а-я]+ эмират[а-я]*:Абу-Даби~абу даби | الإمارات~امارات(?: العربية المتحدة)?:أبوظبي~ابو ?ظبي
+1 | 카타르:도하 | Catar~[cq]atar:Doha | le Qatar:Doha | Katar~[kq]atar:Doha | Катар:Доха | قطر:الدوحة
+1 | 쿠웨이트:쿠웨이트시티 | Kuwait:Ciudad de Kuwait | le Koweït:Koweït | Kuwait:Kuwait-Stadt~kuwait stadt | Кувейт:Эль-Кувейт~эль кувейт[а-я]{0,2} | الكويت:مدينة الكويت
+1 | 바레인:마나마 | Baréin~ba[hr]*ein:Manama | Bahreïn:Manama | Bahrain:Manama | Бахрейн:Манама | البحرين:المنامة
+1 | 오만:무스카트 | Omán:Mascate | Oman:Mascate | der Oman:Maskat | Оман:Маскат | عُمان:مسقط
+1 | 예멘:사나 | Yemen:Saná | le Yémen:Sanaa | der Jemen:Sanaa | Йемен:Сана | اليمن:صنعاء
+1 | 요르단:암만 | Jordania:Amán | la Jordanie:Amman | Jordanien:Amman | Иордания:Амман | الأردن:عمّان
+1 | 레바논:베이루트 | el Líbano:Beirut | le Liban:Beyrouth | der Libanon:Beirut | Ливан:Бейрут | لبنان:بيروت
+1 | 시리아:다마스쿠스 | Siria:Damasco | la Syrie:Damas | Syrien:Damaskus | Сирия:Дамаск | سوريا~سوري[اه]:دمشق
+6 | 튀르키예~튀르키예|터키:앙카라 | Turquía:Ankara | la Turquie:Ankara | die Türkei:Ankara | Турция:Анкара | تركيا:أنقرة
+6 | 러시아:모스크바 | Rusia:Moscú | la Russie:Moscou | Russland:Moskau | Россия~росси[а-я]+:Москва | روسيا:موسكو
+6 | 카자흐스탄:아스타나 | Kazajistán~kaza[jk]h?i?stan:Astaná | le Kazakhstan:Astana | Kasachstan:Astana | Казахстан:Астана | كازاخستان:أستانا
+1 | 우즈베키스탄:타슈켄트 | Uzbekistán:Taskent | l’Ouzbékistan:Tachkent | Usbekistan:Taschkent | Узбекистан:Ташкент | أوزبكستان:طشقند
+0 | 우크라이나:키이우~키이우|키예프 | Ucrania:Kiev~kiev|kyiv | l’Ukraine:Kiev~kiev|kyiv | die Ukraine:Kiew~kiew|kyjiw | Украина:Киев | أوكرانيا:كييف
+0 | 벨라루스:민스크 | Bielorrusia:Minsk | la Biélorussie:Minsk | Belarus~belarus|weissrussland:Minsk | Беларусь~белару[а-я]+|белорусси[а-я]:Минск | بيلاروسيا:مينسك
+0 | 영국:런던 | el Reino Unido~reino unido|gran bretana|inglaterra:Londres | le Royaume-Uni~royaume uni|grande bretagne|angleterre:Londres | das Vereinigte Königreich~vereinigten? koenigreichs?|grossbritannien|england:London | Великобритания~великобритани[а-я]+|англи[а-я]+:Лондон | بريطانيا~بريطانيا|المملكه المتحده|انجلترا:لندن
+0 | 아일랜드:더블린 | Irlanda:Dublín | l’Irlande:Dublin | Irland:Dublin | Ирландия:Дублин | أيرلندا:دبلن
+0 | 프랑스:파리 | Francia:París | la France:Paris | Frankreich:Paris | Франция:Париж | فرنسا:باريس
+0 | 독일:베를린 | Alemania:Berlín | l’Allemagne:Berlin | Deutschland:Berlin | Германия:Берлин | ألمانيا:برلين
+0 | 스페인:마드리드 | España:Madrid | l’Espagne:Madrid | Spanien:Madrid | Испания:Мадрид | إسبانيا:مدريد
+0 | 포르투갈:리스본 | Portugal:Lisboa | le Portugal:Lisbonne | Portugal:Lissabon | Португалия:Лиссабон | البرتغال:لشبونة
+0 | 이탈리아:로마 | Italia:Roma | l’Italie:Rome | Italien:Rom | Италия:Рим | إيطاليا:روما
+0 | 스위스:베른 | Suiza:Berna | la Suisse:Berne | die Schweiz:Bern | Швейцария:Берн | سويسرا:برن
+0 | 오스트리아:빈 | Austria:Viena | l’Autriche:Vienne | Österreich:Wien | Австрия:Вена | النمسا:فيينا
+0 | 네덜란드:암스테르담 | los Países Bajos~paises bajos|holanda:Ámsterdam | les Pays-Bas~pays bas|hollande:Amsterdam | die Niederlande~niederlanden?|holland:Amsterdam | Нидерланды~нидерланд[а-я]*|голланди[а-я]+:Амстердам | هولندا:أمستردام
+0 | 벨기에:브뤼셀 | Bélgica:Bruselas | la Belgique:Bruxelles | Belgien:Brüssel | Бельгия:Брюссель | بلجيكا:بروكسل
+0 | 덴마크:코펜하겐 | Dinamarca:Copenhague | le Danemark:Copenhague | Dänemark:Kopenhagen | Дания~дани[яию]:Копенгаген | الدنمارك~دنمار?ك:كوبنهاغن
+0 | 스웨덴:스톡홀름 | Suecia:Estocolmo | la Suède:Stockholm | Schweden:Stockholm | Швеция:Стокгольм | السويد:ستوكهولم
+0 | 노르웨이:오슬로 | Noruega:Oslo | la Norvège:Oslo | Norwegen:Oslo | Норвегия:Осло | النرويج:أوسلو
+0 | 핀란드:헬싱키 | Finlandia:Helsinki | la Finlande:Helsinki | Finnland:Helsinki | Финляндия:Хельсинки | فنلندا:هلسنكي
+0 | 폴란드:바르샤바 | Polonia:Varsovia | la Pologne:Varsovie | Polen:Warschau | Польша:Варшава | بولندا:وارسو
+0 | 체코:프라하 | la República Checa~republica checa|chequia:Praga | la Tchéquie~tchequie|republique tcheque:Prague | Tschechien:Prag | Чехия:Прага | التشيك:براغ
+0 | 헝가리:부다페스트 | Hungría:Budapest | la Hongrie:Budapest | Ungarn:Budapest | Венгрия:Будапешт | المجر:بودابست
+0 | 그리스:아테네 | Grecia:Atenas | la Grèce:Athènes | Griechenland:Athen | Греция:Афины | اليونان:أثينا
+0 | 루마니아:부쿠레슈티 | Rumanía~rumania:Bucarest | la Roumanie:Bucarest | Rumänien:Bukarest | Румыния:Бухарест | رومانيا:بوخارست
+2 | 이집트:카이로 | Egipto:El Cairo~cairo | l’Égypte:Le Caire~caire | Ägypten:Kairo | Египет~егип[а-я]+:Каир | مصر:القاهرة
+2 | 모로코:라바트 | Marruecos:Rabat | le Maroc:Rabat | Marokko:Rabat | Марокко:Рабат | المغرب:الرباط
+2 | 알제리:알제 | Argelia:Argel | l’Algérie:Alger | Algerien:Algier | Алжир:Алжир | الجزائر:مدينة الجزائر
+2 | 튀니지:튀니스 | Túnez:Túnez | la Tunisie:Tunis | Tunesien:Tunis | Тунис:Тунис | تونس:مدينة تونس
+2 | 리비아:트리폴리 | Libia:Trípoli | la Libye:Tripoli | Libyen:Tripolis | Ливия:Триполи | ليبيا:طرابلس
+2 | 수단:하르툼 | Sudán:Jartum | le Soudan:Khartoum | der Sudan:Khartum | Судан:Хартум | السودان:الخرطوم
+2 | 에티오피아:아디스아바바 | Etiopía:Adís Abeba | l’Éthiopie:Addis-Abeba~addis abeba | Äthiopien:Addis Abeba | Эфиопия:Аддис-Абеба~аддис абеб[а-я] | إثيوبيا:أديس أبابا
+2 | 케냐:나이로비 | Kenia:Nairobi | le Kenya:Nairobi | Kenia:Nairobi | Кения:Найроби | كينيا:نيروبي
+2 | 나이지리아:아부자 | Nigeria:Abuya | le Nigeria:Abuja | Nigeria:Abuja | Нигерия:Абуджа | نيجيريا:أبوجا
+2 | 세네갈:다카르 | Senegal:Dakar | le Sénégal:Dakar | der Senegal:Dakar | Сенегал:Дакар | السنغال:داكار
+2 | 가나:아크라 | Ghana:Acra | le Ghana:Accra | Ghana:Accra | Гана~ган[аеыу]:Аккра | غانا:أكرا
+3 | 미국:워싱턴 D.C. ~워싱턴 | Estados Unidos~estados unidos|ee ?uu|eeuu:Washington D. C.~washington | les États-Unis~etats unis|usa:Washington | die USA~usa|vereinigten staaten|amerika:Washington, D. C.~washington | США~сша|соединенн[а-я]+ штат[а-я]*:Вашингтон | الولايات المتحدة~ولايات المتحده|امريكا:واشنطن
+3 | 캐나다:오타와 | Canadá:Ottawa | le Canada:Ottawa | Kanada:Ottawa | Канада:Оттава | كندا:أوتاوا
+3 | 멕시코:멕시코시티 | México~me[xj]ico:Ciudad de México | le Mexique:Mexico | Mexiko:Mexiko-Stadt~mexiko stadt | Мексика:Мехико | المكسيك:مكسيكو سيتي
+3 | 쿠바:아바나 | Cuba:La Habana~habana | Cuba:La Havane~havane | Kuba:Havanna | Куба~куб[аеыу]:Гавана | كوبا:هافانا
+3 | 코스타리카:산호세 | Costa Rica:San José | le Costa Rica:San José | Costa Rica:San José | Коста-Рика~коста рик[а-я]:Сан-Хосе~сан хосе | كوستاريكا:سان خوسيه
+3 | 과테말라:과테말라시티 | Guatemala:Ciudad de Guatemala | le Guatemala:Guatemala | Guatemala:Guatemala-Stadt~guatemala stadt | Гватемала:Гватемала | غواتيمالا:مدينة غواتيمالا
+3 | 파나마:파나마시티 | Panamá:Ciudad de Panamá | le Panama:Panama | Panama:Panama-Stadt~panama stadt | Панама:Панама | بنما:مدينة بنما
+4 | 콜롬비아:보고타 | Colombia:Bogotá | la Colombie:Bogota | Kolumbien:Bogotá | Колумбия:Богота | كولومبيا:بوغوتا
+4 | 베네수엘라:카라카스 | Venezuela:Caracas | le Venezuela:Caracas | Venezuela:Caracas | Венесуэла:Каракас | فنزويلا:كاراكاس
+4 | 페루:리마 | el Perú:Lima | le Pérou:Lima | Peru:Lima | Перу:Лима | بيرو:ليما
+4 | 에콰도르:키토 | Ecuador:Quito | l’Équateur:Quito | Ecuador:Quito | Эквадор:Кито | الإكوادور:كيتو
+4 | 칠레:산티아고 | Chile:Santiago | le Chili:Santiago | Chile:Santiago | Чили:Сантьяго | تشيلي:سانتياغو
+4 | 아르헨티나:부에노스아이레스 | Argentina:Buenos Aires | l’Argentine:Buenos Aires | Argentinien:Buenos Aires | Аргентина:Буэнос-Айрес~буэнос айрес[а-я]{0,2} | الأرجنتين:بوينس آيرس
+4 | 우루과이:몬테비데오 | Uruguay:Montevideo | l’Uruguay:Montevideo | Uruguay:Montevideo | Уругвай:Монтевидео | الأوروغواي:مونتيفيديو
+4 | 파라과이:아순시온 | Paraguay:Asunción | le Paraguay:Asuncion | Paraguay:Asunción | Парагвай:Асунсьон | باراغواي:أسونسيون
+4 | 브라질:브라질리아 | Brasil:Brasilia | le Brésil:Brasilia | Brasilien:Brasília | Бразилия:Бразилиа | البرازيل:برازيليا
+5 | 호주~호주|오스트레일리아:캔버라 | Australia:Canberra | l’Australie:Canberra | Australien:Canberra | Австралия:Канберра | أستراليا:كانبرا
+5 | 뉴질랜드:웰링턴 | Nueva Zelanda~nueva zelandi?a:Wellington | la Nouvelle-Zélande~nouvelle zelande:Wellington | Neuseeland:Wellington | Новая Зеландия:Веллингтон | نيوزيلندا:ويلينغتون

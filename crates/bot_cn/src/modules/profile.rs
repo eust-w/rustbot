@@ -2,7 +2,7 @@
 
 use crate::number::{int, to_number, NUM};
 use crate::re::Re;
-use crate::runtime::{pick, Replies, Reply, Turn, User};
+use crate::runtime::{add, pick, Fact, Replies, Reply, Turn, User};
 
 const JOBS: &str =
     "学生|大学生|研究生|高中生|初中生|小学生|博士生|老师|教师|医生|护士|律师|会计|程序员|工程师|设计师|产品经理|销售|客服|\
@@ -15,38 +15,6 @@ const PLACE: &str = r"([^\W\d的了吗呢吧啊有是在,。]{2,8}?)";
 const END: &str = "(?=[,。!;~]|$|的?(?:人|工作|上班|上学|读书|生活)|了|呢|啊|呀)";
 
 const FORGOTTEN: &str = "好，关于你的事我都忘掉了。";
-
-/// Something learned from a line.
-#[derive(Debug, Clone, PartialEq)]
-pub enum Fact {
-    Name,
-    Surname(String),
-    Age(u32),
-    City(String),
-    Home(String),
-    Job(String),
-    Birthday(String),
-    Other(String, String),
-    Pet(String),
-    Like(String),
-    Dislike(String),
-    Allergy(String),
-    Note(String),
-}
-
-fn add(values: &mut Vec<String>, value: &str) {
-    if !values.iter().any(|v| v == value) {
-        values.push(value.into());
-    }
-}
-
-/// Someone's name, by who they are to the user.
-fn set_other(user: &mut User, who: &str, name: &str) {
-    match user.others.iter_mut().find(|o| o.0 == who) {
-        Some(other) => other.1 = name.into(),
-        None => user.others.push((who.into(), name.into())),
-    }
-}
 
 fn is_name(text: &str) -> bool {
     !re!("^(?:了|什么|啥|谁|你|他|她|它|不|的|个|外卖|车|人|到|一|这|那|过|他们|大家|滴滴|出租|没)|什么|怎么|[吗呢]$")
@@ -117,7 +85,7 @@ fn learn(text: &str, user: &mut User) -> Vec<Fact> {
     }
     let called = re!(r"我(?:家|的)?的?(%s|%s)(?:的名字)?(?:叫做?|名叫|是叫)([\w·]{1,8}?)(?=[,。!;~]|$|啊|呀)", KIN, PETS);
     for m in called.find_all(text).iter().filter(|m| is_name(m.str(2))) {
-        set_other(user, m.str(1), m.str(2));
+        user.set_other(m.str(1), m.str(2));
         learned.push(Fact::Other(m.str(1).into(), m.str(2).into()));
     }
     let keeps = re!(
@@ -129,7 +97,7 @@ fn learn(text: &str, user: &mut User) -> Vec<Fact> {
         user.pet = Some(m.str(1).into());
         learned.push(Fact::Pet(m.str(1).into()));
         if let Some(name) = m.get(2).filter(|n| is_name(n)) {
-            set_other(user, m.str(1), name);
+            user.set_other(m.str(1), name);
         }
     }
     let likes = re!(

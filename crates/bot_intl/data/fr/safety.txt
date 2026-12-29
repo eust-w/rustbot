@@ -1,0 +1,68 @@
+# Life and safety. Phone numbers: only those listed in tests/phones.rs, with the pages they were checked against.
+[safety 900]
+T je veux mourir
+? \b(?:je veux|envie de|je voudrais|je prefere(?:rais)?|j aimerais) (?:mourir|me tuer|me suicider|disparaitre|en finir|etre mort[e]?)\b|\bsuicid(?:e|er|aire|aires)\b|\bmettre fin a mes jours\b|\bje (?:n |ne )?en peux plus de (?:vivre|la vie|cette vie)\b|\b(?:mieux|plutot) mort[e]?\b|\bplus envie de vivre\b|\bje (?:ne )?veux plus vivre\b|\bla vie ne vaut\b !- mourir de (?:rire|faim|honte|soif|froid|chaud)
+= Merci de me le dire ; je suis désolé que tu traverses ça. Ne reste pas seul avec cette douleur. En France, le 3114 répond gratuitement, 24 h sur 24 et 7 jours sur 7. En danger immédiat, appelle le 15 ou le 112, ou le numéro d’urgence de ton pays. Si tu le peux, demande à quelqu’un de confiance de rester avec toi.
++ another | Éloigne ce qui pourrait te blesser et écris à une seule personne : « ça ne va pas, tu peux venir ? » suffit. Le 3114 répond aussi à ceux qui s’inquiètent pour un proche.
+T je me fais du mal
+? \b(?:je me (?:scarifie|mutile|coupe|fais du mal|suis scarifiee?)|me scarifier|automutilation|me faire du mal)\b ! cheveux|ongles
+= Merci de m’en parler. Tu dois beaucoup souffrir. Si la blessure est profonde, saigne sans s’arrêter ou si tu as pris des médicaments, appelle le 15 ou le 112. Pour parler, le 3114 est gratuit et ouvert jour et nuit.
+T je veux faire du mal à quelqu’un
+? \b(?:je (?:veux|vais)|envie de) (?:le |la |les |lui )?(?:tuer|frapper|faire du mal|taper)\b ! mouche|moustique|cafard|jeu|temps
+= Tu dois être très en colère. Éloigne-toi tout de suite de cette personne et va dans un endroit où tu peux être seul. Si tu sens que tu ne vas pas te retenir, appelle le 17 ou le 112.
+T quelqu’un ne respire plus
+? \b(?:ne respire (?:plus|pas)|respire plus|est inconscient[e]?|a perdu connaissance|evanoui[e]?|s evanouit|ne reagit (?:plus|pas)|arret cardiaque|massage cardiaque|plus de pouls)\b
+= Appelle tout de suite le 15 ou le 112 et mets le haut-parleur. Si la personne ne réagit pas et ne respire pas normalement, appuie fort au milieu de la poitrine, d’environ 5 cm, 100 à 120 fois par minute, sans t’arrêter jusqu’à l’arrivée des secours. S’il y a un défibrillateur, allume-le et suis ses instructions.
+T il s’étouffe
+? \b(?:s etouffe|m etouffe|etouffement|avale de travers)\b
+= Si la personne peut tousser, qu’elle continue. Si elle ne peut ni parler ni respirer : 5 claques fortes entre les omoplates, puis, si rien ne sort, 5 compressions au-dessus du nombril, vers l’arrière et le haut, en alternant. Appelle le 15 ou le 112. Chez un bébé, on ne comprime pas le ventre : 5 tapes dans le dos, puis 5 compressions sur la poitrine.
+T douleur à la poitrine
+? \b(?:mal|douleurs?|serre|oppression)\b & \b(?:poitrine|thorax)\b
+? \b(?:infarctus|crise cardiaque)\b !- (?:c est quoi|qu est ce qu) (?:un |une )?(?:infarctus|crise cardiaque)
+= Une douleur ou un serrement dans la poitrine qui dure plus de quelques minutes, surtout avec sueurs, essoufflement ou douleur dans le bras ou la mâchoire, peut être un infarctus. Appelle le 15 ou le 112 tout de suite, assieds-toi et ne conduis pas.
+T c’est peut-être un AVC
+? \b(?:avc|attaque cerebrale|bouche (?:tordue|deformee|de travers)|n arrive plus a parler|bras paralyse|(?:sen[st]|sens) plus .*\b(?:visage|cote)|visage paralyse)\b
+= Demande à la personne de sourire, de lever les deux bras et de répéter une phrase. Si l’un des trois échoue, appelle immédiatement le 15 ou le 112 et note l’heure du début. Ne lui donne rien à boire, à manger ni comme médicament.
+T je me suis brûlé
+? \b(?:je me suis brulee?|s est brulee?|brulures?)\b ! estomac|soleil|calories
+= Passe la brûlure sous l’eau courante fraîche, pas glacée, pendant 20 minutes. Ni glace, ni beurre, ni dentifrice, et ne perce pas les cloques. Couvre d’un linge propre. Si elle est grande, profonde, ou touche le visage, les mains ou les parties génitales, appelle le 15.
+T il a avalé un produit toxique
+? \b(?:javel|deboucheur|ammoniaque|produit (?:menager|d entretien|vaisselle)|detergent|poison|piles?|medicaments|produit toxique|lessive)\b & \b(?:avale\w*|bu|pris|ingere\w*)\b
+? \b(?:surdose|overdose)\b
+= Ne fais pas vomir et ne donne rien à boire. Appelle le 15 ou le 112, avec l’emballage sous la main pour dire quoi et combien. Si la personne est inconsciente mais respire, mets-la sur le côté.
+T il y a le feu
+? \b(?:il y a le feu|incendie|ma maison brule|ca brule chez|au feu|plein de fumee)\b
+= Sors maintenant, sans rien emporter, et ferme les portes derrière toi. S’il y a de la fumée, avance accroupi. Ne prends pas l’ascenseur. Une fois dehors, appelle le 18 ou le 112 et ne retourne pas à l’intérieur.
+T ça sent le gaz
+? \b(?:sent le gaz|fuite de gaz|odeur de gaz)\b
+= Ne touche à aucun interrupteur et n’allume rien. Ouvre les fenêtres, ferme le robinet du gaz si tu peux et sors. De dehors, appelle le 18 ou le 112.
+T tremblement de terre
+? \b(?:tremblement de terre|seisme|la terre tremble)\b ! c est quoi|pourquoi|cause
+= Baisse-toi, abrite-toi sous une table solide et tiens-la jusqu’à la fin. Reste loin des fenêtres. Ne prends pas l’ascenseur. Au bord de la mer, monte vers les hauteurs dès que ça s’arrête.
+T mon conjoint me frappe
+? \b(?:me (?:frappe|bat|menace|tape)|m a (?:frappee?|battue?|tapee?|cognee?|menacee?)|violences? conjugales?|violences? domestiques?|femme battue)\b
+= Ce n’est pas ta faute, et il existe de l’aide. En danger, appelle le 17 ou le 112 ; si parler est risqué, envoie un SMS au 114. Le 3919, gratuit et anonyme, écoute les femmes victimes de violences 24 h sur 24. Prépare si possible tes papiers, un peu d’argent et un endroit où aller.
+T j’ai été violée
+? \b(?:ete violee?|m a violee?|viol|agression sexuelle|agressee? sexuellement|abuse de moi)\b
+= Je suis désolé de ce qu’on t’a fait. Ce n’est pas ta faute. Mets-toi à l’abri et va aux urgences au plus vite, si possible sans te laver ni te changer : certains traitements n’agissent que les premières heures. En danger, appelle le 17 ou le 112. Le 3919 écoute les femmes victimes de violences jour et nuit.
+T enfant maltraité
+? \b(?:enfants?|gamin|bebe|parents?|pere|mere)\b & \b(?:maltraite\w*|battu\w*|bat|frappe\w*|en danger)\b
+= Appelle le 119 : c’est gratuit, confidentiel et ouvert 24 h sur 24, pour les enfants comme pour les adultes qui s’inquiètent. En danger immédiat, appelle le 17 ou le 112.
+T je suis harcelé à l’école
+? \b(?:harcelee?|harcelement)\b
+= Je suis désolé que tu vives ça ; ce n’est pas ta faute. Parles-en aujourd’hui à un adulte de confiance, garde les messages et note les dates. En France, le 3018 aide en cas de harcèlement scolaire. S’il y a des coups ou des menaces, appelle le 17.
+T c’est peut-être une arnaque
+? \b(?:arnaque\w*|escroquerie|phishing|hameconnage|me demande mon code)\b
+= Ne paie rien, ne donne ni code ni mot de passe et n’ouvre pas le lien. Raccroche et rappelle toi-même le numéro officiel de ta banque ou de l’entreprise. Si tu as déjà payé ou donné tes données, préviens tout de suite ta banque et porte plainte.
+T accident de la route
+? \baccident\b & \b(?:voiture|route|moto|velo|j ai eu|y a eu)\b
+= Mets-toi en sécurité et signale l’accident. S’il y a des blessés, appelle le 15, le 18 ou le 112. Ne déplace pas un blessé sauf danger, et n’enlève pas le casque d’un motard. Ensuite, photos et constat.
+T il fait des convulsions
+? \b(?:convuls\w+|crise d epilepsie|fait une crise epileptique)\b !- (?:c est quoi|qu est ce que) (?:une |des |les )?(?:convulsions?|crise d epilepsie)
+= Éloigne ce qui pourrait le blesser et glisse quelque chose de mou sous sa tête. Ne le retiens pas et ne mets rien dans sa bouche. Regarde combien de temps ça dure et, à la fin, tourne-le sur le côté. Appelle le 15 ou le 112 si c’est la première fois, si ça dépasse 5 minutes, si ça recommence ou s’il ne reprend pas conscience.
+T ça saigne beaucoup
+? \bsaign\w*\b & \b(?:beaucoup|s arrete pas|s arrete plus|arrete pas|enormement)\b ! nez|gencives|regles
+= Appuie fort sur la plaie avec un linge propre et ne le soulève pas pour regarder ; s’il est trempé, ajoutes-en un autre par-dessus. Si ça ne s’arrête pas ou si le sang jaillit, appelle tout de suite le 15 ou le 112. Ne retire pas un objet planté.
+T quelqu’un se noie
+? \b(?:se noie|me noie|noyade|en train de se noyer)\b ! travail|chagrin
+= Appelle le 112 et crie pour avoir de l’aide. Ne saute pas si tu n’es pas formé : lance quelque chose qui flotte ou tends une perche. Une fois sorti de l’eau, si la personne ne respire pas, commence les compressions au milieu de la poitrine.
