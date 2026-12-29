@@ -29,6 +29,14 @@ rustbot: 日本的首都是东京。
 | 仅英文 | `cargo build --release --no-default-features --features en` | 73 MB | 25 MB |
 | 仅中文 | `cargo build --release --no-default-features --features zh` | 2.1 MB | 0.9 MB |
 
+发布时用脚本打包，结果和校验和放在 `dist/`，不会上传：
+
+```sh
+tools/release.sh               # 三个版本都打
+tools/release.sh zh            # 只打中文版
+tools/release.sh --target TRIPLE en,zh   # 其他平台，需要装好对应的 Rust 目标和链接器
+```
+
 `rustbot --version` 会列出这个版本包含的语言。
 
 ## 用法
@@ -53,6 +61,7 @@ rustbot: 日本的首都是东京。
 | `crates/bot/src/{understanding,memory,knowledge,compose,modules}` | 规则本体，由 `tools/py2rs.py` 从原版逐函数转译，**不要手改** |
 | `crates/bot/data` | 各模块的字面量（文本、正则、表），同样是生成的 |
 | `crates/pyrt` | 手写的运行时：正则、集合顺序、随机数等 Python 语义 |
+| `tools/release.sh` | 打包单语言版和多语言版 |
 | `tools/parity.py` | 与原版逐轮对比 |
 | `tools/parity_cn.py` | 中文引擎与 pybot-cn 逐轮对比 |
 | `tools/check_regex.py` | 正则引擎与 CPython `re` 的对比 |
