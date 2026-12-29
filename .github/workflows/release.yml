@@ -1,0 +1,64 @@
+name: Release
+
+# A tag such as v0.1.0 builds every edition for every system and puts them in a draft release, which
+# is public only once someone publishes it. By hand, or when the packaging changes, it only builds.
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+  pull_request:
+    paths: [tools/release.sh, .github/workflows/release.yml]
+
+permissions:
+  contents: read
+
+env:
+  RUST: 1.100.1
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  package:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, ubuntu-24.04-arm, macos-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+      - name: Check that the tag is the version
+        if: github.ref_type == 'tag'
+        run: grep -qx "version = \"${GITHUB_REF_NAME#v}\"" Cargo.toml
+      - run: rustup toolchain install "$RUST" --profile minimal && rustup default "$RUST"
+      - run: tools/release.sh
+      - name: Try the packages
+        run: |
+          cd dist
+          for archive in *.tar.gz; do
+            tar -xzf "$archive"
+            "${archive%.tar.gz}/rustbot" --version
+            "${archive%.tar.gz}/rustbot" -p "3+5" | grep 8
+          done
+      - uses: actions/upload-artifact@v7
+        with:
+          name: rustbot-${{ matrix.os }}
+          path: dist/*.tar.gz*
+          if-no-files-found: error
+
+  draft:
+    if: github.ref_type == 'tag'
+    needs: package
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          path: dist
+          merge-multiple: true
+      - run: gh release create "$GITHUB_REF_NAME" dist/* --repo "$GITHUB_REPOSITORY" --draft --verify-tag --generate-notes
+        env:
+          GH_TOKEN: ${{ github.token }}

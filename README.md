@@ -37,6 +37,9 @@ tools/release.sh zh            # 只打中文版
 tools/release.sh --target TRIPLE en,zh   # 其他平台，需要装好对应的 Rust 目标和链接器
 ```
 
+推送 `v0.1.0` 这样的标签（须与 `Cargo.toml` 的版本一致）时，GitHub Actions 会在 Linux、macOS 和 Windows 上
+打出全部版本，放进一个草稿 Release，由人确认后再公开。
+
 `rustbot --version` 会列出这个版本包含的语言。
 
 ## 用法

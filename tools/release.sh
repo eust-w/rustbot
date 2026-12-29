@@ -20,6 +20,8 @@ fi
 version=$(sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml | head -1)
 case $target in *windows*) exe=rustbot.exe ;; *) exe=rustbot ;; esac
 
+sha256=$(command -v sha256sum || echo "shasum -a 256")
+
 mkdir -p dist
 for languages in "$@"; do
     case $languages in *,*) edition=multi-$(echo "$languages" | tr , -) ;; *) edition=$languages ;; esac
@@ -30,6 +32,6 @@ for languages in "$@"; do
     cp "$built/$exe" LICENSE README.md "dist/$name/"
     tar -czf "dist/$name.tar.gz" -C dist "$name"
     rm -r "dist/${name:?}"
-    (cd dist && shasum -a 256 "$name.tar.gz" > "$name.tar.gz.sha256")
+    (cd dist && $sha256 "$name.tar.gz" > "$name.tar.gz.sha256")
     ls -lh "dist/$name.tar.gz"
 done
