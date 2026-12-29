@@ -1,0 +1,29 @@
+" "
+""
+"."
+"turns"
+"user"
+"bot"
+": "
+"\\b(?:small|smaller|little|littler|thinner|narrower)\\b"
+"size_said"
+"\\b(?:big|bigger|large|larger|small|smaller|little|littler|thicker|thinner|wider|narrower)\\b"
+"(?:bigger|larger|smaller|littler|thicker|thinner|wider|narrower)"
+"\\s+(?:one|ones|version|size|sized|that|it|them|those|batch|tin|pot|dish|piece|bird|cut|joint|loaf|pan|mug|cup|glass|portion|helping)\\b|\\b(?:what about|and|how about|what if|or|then)\\s+(?:a|an|the)?\\s*(?:bit\\s+|little\\s+|much\\s+|whole\\s+)?(?:a|an|the)?\\s*"
+"\\s*[?.!]*$"
+"\\b\\d+\\s*(?:-|to)?\\s*\\d*\\s*(?:minutes?|mins?|hours?|hrs?)\\b|\\b\\d+\\s*(?:per|a)\\b|\\b(?:an?|one|two|three|four|five|ten|twenty|thirty|forty|half an)\\s+(?:minutes?|mins?|hours?|hrs?)\\b"
+",\\s*(?:so|which) |; |\\s-\\s|\\s\\u2014\\s"
+"\\bper\\s+(?:\\d+\\s*)?(?:g|kg|gram|grams|kilo|kilos|pound|pounds|lb|lbs|centimetre|centimetres|cm|inch|inches|litre|litres|person)\\b|\\bfor every\\b|\\beach\\s+\\d+"
+"[^.!?]+[.!?]?"
+("Same rule, just a bigger sum: {rule}", "The rule works at any size: {rule}", "Same as before, and the sum does the work: {rule}")
+("Same rule, just a smaller sum: {rule}", "The rule works at any size: {rule}", "Same as before, and the sum does the work: {rule}")
+("That rule is the whole of it - the size goes into it and the time comes out.", "Same rule, still: nothing changes with a bigger one except the figure you put into it.", "It does not change with the size - put your figure into that rule and it holds.")
+("That rule is the whole of it - the size goes into it and the time comes out.", "Same rule, still: nothing changes with a smaller one except the figure you put into it.", "It does not change with the size - put your figure into that rule and it holds.")
+("A bigger one wants a few minutes more than that - same method, just check it later.", "Give a bigger one longer than those times: a few minutes more, and check it.", "Those times are for a normal one, so a bigger one takes a few minutes longer.")
+("A smaller one wants a few minutes less than that - same method, just check it earlier.", "Give a smaller one less time than that: a few minutes fewer, then check it.", "Those times are for a normal one, so a smaller one takes a few minutes less.")
+("same rule, just a bigger sum:", "same rule, just a smaller sum:", "the rule works at any size:", "same as before, and the sum does the work:")
+"\\bper\\s+(?:\\d+\\s*)?(?:g|kg|gram|grams|kilo|kilos|pound|pounds|lb|lbs)\\b"
+"chickens?|birds?|turkeys?|duck|lamb|beef|pork|ham|roasts?|steaks?|chops?|fillets?|fish|salmon|cod|trout|eggs?|potatoes|potato|onions?|carrots?|tomatoes|tomato|peppers?|courgettes?|aubergines?|cabbage|squash|melon|sausages?|cakes?|loaf|loaves|bread|pizza|pastry|pies?|tarts?|sponge|scones?|buns?|pancakes?"
+"\\b(?:"
+")\\b"
+"|joints?|breasts?|thighs?|legs?|cuts?|tins?|pots?|pans?|dishes|trays?|batches?|portions?|helpings?|mugs?|cups?|glasses)\\b"

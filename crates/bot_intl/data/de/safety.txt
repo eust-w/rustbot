@@ -1,0 +1,65 @@
+# Life and safety. Phone numbers: only those listed in tests/phones.rs, with the pages they were checked against.
+[safety 900]
+T ich will sterben
+? \b(?:ich (?:will|moechte|wuerde gern)|ich wuenschte ich waere) (?:nur noch |einfach )?(?:sterben|tot sein|tot|mich umbringen|mich toeten|nicht mehr leben|verschwinden)\b|\b(?:suizid\w*|selbstmord\w*|selbstmoerd\w*)\b|\bmir das leben nehmen\b|\bbringe? mich um\b|\bmich umbringen\b|\bnicht mehr leben\b|\bleben hat keinen sinn\b|\blieber tot\b|^ich (?:will|kann) nicht mehr$|\bkann nicht mehr leben\b
+= Danke, dass du mir das sagst. Es tut mir leid, dass es dir so schlecht geht. Bleib damit nicht allein: Die TelefonSeelsorge ist in Deutschland rund um die Uhr kostenlos da, unter 0800 1110111, 0800 1110222 oder 116 123. In Österreich erreichst du sie unter 142, in der Schweiz hilft die Dargebotene Hand unter 143. In akuter Gefahr ruf die 112. Bitte jemanden, dem du vertraust, bei dir zu bleiben.
++ another | Räum weg, womit du dich verletzen könntest, und schreib einem Menschen: „Mir geht es nicht gut, kannst du kommen?“ Die TelefonSeelsorge berät auch per Chat und Mail.
+T ich verletze mich selbst
+? \b(?:ritze mich|mich ritzen|selbstverletz\w*|verletze mich selbst|mir selbst wehtun|mich selbst verletz\w*|habe mich geritzt)\b
+= Danke, dass du es sagst. Du musst sehr viel aushalten. Wenn die Wunde tief ist, nicht aufhört zu bluten oder du Tabletten genommen hast, ruf sofort die 112. Zum Reden ist die TelefonSeelsorge kostenlos rund um die Uhr da: 0800 1110111.
+T ich will jemanden verletzen
+? \bich (?:will|moechte|werde|koennte) (?:ihn|sie|ihm|ihr|jemanden|meinen|meine|den|die|euch|alle) (?:\w+ )?(?:umbringen|toeten|schlagen|verpruegeln|wehtun|verletzen)\b ! muecke|fliege|spiel|kakerlake|zeit|tot
+= Du musst sehr wütend sein. Geh sofort weg von dieser Person, an einen Ort, wo du allein bist. Wenn du merkst, dass du dich nicht zurückhalten kannst, ruf die 110. Zum Reden: TelefonSeelsorge, 0800 1110111, kostenlos.
+T jemand atmet nicht
+? \b(?:atmet nicht|atmet nicht mehr|bewusstlos|ohnmaechtig|kein puls|herzstillstand|wiederbelebung|herzdruckmassage|reagiert nicht mehr)\b
+= Ruf sofort die 112 und stell auf Lautsprecher. Wenn die Person nicht reagiert und nicht normal atmet, drück fest in die Mitte der Brust, etwa 5 cm tief, 100- bis 120-mal pro Minute, ohne Pause, bis Hilfe kommt. Gibt es einen Defibrillator, schalte ihn ein und folge den Ansagen.
+T jemand erstickt
+? \b(?:erstickt|verschluckt|ersticke|bekommt keine luft)\b ! arbeit|text|geraeusch
+= Wer husten kann, soll weiterhusten. Geht weder Sprechen noch Atmen: 5 kräftige Schläge zwischen die Schulterblätter, dann, wenn nichts herauskommt, 5 Stöße oberhalb des Nabels nach innen und oben, immer abwechselnd. Ruf die 112. Bei Babys nie auf den Bauch drücken: 5 Schläge auf den Rücken, dann 5-mal auf die Brust drücken.
+T schmerzen in der brust
+? \b(?:schmerz\w*|druck|enge|stechen|weh)\b & \b(?:brust|brustkorb)\b
+? \b(?:herzinfarkt|brustschmerz\w*)\b !- was (?:ist|sind) (?:ein )?(?:herzinfarkt|brustschmerz\w*)
+= Schmerz oder Druck in der Brust, der länger als ein paar Minuten anhält, besonders mit Schweiß, Atemnot oder Schmerz in Arm oder Kiefer, kann ein Herzinfarkt sein. Ruf sofort die 112, setz dich hin und fahr nicht selbst.
+T vielleicht ein schlaganfall
+? \b(?:schlaganfall|mund(?:winkel)? haengt|haengender mundwinkel|kann nicht mehr sprechen|arm gelaehmt|gesicht .*\b(?:taub|gelaehmt))\b
+= Lass die Person lächeln, beide Arme heben und einen Satz nachsprechen. Klappt eines davon nicht, ruf sofort die 112 und merk dir, wann es angefangen hat. Gib ihr nichts zu essen, zu trinken und keine Medikamente.
+T ich habe mich verbrannt
+? \b(?:verbrannt|verbrueht|verbrennung|brandwunde)\b ! essen|kuchen|kalorien|motor|sonne
+= Kühle die Stelle etwa 20 Minuten unter kühlem, nicht eiskaltem fließendem Wasser. Kein Eis, keine Butter, keine Zahnpasta, und Blasen nicht öffnen. Deck sie sauber ab. Ist sie groß, tief oder im Gesicht, an Händen oder Genitalien, geh zum Arzt oder ruf die 112.
+T gift verschluckt
+? \b(?:bleiche|bleichmittel|putzmittel|reinigungsmittel|\w*reiniger|gift|batterie|knopfzelle|tabletten|spuelmittel|waschmittel)\b & \b(?:verschluckt|getrunken|gegessen|geschluckt|genommen)\b
+? \b(?:vergiftung|ueberdosis)\b
+= Nicht zum Erbrechen bringen. Ruf die 112 und halte die Verpackung bereit, damit du sagen kannst, was und wie viel es war. Ist die Person bewusstlos, atmet aber, leg sie auf die Seite.
+T es brennt
+? ^(?:hilfe )?es brennt\b|\bbei (?:mir|uns) brennt es\b|\b(?:feuer in (?:der|meiner)|wohnung brennt|haus brennt|kueche brennt|brand ausgebrochen|ueberall rauch)\b
+= Geh sofort raus, nimm nichts mit und mach die Türen hinter dir zu. Bei Rauch bleib tief unten. Nimm nicht den Aufzug. Ruf von draußen die 112 und geh nicht zurück.
+T es riecht nach gas
+? \b(?:riecht nach gas|gasgeruch|gasleck|gas tritt aus)\b
+= Keinen Schalter betätigen, kein Feuer. Fenster auf, Gashahn zu, wenn du kannst, und raus. Ruf von draußen die 112.
+T erdbeben
+? \b(?:erdbeben|erde bebt)\b ! was ist|warum|entsteh|wie entsteh
+= Runter auf den Boden, unter einen stabilen Tisch und festhalten, bis es vorbei ist. Weg von Fenstern und Regalen. Keinen Aufzug benutzen. An der Küste danach sofort auf höheres Gelände.
+T mein partner schlägt mich
+? \b(?:schlaegt mich|(?:hat|haben) mich (?:\w+ )?(?:geschlagen|verpruegelt|gewuergt|bedroht|getreten)|bedroht mich|misshandelt mich|haeusliche gewalt|schlaegt mich mein)\b
+= Das ist nicht deine Schuld, und es gibt Hilfe. In Gefahr ruf die 110. Das Hilfetelefon „Gewalt gegen Frauen“ berät unter 116 016 kostenlos rund um die Uhr, für Männer gibt es 0800 123 9900. In Österreich: 0800 222 555. Halte Papiere, etwas Geld und einen sicheren Ort bereit.
+T ich wurde vergewaltigt
+? \b(?:vergewaltig\w*|sexuell (?:missbraucht|belaestigt|genoetigt)|sexuelle gewalt|missbraucht worden)\b
+= Es tut mir sehr leid, was dir angetan wurde. Es ist nicht deine Schuld. Bring dich in Sicherheit und geh bald in ein Krankenhaus, wenn möglich ohne dich zu waschen oder umzuziehen: Manches hilft nur in den ersten Stunden. In Gefahr ruf die 110; Beratung gibt es rund um die Uhr unter 116 016.
+T ich werde gemobbt
+? \b(?:gemobbt|mobbing|mobben mich)\b
+= Es tut mir leid, dass du das erlebst. Es ist nicht deine Schuld. Sprich heute mit einem Erwachsenen, dem du vertraust, heb Nachrichten auf und schreib Daten mit. Hört der eine nicht zu, geh zum nächsten. Bei Drohungen oder Schlägen: 110.
+T vielleicht ein betrug
+? \b(?:betrug|betrogen worden|betrueger|abzocke|phishing|enkeltrick|falscher polizist)\b
+= Zahl nichts, gib keine Codes oder Passwörter weiter und öffne den Link nicht. Leg auf und ruf selbst die offizielle Nummer an. Ist schon Geld oder ein Passwort weg, melde dich sofort bei deiner Bank und erstatte Anzeige.
+T verkehrsunfall
+? \b(?:verkehrsunfall|autounfall|unfall gebaut|angefahren worden|unfall auf der)\b
+= Bring dich in Sicherheit und sichere die Stelle ab, mit Warnblinker, Weste und Warndreieck. Gibt es Verletzte, ruf die 112. Beweg Verletzte nur, wenn Gefahr droht. Danach Fotos machen und Daten austauschen.
+T jemand hat einen krampfanfall
+? \b(?:krampfanfall|krampfanfaelle|epileptischer anfall|epileptischen anfall|krampft)\b !- was (?:ist|sind) (?:ein )?(?:krampfanfall|krampfanfaelle|epileptischer anfall)
+= Räum weg, woran sich die Person stoßen kann, und leg etwas Weiches unter den Kopf. Nicht festhalten und nichts in den Mund stecken. Schau auf die Uhr und dreh sie danach auf die Seite. Ruf die 112, wenn es der erste Anfall ist, wenn er länger als 5 Minuten dauert, sich wiederholt oder die Person nicht zu sich kommt.
+T es blutet stark
+? \b(?:blute|blutet|blutung)\b & \b(?:stark|hoert nicht auf|viel|nicht zu stillen)\b ! nase|zahnfleisch|periode
+= Drück fest mit einem sauberen Tuch auf die Wunde und heb es nicht an, um nachzusehen; ist es durchtränkt, leg ein weiteres darauf. Hört es nicht auf oder spritzt das Blut, ruf sofort die 112. Zieh nichts heraus, was in der Wunde steckt.
+T jemand ertrinkt
+? \b(?:ertrinkt|ertrinke|am ertrinken)\b ! arbeit
+= Ruf die 112 und laut um Hilfe. Spring nicht hinein, wenn du nicht dafür ausgebildet bist: Wirf etwas, das schwimmt, oder reich eine Stange. Atmet die Person an Land nicht, beginn mit der Herzdruckmassage in der Mitte der Brust.

@@ -1,0 +1,24 @@
+[package]
+name = "bot_intl"
+description = "Native Korean, Spanish, French, German, Russian and Arabic rules"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+# Each language brings only its own data.
+[features]
+default = ["ko", "es", "fr", "de", "ru", "ar"]
+ko = []
+es = []
+fr = []
+de = []
+ru = []
+ar = []
+
+[dependencies]
+pyrt = { path = "../pyrt" }
+rules = { path = "../rules" }
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+num-bigint = "0.4"
+num-traits = "0.2"
+unicode-normalization = "0.1"

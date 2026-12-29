@@ -1,0 +1,131 @@
+[knowledge 200]
+T eier kochen
+? \beier?\b & \b(?:kochen|kocht|koche|hart|weich|wie lange|wachsweich)\b
+= Ab dem Einlegen ins kochende Wasser: 5 bis 6 Minuten für weich, 7 bis 8 für wachsweich, 10 für hart. Danach kalt abschrecken.
+T reis kochen
+? \breis\b & \b(?:kochen|koche|kocht|wasser|wie lange)\b
+= Eine Tasse Reis, zwei Tassen Wasser, etwas Salz. Aufkochen, Hitze klein stellen, mit Deckel etwa 15 Minuten quellen lassen, dann 5 Minuten ruhen.
+T nudeln kochen
+? \b(?:nudeln|spaghetti|pasta)\b & \b(?:kochen|koche|kocht|wasser|salz|wie lange)\b
+= Pro 100 g Nudeln 1 Liter Wasser und 7 bis 10 g Salz. Offen kochen, eine Minute vor der Packungszeit probieren und etwas Kochwasser für die Soße aufheben.
+T pfannkuchen machen
+? \b(?:pfannkuchen|eierkuchen|palatschinken)\b
+= 250 g Mehl, 500 ml Milch, 3 Eier und eine Prise Salz verrühren, 20 Minuten ruhen lassen und in heißem Fett dünn ausbacken.
+T warum zwiebeln tränen
+? \bzwiebeln?\b & \b(?:traenen|weinen|weine|augen|schneiden)\b
+= Beim Schneiden wird ein Gas frei, das die Augen reizt. Zwiebel 15 Minuten kühlen, ein scharfes Messer nehmen und nah am Dunstabzug schneiden.
+T guten kaffee kochen
+? \bkaffee\b & \b(?:kochen|machen|kocht|filter|zubereiten)\b
+= Etwa 60 g Kaffee pro Liter, frisch gemahlen, das Wasser bei 92 bis 96 °C, also kurz nach dem Kochen.
+T chlorreiniger mischen
+? \b(?:chlorreiniger|chlor|bleiche)\b & \b(?:mischen|essig|zusammen|mit)\b ! getrunken|verschluckt
+= Chlorreiniger nie mit Essig, sauren Reinigern oder Ammoniak mischen: Dabei entstehen giftige Gase. Ist es passiert, geh raus und lüfte; bei Atemnot ruf die 112.
+T rotweinflecken entfernen
+? \b(?:rotwein\w*|weinfleck\w*)\b & \b(?:fleck\w*|weinfleck\w*|entfern\w*|rotweinfleck\w*)\b
+= Tupfen, nicht reiben. Mineralwasser oder kaltes Wasser darauf, mit Salz bedecken, ausspülen und mit etwas Waschmittel nach Etikett waschen.
+T blutflecken entfernen
+? \b(?:blutfleck\w*|blut)\b & \b(?:fleck\w*|blutfleck\w*|entfern\w*|waschen)\b
+= Immer kaltes Wasser, denn Hitze macht den Fleck fest. Mit Seife ausreiben, bei Weißem etwas dreiprozentiges Wasserstoffperoxid, dann waschen.
+T kalk entfernen
+? \b(?:kalk\w*|entkalk\w*)\b
+= Essig oder Zitronensäure mit Wasser, 30 Minuten einwirken lassen und abspülen. Nicht auf Marmor und nie zusammen mit Chlorreiniger.
+T schimmel entfernen
+? \bschimmel\w*\b
+= Kleine Stellen mit 70-prozentigem Alkohol abwischen, dabei lüften und Handschuhe tragen. Zwei- bis dreimal täglich stoßlüften. Ist die Fläche größer als ein halber Quadratmeter, hol eine Fachfirma und sag dem Vermieter Bescheid.
+T mülltrennung
+? \b(?:muelltrennung|muell trennen|gelber sack|gelbe tonne|welche tonne)\b
+= Papier in die blaue Tonne, Verpackungen aus Plastik und Metall in die gelbe, Küchenreste in die Biotonne, Glas in den Container, der Rest in den Restmüll. Farben und Regeln können je nach Ort abweichen.
+T ich bin erkältet
+? \b(?:erkaeltet|erkaeltung|schnupfen|grippe)\b
+= Ruh dich aus, trink viel und lüfte. Antibiotika helfen gegen Erkältungen nicht. Geh zum Arzt bei Atemnot, wenn das Fieber länger als 3 Tage dauert oder wenn es nach einer Besserung wieder schlimmer wird.
+T ich habe fieber
+? \bfieber\b
+= Viel trinken, leicht zudecken, ausruhen. Ab 39 °C oder nach 3 Tagen zum Arzt; sofort bei steifem Nacken, Verwirrtheit, Hautflecken oder Atemnot. Babys unter 3 Monaten mit 38 °C müssen gleich untersucht werden.
+T ich habe kopfschmerzen
+? \b(?:kopfschmerz\w*|kopfweh|migraene)\b
+= Trink Wasser, ruh dich im Dunkeln aus und lass den Bildschirm. Ruf die 112, wenn es plötzlich der schlimmste Kopfschmerz deines Lebens ist oder Fieber mit steifem Nacken, Lähmung oder Sprachstörungen dazukommen.
+T ich habe bauchschmerzen
+? \b(?:bauchschmerz\w*|bauchweh|magenschmerz\w*)\b
+= Ausruhen, schluckweise trinken, leicht essen. In die Notaufnahme bei sehr starken Schmerzen, Schmerzen rechts unten, hartem Bauch, Blut oder in der Schwangerschaft.
+T ich habe durchfall
+? \bdurchfall\b
+= Am wichtigsten ist Flüssigkeit: Elektrolytlösung aus der Apotheke in kleinen Schlucken. Reis, Banane, Zwieback. Zum Arzt bei Blut, hohem Fieber, nach 2 bis 3 Tagen oder bei kleinen Kindern und alten Menschen.
+T ich kann nicht schlafen
+? \b(?:kann nicht (?:ein)?schlafen|schlaflos\w*|schlafstoerung\w*|besser schlafen)\b
+= Steh immer zur gleichen Zeit auf, nachmittags kein Kaffee mehr und die letzte Stunde kein Bildschirm. Nach 20 Minuten wach liegen lieber aufstehen und etwas Ruhiges tun. Dauert es länger als einen Monat, sprich mit einem Arzt.
+T ich habe einen kater
+? \b(?:einen kater|verkatert)\b
+= Wasser, leichtes Essen und Ruhe; nur Zeit hilft wirklich. Kein Paracetamol nach Alkohol. Lässt sich jemand nicht wecken oder atmet sehr langsam, ruf die 112.
+T wie viele stunden schlaf
+? \bstunden\b & \b(?:schlaf|schlafen)\b
+= Erwachsene brauchen 7 bis 9 Stunden, Jugendliche 8 bis 10, Grundschulkinder 9 bis 12.
+T höchster berg der welt
+? \bhoechste\w* berg\b ! deutschland|oesterreich|schweiz
+= Der Mount Everest zwischen Nepal und China, 8849 Meter.
+T höchster berg deutschlands
+? \bhoechste\w* berg\b & \bdeutschlands?\b
+? \bzugspitze\b
+= Die Zugspitze, 2962 Meter.
+T längster fluss der welt
+? \blaengste\w* fluss\b
+= Meist wird der Nil genannt, etwa 6650 km. Manche Messungen sehen den Amazonas vorn, der mit Abstand am meisten Wasser führt.
+T größtes land der welt
+? \bgroesste\w* land\b
+= Russland mit etwa 17 Millionen Quadratkilometern.
+T kleinstes land der welt
+? \bkleinste\w* land\b
+= Die Vatikanstadt, kleiner als ein halber Quadratkilometer.
+T berliner mauer
+? \b(?:berliner mauer|mauerfall|mauer gefallen|mauer gebaut)\b
+= Sie wurde ab dem 13. August 1961 gebaut und fiel am 9. November 1989.
+T deutsche einheit
+? \b(?:wiedervereinigung|deutsche einheit)\b
+= Am 3. Oktober 1990 trat die DDR der Bundesrepublik bei.
+T wie viele bundesländer
+? \bbundeslaender\b
+= Deutschland hat 16 Bundesländer, Österreich 9, und die Schweiz hat 26 Kantone.
+T wer schrieb faust
+? \bfaust\b & \b(?:wer|goethe|geschrieben|schrieb)\b
+= Johann Wolfgang von Goethe. Der erste Teil erschien 1808, der zweite 1832 nach seinem Tod.
+T ludwig van beethoven
+? \bbeethoven\b
+= 1770 in Bonn getauft, 1827 in Wien gestorben. Er schrieb neun Sinfonien, die letzte, als er schon fast nichts mehr hörte.
+T warum ist der himmel blau
+? \bhimmel\b & \bblau\b
+= Luft streut blaues Licht viel stärker als rotes, deshalb kommt Blau aus allen Richtungen. Abends ist der Weg durch die Luft länger, das Blau geht verloren, und es wird rot.
+T lichtgeschwindigkeit
+? \b(?:lichtgeschwindigkeit|wie schnell ist (?:das )?licht)\b
+= 299 792 458 Meter pro Sekunde im Vakuum, also fast 300 000 km/s.
+T entfernung zum mond
+? \b(?:entfernung|weit|kilometer)\b & \bmond\b
+= Im Mittel etwa 384 400 km.
+T planeten im sonnensystem
+? \bplaneten\b
+= Acht, von der Sonne aus: Merkur, Venus, Erde, Mars, Jupiter, Saturn, Uranus und Neptun.
+T was ist fotosynthese
+? \b(?:f|ph)otosynthese\b
+= Pflanzen machen mit Licht aus Wasser und Kohlendioxid Zucker und geben dabei Sauerstoff ab.
+T satz des pythagoras
+? \bpythagoras\b
+= Im rechtwinkligen Dreieck ist das Quadrat der Hypotenuse die Summe der Quadrate der beiden Katheten: a² + b² = c². Zum Beispiel 3, 4 und 5.
+T fläche eines kreises
+? \b(?:kreisflaeche|flaeche\w*)\b & \b(?:kreis\w*)\b
+= π × Radius². Bei 3 cm Radius sind das etwa 28,27 cm².
+T das oder dass
+? \bdas\b & \bdass\b
+= Lässt es sich durch „dieses“ oder „welches“ ersetzen, schreibt man „das“, sonst „dass“: Ich weiß, dass das Buch, das hier liegt, dir gehört.
+T seit oder seid
+? \bseit\b & \bseid\b
+= „Seit“ meint die Zeit (seit gestern), „seid“ kommt von „sein“ (ihr seid).
+T handy ins wasser gefallen
+? \b(?:handy|smartphone|telefon)\b & \b(?:wasser|nass)\b
+= Ausschalten, nicht laden, Hülle und SIM-Karte raus, abtrocknen und 1 bis 2 Tage luftig trocknen lassen. Reis hilft kaum.
+T wlan geht nicht
+? \b(?:wlan|wifi|internet)\b & \b(?:geht nicht|funktioniert nicht|langsam|keine verbindung)\b
+= Router 30 Sekunden vom Strom trennen, wieder einschalten, ein anderes Gerät testen und näher herangehen. Geht nichts, ruf deinen Anbieter an.
+T sicheres passwort
+? \b(?:passwort|passwoerter|kennwort)\b
+= Lang und einmalig: Vier oder fünf zufällige Wörter sind gut. Nimm für jede Seite ein anderes, nutze einen Passwortmanager und schalte die Zwei-Faktor-Anmeldung ein.
+T was ist rust
+? \brust\b & \b(?:was ist|sprache|wofuer)\b
+= Eine schnelle Programmiersprache, die Speicherfehler schon beim Übersetzen verhindert, ohne Garbage Collector. Ich bin in Rust geschrieben.

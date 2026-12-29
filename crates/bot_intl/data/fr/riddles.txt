@@ -1,0 +1,11 @@
+# question | answer | what is right | why
+Plus j’ai de gardiens, moins je suis gardé. Qui suis-je ? | un secret | secrets? | Plus on est à le connaître, moins il est secret.
+J’ai des dents mais je ne mange pas. Qui suis-je ? | un peigne | peignes? | Ses dents ne servent qu’à coiffer.
+Plus je sèche, plus je suis mouillée. Qui suis-je ? | une serviette | serviettes? | En t’essuyant, elle se mouille.
+On me prend sans me toucher et on me garde en album. Qui suis-je ? | une photo | photos?|photographies? | On prend une photo sans rien toucher.
+J’ai des villes sans maisons, des rivières sans eau et des forêts sans arbres. Qui suis-je ? | une carte | cartes?|plans? | Tout y est seulement dessiné.
+Plus on en enlève, plus je suis grand. Qui suis-je ? | un trou | trous? | Quand on enlève de la terre, il grandit.
+Je monte et je descends sans jamais bouger. Qui suis-je ? | un escalier | escaliers? | Ce sont les gens qui bougent.
+Je commence la nuit et je finis le matin. Qui suis-je ? | la lettre N | (?:lettre )?n | « Nuit » commence par N et « matin » finit par N.
+J’ai un chapeau mais pas de tête, un pied mais pas de chaussure. Qui suis-je ? | un champignon | champignons? | Le champignon a un pied et un chapeau.
+Je parle toutes les langues sans jamais les avoir apprises. Qui suis-je ? | l’écho | echos? | Il répète tout ce qu’on lui dit.

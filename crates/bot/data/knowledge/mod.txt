@@ -1,0 +1,16 @@
+"domains"
+"bot.knowledge"
+"by_topic"
+"ANSWERS"
+()
+"_"
+"-"
+""
+"all"
+"STANDS_ASIDE"
+"GUARD_FOLDS"
+"ENTRIES"
+"guard"
+"id"
+("lookup", "units", "cooking_entries", "keeping_cooked", "crisis_replies", "home_craft", "quantity", "cooking_more", "bake_faults", "family_more", "cooking_tables")
+{"home": "home-and-diy", "travel": "geography-and-travel", "nature": "nature-and-weather", "garden": "garden-and-plants", "food": "food-and-drink", "food_and_drink": "food-and-drink", "maths": "maths-and-numbers", "school": "school-and-study", "language": "language-and-writing"}

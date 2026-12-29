@@ -1,0 +1,8 @@
+""
+" .!"
+"^(?:so|and|ok|okay|well|but)?\\s*(?:any|anything|got|get|is\\s+there|are\\s+there|whats?|what\\s+(?:is|are)|tell\\s+me|you\\s+got|have\\s+you\\s+got|more|the|some)?\\s*(?:in\\s+the\\s+|from\\s+the\\s+|on\\s+the\\s+|the\\s+)?(?:news|headlines?)(?:\\s+(?:about|on|of|regarding)\\s+.*|\\s+(?:today|tonight|this\\s+(?:morning|afternoon|evening)|at\\s+the\\s+moment|right\\s+now|please|then)\\b.*)?$"
+"\\b(?:news|headlines?)\\s+(?:is|are|was|were|has|have|had|gets?|got|makes?|made|keeps?|puts?|bothered|upsets?|worries)\\b"
+"\\b(?:no|some|good|bad|great|awful|sad|terrible|nice|exciting|brilliant|lovely|fantastic|amazing|grim|big)\\s+(?:news|headlines?)\\b"
+"\\b(?:i|we|my|our|his|her|their)\\b.*\\b(?:news|headlines?)\\b|\\b(?:news|headlines?)\\b.*\\b(?:my|our|his|her|their)\\b"
+"\\b(?:watched|watching|read|reading|heard|hear|told|saw|seen|made|missed|followed|caught)\\b"
+"\\b(?:19|20)\\d\\d\\b"

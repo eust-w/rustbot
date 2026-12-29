@@ -1,0 +1,59 @@
+"stem"
+"[^a-z]"
+""
+"user"
+"job"
+"facts_log"
+"key"
+"value"
+("", 0, "years")
+"?"
+"doing"
+"^(?:a|an|the)\\s+"
+"(?:doing\\s+)?(?:it|that|this|the\\s+job)"
+"count"
+"unit"
+("month", "mnth")
+"months"
+"years"
+"a"
+"an"
+"a few"
+"a couple of"
+"several"
+"many"
+"-"
+"aeiou"
+"an "
+"a "
+("{figure} months {at_it} - the first year is the hardest stretch of it.", "{figure} months {at_it}. That is still the part where everyone is finding their feet.", "{figure} months {at_it} - how are you finding it so far?")
+("{figure} months {at_it} - past the first year, then.", "{figure} months {at_it}. The first year is the one that tests everyone.", "{figure} months {at_it} - what has got easier?")
+("A year {at_it} - the first one is the hardest.", "A year in already. It gets easier from here, or at least more familiar.", "A year {at_it}. You've got past the bit where everyone feels useless.")
+("{figure} years {at_it} - that's a long stretch.", "{figure} years {at_it}. You must know it inside out by now.", "{figure} years {at_it} is more than most people stick at anything.", "{figure} years {at_it} - what keeps you at it?")
+"as "
+"she"
+"he"
+"other"
+"who"
+("", "")
+"Your "
+("{theirs} has been at it a while, then. That is not nothing.", "{theirs} has put the years in - no wonder it comes up.")
+("{theirs} has been {a_job} for {low} months - early days, then.", "{low} months in as {a_job} for {theirs_lower}. The first year is the hard one.", "{theirs} has been {a_job} for {low} months - how is it going?")
+"{theirs} has been {a_job} for {low} "
+" - that's a long stretch."
+"{figure} "
+" is a long time for {theirs_lower} to stay in one job."
+". That is a lot of years behind them."
+("years")
+"(?:(?:so|well|oh|and|actually|tbh|honestly|yeah|yes)\\s+,?\\s*)?"
+"listen\\s*,\\s*"
+"(?:for\\s+|about\\s+|nearly\\s+|over\\s+|almost\\s+)?(?P<count>\\d{1,2}|an?|one|a few|a couple of|several|many)\\s*(?P<unit>years?|yrs?|months?)\\b"
+"(?:\\s+(?:now|already|so far|in total|and counting|today|lol|haha|hah))?"
+"(?:i(?:'ve| have)?|ive)\\s+been\\s+(?P<doing>[a-z][a-z' ]{0,24}?)\\s+"
+"(?:been\\s+|doing\\s+it\\s+)(?P<doing>[a-z][a-z' ]{0,20}?)?\\s*"
+"\\b(?:minutes?|mins?|hours?|hrs?|days?|weeks?)\\b"
+"^(?P<stem>[a-z]{3,}?)(?:ing|in)$"
+("zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen")
+("", "", "twenty", "thirty", "forty", "fifty", "sixty", "seventy", "eighty", "ninety", "")
+"^(?:so\\s+)?(?P<who>she|he|they)(?:'s|s| has| have|'ve| have been|s been)?\\s+been\\s+(?P<doing>[a-z][a-z' ]{0,24}?)\\s*"
+"^(?:so\\s+)?(?P<who>she|he|they)(?:'s|s| has|'ve| have)?\\s+been\\s+(?P<doing>[a-z][a-z' ]{0,24}?)\\s+(?:(?:for|about|nearly|over|almost)\\s+)?(?P<count>\\d{1,2}|an?|one|a few|a couple of|several|many|years)\\s*(?P<unit>years?|yrs?|months?)?\\b(?:\\s+(?:now|already|so far|in total|and counting|lol|haha))?\\s*$"

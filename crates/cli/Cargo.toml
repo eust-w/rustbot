@@ -1,0 +1,33 @@
+[package]
+name = "rustbot"
+description = "RustBot: PyBot, a chatbot made of rules, in Rust. No weights, no training."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "rustbot"
+path = "src/main.rs"
+
+# The languages the bot speaks. A build needs at least one.
+[features]
+default = ["ar", "de", "en", "es", "fr", "ja", "ko", "ru", "zh"]
+ar = ["dep:bot_intl", "bot_intl/ar"]
+de = ["dep:bot_intl", "bot_intl/de"]
+en = ["dep:bot"]
+es = ["dep:bot_intl", "bot_intl/es"]
+fr = ["dep:bot_intl", "bot_intl/fr"]
+ja = ["dep:bot_ja"]
+ko = ["dep:bot_intl", "bot_intl/ko"]
+ru = ["dep:bot_intl", "bot_intl/ru"]
+zh = ["dep:bot_cn"]
+
+[dependencies]
+bot = { path = "../bot", optional = true }
+bot_cn = { path = "../bot_cn", optional = true }
+bot_intl = { path = "../bot_intl", optional = true, default-features = false }
+bot_ja = { path = "../bot_ja", optional = true }
+pyrt = { path = "../pyrt" }
+rules = { path = "../rules" }
+rustyline = { version = "15", default-features = false }
+mimalloc = { version = "0.1", default-features = false }

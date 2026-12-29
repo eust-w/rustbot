@@ -1,0 +1,11 @@
+"[,;:?.!]"
+("plain", "text", "clean")
+" "
+"’"
+"'"
+""
+"\\bwhat should (?:i|we) (?:tip\\b|spend (?:on)(?! it)\\b|budget for\\b|pay (?:for|a|an|my|the|him|her|them)\\b)"
+"\\bwhat (?:should|shall|do) (?:i|we) (?:spend|put) it (?:on|into|in)\\b"
+"\\b(?:present|gift|pressie)s?\\b[^?.!]{0,20}?\\bfor\\b"
+"\\b(?:thank(?:s| you)|refund|receipt|return(?:ed|ing)?|buying|bought|got|gave|given|giving|keeps)\\b"
+"\\bor\\b"

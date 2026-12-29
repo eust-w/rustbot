@@ -1,0 +1,45 @@
+" "
+""
+("\\b(\\d{1,3})\\s+(?:people|guests|kids|children|adults|persons|portions|slices|of us|head)\\b", "\\bfor\\s+(\\d{1,3})\\b", "\\b(?:feeds|feed|serves|serve)\\s+(\\d{1,3})\\b", "\\bparty\\s+of\\s+(\\d{1,3})\\b")
+",."
+"\\b"
+" cm"
+"cm"
+"\\b30\\s*x\\s*20\\s*cm\\b"
+"\\s*cm\\b"
+"clean"
+"traybake"
+" tin"
+()
+", "
+"feed"
+"feeds"
+"Double every weight and split it between the tins with the same heat and time."
+("needed", "necessary", "essential", "required", "have to", "can i skip", "skip the egg", "skip eggs", "do without")
+("yorkshire", "batter", "toad in the hole", "popover")
+("pancake", "pancakes", "crepe", "crepes", "drop scone")
+("meringue", "meringues", "pavlova")
+("cooking", "food-and-drink")
+(("20cm tin", "20cm tins", 8, 10), ("23cm tin", "23cm tins", 12, 14), ("25cm tin", "25cm tins", 18, 20), ("30 x 20cm traybake", "30 x 20cm traybakes", 15, 18))
+{"a dozen": 12, "dozen": 12, "ten": 10, "twelve": 12, "fifteen": 15, "sixteen": 16, "eighteen": 18, "twenty": 20, "twenty five": 25, "thirty": 30, "thirty five": 35, "forty": 40, "forty five": 45, "fifty": 50, "sixty": 60, "seventy": 70, "eighty": 80, "ninety": 90, "a hundred": 100, "hundred": 100}
+("minute", "minutes", "min", "mins", "hour", "hours", "cm", "g", "kg", "degrees", "second", "seconds", "percent")
+"Bake it the day before, wrap it well and fill it with buttercream on the day."
+"Size it by the tin: 20cm serves 8 to 10, 23cm 12 to 14, 25cm 18 to 20, and a 30 x 20cm traybake cut into squares feeds 15 to 18."
+"To double a recipe double every weight and split it between two tins with the same heat and time."
+"Buttercream or icing between the layers and on top is all a party cake needs: spread it warm, chill the cake first, and keep it plain or add a handful of fruit or sweets."
+"A two-layer chocolate or madeira sponge is the easy crowd-pleaser: bake it the day before, wrap it well and fill it with buttercream on the day. One 20cm tin serves 8 to 10 people generously."
+("how much cake", "size", "sized", "big", "bigger", "serve", "serving", "people", "guests", "crowd", "portions", "slices", "serves", "serve", "feeds", "feed", "heads")
+("cupcake", "cupcakes", "cup cake", "cup cakes", "fairy cake", "fairy cakes")
+"Twelve to a tray and two a head, so one 12-hole tray covers six people: bake them at 180C (160C fan) for 12 to 18 minutes and ice them on the day."
+("double", "doubling", "halve", "halving", "half the", "scale up", "scaling up", "bigger batch", "twice as much", "two batches")
+("ice", "icing", "iced", "decorate", "decorating", "decorated", "buttercream", "frost", "frosting", "fill it", "filling", "pipe", "piping", "writing on", "writing happy birthday")
+("", "one", "two", "three", "four", "five", "six")
+(("cake", "cakes", "cupcake", "cupcakes", "fairy cakes"), ("birthday", "party", "celebrate", "celebrating", "people", "guests", "crowd", "number", "scale", "scale up", "bigger", "double", "doubling", "halve", "how many", "serves", "serve", "feed", "serving", "slices", "portions"))
+("how long", "time", "temperature", "sink", "sank", "sunken", "stuck", "burn", "burnt", "nut", "nuts", "allergy", "gluten", "vegan", "egg", "eggs", "egg free", "eggless", "butter", "flour", "sugar", "cocoa", "vanilla", "what size tin", "which tin", "tin size", "how many tins", "clove", "cloves", "cinnamon", "nutmeg", "mixed spice", "allspice", "turmeric", "paprika", "cardamom", "saffron", "spice", "spices", "teaspoon", "tablespoon", "keep", "keeps", "last", "freeze", "fridge", "calorie", "calories", "kcal", "cals")
+"For batter, use four eggs to 200g plain flour and 300ml milk, with a pinch of salt, and rest it half an hour: the eggs are what make a Yorkshire rise, so don't cut them down. That fills a 12-hole tin."
+"Two eggs to 150g plain flour and 300ml milk makes about eight thin pancakes, enough for four people. More eggs make them richer and more likely to tear; they don't make more pancakes."
+"One egg white to 50g caster sugar, so a meringue nest for four takes two egg whites: whisk them to stiff peaks, then add the sugar a spoon at a time until it feels smooth between your fingers."
+"Weigh the eggs in their shells and use the same weight of soft butter, caster sugar and self-raising flour: three eggs fills a 20cm two-layer sandwich tin (about 175g of each), and four fills a 23cm one. The eggs are the measure, so there is no fixed count - a bigger bake starts by weighing more eggs."
+"Not for the mix: the egg binds a cake and helps it rise, and in most sponges 60g of yoghurt, half a mashed banana or a tablespoon of ground flax in three of water does the same job. Egg-free sponges are a little more crumbly and stale sooner, so eat them within a day or two, and don't expect a swap to work in a meringue or a genoise, which are made of egg."
+("instead", "instead of", "substitute", "substitutes", "substituting", "swap", "swaps", "swapping", "replace", "replaces", "replacing", "replacement", "without", "egg free", "egg-free", "eggless", "vegan", "flax", "flaxseed", "allergy", "allergic")
+(("cake", "cakes", "sponge", "sponge cake", "victoria sponge", "madeira", "birthday cake", "sandwich cake", "yorkshire pudding", "batter", "pancakes", "pancake", "meringue", "meringues", "cupcakes", "cupcake"), ("eggs", "egg", "how many eggs"))

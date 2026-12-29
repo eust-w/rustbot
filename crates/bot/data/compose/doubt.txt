@@ -1,0 +1,17 @@
+"turns"
+("", "")
+""
+"bot"
+"module"
+"[^a-z0-9 ]+"
+" "
+"\\s+"
+"user"
+"^(?:and |so |but |ok |okay |oh |right |hmm )*(?:(?:is|was|are|were|does|do|did) (?:that|this|it)(?: all)?(?: (?:really|actually|very|too|that|so))?(?: (?:bad|normal|serious|dangerous|ok|okay|fine|safe|good|alright|a lot|too much|too often|too many|enough|much of a problem|a problem|something to worry about|anything to worry about))|(?:should|do|ought) i (?:be )?(?:worried|worry|worrying|bothered)|am i (?:ok|okay|alright|all right|normal|right))(?: then| though| honestly| here)?$"
+"\\b(?:enough|a lot|too much|too many|too often)\\b"
+"(?:get (?:it|that|them|yourself) (?:checked|looked at|seen)|get (?:an|a) (?:appointment|referral)|see (?:a|your|the) (?:gp|doctor|nurse|dentist|optician|physio)|ring (?:999|911|112|111|your gp|the gp|the surgery)|call (?:999|911|112|111)|go to (?:a&e|the hospital|a walk-in|minor injuries)|book (?:an appointment|a gp)|photograph it|have it looked at)"
+"(?:^|[.!?]\\s+)(?:then |also |first )?"
+"\\b(?:gp|doctor|doctors|pharmacist|chemist|nurse|practice|surgery|dentist|optician|physio|physiotherapist|midwife|health visitor|consultant|vet|vets|111|a&e|hospital|walk-in|paramedic|ambulance)\\b"
+"\\b(?:said|says|say|told|tells|tell|advised|advises|wants|wanted|reckons|thinks|suggested|recommended|sent me|referred|booked|making me|making me go|insisted)\\b"
+("Yes - worth getting seen rather than waiting on.", "Yes, get it seen. Asking is not fussing.", "Yes - that is a call worth making, not an overreaction.")
+("safety", "urgent", "grief", "loss")

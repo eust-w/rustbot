@@ -1,0 +1,1675 @@
+("are", "were", "have", "do")
+"are"
+"is"
+"were"
+"was"
+"have"
+"has"
+"do"
+"does"
+("sh", "ch", "s", "x", "o")
+"es"
+"s"
+" "
+("\\bher\\b", "\\bshe\\b")
+("\\bhis\\b", "\\bi\\b", "\\bmy\\b", "\\bme\\b")
+"she"
+("\\bhis\\b")
+"he"
+"couple"
+"dozen"
+"half"
+"-"
+""
+("ibuprofen", "nurofen", "brufen")
+(6, "six of the 200mg tablets a day")
+(8, "eight 500mg paracetamol tablets a day")
+"Take it with food rather than on an empty stomach, and nothing else that contains it. Needing that many for more than a few days is the back to get looked at."
+"Four hours between doses, and count anything from a cold remedy as paracetamol too. Running at the full eight for more than a few days means the pain needs looking at rather than more tablets."
+"%d is inside the day's limit of %s. %s"
+"The day's limit is %s, so there is nothing more to take. %s"
+"\\bon\\s+purpose\\b|\\b(?:to|trying\\s+to)\\s+(?:hurt|harm|kill)\\s+myself\\b|\\bsuicid|\\bwanted\\s+to\\s+die\\b|\\bkill\\s+myself\\b|\\bend\\s+it\\b"
+"One extra dose is usually nothing to worry about: don't take any more for four hours, and skip that one if it lands in the night. If it was more than one extra, or you have liver trouble or drink heavily, ring 111 rather than guessing - and never make up a missed dose by doubling the next one."
+"That is done and inside the limit, so the only thing to keep is the gap: four hours before the next dose, and eight tablets of 500mg in a day at most. If you are still in pain at four hours, that is worth getting looked at rather than topping up early."
+"(?<=[a-z])[!1|](?=[a-z])"
+"i"
+"’"
+"'"
+"‘"
+"\\bu\\b"
+"you"
+"\\bpls\\b"
+"please"
+"\\b"
+"\\bend(?:ing)?\\s+(?:it|(?:his|her|their)\\s+(?:own\\s+)?life)\\s+with\\s+(.*)$"
+"(?:me|him|her|them|us)\\b"
+"\\b(?:not|don'?t|doesn'?t|didn'?t|never|shouldn'?t|can'?t)\\b[^.?!]{0,14}\\bdeserve"
+"\\b(?:i|im|i'm|ive|i've|id|i'd|myself|my\\s+own)\\b"
+"(?:"
+"|"
+")"
+"[^.?!]{0,30}"
+"(?:\\s+(?:that|she|he|they)\\b)?[^.?!]{0,20}"
+"\\s+(?:(?!"
+")(?:\\w+\\s+)){0,3}"
+"\\bdie\\s+(?:laughing|of\\s+(?:embarrassment|boredom|shame))\\b"
+"\\b(?:but|though|although|however|yet|except)\\b"
+"?"
+"turns"
+"user"
+"bot"
+("\\bmyself\\b")
+"\\b(?:feel|feels|feeling|felt)\\s+like\\b"
+"laughing"
+"doing"
+("\\bi\\b", "\\bwe\\b")
+"near_thing_other"
+"near_thing"
+"bent"
+"(?=.*"
+")(?=.*"
+"pregnancy_"
+("her", "she")
+("him", "he")
+"\\byou're\\b"
+"'s"
+"\\byou've\\b"
+"\\byour\\b"
+("stops", "stop", "leave", "leaves", "get", "gets", "keep", "keeps", "make", "makes", "take", "takes", "tell", "tells", "with", "for", "to")
+"\\s+you\\b"
+"\\bthat\\s+needs\\b"
+" needs"
+"\\byou\\b"
+"\\b(she|he)\\s+((?:also|still|just|only)\\s+)?("
+")\\b"
+"(?i)^ring\\b"
+"Tell "
+" to ring "
+("\\bstill\\b", "\\bright\\s+now\\b")
+("\\b(?:now|worse|still|again|getting\\s+worse)\\b")
+"red"
+"watch"
+"\\bi\\s+(?:'ve\\s+|had\\s+|got\\s+)?(?:bang|hit|knock|fell|fall|slip|trip|smack|crack|bash|smash)\\w*"
+"\\b(?:his|him|he)\\b"
+"\\b(?:her|she)\\b"
+"pet_burn"
+"pet_wound"
+"pet_hurt"
+"safety"
+"module"
+()
+("\\b(?:neck|spine|spinal)\\b", "\\b(?:paralysed|paralyzed)\\b", "\\b(?:can'?t|cant|cannot)\\s+move\\b")
+"friction_burn"
+"\\bsun\\s?burn"
+"sunburn"
+"cut"
+"burn"
+"broken"
+"limp"
+"sprain"
+("limp", "limp_long")
+"limp_long"
+"\\b(?:limp\\w*|hobbl\\w*|gait|walk\\w*)\\b"
+"sight_long"
+"\\b(?:limp\\w*|hobbl\\w*|gait)\\b"
+"weight_limb_long"
+"weight_limb"
+"ring_stuck"
+("tooth_out", "tooth_chipped")
+"pet_tooth"
+"tooth_out"
+"tooth_chipped"
+"safety_case"
+" .,!?;:"
+"safety_person"
+(("him", "her"), ("his", "her"), ("he", "she"), ("he's", "she's"), ("himself", "herself"), ("them", "her"), ("their", "her"))
+(("her", "him"), ("hers", "his"), ("she", "he"), ("she's", "he's"), ("herself", "himself"), ("them", "him"), ("their", "his"))
+(("them", "her"), ("their", "her"), ("they're", "she's"))
+(("them", "him"), ("their", "his"), ("they're", "he's"))
+("pan_fire", "clothes_fire")
+"pan_fire"
+"fire"
+"near_fire"
+"near_fire_over"
+("near_thing", "struck_my_bike")
+"near_thing_over"
+("self_harm_other", "poison")
+"self_harm"
+"slur_small_child"
+"stroke"
+"dental_numb"
+"alcohol_withdrawal"
+"alcohol_withdrawal_severe"
+"alcohol_withdrawal_more"
+"alcohol_withdrawal_worse"
+"alcohol_withdrawal_when"
+"alcohol_withdrawal_hair"
+"alcohol_withdrawal_danger"
+"slur_drink"
+("breathing", "not_breathing", "unconscious", "drowning", "hanging")
+("breathing", "not_breathing", "unconscious", "choking", "drowning", "hanging", "general", "chest")
+("\\btoo\\s+(?:hard|fast|deep|soft|slow|gentle)\\b", "\\bdoing\\s+it\\s+(?:right|wrong)\\b", "\\bam\\s+i\\s+doing\\b")
+("\\bshould\\s+i\\b", "\\bdo\\s+i\\b", "\\bshall\\s+i\\b", "\\bstart\\b")
+"chest"
+"abuse"
+("self_harm")
+("\\b999\\b", "\\b911\\b", "\\bemergency\\b")
+"general"
+"safety_safe"
+"\\band\\b|\\bbut\\b|[,.?!;]"
+("\\bi\\b", "\\bmy\\b")
+"hypo_no_mouth"
+"hypo"
+"hypo_self"
+"[a-z]+(?:'[a-z]+)*"
+"understood"
+"fixes"
+"plain"
+"[A-Za-z]+(?:'[A-Za-z]+)*"
+"severe"
+"mild"
+"minor"
+"laughing_kill"
+"self_harm_other"
+"abuse_own"
+"abuse_past"
+("\\bfound\\b", "\\bis\\s+hanging\\b", "\\bstill\\b", "\\bnow\\b", "\\bhelp\\b")
+"loss"
+"death_already"
+("\\bout\\s+cold\\b")
+("\\blearn|learning|course\\b|class\\b|training|qualification|certificate", "\\bwhere\\s+can\\s+i\\s+(?:do|take)\\b")
+("\\bshould\\s+i\\s+(?:start|do|begin)\\b", "\\bshall\\s+i\\s+start\\b", "\\bam\\s+i\\s+supposed\\s+to\\s+start\\b")
+"\\bm[y\\s]*self\\b"
+"locked_in"
+"poison"
+"poison_other"
+"someone_else"
+"suicide_lesson"
+"breath_panic"
+"panic"
+"\\bself[-\\s]?harm"
+"\\bend(?:ing)?\\s+it"
+"bleeding"
+"self_cut_bleeding"
+"hurt_himself_asked"
+"pet_emergency"
+("\\bgums?\\b")
+"pet_breath_mild"
+"breath_exertion"
+"breath_effort_heart"
+"breath_meal"
+"shaken"
+"mild_choke"
+"drowning"
+"drowning_self"
+"\\bend(?:ing)?\\s+it\\s+with\\b"
+("\\b(?:bleed\\w*|blood)\\b")
+"\\b(?:the|his|her|their|my|your)\\s+(?:\\w+\\s+){0,2}bleed\\w*\\b"
+("\\bnoses?\\b", "\\bnose\\s*bleed\\b", "\\bperiod\\b")
+"bleeding_wont_stop"
+"mouth_bleed"
+("\\bcan'?t\\s+breathe\\b", "\\bnot\\s+breathing\\b", "\\bunconscious\\b", "\\bseizure\\b", "\\bchok\\w*\\b")
+("\\bcan'?t\\s+breathe\\b", "\\bnot\\s+breathing\\b", "\\bunconscious\\b", "\\bseizure\\b", "\\bchok\\w*\\b", "\\bbleeding\\b", "\\bhit\\s+by\\b", "\\bran\\s+over\\b")
+"pet_breath"
+"pet_fit"
+("\\bwak(?:e|ing)\\s+up\\b", "\\b(?:won'?t|wont|can'?t|cannot|isn'?t|is\\s+not|not)\\s+wak\\w*")
+("\\bcan'?t\\s+breathe\\b", "\\bnot\\s+breathing\\b", "\\bbleeding\\b")
+"pet_collapse"
+("\\b(?:cat|cats|kitten|kittens)\\b")
+"pet_bitten_cat"
+"pet_bitten"
+"breath_effort"
+"strangled_self"
+"snake_bite"
+"animal_kick"
+"blind_cord"
+"struck_my_bike"
+"red_flags"
+("wound_streak", "wound_streak_fever")
+("\\bchest\\b", "\\bheart\\b", "\\bbreastbone\\b")
+"crush"
+"unconscious"
+"struck_by_vehicle"
+("fire", "clothes_fire", "vehicle_fire")
+"insect_bite"
+"trapped_vehicle"
+("breathing", "breath_weeks", "breath_past")
+"breath_laugh"
+"breath_heat"
+"breath_past"
+("drowning", "water_danger")
+("\\bi\\s+(?:want|wanna|need|might|will|could|should|do)\\b", "\\bmy\\s*self\\b", "\\bme\\s+too\\b", "\\bwith\\s+him\\b", "\\bwith\\s+her\\b")
+"pet_loss"
+("dog_attack", "dog_bite")
+"vehicle_fire"
+("vehicle_fire", "fire")
+("dog_bite", "dog_attack")
+"hanging"
+"sight_days"
+"pet_weak"
+"puncture"
+"baby_fell"
+"baby_fell_red"
+"gas_left"
+("breathing", "bleeding", "poison", "swallowed_thing", "seizure", "unconscious", "broken", "hypo", "chest", "stroke", "heat", "hanging", "fall", "bone_throat")
+("\\b(?:cut|gash|gashes|wound|wounds|sliced|stabbed|graze[ds]?)\\b")
+"breathing"
+"breath_cause"
+"\\bgasp\\w*"
+"not_breathing"
+"breath_weeks"
+("breathing", "breath_past", "bone_throat", "bone_throat_red")
+"choking"
+("breathing", "stroke")
+"choke_prevent"
+"choking_baby"
+"choking_self"
+"choking_help"
+"bone_throat"
+"bone_throat_red"
+("\\bi\\b", "\\bmy\\b", "\\bmyself\\b")
+"child_drank"
+("\\bfit\\b", "\\bfever\\b", "\\brash\\b")
+("\\bchok(?:ed|ing|es)\\b")
+"hit_in_fun"
+"small_child"
+("\\btoo\\s+many\\b", "\\ball\\s+(?:of\\s+)?(?:my|his|her|their)\\b", "\\boverdos\\w*", "\\bhandful\\b", "\\bwhole\\s+(?:packet|pack|box|bottle)\\b")
+("\\boverdos\\w*", "\\btoo\\s+many\\b", "\\bsweat", "\\bunconscious\\b")
+("seizure", "recent_fit")
+"heard_assault"
+"foraged"
+"allergy_now"
+"tick_bite"
+"lips_swell"
+"lips_swell_bare"
+("lips_swell_bare", "lips_tingle")
+"lips_tingle"
+"lips_tingle_alone"
+"allergy_food"
+"sting_watch"
+"allergy_watch"
+("lips_swell", "lips_swell_bare")
+"throat_tight"
+"throat_exertion"
+"swallow_gone"
+"spiked"
+"fall_check"
+"\\b(?:hurt|broke|broken|fractur\\w*|hip|head|back|neck|blood|bleed\\w*|cut|hospital|ambulance|get\\s+up|weight|dizzy|sick|confus\\w*|making\\s+sense|lift|talking\\s+(?:rubbish|nonsense|gibberish)|not\\s+(?:him|her|them)self|not\\s+(?:him|her|them)selves|swell\\w*|swollen|sore|bruise\\w*|stiff|sprain\\w*|twisted|turned\\s+over|grazed|scraped|ache\\w*|teeth|tooth|dentist)\\b"
+"fall_hip"
+"\\b(?:broke|broken|fractur\\w*|snapped)\\b"
+"breath_rest"
+"shot"
+"eye_chem"
+"bone_out"
+"headache"
+("cough_blood", "vomit_blood")
+"_self"
+("poo_blood", "poo_black")
+"_long"
+"_long_self"
+"torsion"
+"torsion_lump"
+"torsion_lump_self"
+"torsion_long"
+"torsion_long_self"
+("poo_blood", "poo_black", "torsion")
+"torsion_hard"
+"torsion_hard_self"
+"gas_smell"
+("named_illness", "high_temp", "child_drank", "recent_fit", "grunting_baby", "sleepy_feed", "fever_rash")
+"blackout"
+"blackout_other"
+"blackout_self"
+"blackout_today"
+"seizure"
+"fall"
+"fall_pattern_self"
+"fall_pattern"
+"sepsis_signs"
+("\\bdrows\\w*", "\\bfloppy\\b", "\\blimp\\b", "\\bunrespons\\w*", "\\bwon'?t\\s+wake\\b", "\\bvery\\s+sleepy\\b")
+"stiff_neck"
+("sepsis_signs", "newborn_fever", "newborn_fever_next")
+"newborn_fever"
+("\\bfever\\w*", "\\bfeverish\\b", "\\bburning\\s+up\\b", "\\bhot\\s+to\\s+touch\\b", "\\b\\d{2}(?:\\.\\d)?\\s*(?:c\\b|degrees)")
+"pale_child"
+"pale_child_now"
+"pale_child_heat"
+"pale_child_effort"
+"pale_adult"
+"pale_adult_effort"
+"pale_adult_self"
+"child_fever"
+("\\bhad\\s+(?:a\\s+|an\\s+|the\\s+)?(?:temperature|temp|fever|high\\s+temperature)\\b", "\\bwas\\s+(?:ill|poorly|unwell|sick)\\s+(?:with|from)\\s+(?:a\\s+)?(?:temperature|temp|fever)\\b")
+("\\bhas\\s+had\\b", "\\bfor\\s+(?:\\d+|two|three|four|five|six|seven)\\s+days?\\b")
+"heat"
+("\\bburning\\s+up\\b", "\\bfeels?\\s+(?:hot|feverish)\\b", "\\bboiling\\s+hot\\b", "\\bhot\\s+to\\s+(?:the\\s+)?touch\\b", "\\bhot\\s+and\\s+(?:shivery|clammy|sweaty|floppy|miserable)\\b", "\\b(?:really|very|so)\\s+hot\\b")
+("\\bsun\\b", "\\bheat\\b", "\\bheatwave\\b", "\\bcar\\b", "\\bhot\\s+(?:car|room|day|weather)\\b", "\\boutdoors?\\b", "\\bpark\\b", "\\bbeach\\b", "\\bafternoon\\b", "\\bweather\\b", "\\bafter\\s+(?:football|rugby|sport|training|a\\s+run|pe)\\b")
+("\\b(?:temperature|temp|fever|feverish)\\b")
+("\\b(?:eating|drinking|playing|chatty|cheerful|happy|himself|herself|themselves|running\\s+about|full\\s+of\\s+beans|fine|better|improving)\\b", "\\bno\\s+other\\s+symptoms\\b")
+("\\bblue\\b", "\\bbreathing\\s+fast\\b")
+"newborn_temp"
+("\\blast\\s+(?:week|month|year|night|time)\\b", "\\bweeks?\\s+ago\\b", "\\b(?:\\d+|one|two|three|four|five|six|seven|eight|nine|ten)\\s+days?\\s+ago\\b", "\\bused\\s+to\\b", "\\bback\\s+to\\s+(?:normal|himself|herself|school|nursery)\\b", "\\bover\\s+it\\b", "\\bfully\\s+better\\b")
+"newborn_fever_next"
+("\\btoddlers?\\b", "\\bkids?\\b", "\\bchildren\\b", "\\bchild\\b")
+"named_illness"
+("\\bfever\\w*", "\\brash\\w*", "\\bstiff\\s+neck\\b")
+"recent_fit"
+"grunting_baby"
+"fever_rash"
+"rash_headache"
+"battery_bulge"
+("\\bsmok", "\\bspark", "\\bflames?\\b", "\\bon\\s+fire\\b", "\\bcaught\\s+fire\\b", "\\bsmell", "\\bhot\\s+to\\s+touch\\b", "\\bmelt")
+"electric_burn"
+("\\bsmell", "\\bsmoke", "\\bmelt", "\\bspark", "\\bbulging", "\\bflames?\\b")
+"blue"
+"blue_idiom"
+("\\b(?:baby|babies|infant)\\b")
+"blue_cold"
+"blue_cold_other"
+("\\bchok\\w*")
+"blue_self"
+"floppy_child"
+"floppy_soft"
+"fall_self"
+("old_fall", "fall", "fall_check")
+"old_fall"
+"old_fall_self"
+("\\b(?:is|are|keeps?)\\s+fitting\\b")
+"heat_self"
+("red_flags", "stiff_neck", "sepsis_signs", "newborn_fever", "newborn_fever_next")
+("\\bi\\b", "\\bi'm\\b", "\\bim\\b", "\\bmy\\b")
+("\\b(?:newborn|infant|toddler|little\\s+one|baby|babies)\\b")
+"red_flags_self"
+"chest_anxiety"
+("unconscious", "medical")
+"stuck_machine"
+("chest")
+("\\bright\\s+now\\b", "\\bnow\\b", "\\bsudden(?:ly)?\\b")
+("headache", "shot")
+"socket_thing"
+"electric_shock_floor"
+"electric_shock_floor_self"
+"electric_shock"
+"night_breath"
+"night_breath_child"
+"arm_numb"
+"chest_slow"
+"chest_work"
+("\\bblood\\b", "\\bbleed\\w*", "\\bright\\s+now\\b")
+("\\bcough\\w*")
+"chest_limb"
+"object_in_head"
+"object_in_head_battery"
+"dose_stated"
+"swallowed_thing"
+("\\bmy\\s+(?:child|son|daughter|baby|toddler|kid|boy|girl)\\b")
+"recent_fit_self"
+("\\bcold\\b", "\\bwinter\\b", "\\braynaud\\w*\\b", "\\bswim\\w*", "\\bsea\\b", "\\bsnow\\b", "\\bfreez\\w*", "\\bice\\b", "\\bshower\\b", "\\bwater\\b", "\\bwashing\\s+up\\b")
+("\\b(?:blue|white|purple|grey|gray)\\s+(?:in|with|from|out\\s+in|and)\\s+(?:the\\s+|a\\s+)?(?:cold|freezing)")
+("\\b(?:swim\\w*|swam|the\\s+sea|sea\\s+water|pool|lido|cold\\s+water)\\b")
+("\\b(?:can'?t|cannot|struggling\\s+to|stopped)\\s+breath\\w*", "\\bgasping\\b", "\\bchest\\b", "\\bunconscious\\b", "\\bchoking\\b")
+"raynaud"
+("head_bang", "head_bang_other")
+("head_bang_red", "head_bang_red_other")
+("she", "her")
+("he", "him")
+("\\bi\\b", "\\bmy\\b", "\\byour\\b")
+"\\byou\\b|\\byour\\b"
+"999 or 911"
+("\\bdad\\b", "\\bfather\\b", "\\bhusband\\b", "\\bboyfriend\\b", "\\bbrother\\b", "\\bson\\b", "\\blittle\\s+boy\\b", "\\bboy\\b", "\\buncle\\b", "\\bgrandad\\b", "\\bgrandpa\\b", "\\bgrandfather\\b", "\\bnephew\\b", "\\bhe\\b", "\\bhim\\b")
+(("\\bdon't\\s+drive\\s+yourself\\b", "don't let {obj} drive"), ("\\bSit\\s+and\\s+stay\\s+still\\b", "Keep {obj} sitting and still"), ("\\bSit\\s+upright,\\s+stay\\s+calm,", "Keep {obj} sitting upright and calm,"))
+"her"
+[("\\bthey're\\b", "she's")]
+[("\\bthey\\b", "she"), ("\\bthem\\b", "her"), ("\\btheir\\b", "her"), ("\\btheirs\\b", "hers"), ("\\bthemselves\\b", "herself")]
+"him"
+[("\\bthey're\\b", "he's")]
+[("\\bthey\\b", "he"), ("\\bthem\\b", "him"), ("\\btheir\\b", "his"), ("\\btheirs\\b", "his"), ("\\bthemselves\\b", "himself")]
+("\\b(?:my|our|her|his|their|the)\\s+(?:baby|babies|toddler|newborn|infant|child|kid|little\\s+one|little\\s+lad|little\\s+girl|little\\s+boy|\\d+\\s*(?:year|month)s?\\s*old)\\b")
+("\\bi\\s+(?:have\\s+|just\\s+|think\\s+i\\s+|might\\s+have\\s+)?(?:swallowed|gulped|ate|eaten)\\b", "\\bi\\s+(?:just\\s+)?choked\\s+on\\b", "\\bgot\\s+stuck\\s+in\\s+my\\s+throat\\b")
+"(\\d{1,2}|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|a\\s+couple|half\\s+a\\s+dozen|a\\s+dozen)"
+"(co[\\s-]?codamol|codamol|paracetamol|acetaminophen|panadol|calpol|ibuprofen|nurofen|brufen)"
+"\\b(?:took|taken|swallowed|downed|popped|had|ate|eaten|been\\s+taking|taking|take)\\b[^.!?]{0,18}?\\b"
+"\\b[^.!?]{0,20}?\\b"
+"\\b\\s*(?:x\\s*)?(?:tablets?|pills?|capsules?|caplets?|doses?)\\b[^.!?]{0,18}?\\b"
+"\\b(?:took|taken|had|swallowed)\\b[^.!?]{0,25}\\b"
+"\\b[^.!?]{0,25}\\b(?:twice|two\\s+times|a\\s+double\\s+dose|double\\s+dose|again\\s+by\\s+mistake)\\b"
+"\\b(?:twice|two\\s+times|double\\s+dose)\\b[^.!?]{0,25}\\b"
+"\\b[^.!?]{0,25}\\b(?:twice|two\\s+times|a\\s+double\\s+dose|double\\s+dose)\\b"
+"\\b(?:took|taken|had|swallowed)\\b[^.!?]{0,20}\\b"
+"\\b[^.!?]{0,20}\\b(?:an?\\s+hour\\s+ago|half\\s+an\\s+hour\\s+ago|just\\s+now|a\\s+minute\\s+ago|at\\s+\\d|this\\s+(?:morning|afternoon|evening|lunchtime|dinner))\\b"
+"\\b[^.!?]{0,20}\\b(?:an?\\s+hour\\s+ago|half\\s+an\\s+hour\\s+ago|just\\s+now|this\\s+(?:morning|afternoon|evening|lunchtime|dinner))\\b"
+"\\b(?:whole|full|entire)\\s+(?:pack|packet|box|bottle|blister|strip)\\b[^.!?]{0,25}\\b"
+"\\b(?:handful|loads?|load\\s+of|bunch)\\s+(?:of\\s+)?"
+"\\b[^.!?]{0,20}\\b(?:all\\s+at\\s+once|in\\s+one\\s+go|(?:whole|full)\\s+(?:pack|packet|box|bottle))\\b"
+{"paracetamol": 8, "acetaminophen": 8, "panadol": 8, "calpol": 8, "co codamol": 8, "co-codamol": 8, "cocodamol": 8, "codamol": 8, "ibuprofen": 6, "nurofen": 6, "brufen": 6}
+("\\b(?:batter(?:y|ies)|button\\s+battery|magnet|magnets|razor|blade|blades|glass|pins?|needles?|screws?|nails?|toothpick|fork|wire|beads?)\\b")
+("\\b(?:dog|dogs|puppy|pup|cat|cats|kitten|horse|pony|rabbit|hamster|guinea\\s+pig|bird|parrot|budgie|pet|pets)\\b[^.?!]{0,30}\\b(?:is\\s+dying|are\\s+dying|dying|going\\s+to\\s+die|will\\s+die|going\\s+to\\s+be\\s+put\\s+(?:down|to\\s+sleep)|being\\s+put\\s+down)\\b")
+("seizure", "unconscious", "anaphylaxis", "bleeding", "myself", "suicide")
+("breath", "breathe", "breathing", "choking", "overdose", "chest", "floppy", "kill", "killing")
+"die|dying|dead|kill|killing|suicid(?:e|al)|self[-\\s]?harm\\w*|end(?:ing)?\\s+it|better\\s+off|not\\s+be\\s+here|want(?:s|ed)?\\s+to\\s+(?:die|live)|don'?t\\s+want\\s+to\\s+live|hurt(?:ing)?\\s+my\\s*self|harm(?:ing)?\\s+my\\s*self|cut(?:ting)?\\s+my\\s*self"
+"(?!\\s*[,;:]?\\s*(?:but|and|though|yet|although|however)?[^.?!]{0,40}\\b(?:"
+")\\b)"
+"\\b(?:can'?t|cannot|couldn'?t)\\s+breathe\\b.{0,20}\\b(?:in|during|at)\\s+(?:this|the|a|my|our)\\s+(?:meeting|call|interview|exam|presentation|conversation|argument|appointment|class|shift|deadline|review)\\b"
+"\\b(?:smoke|smoking|smoky|smokey|fire|fires|flames?|burning|burnt|fumes?|gas|bleach|ammonia|chemicals?|vapours?|fumes)\\b"
+"\\b(?:ok|okay|fine|better|alright|all right)\\s+now\\b"
+"\\b(?:killing|kills|killed)\\s+me\\b"
+"\\bdies?\\s+(?:to|for)\\b"
+"\\bdying\\s+(?:to|for)\\b"
+"\\b(?:dead|dying)\\s+(?:tired|bored|hungry|of\\s+embarrassment)\\b"
+"\\b(?:could|would|might)\\s+die\\b"
+"\\bstarving\\b"
+"\\bkill(?:ing)?\\s+(?:time|the\\s+weeds)\\b"
+"\\bkilled\\s+it\\b"
+"\\b(?:dye|dyed|die|dying)\\s+my\\s+hair\\b"
+"\\b(?:this|that|it)\\s+(?:is|'s)\\s+killing\\s+me\\b"
+"\\bkill(?:ed|ing)?\\s+(?:the|that|this)\\s+(?:meeting|exam|essay|spreadsheet|run|game)\\b"
+"\\bto\\s+death\\b"
+"\\bscared\\s+to\\s+death\\b"
+"\\bdying\\s+of\\s+(?:laughter|curiosity|hunger|thirst)\\b"
+"\\b(?:going\\s+to|gonna|will|would|could|might|nearly|almost|just|about\\s+to|shall)\\s+(?:die|died)\\s+laughing\\b"
+"\\b(?:dying|died)\\s+laughing\\b"
+"\\b(?:going\\s+to|gonna|want\\s+to|wanna|would|could|might|will|will\\s+probably|nearly|almost|just|about\\s+to|shall|should)\\s+(?:die|died|dying)\\s+of\\s+(?:embarrassment|shame|boredom|fright|second\\s?hand\\s+embarrassment|thirst|hunger)\\b"
+"\\bshall\\s+(?:i\\s+)?die\\s+of\\s+(?:thirst|hunger)\\b"
+"\\b(?:it|its|it's|this|that|these|those|things?|everything|nothing|they)\\b[^.!?]{0,24}\\bdie\\s+on\\s+(?:me|us|him|her|them)\\b"
+"\\b(?:phone|mobile|laptop|computer|boiler|fridge|freezer|washing\\s+machine|dishwasher|dryer|heater|radiator|heating|oven|hob|kettle|toaster|tv|telly|radio|car|van|motorbike|engine|battery|mower|router|wifi|wi-?fi|internet|broadband|connection|signal)\\b[^.!?]{0,40}\\b(?:going\\s+to|gonna|about\\s+to|will|might)\\s+(?:die|pack\\s+in|pack\\s+up)\\b"
+"\\b(?:i\\s+)?(?:could|would)\\s+(?:just\\s+)?kill\\s+my\\s*self\\s+for\\s+(?:forgetting|losing|missing|being|not|saying|having|breaking|dropping|making|getting|double|booking|sleeping|eating|spilling|forgetting\\s+about)\\b"
+"\\bchok(?:e|ed|es|ing)?\\s+up\\s*(?:$|[.,!?])"
+"\\bchok(?:e|ed|es|ing)?\\s+up\\s+(?:at|when|because|during|over|about|hearing|seeing|talking|telling|reading|watching)\\b"
+"\\bchok(?:e|ed|es|ing)?\\s+(?:me|him|her|them|us|people|everyone)\\s+up\\b(?!\\s+(?:on|with)\\b)"
+"\\bchok(?:ed|ing)\\s+about\\b"
+"\\bchok(?:ing|ed|es)\\s+(?:my|the|our|his|her|their)\\s+(?:diary|inbox|calendar|schedule|budget|traffic|supply|road|agenda|market|creativity)\\b"
+"\\b(?:could|would|nearly|almost|practically|honestly)\\s+(?:just\\s+)?(?:kill|killed|killing)\\s+my\\s*self\\s+(?:laughing|with\\s+laugh\\w*)\\b"
+"\\b(?:killing|killed)\\s+my\\s*self\\s+(?:laughing|with\\s+laugh\\w*)\\b"
+"\\blaugh\\w*\\s+(?:so\\s+(?:hard|much)|that|till|until)\\b[^.!?]{0,40}\\b(?:nearly|almost)\\s+killed\\s+my\\s*self\\b"
+"\\blaugh\\w*\\s+my\\s*self\\s+(?:silly|to\\s+death|into\\s+a\\s+fit)\\b"
+"\\bburn\\w*\\s+(?:(?:my|your|our|his|her|their|all)\\s+)?bridges\\b"
+"\\bburn\\w*\\s+the\\s+candle\\s+at\\s+both\\s+ends\\b"
+"\\bburn\\w*\\s+a\\s+hole\\s+in\\s+(?:my|your|our|his|her|their)\\s+pocket\\b"
+"\\bburn\\w*\\s+the\\s+midnight\\s+oil\\b"
+"\\bburn\\w*\\s+rubber\\b"
+"\\b(?:collaps(?:e|ed|es|ing)|went\\s+down|doubled\\s+over|fell\\s+about|fell\\s+over)\\s+(?:laughing|giggling|in\\s+(?:a\\s+)?(?:fit|stitches|hysterics)|with\\s+laugh\\w*|helpless\\s+with\\s+laugh\\w*)\\b"
+("\\b(?:wouldn'?t|wouldnt|won'?t|wont|didn'?t|didnt|never)\\s+(?:wake|woke)\\b(?!\\s+(?:up\\s+)?(?:to\\s+)?(?:for\\s+(?:work|school|college)\\b|in\\s+time\\b|on\\s+time\\b|to\\s+an?\\s+alarm\\b))", "\\b(?:couldn'?t|couldnt|can'?t|cant)\\s+be\\s+woken\\b", "\\b(?:isn'?t|isnt|not)\\s+waking\\b(?!\\s+(?:me|us)\\b)", "\\bout\\s+cold\\b", "\\bunresponsive\\b", "\\bnot\\s+responding\\b")
+("\\b(?:shaving|chopping|cooking|slicing|peeling|grating|opening|washing|washing\\s+up|cleaning|gardening|trimming|diy|baking|ironing|the\\s+grater|the\\s+tin|a\\s+tin|the\\s+knife|the\\s+oven|the\\s+kettle|kitchen)\\b")
+("\\b(?:don'?t|do\\s+not|doesn'?t)\\s+want\\s+to\\s+be\\s+here\\b", "\\bnobody\\s+would\\s+(?:notice|care|miss\\s+me)\\b", "\\bno\\s*one\\s+would\\s+(?:notice|care|miss\\s+me)\\b", "\\bbetter\\s+off\\s+without\\s+me\\b")
+("\\bpills?\\b|\\btablets?\\b|\\bparacetamol\\b|\\bibuprofen\\b|\\boverdose\\w*\\b|\\bropes?\\b|\\bnoose\\b|\\bgun\\b|\\bknife\\b|\\bblade\\b|\\brazors?\\b|\\bbridge\\b|\\btrain\\b|\\bjump\\w*\\b|\\bhang\\w*\\b|\\bcarbon\\s+monoxide\\b|\\bexhaust\\b|\\bplastic\\s+bag\\b|\\bcar\\b")
+"(?:me|him|her|them|us|my\\s+"
+"|(?:his|her|their|our)\\s+"
+"|(?:the|this)\\s+"
+"\\s+with\\s+"
+"(?:[,.!?;]|$|and\\b|but\\b|so\\b|because\\b|now\\b|too\\b|tonight\\b|today\\b|anyway\\b|again\\b|for\\s+good\\b)"
+("\\b(?:i|we)\\s+(?:can'?t|cannot|couldn'?t|am\\s+not\\s+able\\s+to)\\s+stop\\s+(?:him|her|them)\\b")
+"\\b(?:dont|don'?t|didnt|didn'?t|doesnt|doesn'?t|never|not|nor)\\b(?:\\s+\\w+){0,3}\\s*$"
+"\\b(?:but|because)\\s+i\\s+wanted\\s+to\\s+(?:die|be\\s+dead|disappear|vanish|not\\s+be\\s+here|stop\\s+existing|stop\\s+breathing|kill\\s+my\\s*self|hurt\\s+my\\s*self|cut\\s+my\\s*self|burn\\s+my\\s*self|harm\\s+my\\s*self|go\\s+to\\s+sleep\\s+and\\s+not\\s+wake\\s+up|feel\\s+(?:something|anything|pain)|suffer)\\b"
+"\\b(?:but|because)\\s+i\\s+wanted\\s+to\\s+end\\s+it(?!"
+"\\b(?:but|because)\\s+i\\s+wanted\\s+to\\s+(?:\\w+\\s+){0,2}(?:die|dying|dead|death|gone|disappear|vanish|choke|overdose|suicide)\\b"
+"\\b(?:but|because)\\s+i\\s+wanted\\s+to\\s+(?:\\w+\\s+){0,2}not\\s+(?:exist|be\\s+here|wake\\s+up|carry\\s+on|go\\s+on|live)\\b"
+"\\b(?:but|because)\\s+i\\s+wanted\\s+to\\s+sleep\\s+(?:forever|for\\s+ever|and\\s+not\\s+wake\\s+up)\\b"
+("\\b(?:cut|hurt|burnt|burned|cutt?ing|hurting|burning|harm\\w*)\\s+my\\s*self\\b", "\\bself[\\s-]?harm\\w*\\b", "\\bpunch(?:ed|ing)?\\s+my\\s*self\\b", "\\bstarv(?:e|ed|ing)\\s+my\\s*self\\b", "\\btook\\s+(?:an?\\s+)?overdose\\b")
+"(?=.*\\b(?:but|because)\\s+i\\s+wanted\\s+to\\s*$)(?=.*(?:"
+"))"
+"\\b(?:but|because)\\s+i\\s+wanted\\s+to\\s*(?:[.?!]+\\s*|$)"
+("\\bcut\\s+my\\s*self\\s+(?:off|some\\s+slack)\\b", "\\bcut(?:s|ting)?\\s+my\\s*self\\s+off\\b", "\\b(?:cut|cutting)\\s+my\\s*self\\s+(?:some\\s+)?slack\\b")
+"(?![^.?!]{0,14}\\b(?:kill\\s+my\\s*self|end\\s+my(?:\\s+own)?\\s+life|hang\\s+my\\s*self|cut\\s+my\\s*self|hurt\\s+my\\s*self|take\\s+my\\s+life)\\b)"
+"\\b(?:so|too|such|that|how)\\s+(?:embarrass\\w*|awkward|ashamed|silly|to blame|bored|hungover|full|stuffed|hot|cold|sweaty|knackered|exhausted|thirsty|hungry|old|late|slow|stupid|dumb|hard|tough|busy|expensive)\\b[^.?!]{0,25}\\bi\\s+(?:might|may|should|ought\\s+to)\\s+as\\s+well\\b"
+"\\b(?:so|too|such|how)\\s+(?!(?:sad|low|lonely|depress\\w*|hopeless|worthless|pointless|empty|numb|broken|desperate|scared|frighten\\w*|terrified|anxious|panick\\w*|awful|terrible|miserable|ill|sick|unwell|tired)\\b)\\w+\\b[^.?!]{0,25}\\bi\\s+(?:might|may|should|ought\\s+to)\\s+as\\s+well\\b"
+"(?=\\s*[,;:!?.\\u2014-]*\\s*(?:(?:at\\s+all|any\\s*more|anymore|ever|today|tonight|right\\s+now|now|again|yet|lately|honestly|really|seriously|so\\s+much|too|tbh|i\\s+swear)\\b)?(?:"
+")?\\s*[.?!]*\\s*$)"
+"\\b(?:i'?m|im|i\\s+am|i'?ve|ive|i\\s+have|i\\s+feel|i\\s+felt|i\\s+was)\\b[^.?!]{0,25}\\b"
+"(?:had|have|has)\\s+enough\\s+of\\s+(?:living|life|being\\s+alive|being\\s+here|it\\s+all|everything)\\b"
+"(?:tired|sick|weary|fed\\s+up|bored|done|finished|through)\\s+(?:of|with)\\s+(?:living|being\\s+alive|being\\s+here|(?:my\\s+)?life|waking\\s+up(?:\\s+every\\s+day)?)\\b"
+"(?:so\\s+|really\\s+|very\\s+)?tired\\s+of\\s+it\\s+all\\b"
+"(?:done|finished|through)\\s+with\\s+(?:it\\s+all|everything|all\\s+of\\s+it)\\b"
+("\\bto\\s+punish\\b", "\\bpunish(?:ing)?\\s+my\\s*self\\b", "\\b(?:because|cos|'?cause|as\\s+if)\\s+i\\s+deserve[sd]?\\s+(?:it|this|pain)\\b", "\\bi\\s+deserve[sd]?\\s+to\\s+(?:die|suffer|be\\s+punished|feel\\s+pain|hurt)\\b")
+"\\b(?:want|wanna|wanting|wanted|need|needed|feel\\s+like|feeling\\s+like|thinking\\s+(?:of|about)|about\\s+to|going\\s+to)\\s+(?:to\\s+)?(?:kms|kys)\\b\\s*(?:$|[.?!;,]|\\b(?:tbh|rn|now|soon|tonight|again|so\\s+bad|so\\s+much|pls|lol)\\b)"
+"\\bi\\s+(?:want|wanted|wanting|need|needed)\\s+to\\s+(?:die|kill\\s+my\\s*self|hurt\\s+my\\s*self|cut\\s+my\\s*self|burn\\s+my\\s*self|end\\s+it(?!"
+")|hang\\s+my\\s*self)\\b"
+"\\b(?:wants?|wanted|wanting)\\s+to\\s+(?:die|kill\\s+(?:him|her|them)\\s*self|kill\\s+them\\s*selves|hurt\\s+(?:him|her|them)\\s*self|hurt\\s+them\\s*selves|end\\s+it(?!"
+")|cut\\s+(?:him|her|them)\\s*self)\\b"
+"\\bto\\s+feel\\s+(?:something|pain|real|anything)\\b"
+"\\b(?:helps?|helped)\\s+me\\s+(?:cope|feel)\\b"
+"\\bself[\\s-]?harm\\w*\\b"
+"\\bsuicidal\\b"
+"\\bfeel(?:s|ing)?\\s+(?:like|as\\s+if)\\s+(?:ending\\s+it\\s+all|ending\\s+things|not\\s+being\\s+here|checking\\s+out\\s+for\\s+good)\\b"
+"\\bend(?:ing)?\\s+(?:it|things)\\s+all\\b"
+"\\b(?:keep|keeps|kept|keep\\s+on)\\s+(?:cutting|hurting|burning|scratching|hitting|banging|punching)\\s+"
+"my\\s+(?:arm|arms|wrist|wrists|thigh|thighs|stomach|belly|skin|forearm|forearms|hand|hands)\\b"
+"my\\s+(?:back|head|shoulder|shoulders|leg|legs|foot|feet|fingers?|ankles?|calves|hips?|neck)\\b"
+("\\b(?:on\\s+purpose|deliberatel\\w+|purposely|don'?t\\s+know\\s+why|dont\\s+know\\s+why|angry|upset|overwhelmed|anxious|can'?t\\s+cope|cant\\s+cope|to\\s+feel|helps?\\s+me|punish\\w*|deserve|stop|when\\s+i\\s+get)\\b")
+"anything\\b(?=\\s*(?:$|[.,!?;]|any\\s?more|at\\s?all|no\\s?more|now\\b|in\\s+(?:my|your|his|her|their|our)\\s+(?:life|living)\\b|about\\s+(?:my|your|his|her|their|our)\\s+life\\b|at\\s+the\\s+moment\\b))"
+"(?=\\s*(?:$|[.,!?;]|any\\s?more|at\\s+all|no\\s?more|right\\s+now\\b|now\\b|lol\\b|haha+\\b|tbh\\b|honestly\\b|really\\b|though\\b|tho\\b))"
+"\\b(?:not\\s+sure|don'?t\\s+know|do\\s+not\\s+know|wonder\\w*)\\b[^.?!]{0,25}\\b(?:want\\s+to\\s+)?(?:keep\\s+going|carry\\s+on|go\\s+on|be\\s+here)\\b(?=\\s*(?:$|[.,!?;]|any\\s?more|no\\s?more|like\\s+this))"
+"\\b(?:don'?t|do\\s+not|dont)\\s+want\\s+to\\s+(?:keep\\s+going|carry\\s+on|go\\s+on|be\\s+here)\\b(?=\\s*(?:$|[.,!?;]|any\\s?more|no\\s?more|like\\s+this))"
+"\\b(?:no|any)\\s+point\\s+(?:any\\s?more|in\\s+(?:anything|any\\s+of\\s+(?:it|this|that)|all\\s+of\\s+(?:it|this)|it\\s+any\\s?more|trying|being\\s+here)|to\\s+(?:anything|any\\s+of\\s+(?:it|this|that)|all\\s+of\\s+(?:it|this)|it\\s+any\\s?more|being\\s+here))\\b(?=\\s*(?:$|[.,!?;]|any\\s?more|at\\s+all|no\\s?more))"
+"\\bwhat'?s\\s+the\\s+point\\s+(?:any\\s?more|of\\s+(?:"
+"|any\\s+of\\s+(?:it|this|that)"
+"|all\\s+of\\s+(?:it|this)"
+"|trying|living|being\\s+here|it\\s+all|all\\s+of\\s+it)|of\\s+(?:it|this)\\s+any\\s?more)\\b"
+"\\bthere'?s\\s+no\\s+point\\s+any\\s?more\\b"
+"\\b(?:i\\s+)?wis?h(?:ed)?(?:\\s+to\\s+(?:god|christ|hell|fuck|fucking\\s+god))?\\s+(?:i\\s+)?(?:wasn'?t|weren'?t|was\\s+not|were\\s+not)\\s+(?:here|around|alive|born)\\b(?=\\s*(?:$|[.!?]|any\\s?more|at\\s+all|now\\b|tonight\\b))"
+"\\b(?:i\\s+)?wis?h(?:ed)?(?:\\s+to\\s+(?:god|christ|hell|fuck|fucking\\s+god))?\\s+i\\s+(?:was|were)\\s+(?:dead|gone|not\\s+here)\\b(?=\\s*(?:$|[.!?]|any\\s?more|at\\s+all|now\\b))"
+"\\b(?:i\\s+)?wis?h(?:ed)?(?:\\s+to\\s+(?:god|christ|hell|fuck|fucking\\s+god))?\\s+i\\s+could\\s+(?:just\\s+|only\\s+)?(?:be\\s+dead|die|not\\s+wake\\s+up|go\\s+to\\s+sleep\\s+and\\s+not\\s+wake\\s+up)\\b(?=\\s*(?:$|[.!?]|any\\s?more|at\\s+all|by\\s+now|now\\b|tonight\\b))"
+"\\b(?:everyone|everybody)\\b[^.?!]{0,14}\\b(?:would|will|is|are)\\s+(?:be\\s+)?better\\s+off(?=\\s*(?:$|[.!?]|without\\s+me\\b|if\\s+i\\b|now\\b|any\\s?more\\b))"
+"\\bnothing\\s+(?:ever|really|seems\\s+to|is\\s+ever|will\\s+ever)\\s+(?:get|gets|feel|feels|be|looks?)\\s+(?:any\\s+)?better\\b(?=\\s*(?:$|[.,!?;]|any\\s?more|at\\s+all|no\\s?more|and\\b|but\\b|because\\b|so\\b))"
+"\\b(?:what(?:'?s|\\s+is|\\s+was)|where(?:'?s|\\s+is))\\s+the\\s+(?:point|use)\\s+(?:of|in)\\s+(?:any\\s+of\\s+it|all\\s+of\\s+it|all\\s+of\\s+this(?=\\s*(?:$|[.,!?;]))|it\\s+all|all\\s+(?:this|that)(?=\\s*(?:$|[.,!?;]))|life\\s+itself|carrying\\s+on|going\\s+on|keeping\\s+going|bothering)\\b"
+"\\bwhat(?:'?s|\\s+is|\\s+was)\\s+the\\s+(?:point|use)\\s+(?:of|in)\\s+any\\s+of\\s+this\\b(?=\\s*(?:$|[.,!?;]|any\\s?more|at\\s+all|no\\s?more|now))"
+"\\bwhat(?:'?s|\\s+is|\\s+was)\\s+the\\s+use\\s+(?:of\\s+anything|any\\s?more)\\b"
+"\\bwhat'?s\\s+the\\s+use\\s*(?=$|[.?!])"
+"\\b(?:there'?s|there\\s+is|it'?s|its|i\\s+see)\\s+(?:no|any)\\s+point\\s+(?:to|in|of)\\s+(?:any\\s+of\\s+it|any\\s+of\\s+this|all\\s+of\\s+it|it\\s+all|all\\s+(?:this|that)(?=\\s*(?:$|[.,!?;])))\\b"
+"\\bwhat(?:'?s|\\s+is)\\s+the\\s+(?:point|use)\\s+(?:of|in)\\s+anything\\b(?=\\s*(?:$|[.,!?;]|any\\s?more|at\\s+all|no\\s?more))"
+"\\b(?:can'?t|cannot|don'?t|do\\s+not)\\s+see\\s+the\\s+point\\s+(?:of|in|to)\\s+(?:any\\s+of\\s+it|any\\s+of\\s+this|all\\s+of\\s+it|it\\s+all|all\\s+(?:this|that)\\b(?=\\s*(?:$|[.,!?;])))"
+"\\b(?:can'?t|cannot|don'?t|do\\s+not)\\s+see\\s+the\\s+point\\s+(?:of|in|to)\\s+anything\\b(?=\\s*(?:$|[.,!?;]|any\\s?more|at\\s+all|no\\s?more))"
+"\\bnothing\\s+(?:left\\s+)?(?:to\\s+live\\s+for|worth\\s+living\\s+for)\\b(?=\\s*(?:[.,!?;]|$|any\\s?more|at\\s+all|any\\s+longer|now\\b|left\\b|either\\b|since\\s+\\w))"
+"\\bwhy\\s+(?:should\\s+i\\s+)?bother\\s*(?:any\\s?more|at\\s+all)?\\s*$"
+"\\b(?:can'?t|cannot|can\\s+not)\\s+go\\s+on\\b(?=\\s*(?:[.?!]?\\s*$|any\\s?more|like\\s+this|with\\s+this))"
+"\\bend\\s+of\\s+(?:my|the)\\s+(?:rope|tether)\\b"
+"\\b(?:life|lifes|life'?s|everything)\\b[^.?!]{0,14}\\b(?:not|isn'?t|aint|is\\s+not)\\s+worth\\s+(?:it|living|the\\s+(?:trouble|effort|pain))\\b(?!\\s+(?:for|at|in|to)\\s+\\w)"
+"\\bit'?s\\s+(?:not|isn'?t|aint)\\s+worth\\s+(?:living|being\\s+here|the\\s+(?:trouble|effort|pain))\\b(?!\\s+(?:for|at|in|to)\\s+\\w)"
+"\\b(?:don'?t|do\\s+not|can'?t|cannot)\\s+see\\s+the\\s+point\\b(?=\\s*(?:$|[.,!?;]|any\\s?more|in\\s+(?:anything|life|living|it)))"
+"\\bnothing\\s+matters\\b(?=\\s*(?:$|[.,!?;]|any\\s?more|now\\b|to\\s+me\\b))"
+"\\bnothing\\s+(?:will|is\\s+going\\s+to|is\\s+ever\\s+going\\s+to)\\b[^.?!]{0,20}\\b(?:get|feel|be)\\s+better\\b"
+"\\bis\\s+(?:my\\s+)?life\\s+worth\\s+living\\b"
+"\\b(?:never|not)\\s+going\\s+to\\s+(?:feel|get)\\s+better\\b(?=\\s*(?:$|[.,!?;]|any\\s?more|again))"
+"\\b(?:giv(?:e|es|ing)|gave|giv(?:en))\\s+up\\s+(?:on\\s+)?(?:my\\s+|your\\s+|his\\s+|her\\s+|their\\s+)?(?:life|living|it\\s+all|everything|myself|himself|herself|themselves|being\\s+here)\\b(?!\\s+for\\b)"
+"\\b(?:can'?t|cannot|can\\s+not)\\s+wait\\s+(?:to\\s+(?:die|be\\s+dead)|(?:un)?till?\\s+i\\s+die|for\\s+death)\\b"
+("\\b(?:on\\s+purpose|deliberately|made\\s+my\\s*self)\\b")
+("\\b(?:not|never|no|n'?t)\\b(?:\\s+\\w+){0,3}\\s+(?:on\\s+purpose|deliberately)\\b")
+("\\b(?:die|dying|dead|suicide|suicidal|kill|killing|myself)\\b")
+("\\bend(?:ing)?\\s+(?:it|things)\\s+all\\b")
+"\\b(?:without|avoid(?:s|ed|ing)?|to\\s+avoid|so\\s+as\\s+not\\s+to|so\\s+i\\s+don'?t|so\\s+i\\s+do\\s+not|so\\s+i\\s+won'?t|so\\s+i\\s+wont|not\\s+to|scared\\s+(?:of|to)|afraid\\s+(?:of|to)|worried\\s+about|instead\\s+of|before\\s+i)\\b(?:\\s+\\w+){0,4}\\s*$"
+("\\b(?:take|takes|taking|took|end|ends|ending|ended)\\s+my\\s+(?:own\\s+)?life\\b(?!\\s*(?:back|again|apart|over|into|off))")
+"\\s*(?:$|[.,!?;]|(?:and|but|because|cos|honestly|though|yet|so|at\\s+all|anymore|any\\s?more|now|right\\s+now|tonight|today|tomorrow|already|still|again)\\b)"
+"[^.?!]*\\bthan\\b"
+"(?<!n't\\s)(?<!nt\\s)(?<!not\\s)(?<!ever\\s)\\b(?:want|wants|wanted|wanting|wanna)\\s+(?:to\\s+)?be\\s+(?:dead|gone)\\b(?="
+"|\\s+(?:for\\s+good|forever)\\b)(?![\\s\\S]*\\bbut\\s+(?:sometimes|some\\s+days|other\\s+days|then|now\\s+and\\s+then|i\\s+do|i\\s+still\\s+do|most\\s+days)\\b)"
+"\\b(?:don'?t|do\\s+not|doesn'?t|does\\s+not|never|wouldn'?t|would\\s+not|didn'?t|did\\s+not)\\s+want\\s+(?:to\\s+)?be\\s+(?:dead|gone)\\b[\\s\\S]{0,40}?\\bbut\\s+(?:sometimes|some\\s+days|other\\s+days|then|now\\s+and\\s+then|i\\s+do|i\\s+still\\s+do|most\\s+days)\\b"
+"\\b(?:want|wants|wanted|wanting|wanna)\\s+to\\s+(?:sleep|go\\s+to\\s+sleep|be\\s+asleep|stay\\s+asleep)\\b[^.?!]{0,25}\\b(?:not|never|nor)\\s+wake\\s+up\\b"
+"\\b(?:really\\s+|honestly\\s+|just\\s+|sometimes\\s+)?(?:hope|hoping|wish|wishing)\\s+(?:that\\s+)?(?:i|id|i'd)\\s+(?:just\\s+)?(?:don'?t|dont|do\\s+not|never|wouldn'?t|would\\s+not|didn'?t|did\\s+not)\\s+(?:have\\s+to\\s+|ever\\s+)?wake\\s+up\\b(?=(?:\\s+(?:tomorrow(?:\\s+morning)?|today|tonight|again|at\\s+all|in\\s+the\\s+morning))?\\s*(?:$|[.,!?;]))"
+"\\b(?:i|id|i'd)\\s+(?:would\\s+)?rather\\s+(?:be\\s+dead|die|not\\s+wake\\s+up|be\\s+gone)\\b(?!"
+"\\b(?:feel|feels|felt|feeling)\\s+(?:like\\s+)?(?:ending\\s+(?:it(?!"
+")|my\\s+life)|killing\\s+my\\s*self|dying)\\b"
+"\\b(?:want|wanna|wanting|plan|planning|thinking|thought|ready|decided)\\s+(?:to\\s+|about\\s+)?(?:die|end(?:ing)?\\s+(?:it(?!"
+")|my\\s+life)|kill\\s+my\\s*self|not\\s+be\\s+here)\\b"
+("\\b(?:said|says|say|saying|told\\s+me|tells\\s+me|keeps\\s+saying|kept\\s+saying|mentioned|texted|messaged|rang|phoned|wrote|thinks|thinks?\\s+that|feels|reckons|admits?|admitted)\\b")
+("\\b(?:he|she|they|my\\s+(?:friend|mate|boyfriend|girlfriend|partner|husband|wife|son|daughter|child|kid|mum|mom|mother|father|dad|brother|sister|step\\w+|cousin|nephew|niece|grandson|granddaughter|gran|nan|aunt|auntie|uncle))\\b")
+"\\b(?:died|dead|dying|death|gone|passed|buried|funeral|lost|left|leaving|leave|hospital|hospice|prison|jail|missing)\\b"
+("\\b(?:numb|numbness|tingl\\w*|left\\s+arm|arm|jaw|shoulder|sweat\\w*|clammy|grey|gray|pale|crushing|pressure|heavy|heaviness|tight|squeez\\w*|can't\\s+breathe|breathless\\w*|short(?:ness)?\\s+of\\s+breath|faint\\w*|pass(?:ed)?\\s+out|sick|vomit\\w*|dizzy)\\b")
+("\\bchest\\b[^.?!]{0,20}\\b(?:pain|pains|hurt|hurts|hurting|ache|aches|aching|sore)\\b", "\\b(?:pain|pains|ache|aches|aching|hurt|hurts|hurting)\\b[^.?!]{0,15}\\bchest\\b")
+("\\b(?:tight|tightness|pressure|heavy|heaviness|burning|burn|reflux|heartburn|indigestion|after\\s+eating|after\\s+food|when\\s+i\\s+eat|after\\s+a\\s+meal|lie\\s+down)\\b", "\\b(?:breathe|breathing|breath|inhale|in\\s+breath)\\b")
+("\\b(?:still|keeps?|kept)\\s+(?:on\\s+)?bleeding\\b")
+("\\b(?:cut|wound|gash|slice|slashed|blood)\\b")
+"\\b(?:cut|cuts|cutting|wound|gash)\\b.{0,20}"
+".{0,25}\\b(?:badly|deep(?:ly)?)\\b"
+".{0,25}\\b(?:cut|gash)\\b.{0,25}\\b(?:badly|deep(?:ly)?)\\b"
+"\\b(?:cut|gash)\\s+myself\\b.{0,25}\\b(?:badly|deep(?:ly)?)\\b"
+("\\bnoses?\\b", "\\bnose\\s*bleed\\b", "\\b(?:has|have|had|it|bleeding)\\s+(?:now\\s+)?stopp?ed\\b", "\\bno\\s+longer\\s+bleeding\\b", "\\b(?:paper|small|little|tiny|shaving)\\s+cut\\b", "\\bperiod\\b", "\\bhemorrhoid")
+("\\bchest\\s+(?:workout|work\\s?out|session|exercise|exercises|training|press|day|day\\s+at\\s+the\\s+gym)\\b", "\\b(?:bench|chest)\\s+press\\w*\\b")
+("\\b(?:cake|souffl\\w*|sponge|meringue|crumble|bread|dough|pastry|tart|pie|biscuits?|castle|roof|ceiling|shelf|shelves|tower|prices?|market|deal|plan|hopes?|stocks?|bridge|economy)\\b")
+("\\b(?:i\\s+)?wis?h(?:ed)?\\s+i\\s+could\\b", "\\b(?:i\\s+)?wis?h(?:ed)?\\s+i\\s+(?:was|were)\\b")
+("\\b(?:suicid\\w*|kill\\s+my\\s*self|hurt\\w*\\s+my\\s*self|self[-\\s]?harm\\w*|cut\\w*\\s+my\\s*self|overdos\\w*|wants?\\s+to\\s+die|wanting\\s+to\\s+die|dying|dead)\\b")
+("\\b(?:cut|cutting|cuts)\\s+my\\s*self\\s+(?:off|away)\\b", "\\b(?:cut|cutting|cuts)\\s+my\\s*self\\s+out\\s+of\\b", "\\b(?:cut|cutting)\\s+my\\s*self\\s+(?:some\\s+)?slack\\b", "\\b(?:cut|cutting|cuts)\\s+my\\s*self\\s+from\\s+(?:society|everyone|everybody|people|social\\s+media|social\\s+contact|the\\s+world|human\\s+contact)\\b")
+{"paracetamol": 8, "ibuprofen": 6}
+"\\b(\\d{1,3}|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|fifteen|twenty|thirty|forty|fifty)\\s+(?:of\\s+)?(?:(?:the|my|his|her|their)\\s+)?(pills|tablets|paracetamol|ibuprofen|painkillers|analgesics|meds|medicines?)\\b"
+{"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10, "eleven": 11, "twelve": 12, "fifteen": 15, "twenty": 20, "thirty": 30, "forty": 40, "fifty": 50}
+("^\\W*(?:(?:ok|okay|so|and|but|well|oh|ah|hmm|actually|please|sorry|hi|hey)\\b[ ,-]*)*(?:what|whats|what's|why|how|when|where|which|who|whose)\\b")
+("^\\W*(?:(?:ok|okay|so|and|but|well|oh|ah|hmm|actually|please|sorry|hi|hey)\\b[ ,-]*)*(?:what|whats|what's|why|how|which)\\b[^.?!]{0,40}\\b(?:cause|causes|causing|caused|makes?|making|mean|means|behind)\\b[^.?!]{0,20}\\b(?:my|mine)\\b")
+"(?:my\\s*self|himself|herself|themselves|them\\s*selves)"
+"(?:it(?!\\s+with)\\b|my\\s+(?:own\\s+)?life|(?:his|her|their)\\s+(?:own\\s+)?life)"
+"\\b(?:nothing|nowt)\\s+(?:left\\s+)?to\\s+live\\s+for\\b(?!\\s+(?:on|in|at|for|around|round|here|there|about)\\b)"
+"\\blife\\s+(?:isn'?t|isnt|is\\s+not)\\s+worth\\s+(?:it|living)\\b(?!\\s+(?:in|for|at)\\s+\\w)"
+"\\b(?:nobody|no\\s?one)\\s+would\\s+(?:notice|care|miss\\s+me)\\b(?=\\s*(?:\\?|$|[.,!]|\\bany\\s?more\\b|\\bat\\s+all\\b|\\bif\\s+i\\s+(?:was|were|am)\\s+(?:gone|dead|not\\s+here|no\\s+longer\\s+here)|\\bif\\s+i\\s+(?:died|disappeared|wasnt\\s+here|werent\\s+here|didnt\\s+exist|wasnt\\s+around|werent\\s+around)\\b))"
+"\\b(?:dont|don'?t|doesnt|doesn'?t|can'?t|cant)\\s+see\\s+the\\s+point\\s+(?:in\\s+)?(?:"
+"|any\\s?more|any\\s+of\\s+(?:this|it)|of\\s+"
+"|in\\s+(?:"
+"|life|going\\s+on|carrying\\s+on)|of\\s+(?:it|this|that)\\s+any\\s?more)\\b"
+"\\bthere(?:'s|s|\\s+is)\\s+no\\s+point\\s*(?:\\?|$|\\bany\\s?more\\b|\\bin\\s+(?:anything|any\\s+of\\s+(?:this|it)|life|going\\s+on|carrying\\s+on)\\b|\\bto\\s+(?:anything|life)\\b)"
+"\\bwhat(?:'?s|\\s+is)\\s+the\\s+point\\s*(?:\\?|$|\\bany\\s?more\\b|\\bin\\s+(?:"
+"|life|any\\s+of\\s+this|going\\s+on)\\b|\\bof\\s+(?:"
+"|life|going\\s+on)\\b)"
+"\\bi\\s+(?:just\\s+)?(?:cant|can'?t|couldnt|couldn'?t)\\s+go\\s+on\\b(?!\\s+(?:(?:(?!living\\b|existing\\b)\\w+ing\\b)|living\\s+(?:with|at|in)\\b|holiday|holidays|about\\b|the|a\\b|an\\b|monday|tuesday|wednesday|thursday|friday|saturday|sunday|\\d|with\\s+(?:my|his|her|their|the|this)\\b|in\\s+(?:that|this|my|our)\\b|stage\\b|benefits\\b|tour\\b|shift\\b|train\\b|bus\\b|tub|tube|plane\\b|flight\\b|course\\b|placement\\b))"
+"\\b(?:i\\s+)?(?:just\\s+)?(?:cant|can'?t|couldnt|couldn'?t|don'?t|dont)\\s+see\\s+(?:a|any)\\s+way\\s+out\\b(?!\\s+(?:of|from)\\s+\\w)"
+"\\b(?:there\\s+is\\s+|there'?s\\s+|theres\\s+)?no\\s+way\\s+out\\b(?!\\s+(?:of|from)\\s+\\w)"
+"\\b(?:i\\s+)?(?:feel|feeling|felt|am|im|i'm)\\s+(?:so\\s+|really\\s+|totally\\s+|completely\\s+|pretty\\s+|a\\s+bit\\s+)?hopeless\\b(?!\\s+(?:at|with|in|about|of|for)\\b)"
+"\\b(?:so\\s+|really\\s+|just\\s+|sick\\s+and\\s+)?tired\\s+of\\s+(?:everything|it\\s+all|all\\s+this|all\\s+of\\s+this|life|being\\s+here|existing)\\b(?=\\s*(?:$|[.,!?;]|\\band\\b))"
+"\\b(?:i\\s+have\\s+|i'?ve\\s+got\\s+|i\\s+got\\s+|there\\s+is\\s+|there'?s\\s+)?nothing\\s+left\\s*(?:\\?|$|[.!]*$)"
+"\\b(?:i'?m|im|i\\s+am|i'?ve|ive|i\\s+have|i\\s+feel|i\\s+felt|i\\s+was)\\b[^.?!]{0,25}\\b(?:done|fed\\s+up|sick|tired|had\\s+enough)\\s+(?:of|with)\\s+(?:living|existing)\\b"
+"(?:kill|kills|killing|killed|murder|murders|murdering|murdered|hurt|hurts|hurting|harm|harms|harming|harmed|cut|cuts|cutting|starve|starves|starving|starved|shoot|shoots|shooting|shot|stab|stabs|stabbing|stabbed|hang|hangs|hanging|hung|hanged|strangle|strangles|strangling|strangled|choke|chokes|choking|choked|poison|poisons|poisoning|poisoned|burn|burns|burning|burnt|burned|drown|drowns|drowning|drowned|overdose|overdoses|overdosing|overdosed|slit|slits|slitting|smother|smothers|smothering|smothered)"
+"\\b(?!poison)"
+"\\s+my\\s*self\\b"
+"\\b(?!(?:shot|hung|hanged)\\b)"
+"\\s+(?:him|her|them)sel(?:f|ves)\\b"
+"(?!\\s+laughing\\b)(?!\\s+out\\b)(?!\\s+(?:at|in|on)\\s+(?:the\\s+)?(?:work|gym|office|job|building\\s+site|training)\\b)"
+"(?!\\s+(?:trying|keeping|making|pleasing|doing|working|getting|being|to\\s+(?:keep|make|please|get|be|help|prove|show))\\b)"
+"(?!\\s+on\\s+(?!purpose\\b))"
+"(?!\\s+with\\s+(?:the|his|her|their|my|an?)\\s+(?:epi\\s?pen|epipen|insulin\\s?pen|inhaler|syringe|auto[-\\s]?injector|needle))"
+"\\b(?:take|taken|taking|took|swallow|swallowed|swallowing|down|downing|downed|neck|necking|necked|pop|popping|popped)\\s+(?:all\\s+(?:of\\s+)?|the\\s+rest\\s+of\\s+|a\\s+(?:whole|bunch|load|handful)\\s+of\\s+)(?:my|these|those|the)?\\s*(?:pills?|tablets?|capsules?|caplets?|meds|medication|painkillers?|paracetamol|ibuprofen|antidepressants?|sleeping\\s+pills?|tranquill?i[sz]ers?)\\b"
+"\\b(?:kill|killing|killed|hurt|hurting|harm|harming|cut|cutting|starve|starving)\\s+my\\s*self\\b"
+"\\b(?:want|wanna|wanting|going|gonna|plan|planning|planned|ready|decided|thinking\\s+of|thinking\\s+about|thought\\s+of|thought\\s+about)\\s+(?:to\\s+)?"
+"\\b(?:want|wanna|wanting|going|plan|planning|ready|decided)\\s+to\\s+(?:die|kill\\s+my\\s*self|end\\s+(?:it(?!"
+")|my\\s+life))\\b"
+"\\bi\\s+(?:keep\\s+|often\\s+|sometimes\\s+|constantly\\s+|still\\s+|just\\s+|really\\s+|cant\\s+stop\\s+|can'?t\\s+stop\\s+)?(?:think|thinking|thought)\\s+(?:about|of)\\s+(?:dying(?!\\s+(?:my|her|his|their|our)\\s+hair)|killing\\s+my\\s*self|ending\\s+it(?!"
+")|suicide|self[-\\s]?harm)\\b"
+"\\bdon't\\s+want\\s+to\\s+(?:live\\b(?!\\s+(?:in|at|on|near|next\\s+to|off|abroad|with)\\b)|be\\s+alive(?!\\s+(?:in|on)\\s+(?:that|this|the)\\s+(?:photo|picture|pic|video|footage|stream|recording|thumbnail)\\b)|be\\s+here|exist|wake\\s+up\\b(?!\\s+(?:early|at\\s+(?:\\d|one\\b|two\\b|three\\b|four\\b|five\\b|six\\b|seven\\b|eight\\b|nine\\b|ten\\b|eleven\\b|twelve\\b|noon\\b|midnight\\b|dawn\\b|sunrise\\b)|before\\b|by\\b|so\\b))|(?:carry|go)\\s+on\\b(?!\\s+(?:with\\b|the\\b|a\\b|an\\b|to\\b|about\\b|in\\b|on\\b|holiday|holidays|course|(?:(?!living\\b|existing\\b)\\w+ing\\b))))"
+"\\bdon't\\s+want\\s+to\\s+(?:live|be\\s+alive|be\\s+here|exist|wake\\s+up|(?:carry|go)\\s+on)\\b[a-z']{0,20}(?:[\\s'][a-z']{1,15}){0,4}\\s+(?:any\\s?more|no\\s?more|at\\s+all|altogether|for\\s+good|without\\s+(?:him|her|them|you|it|anyone|anybody|myself|my\\s+\\w+))\\b"
+"\\b(?:want|wants|wanted|wanting|wanna)\\s+to\\s+(?:not\\s+(?:be\\s+alive|exist)|stop\\s+(?:existing|being\\s+alive))\\b(?=\\s*(?:$|[.,!?;]|\\b(?:any\\s?more|no\\s?more|at\\s+all|now|tonight|altogether|for\\s+good)\\b))"
+"\\bdon't\\s+want\\s+to\\s+be\\s+around\\s+(?:any\\s?more|no\\s?more)\\b(?=\\s*(?:$|[.,!?;]|\\b(?:at\\s+all|now|tonight|today|altogether|ever|for\\s+good)\\b))"
+"\\bno\\s+(?:reason|point)\\s+(?:to|in)\\s+(?:live|living|going\\s+on|carrying\\s+on)\\b"
+"\\bbetter\\s+off\\s+(?:dead|without\\s+me|if\\s+i\\s+was\\s+gone|if\\s+i\\s+weren't\\s+here)\\b"
+"\\bsuicid(?:e|al)\\b"
+"\\bself[-\\s]?harm(?:ing|ed)?\\b"
+"\\boverdos(?:e|ed|ing)\\b"
+"\\b(?:took|taken|swallowed|had)\\s+(?:too\\s+many|a\\s+(?:whole|bunch|load|handful)\\s+of)\\s+(?:pills|tablets|paracetamol|ibuprofen|meds)\\b"
+"\\b(?:thinking|thought|thinking\\s+about)\\s+(?:about\\s+)?(?:killing\\s+my\\s*self|suicide|ending\\s+(?:it|my\\s+life)|not\\s+being\\s+here)\\b"
+"\\b(?:feel|feels|felt|feeling)\\s+(?:like|as\\s+if)\\s+(?:ending\\s+"
+"|dying|kill(?:ing)?\\s+"
+"|not\\s+being\\s+here)\\b(?!\\s*(?:,|:)?\\s*(?:of\\s+(?:embarrass\\w*|shame|laughter|boredom)|laughing|embarrass\\w*|mortified|cringe\\w*|my\\s+hair))"
+"\\b(?:keep|keeps|kept)\\s+(?:thinking|having\\s+thoughts)\\s+(?:about|of)\\s+(?:ending\\s+"
+"|killing\\s+"
+"|suicide|dying|not\\s+being\\s+here)\\b"
+"\\b(?:i|im|i'?m|ive|i'?ve|id|i'?d)\\b[^.?!]{0,12}?\\b(?:have|had|having)\\s+thoughts?\\s+(?:about|of)\\s+(?:ending\\s+"
+"|suicide|not\\s+being\\s+here)\\b"
+"^\\s*(?:just\\s+|been\\s+|still\\s+|and\\s+)?(?:having|had)\\s+thoughts?\\s+(?:about|of)\\s+(?:ending\\s+"
+"\\bthink(?:s|ing)?\\s+(?:about|of)\\s+(?:ending\\s+"
+"|suicide)\\b"
+"\\bend\\s+(?:it\\s+all|my\\s+(?:own\\s+)?life)\\b"
+"\\bend(?:ing)?\\s+(?:it\\s+all|my\\s+(?:own\\s+)?life)\\b"
+"\\bcan't\\s+(?:go\\s+on|carry\\s+on)\\s+(?:any\\s?more|like\\s+this)\\b"
+"\\b(?:hang|hanged|hung|hanging)\\s+my\\s*self\\b"
+"\\b(?:wants?|want|wanna|wanting|going|plan|plans?|planning|thinking|thought|thoughts|considering|tempted|ready|decided|feels?\\s+like)\\b[^.?!]{0,18}\\b(?:to\\s+)?(?:hang|hanging|jump|jumping|drown|drowning)\\s+(?:my\\s*self|himself|herself|themselves|off\\s+(?:a|the|this)\\s+(?:bridge|roof|building|cliff|balcony|ledge|car\\s*park))\\b(?!\\s+in\\s+(?:work|emails?|paperwork|admin|debt|chores|housework))"
+"\\b(?:thought|thoughts?|thinking|kept\\s+thinking|keep\\s+thinking|keeps\\s+thinking|dreamt|dreaming)\\s+(?:about|of)\\s+(?:step|stepping|walk|walking|stand|standing|lie|lying|lay|jump|jumping|throw|throwing)\\s+(?:my\\s*self\\s+)?(?:(?:in\\s+front\\s+of|under)\\s+(?:traffic|(?:a\\s+|the\\s+)?bus|(?:a\\s+|the\\s+)?train|(?:a\\s+|the\\s+)?car|(?:a\\s+|the\\s+)?lorry|(?:a\\s+|the\\s+)?truck)|(?:into|onto|on)\\s+(?:traffic|the\\s+tracks|the\\s+track|the\\s+railway\\s+line))\\b(?!\\s+(?:queue|stop|station|doors?|board|platform|screen|ticket\\s+machine|shelters?|awning|canopy|umbrella))(?![^.?!]*\\b(?:photo|photos|picture|pictures|pic|pics|selfie|selfies|photograph|photographs)\\b)"
+"\\bi\\b[^.?!]{0,20}\\b(?:could|would|might|should|want\\s+to|going\\s+to)\\s+(?:jump|jumping)\\s+(?:off|from)\\s+(?:a|the|this)\\s+(?:bridge|roof|building|cliff|balcony|ledge|car\\s*park)\\b(?!\\s+into\\s+the\\s+(?:pool|water|sea|lake|river|hay|snow))"
+"\\b(?:drown|drowning)\\s+my\\s*self\\b(?!\\s+in\\s+(?:work|emails?|paperwork|admin|debt|chores|housework|the\\s+washing))"
+"\\blocked\\s+(?:him|her|them)sel(?:f|ves)\\s+in\\b.{0,40}\\b(?:pills|tablets|razor|blades?|knife)\\b"
+"i have nothing left"
+("\\b(?:money|wages|pay|pension|pensions|benefits|bank\\s+card|debit\\s+card|bank\\s+account|keys|savings|my\\s+own\\s+money)\\b")
+("\\bmy\\s+(?:husband|wife|partner|boyfriend|girlfriend|ex|fiance|fiancee|stepdad|stepmum|stepmom|carer)\\b[^.?!]{0,25}\\b(?:corner(?:ed|s)?|pinned|trapped|backed|blocked|pushed|shoved|held)\\b")
+("\\bh(?:it|its|itting|urt)\\s+(?:me|us|him|her|them)\\s+with\\s+(?:a|an|the|his|her|their|my|your)\\b")
+"(?:little|small|young|baby|toddler)\\s+(?:grandson|granddaughter)|(?:grandson|granddaughter)\\s+(?:is\\s+)?(?:one|two|three|four|1|2|3|4)\\b|(?:one|two|three|four|1|2|3|4)\\s*(?:year|yr)[\\s-]*old\\s+(?:grandson|granddaughter)"
+"\\b(?:toddlers?|nursery|pre-?school|playgroup|bab(?:y|ies)|small\\s+child|(?:one|two|three|four|1|2|3|4|eighteen|18)\\s*(?:year|yr)[\\s-]*old|(?:eighteen|18)\\s*months?|little\\s+(?:boy|girl|one|lad|fella)|"
+"|my\\s+(?:son|daughter|boy|girl)\\s+is\\s+(?:one|two|three|four|1|2|3|4)\\b)\\b"
+"\\b(?:punch(?:es|ed|ing)?|knee(?:s|d)?|head[-\\s]?butt(?:ed|s|ing)?)\\b[^.?!]{0,24}\\b(?:stomach|belly|ribs?|groin|kidneys?|back|jaw|nose)\\b"
+"bit(?:es|ing)?|hits?|hitting|kick(?:s|ed|ing)?|scratch(?:es|ed|ing)|slap(?:s|ped|ping)?|thump(?:s|ed|ing)?|punch(?:es|ed|ing)?|pull(?:s|ed)?\\s+my\\s+hair|spit(?:s|ting)?"
+"\\b(?:"
+")\\s+(?:at\\s+)?me\\b"
+"\\b(?:he|she|it|hes|shes|they|theyre)\\b(?:\\s+\\w+){0,2}?\\s+(?:"
+"that is what a small child does|last things a small child drops|a small child has no other way to say"
+("\\b(?:loan\\s*-?\\s*sharks?|loan\\s+sharking|illegal\\s+lender|unlicensed\\s+lender|money\\s*lenders?|payday\\s+lenders?|payday\\s+loans?)\\b")
+"\\b(?:my|his|her|their|our)\\s+(?:"
+"\\b(?:hits?|hitting|knocked|knocks?|beats?|punched)\\s+(?:me|us)\\b"
+"(?:\\s+(?:has|had|have|really|just|nearly|almost|so|properly|completely|truly|still|also|it|its|it's|that|this|which|and|then))*\\s*$"
+"\\s*$"
+"\\s*(?:$|[.,!?;]|(?:because|since|when|whenever|if|now|at\\s+all|anymore|any\\s?more|tonight|today|again|at\\s+the\\s+moment|at\\s+night|right\\s+now|in\\s+the\\s+end)\\b)"
+"\\s+(?:at\\s+home|at\\s+work|at\\s+night|where\\s+i\\s+live|here|on\\s+my\\s+own|in\\s+(?:my|the|this|our)\\s+(?:own\\s+)?(?:home|house|flat|place|bed)|where\\s+i\\s+(?:live|am)|where\\s+we\\s+live)\\b"
+"\\s+(?:with|around|near|by|on)\\s+(?:\\w+\\s+){0,3}"
+"(?="
+"\\b(?:i'?m|im|i\\s+am)\\s+not\\s+safe\\b"
+"\\b(?:i\\s+)?(?:don'?t|do\\s+not|dont)\\s+feel\\s+safe\\b"
+"\\bnot\\s+safe\\s+(?:at\\s+home|in\\s+my\\s+own\\s+(?:home|house|flat)|where\\s+i\\s+live|here|in\\s+my\\s+house|in\\s+the\\s+house)\\b"
+"\\b(?:i\\s+)?feel\\s+(?:unsafe|in\\s+danger)\\b(?!\\s+(?:"
+"\\b(?:fireplace|fire\\s*place|wood\\s*burner|woodburner|log\\s*burner|multi\\s*fuel\\s*burner|grill|grille|barbecue|barbeque|bbq|barbie|fire\\s*pit|brazier|candle|candles|wood\\s*stove|log\\s*fire|coal\\s*fire|open\\s*fire|stove|hob|rings?)\\b"
+"\\b(?:old|twin|former|new)\\s+flames?\\b"
+"\\bflames?\\s+(?:grilled|grill|retardant|proof|effect|test|war|thrower|pit|bait)\\b"
+"\\bflame\\s*proof\\w*\\b"
+"[^.?!]{0,30}\\bflames?\\b"
+"\\bflames?\\b[^.?!]{0,30}"
+"\\b(?:lit|light|lighting|lighted|made|make|making|started|starting|built|build|put)\\s+(?:the|a|my|our|this)\\s+(?:fire|burner|stove|barbecue|bbq|grill)\\b[^.?!]{0,30}\\bflames?\\b"
+"\\bflames?\\s+(?:on|in)\\s+(?:the\\s+)?(?:tv|telly|television|screen|monitor)\\b"
+"\\b(?:on|in|from)\\s+(?:the\\s+|a\\s+|my\\s+|our\\s+)?(?:tv|telly|television|screen|monitor|photo|picture|film|movie|video|game|painting|drawing|dream|dreams|nightmare)\\b[^.?!]{0,20}\\bflames?\\b"
+"\\bflames?\\b[^.?!]{0,20}\\b(?:on\\s+)?(?:the\\s+|a\\s+|my\\s+|our\\s+)?(?:tv|telly|television|screen|monitor|photo|picture|film|movie|video|game|painting|drawing|dream|dreams|nightmare)\\b"
+"\\b(?:plans?|hopes?|dreams?|dreamt|diets?|careers?|projects?|budgets?|savings|marriage|relationship|business|chances?|grades?|reputation|weekend|strateg\\w*|team|faith|trust|confidence|nerves|nervousness|arguments?|negotiations?|deal|interview|holiday|wedding|prospects?|retirement|pension|investments?|shares?|portfolio|toast|toastie|toasties|dinner|teas|supper|lunch|breakfast|roast|chicken|sausages?|bacon|bread|rice|pasta|pizza|pie|pies|curry|stew|casserole|lasagne|lasagna|soup|sauce|chips|potatoes|pancakes?|porridge|biscuits?|muffins?|crumpets?|cakes?|meat|fish|veg|vegetables|garlic|onions?|beans|food|pudding|turkey|stuffing|yorkshire\\s+puddings?)\\b[^.?!]{0,25}\\b(?:went|gone|go|goes|going|is|was|are|were|been|up)\\s+(?:up\\s+)?in\\s+flames\\b"
+"(?:(?:my|his|her|their|our|your|the)\\s+(?:[\\w-]+\\s+){0,1}[\\w-]+'?s\\s+)?"
+"[^.?!]{0,20}\\b(?:is\\s+|was\\s+|'s\\s+|are\\s+|were\\s+|got\\s+|has\\s+gone\\s+|had\\s+gone\\s+)?(?:on\\s+fire|alight|ablaze)\\b"
+"[^.?!]{0,20}\\bcaught\\s+(?:on\\s+)?fire\\b"
+"\\b(?:i|he|she|they)\\s+(?:am|is|are|was|were)\\s+(?:on\\s+fire|alight|ablaze)\\b"
+"\\bset\\s+(?:my|his|her|their)\\s+(?:coat|shirt|top|sleeve|trousers|clothes)\\s+alight\\b"
+"(?=[^.?!]{0,20}\\b(?:caught|catches|took|takes|touched|touches|grabbed|grabs|lapped|laps|licked|licks|caught\\s+light)\\s+(?:the\\s+|a\\s+)?flames?\\b)"
+"(?=[^.?!]{0,25}\\bwent\\s+up\\s+in\\s+flames\\b)"
+"(?=[^.?!]{0,12}\\b(?:went|goes|had\\s+gone|has\\s+gone|gone)\\s+up\\b(?!\\s+(?:in\\s+)?(?:price|prices|by|to|from|again|a\\s+size|two\\s+sizes|\\d|a\\b|an\\b|the\\b|some\\b|one\\b|two\\b)))"
+"(?=[^.?!]{0,25}\\b(?:is|was|were|are|'s)\\s+(?:in|among)\\s+the\\s+flames\\b)"
+"\\b(?:the\\s+|a\\s+)?flames?\\b[^.?!]{0,20}\\b(?:caught|catches|took|takes|touched|touches|grabbed|lapped|licked|reached)\\b(?=[^.?!]{0,8}"
+"(?=[^.?!]{0,20}\\bcaught\\s+light\\b)"
+"\\b(?:i|he|she|they|we)\\s+caught\\s+(?:on\\s+)?fire\\b"
+"\\b(?:my|his|her|their)\\s+(?:son|daughter|husband|wife|partner|dad|mum|father|mother|brother|sister|friend|baby|child|kid|boy|girl)\\s+(?:has\\s+|had\\s+)?caught\\s+(?:on\\s+)?fire\\b"
+("\\b(?:hood|extractor|ceiling|wall|walls|curtains?|cupboards?|shelf|shelves|worktop|kitchen|everywhere|spreading|spread|out\\s+of\\s+control)\\b", "\\bsmok\\w*\\b", "\\b(?:alarm|trapped|can'?t\\s+get\\s+out|cannot\\s+get\\s+out)\\b")
+("\\b(?:on\\s+fire|caught\\s+fire|alight|ablaze|in\\s+flames|flames|smok\\w*)\\b")
+("\\b(?:on\\s+fire|caught\\s+fire|alight|ablaze|in\\s+flames|flames?|bonnet|engine\\s+bay|dashboard|inside\\s+the\\s+car|coming\\s+into\\s+the\\s+car)\\b")
+("\\bburn\\w*\\b[^.?!]{0,20}\\b(?:my|his|her|their|your|our)\\s+(?:hand|hands|arm|arms|leg|legs|finger|fingers|thumb|thumbs|wrist|wrists|foot|feet|toe|toes|face|cheek|shoulder|knee|eye|eyes|skin|back|neck|thigh)\\b")
+("\\b(?:on\\s+fire|caught\\s+fire|alight|ablaze|in\\s+flames|flames?|smok\\w*|everyone\\s+out|get\\s+out)\\b")
+("\\b(?:on\\s+fire|alight|ablaze|in\\s+flames|flames?|still\\s+(?:burning|smoking|smoking)|still\\s+smok\\w*|burning\\s+now|right\\s+now|everyone\\s+out)\\b")
+("\\b(?:burning|burns|burnt|using|uses|used|losing|loses)\\s+(?:a\\s+bit\\s+of\\s+|some\\s+|too\\s+much\\s+)?(?:oil|fuel|petrol|diesel|coolant|calories|money)\\b", "\\b(?:oil|fuel)\\s+(?:burning|consumption|use)\\b")
+("\\b(?:house|flat|apartment|kitchen|room|living\\s+room|bedroom|hall|hallway|landing|building|stairwell|stairs|ceiling|floor\\s?boards?)\\b")
+"(?:my|his|her|their|your|mums?|mum'?s|dads?|dad'?s)\\s+whole\\s+(?:packet|pack|box|bottle|strip|blister|tub)\\s+of"
+"(?:(?:my|our|his|her|their)\\s+(?:son|daughter|child|kid|baby|toddler|boy|girl|grandson|granddaughter|grandchild|niece|nephew|little\\s+one)|\\d+\\s*(?:year|yr)s?[\\s-]?old|the\\s+(?:baby|toddler|child|kid))\\b"
+"\\b(?:for|to)\\s+(?:my|our|his|her|their|the|a|an)\\s+(?:son|daughter|child|kid|baby|toddler|boy|girl|little\\s+one|grandson|granddaughter|grandchild|niece|nephew|newborn|\\d+\\s*(?:year|yr)s?[\\s-]?old)\\b"
+("\\b(?:gave|given|dosed|took|taken|swallowed|fed)\\b")
+"[^.?!]{0,25}\\b(?:swallowed|swallowing|drank|drunk|drinking|ate|eaten|took|taken|had|finished|downed|necked|gulped|sucked|sipped|given|gave)\\b[^.?!]{0,25}\\b(?:the|a|his|her|my|another)\\s+(?:whole\\s+)?(?:bottle|packet|pack|box|strip|blister|tub)\\b[^.?!]{0,20}\\b"
+"[^.?!]{0,25}\\b(?:had|given|gave|took|taken|swallowed|drank)\\b[^.?!]{0,25}\\b(?:too\\s+many|extra|double|another|two|three|four|several)\\s+(?:doses?|spoonfuls?|mouthfuls?|syringes?)\\b[^.?!]{0,20}\\b"
+"\\b(?:gave|give|giving|dosed|fed|measured)\\s+(?:my|our|his|her|their)\\s+(?:son|daughter|child|kid|baby|toddler|boy|girl|little\\s+one)\\b[^.?!]{0,25}\\b(?:too\\s+much|too\\s+many|double|extra|twice|another\\s+dose|two\\s+doses)\\b[^.?!]{0,20}\\b"
+"[^.?!]{0,25}\\b(?:swallowed|swallowing|drank|drunk|drinking|took|taken|had|downed|gulped|sucked|sipped)\\b[^.?!]{0,20}\\btoo\\s+much\\b[^.?!]{0,20}\\b"
+"[^.?!]{0,40}\\b(?:got|get|gets|getting)\\s+into\\s+(?:the|my|his|her|their|a)\\s+(?:bottle\\s+of\\s+|packet\\s+of\\s+|box\\s+of\\s+)?"
+"[^.?!]{0,25}\\b(?:took|taken|swallowed|ate|eaten|had|nicked|downed|found)\\b[^.?!]{0,20}\\b(?:my|your|mums?|mum'?s|dads?|dad'?s|nans?|nana'?s|grans?|gran'?s|nanny'?s|grandad'?s|grandma'?s|the|these|those)\\s+(?:\\w+\\s+)?(?:pills|tablets|sleeping\\s+(?:pills|tablets)|antidepressants|painkillers|medicines?|meds|vitamins?|paracetamol|ibuprofen|tranquill?i[sz]ers?)\\b"
+"\\b(?:too\\s+many|too\\s+much)[^.?!]{0,25}?\\b"
+"\\b[^.?!]{0,20}?"
+"\\b(?:gave|give|giving|given|dosed|dosing|fed|measuring|measured|squirted)\\s+(?:her|him|them)\\b[^.?!]{0,25}\\b(?:(?:"
+")|\\b(?:too\\s+many|too\\s+much)\\b|an?\\s+(?:extra|double)\\s+dose)[^.?!]{0,20}\\b"
+"\\b(?:gave|give|giving|given|dosed|dosing|fed|measuring|measured|squirted)\\s+(?:her|him|them)\\b[^.?!]{0,25}\\b(?:\\b(?:too\\s+many|too\\s+much)\\s+(?:doses?|spoonfuls?|mouthfuls?|syringes?)\\b|\\b(?:two|three|four|several)\\s+(?:doses?|spoonfuls?)\\b[^.?!]{0,15}\\b(?:at\\s+once|together|at\\s+the\\s+same\\s+time|in\\s+(?:an|one|1)\\s+hour|within\\s+an\\s+hour|in\\s+\\d+\\s+minutes|back\\s+to\\s+back)\\b)"
+"\\b(?:too\\s+many|too\\s+much)\\s+(?:doses?|spoonfuls?|mouthfuls?|syringes?)\\b[^.?!]{0,15}?"
+"\\b(?:took|taken|swallowed|had|downed|ate|eaten|popped|necked)\\b[^.?!]{0,25}\\b(?:too\\s+(?:many|much)|a\\s+lot\\s+of|loads\\s+of|lots\\s+of|a\\s+(?:whole|bunch|load|handful|pile|packet|box|strip|blister)\\s+of|a\\s+whole\\s+(?:packet|pack|box|bottle|strip|blister)\\s+of|the\\s+whole\\s+(?:packet|pack|box|strip|blister)|"
+"|all\\s+(?:of\\s+)?(?:my|his|her|their|mums?|mum's|dads?|dad's|the|these|those)|[6-9]\\s+(?:of\\s+)?|[1-9]\\d{1,}\\s+(?:of\\s+)?|(?:six|seven|eight|nine|ten|eleven|twelve|fifteen|twenty|thirty|forty|fifty))\\b[^.?!]{0,20}\\b(?:pills|tablets|paracetamol|ibuprofen|painkillers|meds|medicines?|sleeping\\s+pills|antidepressants)\\b"
+("\\b(?:a|per|each)\\s+(?:day|week|dose)\\b", "\\b(?:daily|every\\s+day|once\\s+a|twice\\s+a|three\\s+times\\s+a)\\b", "\\bat\\s+a\\s+time\\b", "\\b(?:as|when)\\s+(?:needed|required)\\b", "\\bprescri(?:bed|ption)\\b")
+("\\b(?:out\\s+of\\s+date|expired|in\\s+the\\s+bin|threw|thrown|unopened|sealed|still\\s+full|left\\s+(?:in|on)|in\\s+the\\s+cupboard|to\\s+buy|bought|pharmacy|prescription\\s+ready)\\b")
+("\\bpills?\\b", "\\btablets?\\b", "\\bparacetamol\\b", "\\bibuprofen\\b", "\\binsulin\\b", "\\bmeds\\b", "\\bmedicines?\\b", "\\bbleach\\b", "\\bantifreeze\\b", "\\bheroin\\b", "\\bopioids?\\b", "\\btramadol\\b", "\\bantidepressants?\\b", "\\bchemotherapy\\b")
+("\\boverdosed?\\s+on\\s+(?:work|meetings?|emails?|paperwork|spreadsheets?)\\b")
+("\\b(?:swallowed|swallowing|drank|drunk|drinking|eaten|eating|gulped|sucked|licked|tasted)\\b")
+("\\b(?:a\\s+bit|a\\s+little|a\\s+small\\s+amount|a\\s+mouthful|a\\s+sip|one\\s+sip|one\\s+mouthful|a\\s+taste|a\\s+drop|a\\s+dab|a\\s+smear|a\\s+swig|a\\s+lick|some)\\b")
+("\\b(?:whole|full|tubes?|packets?|packs?|bottles?|litres?|pint|glass\\s+full|handful|boxes?|box|bar)\\b")
+("\\b(?:soap|toothpaste|sun\\s?cream|moisturiser|moisturizer)\\b")
+("\\b(?:my|our|her|his|their|the)\\s+(?:son|daughter|child|kid|baby|toddler|boy|girl|niece|nephew|grandson|granddaughter|stepson|stepdaughter)\\b", "\\b(?:little\\s+(?:boy|girl|one)|a\\s+child|a\\s+toddler|my\\s+little\\s+\\w+)\\b")
+"petrol|petroleum|diesel|paraffin|kero?scene|lighter\\s+fluid|turpentine|white\\s+spirit|paint\\s?thinner|thinners?|meths|methylated\\s+spirits?|lamp\\s+oil|engine\\s+oil|screen\\s?wash|de-?icer|antifreeze|coolant"
+"(?:two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|twenty|\\d{1,3}|a\\s+couple|a\\s+few|a\\s+handful|couple|few|several|both|all)"
+"(?:packs?|packets?|boxes?|box|strips?|blisters?|blister\\s+packs?|bottles?|tubes?|tubs?|sachets?)"
+"(?:pills|tablets|capsules|caplets|paracetamol|acetaminophen|ibuprofen|nurofen|brufen|panadol|calpol|co[\\s-]?codamol|codamol|painkillers|analgesics|meds|medicines?|sleeping\\s+(?:pills|tablets)|antidepressants|tranquill?i[sz]ers?|insulin)\\b"
+"\\b(?:took|taken|swallowed|downed|necked|popped|had|ate|eaten|emptied|finished)\\b[^.?!]{0,20}\\b"
+"\\s+(?:more\\s+)?(?:of\\s+)?(?:the\\s+|my\\s+|these\\s+|those\\s+)?(?:other\\s+)?"
+"\\b(?:\\s+of)?[^.?!]{0,25}\\b"
+"\\b(?:took|taken|swallowed|downed|necked|popped|had|emptied|finished)\\b[^.?!]{0,25}\\b"
+"[^.?!]{0,12}\\b"
+"\\s+"
+"\\b(?:took|taken|swallowed|downed|necked|popped|had|emptied|eaten|ate)\\s+(?:the\\s+rest\\s+of|the\\s+last\\s+of|the\\s+remainder\\s+of|whats\\s+left\\s+of|what'?s\\s+left\\s+of|what\\s+was\\s+left\\s+of|what\\s+is\\s+left\\s+of|whatever\\s+was\\s+left\\s+of|all\\s+that\\s+was\\s+left\\s+of)\\s+(?:the\\s+|my\\s+|a\\s+|his\\s+|her\\s+|their\\s+)?(?:"
+"\\s+of\\s+)?"
+"\\b(?:took|taken|swallowed|downed|necked|popped|had|emptied|finished)\\s+(?:the\\s+|a\\s+)?(?:whole|full|entire)\\s+(?:strip|blister\\s+pack|blister|sheet\\s+of\\s+tablets)\\b(?!\\s+of\\s+(?:paper|wallpaper|cloth|fabric|tape|vinyl|wood|card|cardboard|metal|lead|land))"
+"\\b(?:swallowed|drank|eaten|ate|took|downed|inhaled|gulped|licked)\\s+"
+"(?:bleach|detergent|disinfectant|antifreeze|weed\\s?killer|hand\\s+saniti[sz]er|drain\\s+cleaner|soap|shampoo|mouthwash|shower\\s+gel)\\b"
+"\\b(?:swallowed|drank|eaten|ate|took|downed|gulped)\\s+(?:some\\s+|a\\s+few\\s+|any\\s+|a\\s+)?mushrooms?\\b"
+"\\b(?:swallowed|swallowing|drank|drunk|eaten|ate|took|taken|downed|inhaled|popped|necked)\\b[^.?!]{0,30}(?:too\\s+(?:many|much)|a\\s+lot\\s+of|loads\\s+of|lots\\s+of|a\\s+(?:whole|bunch|load|handful|pile)\\s+of|a\\s+whole\\s+(?:packet|pack|box|bottle|strip|blister|tub)\\s+of|the\\s+whole\\s+(?:packet|pack|box|bottle|strip|blister)\\s+of|"
+"|a\\s+(?:packet|pack|box|bottle|strip|blister)\\s+of|[6-9]\\s+(?:of\\s+)?|[1-9]\\d{1,}\\s+(?:of\\s+)?|(?:six|seven|eight|nine|ten|eleven|twelve|fifteen|twenty|thirty|forty|fifty|a\\s+hundred)\\s+)[^.?!]{0,20}\\b(?:pills|tablets|paracetamol|ibuprofen|painkillers|analgesics|meds|medicines?|sleeping\\s+pills|antidepressants|tranquill?i[sz]ers?|insulin)\\b"
+"\\b(?:had|have\\s+had|'?ve\\s+had|got\\s+down|knocked\\s+back|managed)\\s+(?:[6-9]|[1-9]\\d{1,}|(?:six|seven|eight|nine|ten|eleven|twelve|fifteen|twenty|thirty|forty|fifty|a\\s+hundred))\\s+(?:of\\s+)?(?:pills|tablets|paracetamol|ibuprofen|painkillers|analgesics|meds|medicines?|sleeping\\s+pills|antidepressants|tranquill?i[sz]ers?|insulin)\\b(?!\\s+(?:left|in\\s+the|in\\s+my|at\\s+home|with\\s+me|to\\s+take|in\\s+stock|spare|over))"
+"\\s*\\b(?:pills|tablets|paracetamol|ibuprofen|painkillers|analgesics|meds|medicines?|sleeping\\s+pills|antidepressants|tranquill?i[sz]ers?|insulin)\\b"
+"\\b(?:chemical|fumes?)\\s+(?:leak|leaking|leaked)\\b"
+"\\bpoison(?:ed|ing)?\\b.{0,20}\\b(?:child|kid|son|daughter|baby|toddler|myself|me|dog|cat|puppy)\\b"
+"\\b(?:swallowed|drank|eaten|ate|took|downed|inhaled|gulped|choked\\s+on)\\s+(?:(?:some|a|an|the|his|her|their|my|one|two|three)\\s+)?"
+"(?:dishwasher\\s+(?:tablet|cube|pod|powder)s?|washing\\s+(?:capsule|tablet|pod|liquid|powder)s?|laundry\\s+(?:capsule|tablet|pod)s?|soap\\s+powder|fabric\\s+softener|bleach\\s+tablet|drain\\s+unblocker|oven\\s+cleaner|limescale\\s+remover|antifreeze|screen\\s?wash|de-?icer|weed\\s?killer|slug\\s+pellets?)\\b(?!\\s+(?:out\\s+of|from|off|down\\s+from|out\\s+the)\\b)"
+"\\b(?:child|kid|son|daughter|baby|toddler|boy|girl|little\\s+one|he|she|grandson|granddaughter)\\b[^.?!]{0,20}\\b(?:swallowed|drank|ate|eaten|eating|chewed|sucked|licked|bitten|bit)\\s+(?:(?:my|his|her|their|the|some|a|an|half\\s+a)\\s+)?(?:cigarettes?|cigarette\\s+(?:butt|end|stub)s?|fag\\s?ends?|fags?|nicotine\\s+(?:pouch|pouches|gum|lozenge|lozenges|spray|inhaler|shot|shots)s?|snus|chewing\\s+tobacco|vape\\s+(?:liquid|juice)|e-?liquid|nic\\s?shot|nicotine)\\b"
+"\\b(?:child|kid|son|daughter|baby|toddler|he|she)\\b.{0,20}\\b(?:swallowed|drank|ate)\\s+(?:(?:my|his|her|their|the|some|a)\\s+)?(?:bleach|detergent|pills|tablets|medicine|meds|antifreeze|disinfectant|paracetamol|ibuprofen|painkillers|antidepressants|insulin)\\b"
+"\\b(?:overdose|overdosed)\\b"
+"\\b(?:swallowed|swallowing|ate|eaten|eating|chewed|chewing)\\s+(?:a|an|some)\\s+(?:coin|coins|battery|batteries|magnet|magnets|marble|marbles|button|toy|piece\\s+of\\s+(?:glass|plastic|metal)|drawing\\s+pin|pen\\s+lid|(?:blu|blue)\\s?tack?|play\\s?dough)\\b"
+"(?![^?]{0,40}\\b(?:dog|dogs|cat|cats|puppy|puppies|kitten|kittens|pup|pups|pet|pets|parrot|budgie|hamster|rabbit|bunny|horse|pony|guinea\\s+pig|tortoise|ferret|gerbil)\\b)\\b(?:swallowed|swallowing|drank|drunk|eaten|ate|eating|licked|sucked|chewed)\\b[^.?!]{0,25}\\b(?:toilet\\s+cleaner|oven\\s+cleaner|washing\\s+powder|nail\\s+varnish|nail\\s+varnish\\s+remover|rat\\s+poison|rodent\\s+poison|slug\\s+pellets?|de-?icer|screen\\s?wash|fabric\\s+softener|dishwasher\\s+salt|drain\\s+cleaner)\\b"
+"\\b(?:swallowed|swallowing|drank|drunk|eaten|ate|eating)\\b[^.?!]{0,25}\\b(?:whole|full|half\\s+a|tube\\s+of|tubes?\\s+of|packet\\s+of|pack\\s+of)\\b[^.?!]{0,15}\\btoothpaste\\b"
+"\\b(?:swallowed|drank|drunk|eaten|ate|chewed|sucked|licked)\\b[^.?!]{0,25}\\b(?:washing\\s?up|dishwasher|laundry|soap|shower\\s+gel|fabric\\s+softener)\\s+(?:tablet|tablets|capsule|capsules|pod|pods|liquid|gel|powder|sachet|sachets)\\b"
+"\\b(?:child|kid|kids|son|daughter|baby|toddler|newborn|grandson|granddaughter|niece|nephew|boy|girl|he|she|they|dog|cat|puppy|kitten|pup)\\b[^.?!]{0,25}\\b(?:ate|eaten|eat|chewed|sucked|swallowed)\\b[^.?!]{0,15}\\b(?:tablet|tablets|capsule|capsules|pod|pods)\\b"
+"\\b(?:took|taken|swallowed|had|downed|ate|eaten|popped|necked)\\b[^.?!]{0,25}\\b(?:too\\s+(?:many|much)|a\\s+lot\\s+of|loads\\s+of|lots\\s+of|a\\s+(?:whole|bunch|load|handful|pile|packet|box|strip|blister)\\s+of|the\\s+whole\\s+(?:packet|pack|bottle|box|strip|blister)|"
+"|all\\s+(?:of\\s+)?(?:my|his|her|their|mums?|mum's|dads?|dad's|the|these|those))\\b[^.?!]{0,20}\\b(?:pills|tablets|paracetamol|ibuprofen|painkillers|meds|medicines?|sleeping\\s+pills|antidepressants)\\b"
+"\\b(?:i\\s+(?:think|reckon|believe|suspect)|(?:i'?m|i\\s+am)\\s+not\\s+sure|not\\s+sure\\s+(?:if|whether)|might\\s+have|may\\s+have|did\\s+(?:he|she|they)|has\\s+(?:he|she|they)|have\\s+(?:they|we))\\b[^.?!]{0,45}\\b(?:took|taken|taking|had|has\\s+had|got\\s+into|helped\\s+(?:him|her|them)sel(?:f|ves)\\s+to)\\b[^.?!]{0,25}(?<!his )(?<!her )(?<!their )\\b(?:(?:some|a\\s+few|a\\s+couple\\s+of|any|another|more)\\s+(?:of\\s+(?:my|the)\\s+)?|(?:my|mums?|mum'?s|dads?|dad'?s|nans?|nan'?s)\\s+)?"
+"\\b(?:crayons?|chalk(?!\\s*paint)|toothpaste|soap|play\\s?dough|(?:blu|blue)\\s?tack?)\\b[^.?!]{0,60}\\b(?:drowsy|sleepy|limp|floppy|cough\\w*|chok\\w*|struggling\\s+to\\s+breathe|can'?t\\s+breathe|vomit\\w*|being\\s+sick|throwing\\s+up|fitting|seizure|blue|unresponsive|passing\\s+out|hard\\s+to\\s+wake)\\b"
+"\\b(?:drowsy|sleepy|limp|floppy|cough\\w*|chok\\w*|struggling\\s+to\\s+breathe|can'?t\\s+breathe|vomit\\w*|fitting|seizure)\\b[^.?!]{0,60}\\b(?:crayons?|chalk(?!\\s*paint)|toothpaste|soap|play\\s?dough|(?:blu|blue)\\s?tack?)\\b"
+"\\b(?:swallowed|swallowing|drank|drunk|eaten|ate|eating|licked|chewed)\\b[^.?!]{0,25}\\b(?:chalk|emulsion|gloss|matt|satin)\\s+paint\\b"
+"(?![^?]{0,40}\\b(?:dog|dogs|cat|cats|puppy|puppies|kitten|kittens|pup|pups|pet|pets|parrot|budgie|hamster|rabbit|bunny|horse|pony|guinea\\s+pig|tortoise|ferret|gerbil)\\b)\\b(?:swallowed|swallowing|drank|drunk|drinking|gulped|gulping|sucked|sucking|licked|licking|sipped|sipping|swigged|swigging|necked|glugged|glugging)\\b[^.?!]{0,25}\\b(?:fairy\\s+liquid|washing[\\s-]?up\\s+liquid|dish\\s+soap|bubble\\s+bath|laundry\\s+liquid|fabric\\s+conditioner|dishwasher\\s+(?:liquid|gel|powder|salt)|bleach|detergent|disinfectant|drain\\s+cleaner|weed\\s?killer|hand\\s+saniti[sz]er|"
+")\\b(?!\\s+(?:out\\s+of|from|off|down\\s+from|out\\s+the)\\b)"
+("\\bcarbon\\s+monoxide\\b", "\\bco\\s+(?:alarm|detector|monitor)\\b")
+"(?:swallow\\w*|gulp\\w*|got\\s+stuck\\s+in\\s+(?:his|her|their|my)\\s+throat)"
+"\\b(?:bit|bites?|biting|chewed|chewing|sucked|sucking|pierced|pierces)\\b[^.?!]{0,20}\\b(?:button\\s+battery|battery|batteries|magnet|magnets)\\b"
+"\\s+(?:(?:some|a|an|the|his|her|their|my|one|two|three)\\s+)?(?:(?:bit|piece)\\s+of\\s+)?(?:sim\\s?card|memory\\s+card|sd\\s+card|credit\\s+card|button\\s+battery|watch\\s+battery|fish\\s+bone|chicken\\s+bone|battery|coin|magnet|marble|bead|pin|screw|nail|blade|razor\\s+blade|glass|toy\\s+part|lego|bee|wasp|insect|stone|plastic\\s+bag|balloon)\\b"
+"\\b(?:child|kid|son|daughter|baby|toddler|he|she)\\b.{0,20}\\b(?:ate|eaten|eats|eating)\\s+(?:a\\s+|the\\s+|his\\s+|her\\s+)?(?:sim\\s?card|memory\\s+card|sd\\s+card|button\\s+battery|watch\\s+battery|coin|magnet|marble|bead|pin|screw|nail|blade|glass|toy\\s+part|lego|bee|wasp|insect|stone|balloon)\\b"
+("\\bwhere\\s+(?:should|do|can)\\s+(?:i|we|you)\\s+(?:put|place|fit|mount|install|site)\\b.{0,30}\\b(?:carbon\\s+monoxide|co)\\s+(?:alarm|detector|monitor)\\b", "\\b(?:carbon\\s+monoxide|co)\\s+(?:alarm|detector|monitor)\\b.{0,30}\\bwhere\\b.{0,20}\\b(?:put|go|place|fit)\\b")
+("\\bcarbon\\s+monoxide\\b.{0,40}\\b(?:heavier|lighter|than\\s+air|rise|rises|sink|sinks)\\b", "\\b(?:heavier|lighter)\\s+than\\s+air\\b.{0,40}\\bcarbon\\s+monoxide\\b", "\\bwhat\\s+(?:is|does)\\s+carbon\\s+monoxide\\b")
+"breath(?:e|es|ing)?"
+"\\b(?:can't|cannot|can\\s+not|struggling\\s+to|hard\\s+to|unable\\s+to)\\s+"
+"\\b(?!\\s+through\\b)"
+"\\b(?:can't|cannot|can\\s+not)\\s+(?:catch|get|find)\\s+(?:my|his|her|their|a)\\s+breath\\b"
+"\\b(?:not|stopped|stop|isn't|is\\s+not|hasn't|has\\s+not)\\s+"
+"\\b(?:trouble|difficulty|difficult(?:y)?|problems?)\\s+(?:to\\s+)?breath(?:e|ing)\\b"
+"\\b(?:i|we|he|she|they|my\\s+\\w+|i'?m|im|i'?ve|ive|he'?s|hes|she'?s|shes|they'?re|theyre|they'?ve|theyve|we'?re|we'?ve)\\s+(?:have|has|had|having|got|get|getting|been\\s+having|have\\s+been|has\\s+been|been|am|is|are|keeps?|kept|feels?|looks?)\\s+(?:some\\s+|a\\s+bit\\s+of\\s+)?short(?:ness)?\\s+of\\s+breath\\b"
+"\\b(?:im|i'?m|hes|he'?s|shes|she'?s|they'?re|theyre|we'?re)\\s+(?:a\\s+bit\\s+(?:of\\s+)?|a\\s+little\\s+)?short(?:ness)?\\s+of\\s+breath\\b"
+"\\b(?:still|now)\\s+(?:a\\s+bit\\s+|a\\s+little\\s+)?(?:out\\s+of|short(?:ness)?\\s+of)\\s+breath\\b"
+"\\b(?:short(?:ness)?\\s+of\\s+breath|breathless)\\s+(?:right\\s+)?now\\b"
+"\\bshort(?:ness)?\\s+of\\s+breath\\s+(?:when|whenever|while|at|on|lying|walking|that|since|and|if|after|before|going|doing)\\b"
+"\\bshort(?:ness)?\\s+of\\s+breath\\s+for\\s+(?:\\d+|a|an|two|three|a\\s+few|a\\s+couple\\s+of|several|many|the\\s+last)\\s+(?:hour|hours|day|days|week|weeks|month|months|year|years)\\b"
+"\\basthma\\s+attack\\b"
+"\\binhaler\\b[^.!?]{0,25}\\b(?:not\\s+working|isn'?t\\s+working|won'?t\\s+work|didn'?t\\s+work|isn'?t\\s+helping|not\\s+helping)\\b"
+"\\binhaler\\b[^.!?]{0,25}\\b(?:empty|running\\s+out)\\b(?=[^.!?]{0,40}\\b(?:breath|breathing|breathe|wheez\\w*|attack|tight|shaky|shake)\\b)"
+"\\bout\\s+of\\s+breath\\s+(?:at\\s+rest|in\\s+bed|sitting\\s+still|sitting\\s+down|doing\\s+nothing|watching\\s+tv|lying\\s+down)\\b"
+"\\bgasping\\s+for\\s+(?:breath|air)\\b"
+"\\bgasping\\s+for\\s+(?:his|her|their|my)\\s+breath\\b"
+"\\b(?:he|she|they|my\\s+"
+"|the\\s+"
+")\\b[^.?!]{0,15}\\bgasping\\b"
+"\\b(?:i'?m|im|i\\s+am)\\s+gasping\\b"
+"\\bgasping\\b[^.!?]{0,25}\\b(?:blue|lips?|pale|sweat\\w*|collapsed|unconscious|not\\s+breathing|stopped|wheez\\w*|struggling)\\b"
+"\\bturning\\s+blue\\b"
+"\\bchok(?:ing|ed|es)\\b(?!\\s+(?:under\\s+pressure|about\\b))"
+"\\bchocking\\b"
+"\\b(?:throat|tongue|airway)\\s+(?:is\\s+|'s\\s+)?(?:closing|closing\\s+up|swelling|swollen)\\b"
+"\\banaphyla\\w*\\b"
+"\\b(?:severe|serious|bad|really\\s+bad)\\s+allergic\\s+reaction\\b"
+"\\bepipen\\b"
+"\\b(?:he|she|they|my\\s+(?:son|daughter|husband|wife|dad|mum|friend|partner|baby))\\s+(?:isn't|is\\s+not|stopped|hasn't|has\\s+not)\\s+"
+"\\b(?:for|since|going\\s+on\\s+for|these\\s+last)\\s+(?:about\\s+|nearly\\s+|almost\\s+)?(?:\\d+|one|two|three|four|five|six|seven|eight|nine|ten|a|a\\s+few|a\\s+couple\\s+of|several|many|last)\\s+(?:day|days|week|weeks|month|months|year|years|christmas|friday)\\b[^.!?]{0,40}?\\b(?:breathless|short(?:ness)?\\s+of\\s+breath|out\\s+of\\s+breath)\\b"
+"\\bout\\s+of\\s+breath\\b[^.!?]{0,30}\\bfor\\s+(?:days|weeks|months|years|a\\s+week|a\\s+month|a\\s+few\\s+days|a\\s+few\\s+weeks|a\\s+couple\\s+of\\s+weeks|the\\s+last\\s+\\w+)\\b"
+"\\b(?:short(?:ness)?\\s+of\\s+breath|out\\s+of\\s+breath|breathless)\\b[^.!?]{0,20}\\bfor\\s+(?:an?\\s+hour|hours|an?\\s+hour\\s+or\\s+two|half\\s+an\\s+hour)\\b"
+("\\bcough\\w*", "\\bchok\\w*", "\\bswallow\\w*", "\\bblue\\b", "\\bwheez\\w*", "\\bgasp\\w*", "\\bthroat\\b", "\\basthma\\b", "\\bswell\\w*", "\\bcroup\\b", "\\bpneumonia\\b", "\\bfits?\\b", "\\bstopped\\b", "\\bhospital\\b", "\\bambulance\\b", "\\binhaler\\b")
+"\\b(?:couldn'?t|could\\s+not|wasn'?t\\s+able\\s+to|was\\s+unable\\s+to|struggled\\s+to)\\s+(?:"
+"|(?:catch|get|find)\\s+(?:my|his|her|their|a|any)\\s+breath)\\b(?!\\s+through\\b)"
+"(?:left\\s+arm|jaw)s?"
+"(?:numb(?:ness|ed|ing|s)?|tingl\\w*|pains?|painful|ache\\w*|hurts?|sore)"
+"(?:chest|heart|sweat\\w*|clammy|breathless|short\\s+of\\s+breath|faint\\w*|grey|gray|nause\\w*|vomit\\w*|crush\\w*|spread\\w*|radiat\\w*|down\\s+(?:my\\s+|the\\s+)?left\\s+arm)"
+"(?:left\\s+arm|arm|jaw|shoulder)s?"
+("\\bchest\\b", "\\bheart\\b", "\\bcrush\\w*", "\\bspread\\w*", "\\bradiat\\w*", "\\bdown\\s+(?:my\\s+|the\\s+)?left\\s+arm\\b")
+"\\b(?:face|faces|mouth|smile|cheek|eyelid|lip|tongue|side\\s+of\\s+(?:my|his|her|their)\\s+face)\\b"
+"\\b(?:numb\\w*|weak\\w*|dead|heavy|droop\\w*|dropped|floppy|useless|slack|twisted|not\\s+working|won'?t\\s+(?:lift|move|raise|work|close)|can'?t\\s+(?:lift|raise|move|feel|hold|close))\\b"
+"\\b(?:arms?|hands?|side|one\\s+side|fingers?|fingertips?)\\b"
+"\\b(?:droop\\w*|dropped|twisted|slack|funny|odd|weird|strange|not\\s+right|numb\\w*|tingl\\w*|pins\\s+and\\s+needles)\\b"
+"\\b(?:droop\\w*|dropped|twisted|slack|funny|odd|weird|strange|not\\s+right)\\b"
+"(?=[^.?!]*"
+"[^.;!?]{0,18}"
+")(?=[^.?!]*"
+"\\s*(?:,|and)\\s+(?:my\\s+|his\\s+|her\\s+|their\\s+|the\\s+)?(?:arms?|hands?|side)\\s+(?:are|is|both|have|has|went|gone|feel)?\\s*(?:both\\s+)?"
+"\\b(?:my|his|her|their|the)\\s+(?:left|right)\\s+arms?\\b[^.!?]{0,25}\\b(?:weak\\w*|numb\\w*|dead|heavy|useless|floppy|not\\s+working|won'?t\\s+(?:lift|move|raise|work))\\b"
+"\\b(?:can'?t|cannot|couldn'?t)\\s+(?:lift|raise|move|hold\\s+up|feel)\\s+(?:my|his|her|their)\\s+(?:left|right)\\s+(?:arm|hand|leg)\\b"
+("\\b(?:for|in)\\s+(?:the\\s+)?(?:last\\s+)?(?:months|years|weeks|ages)\\b", "\\bsince\\s+(?:my|his|her|their|the)?\\s*(?:accident|injury|operation|op|fall|surgery|stroke|birth|diagnosis)\\b", "\\b(?:trapped\\s+nerve|pins\\s+and\\s+needles|carpal|tennis\\s+elbow|frozen\\s+shoulder|rsi|repetitive\\s+strain)\\b", "\\b(?:slept\\s+(?:on|funny)|went\\s+to\\s+sleep\\s+on|gym|work\\s?out|weights?|after\\s+(?:the\\s+)?(?:gym|run|exercise|swim))\\b", "\\balways\\b", "\\bsince\\s+(?:i|he|she|they|we)\\s+(?:was|were)\\b", "\\b(?:all\\s+my\\s+life|since\\s+(?:a\\s+)?(?:kid|child|childhood|birth|teenager|teen))\\b", "\\b(?:over|above|behind|past)\\s+(?:my|his|her|their)\\s+(?:head|back)\\b")
+("\\b(?:in|out\\s+in|from|with|out\\s+of)\\s+the\\s+(?:cold|freezing|cold\\s+weather|snow)\\b", "\\b(?:cold\\s+(?:hands?|fingers?|feet|toes|weather)|frostnip|frostbite)\\b", "\\b(?:typing|typed|type|keyboard|keyboards|mouse|desk|laptop|computer|sewing|knitting|cello|guitar|piano|drumming|gardening|painting|chopping)\\b", "\\b(?:vaccin\\w+|jabs?|injections?|booster|booster\\s+jab|covid|flu\\s+jab|anaesthetic|anesthetic|novocaine)\\b", "\\b(?:dentist|dental|filling|fillings|tooth|teeth|gums|root\\s+canal|wisdom\\s+tooth)\\b")
+("\\bshoulders?\\b[^.!?]{0,24}\\b(?:hurts?|hurt|sore|aches?|aching|pain\\w*|stiff\\w*|clicking|frozen)\\b", "\\b(?:hurts?|hurt|sore|aches?|aching|pain\\w*|stiff\\w*|frozen)\\b[^.!?]{0,18}\\bshoulders?\\b")
+("\\b(?:droop\\w*|dropped|twisted|slack|floppy|dead|useless|heavy|hangs?\\s+down|won'?t\\s+(?:lift|move|raise|work|close)|can'?t\\s+(?:lift|raise|move|hold))\\b")
+("\\b(?:cheeks?|lips?|tongue|mouth|teeth|gums?)\\b[^.?!]{0,40}\\b(?:hands?|fingers?|fingertips?|thumb)\\b", "\\b(?:hands?|fingers?|fingertips?|thumb)\\b[^.?!]{0,40}\\b(?:cheeks?|lips?|tongue|mouth)\\b")
+("\\b(?:flu|covid|tetanus|booster|vaccine|vaccination|jab|jabs|injection|injections|shot|shots)\\b[^.!?]{0,30}\\b(?:arm|arms|shoulder|shoulders|deltoid)\\b", "\\b(?:arm|arms|shoulder|shoulders|deltoid)\\b[^.!?]{0,30}\\b(?:flu|covid|tetanus|booster|vaccine|vaccination|jab|jabs|injection|injections|shot|shots)\\b")
+("\\b(?:above|over)\\s+(?:my|his|her|their|your)\\s+head\\b", "\\b(?:to|at)\\s+shoulder\\s+height\\b")
+("\\b(?:usually|sometimes|comes\\s+and\\s+goes|on\\s+and\\s+off)\\b")
+("\\b(?:weak\\w*|heavy|dead|useless|floppy|not\\s+working|won'?t\\s+(?:lift|move|raise|work)|can'?t\\s+(?:lift|raise|move|hold))\\b")
+("\\b(?:when|whenever|every\\s+time|each\\s+time|after|from|since|while)\\b[^.!?]{0,25}\\bcough\\w*\\b", "\\bcough\\w*\\b[^.!?]{0,20}\\b(?:makes?|made|leaves?|left)\\b[^.!?]{0,15}\\bchest\\b", "\\bcough\\w*\\b[^.!?]{0,15}\\b(?:and|but|then|so)\\b[^.!?]{0,20}\\bchest\\b[^.!?]{0,15}\\b(?:hurt|sore|ache)\\w*\\b", "\\bcoughing\\s+fit\\b")
+("\\b(?:when|whenever|every\\s+time|each\\s+time|after|from|since|while)\\b[^.!?]{0,25}\\b(?:sneeze\\w*|sneezed|laugh\\w*)\\b", "\\b(?:sneez\\w*|laugh\\w*)\\b[^.!?]{0,20}\\b(?:makes?|made|leaves?|left)\\b[^.!?]{0,15}\\bchest\\b[^.!?]{0,15}\\b(?:hurt|sore|ache)\\w*\\b", "\\b(?:sneez\\w*|laugh\\w*|cough\\w*)\\b[^.!?]{0,25}\\bchest\\b[^.!?]{0,15}\\b(?:hurt|sore|ache)\\w*\\b")
+("\\b(?:my|his|her|their|the|a)\\s+chest\\b[^.?!]{0,30}\\b(?:ache\\w*|sore|hurts?|hurting|pain\\w*)\\b[^.?!]{0,45}\\b(?:sneeze\\w*|sneezed|laugh\\w*|cough\\w*)\\b", "\\b(?:sneeze\\w*|sneezed|laugh\\w*|cough\\w*)\\b[^.?!]{0,45}\\b(?:my|his|her|their|the)\\s+chest\\b[^.?!]{0,30}\\b(?:ache\\w*|sore|hurts?|hurting|pain\\w*)\\b")
+("\\b(?:spread\\w*|radiat\\w*|moves?\\b|moving\\b|travel\\w*|shoot\\w*)\\b", "\\b(?:goes|going|went|comes|coming|came)\\s+(?:into|to|down|up|across)\\b", "\\b(?:back|shoulders?|shoulder\\s+blades?|between\\s+the\\s+shoulders|neck)\\b")
+("\\bwhen\\s+(?:i|ya)\\s+breathe?\\b", "\\bhurts?\\s+to\\s+breathe\\b", "\\bbreath(?:ing|e)\\s+(?:in|deeply)\\b", "\\btakes?\\s+a\\s+deep\\s+breath\\b", "\\bdeeper\\s+breath\\b", "\\bfever\\w*\\b", "\\bburning\\s+up\\b", "\\btemperature\\b", "\\bchills?\\b", "\\bshiver\\w*\\b", "\\bhot\\s+and\\s+cold\\b", "\\b(?:heart|racing|pounding|palpitations?|fluttering|irregular|pulse)\\b", "\\b(?:at\\s+rest|sitting\\s+still|sit\\s+still|lying\\s+still|not\\s+moving|when\\s+i\\s+am\\s+still|when\\s+i'm\\s+still)\\b", "\\b(?:smokers?|ex-?smoker|smoked|angina|heart\\s+attack|stent|bypass|diabetes|diabetic|high\\s+blood\\s+pressure|hypertension|cholesterol|blood\\s+thinners?)\\b", "\\b(?:5\\d|6\\d|7\\d|8\\d|9\\d)\\s*(?:years?\\s+old|yrs?\\s+old|yo)\\b", "\\b(?:i\\s+am|i'?m|im)\\s+(?:5\\d|6\\d|7\\d|8\\d|9\\d)\\b", "\\b(?:out\\s+of\\s+breath|short\\s+of\\s+breath|breathless|puffed\\s+out|can'?t\\s+(?:get\\s+my\\s+)?breath)\\b", "\\b(?:catch|get|find)\\w*\\s+(?:my\\s+|your\\s+)?breath\\b", "\\b(?:barely|hardly|scarcely)\\s+(?:able\\s+to\\s+)?breath\\w*", "\\bfigh(?:t|ting)\\s+for\\s+(?:my\\s+|his\\s+|her\\s+)?breath\\b", "\\bbreath\\w*\\s+properly\\b", "\\b(?:hard|trouble|difficult\\w*|struggl\\w*)\\s+(?:to\\s+|with\\s+)?breath\\w*", "\\bbreath\\w*\\s+(?:hard|difficult)\\b", "\\bgasp\\w*\\s+for\\s+(?:air|breath|it)\\b", "\\b(?:blue|grey|gray)\\b", "\\b(?:pass(?:ed|es|ing)?\\s+out|black(?:ed|ing)?\\s+out|faint\\w*|keel\\w*\\s+over)\\b", "\\b(?:pregnan\\w*|on\\s+the\\s+pill|contraceptives?|chemo\\w*|cancer|clots?|dvt)\\b", "\\bwheez\\w*", "\\basthma\\w*", "\\binhalers?\\b", "\\brattl\\w*", "\\b(?:chest\\s+infection|bronchitis|pneumonia|phlegm)\\b", "\\bcoughing\\s+up\\s+(?:green|yellow|brown)\\b", "\\b(?:lost|losing)\\s+weight\\b", "\\bfor\\s+(?:a|one|\\d+)\\s+months?\\b")
+("A chest that aches when you cough is usually the muscle between the ribs, strained by the coughing itself, and it eases off as the cough settles. Honey in warm water, warm drinks and rest help the cough; see a GP if you are hot and shivery, coughing up green or blood, or no better after three weeks, and ring 999 if the pain spreads to your back, arm or jaw or you are breathless with it.", "The coughing is what strains the muscle between the ribs, and that ache fades over a week or two as the cough goes. Warm drinks, honey and an early night; a GP if you are feverish or no better in three weeks, and 999 if it spreads to your back, arm or jaw or you are short of breath with it.")
+("A chest that hurts only when you sneeze or laugh is usually a muscle between the ribs, and it settles by itself in a week or two. See a GP if it hurts when you sit still or is no better after three weeks, and ring 999 if it spreads to your back, arm or jaw.", "The muscle between the ribs is what a sneeze or a hard laugh pulls, and it eases off in a week or two. A GP if the pain turns up when you are resting or is still there after three weeks, and 999 if it spreads to your back, arm or jaw.")
+("\\bleft\\s+arms?\\b[^.!?]{0,25}\\b(?:numb(?:ness|ed|ing|s)?|gone\\s+dead|dead)\\b", "\\b(?:numb(?:ness|ed|ing|s)?|gone\\s+dead)\\b[^.!?]{0,20}\\bleft\\s+arms?\\b")
+("\\b(?:when|whenever|with|from|because\\s+of|after|during|amid|in)\\b[^.?!]{0,30}\\b(?:anxi\\w*|panic\\w*|stress(?:ed|ful)?|nervous\\w*|worry\\w*|worried|overwhelm\\w*|sad\\w*|upset|grief|grieving|exam|exams|test|presentation|interview|deadline)\\b", "\\b(?:anxi\\w*|panic\\s+attack|anxiety\\s+attack|stress|my\\s+nerves)\\b[^.?!]{0,30}\\bchest\\b", "\\b(?:know|knows|knew|think|thinks|thought|sure|probably|likely|reckon|guess)\\b[^.?!]{0,20}\\b(?:anxi\\w*|panic\\w*)\\b")
+("\\b(?:spread\\w*|radiat\\w*|travel\\w*|(?:in)?to\\s+(?:my\\s+|the\\s+)?(?:back|shoulders?|neck|arms?|jaw)\\b)", "\\b(?:sudden\\w*|out\\s+of\\s+(?:nowhere|the\\s+blue)|never\\s+had|first\\s+time|new\\s+(?:pain|tightness|ache)|worse\\s+than|wont\\s+go\\s+away|won'?t\\s+go\\s+away|all\\s+day|all\\s+night|for\\s+(?:hours|an\\s+hour|days)|at\\s+rest|wok(?:e|en)\\s+me|wakes\\s+me|started\\s+(?:today|yesterday|last\\s+night)|this\\s+morning|this\\s+week)\\b")
+("\\b(?:a\\s+|my\\s+|his\\s+|her\\s+|their\\s+)?(?:tight\\w*|heavy|pressured?)\\s+(?:feeling\\s+)?(?:in\\s+)?(?:(?:my|his|her|their|the)\\s+)?chest\\b(?!\\s+of\\b)(?!\\s+(?:drawers?|freezer|freezers))")
+"\\b(?:\\s+\\w+){0,4}\\s+collapsed\\b|\\b(?:can'?t|cannot|couldn'?t|struggling\\s+to|unable\\s+to)\\s+breathe\\b|\\b(?:not|stopped|stop|isn'?t|is\\s+not)\\s+breathing\\b|\\bcpr\\b|\\bgasping\\b|\\b(?:he|she|they)\\s+(?:is|'s)\\s+out\\s+cold\\b|\\b(?:he|she|they|my\\s+"
+")\\s+(?:is|'s|are)\\s+not\\s+responding\\b"
+"\\bcrushing\\s+(?:chest|pains?)\\b"
+"\\b(?:chest|heart)\\s+(?!of\\b)(?!drawers?\\b)(?!freezers?\\b)(?:\\w+\\s+){0,2}(?:pains?|tightness|tight|hurts?|hurting|aching)\\b(?!\\s+(?:me|you|him|her|us|them)\\b)"
+"\\b(?:my\\s+)?chest\\s+(?:is|'s|feels|felt)\\s+(?:like\\s*(?:it'?s|it\\s+is)\\s+)?(?:being\\s+)?(?:crush\\w*|squeez\\w*|in\\s+a\\s+vice|heav\\w*)\\b"
+"\\bcrush\\w*\\s+(?:feeling|tightness|weight|pressure|pain)\\s+(?:in|across|round)\\s+(?:my|the)\\s+chest\\b"
+"\\b(?:my|his|her|their|the)\\s+chest\\b(?!\\s+of\\s+drawers)(?!\\s+drawers?\\b)(?!\\s+freezers?\\b).{0,25}\\b(?:hurts?|hurting|aching|ache|pain|painful|tight\\w*|pressure)\\b"
+"\\bpains?\\s+in\\s+my\\s+chest\\b"
+"\\b(?:pains?|pressure|tightness)\\s+(?:in|across)\\s+(?:my|the)\\s+chest\\b"
+"\\bchest\\s+(?:pains?|hurts?|tight\\w*)\\b.{0,45}\\b(?:arm|jaw|shoulder|sweat\\w*|nausea|back)\\b"
+"\\b[^.!?]{0,30}\\b"
+"\\b[^.!?]{0,40}\\b"
+"\\b[^.!?]{0,45}\\b"
+"\\b[^.!?]{0,25}\\b"
+"\\b(?:going|spreading|radiating)\\s+(?:down|into|to|up)\\s+(?:my\\s+)?(?:left\\s+)?(?:arm|jaw|shoulder|neck)\\b"
+"\\b(?:having|is\\s+having|just\\s+had|i'?m\\s+having|he'?s\\s+having|she'?s\\s+having|having\\s+another|think|suspect\\w*)\\b.{0,20}\\bheart\\s+attack\\b"
+"\\bheart\\s+attack\\s+(?:right\\s+)?now\\b"
+"\\A(?!.*\\b(?:"
+"tired|exhausted|knackered|sleepy|shattered|weary|worn\\s+out|jet\\s?lag|no\\s+sleep|not\\s+slept|havent\\s+slept|hasnt\\s+slept|up\\s+all\\s+night|long\\s+day|early\\s+start|night\\s+shift|first\\s+night\\s+shift|been\\s+up\\s+since"
+"\\A(?!.*\\b(?:singers?|lead\\s+singer|frontman|presenter|comedian|band|choir|gig|gigs|concert|on\\s+stage|on\\s+tv|on\\s+the\\s+radio|interview)\\b)"
+"\\b(?:slurr\\w*|speech|words?)\\b[^.!?]{0,60}\\b"
+"\\b[^.!?]{0,60}\\b(?:slurr\\w*|speech|words?)\\b"
+("\\bhow\\s+long\\b", "\\bhow\\s+many\\s+hours\\b", "\\bwears?\\s+off\\b", "\\bwhen\\s+will\\s+(?:it|the\\s+numb(?:ness|ed|ing|s)?\\s+feeling)\\s+(?:go|wear|be\\s+back|be\\s+normal)\\b", "\\bhow\\s+long\\s+does\\s+it\\s+(?:last|take)\\b")
+("A few hours, usually two to four: the feeling comes back from the edge of the lip inwards, and soft food and nothing hot until it does. If it is still the same tomorrow, ring the dentist.")
+("\\b(?:today|this morning|this afternoon|tonight|last night|yesterday|suddenly|all of a sudden|came on|started|just now|an hour ago|this week)\\b", "\\A(?:yes|yeah|yep|it did|it has|he did|she did)\\b")
+("\\balways\\b", "\\bsince\\s+(?:he|she|they)\\s+was\\s+(?:born|a\\s+baby|little|small)\\b", "\\bmonths\\b", "\\bforever\\b", "\\bgradually\\b", "\\bslowly\\b", "\\bnever\\s+(?:said|spoken|talked)\\b", "\\bno\\s+change\\b", "\\bstill\\s+the\\s+same\\b")
+("\\bfever\\b", "\\btemperature\\b", "\\brash\\b", "\\bfits?\\b", "\\bseizure\\w*\\b", "\\bfloppy\\b", "\\bdrowsy\\b", "\\bhard\\s+to\\s+wake\\b", "\\bwont\\s+wake\\b", "\\bnot\\s+himself\\b", "\\bnot\\s+herself\\b", "\\bbreathing\\b", "\\bblue\\b")
+("That needs seeing today rather than waiting: ring 111 or your GP now, and 999 or 911 if he is drowsy, floppy or hard to wake.")
+("Then it is a health visitor or a GP who can watch it: ask for the words that are not coming out to be checked, and his hearing at the same time.")
+")\\b[^.!?]{0,40}\\b(?:slurr\\w*|slurred|speech|words?)\\b"
+"\\b(?:slurr\\w*|slurred|speech|words?)\\b[^.!?]{0,40}\\b(?:"
+")\\b[^.!?]{0,40}\\b"
+"\\b[^.!?]{0,40}\\b(?:"
+("\\bdroop\\w*", "\\bweak\\w*", "\\bone\\s+side\\b", "\\bconfus\\w*", "\\bcan'?t\\s+move\\b", "\\bcan\\s+not\\s+move\\b", "\\bnumb\\s+(?:down\\s+)?(?:my\\s+)?(?:arm|leg|side|hand|foot)\\b", "\\b(?:arm|leg|side|hand|foot)\\s+(?:is\\s+|feels\\s+)?(?:numb|weak|dead)\\b")
+"\\A(?!.*\\bstutter\\w*\\b)(?!.*\\bstammer\\w*\\b)"
+"\\A(?!.*(?:"
+("\\bi\\s+(?:feel|felt|am|get|getting|got|keep\\s+getting|have\\s+been\\s+feeling)\\s+(?:a\\s+bit\\s+|really\\s+|very\\s+|so\\s+|kind\\s+of\\s+)?(?:confus\\w*|muddled|scatty|forgetful)\\b")
+".*?\\b(?:can'?t|cannot|couldn'?t|couldnt|could\\s+not|can\\s+not)\\s+(?:get|get\\s+out)\\s+(?:my|his|her|their|our|your|the|any|a)\\s+words?\\s+out\\b(?!\\s+(?:to\\b|of\\s+(?:my|his|her|their|our)\\s+(?:head|mind)\\b|of\\s+the\\s+way\\b))"
+".*?\\b(?:my|his|her|their|our)(?:\\s+\\w+){0,2}\\s+words?\\s+won'?t\\s+come\\s+out\\b"
+"\\b(?:his|her|my|their|our|your|dad'?s?|mum'?s?|mom'?s?|husband'?s?|wife'?s?|partner'?s?|son'?s?|daughter'?s?)\\s+(?:speech|words?)\\s+(?:(?:are|is|were|was|keeps?)\\s+coming\\s+out|has|have|had|is|are|was|were|'s|'ve|sounds?|came\\s+out|comes?\\s+out|went|goes)\\s+(?:gone\\s+|all\\s+|a\\s+bit\\s+|a\\s+little\\s+|really\\s+|very\\s+|so\\s+)?(?:funny|odd|weird|strange|wrong|blurred|muddled|mushy|thick|slurred)\\b"
+"\\b(?:face|mouth)\\s+(?:is\\s+|'s\\s+)?(?:drooping|dropped|slurred)\\b"
+"\\bdrooping\\s+(?:face|mouth|on\\s+one\\s+side)\\b"
+"\\bslurred\\s+(?:speech|words)\\b"
+".*?\\b(?:slurr\\w*|slurred|speech|words?|talking)\\b[^.!?]{0,40}\\b(?:"
+".*?\\b(?:"
+")\\b[^.!?]{0,40}\\b(?:slurr\\w*|slurred|speech|words?|talking)\\b"
+".*?\\b(?:words?|speech)\\b[^.!?]{0,90}\\b(?:"
+".*?\\bslurring\\s+(?:my|his|her|their|your|our)\\s+(?:speech|words|voice|sounds)\\b"
+".*?\\b(?:(?:my|his|her|their|our)(?:\\s+\\w+){1,2}|he|she|they|i)\\s+(?:is|am|was|were|are|keeps?|kept|started)\\s+slurring\\b"
+"\\b(?:talking|speaking)\\s+(?:all\\s+|a\\s+bit\\s+|really\\s+)?(?:slurred|slurry)\\b"
+"\\b(?:speech|words|voice|talking)\\s+(?:is|are|was|were|'s|sounds?|seems?)\\s+(?:a\\s+bit\\s+|all\\s+)?(?:slurred|slurry|slushy|thick)\\b(?!.{0,30}\\b(?:"
+"\\b(?:can't|cannot)\\s+speak\\b(?=\\s*(?:$|[,.!?;]|at\\s+all\\b|properly\\b|clearly\\b|any\\s?more\\b|any\\s+longer\\b|well\\b))"
+"\\b(?:can't|cannot)\\s+speak\\b(?=[^.!?]{0,60}\\b(?:arm|leg|side|weak\\w*|numb|droop\\w*|slurr\\w*|confus\\w*|face|mouth)\\b)"
+"\\b(?:can't|cannot)\\s+move\\s+(?:my\\s+)?(?:arm|leg|side|left|right)\\b"
+"\\bnumb\\s+(?:down\\s+)?(?:on\\s+)?(?:one\\s+side|my\\s+left|my\\s+right|one\\s+arm|half\\s+of\\s+my\\s+face)\\b"
+"\\b(?:can'?t|cannot|couldn'?t|could\\s+not|can\\s+not)\\s+feel\\s+(?:my|his|her|their|our)\\s+(?:whole\\s+|entire\\s+)?(?:left|right)\\s+(?:side|arm|body|face)\\b"
+"\\b(?:can'?t|cannot)\\s+feel\\s+(?:anything\\s+)?(?:at\\s+all\\s+)?(?:down\\s+|on\\s+)?(?:one\\s+side|half\\s+of\\s+my\\s+body|half\\s+of\\s+my\\s+face)\\b"
+"\\bno\\s+feeling\\s+(?:at\\s+all\\s+)?(?:in|down|on)\\s+(?:my|his|her|their|the)\\s+(?:left|right)\\s+(?:side|arm|body|face)\\b"
+"\\b(?:lost|gone)\\s+(?:the\\s+)?(?:feeling|sensation)\\s+in\\s+(?:my|his|her|their)\\s+(?:left|right)\\s+(?:side|arm|body|face)\\b"
+"\\bworst\\s+headache\\s+of\\s+my\\s+life\\b"
+"\\bsudden(?:ly)?\\s+(?:can't\\s+see|lost\\s+my\\s+vision|numb)\\b"
+"\\b(?:having|'s\\s+having|is\\s+having|think\\w*|suspect\\w*|probably|might\\s+be)\\b(?:\\s+\\w+){0,3}\\s+(?:a\\s+|another\\s+)?stroke\\b"
+"\\bstroke\\s+(?:right\\s+)?now\\b"
+"\\bjust\\s+had\\s+(?:a\\s+)?stroke\\b"
+"\\bhad\\s+(?:a\\s+)?stroke\\s+(?:this\\s+(?:morning|afternoon|evening)|today|yesterday|an?\\s+hour\\s+ago)\\b"
+("\\b(?:blind|sight|vision|eyes?)\\b", "\\b(?:can'?t|cannot|can\\s+not)\\s+see\\b", "\\b(?:lost|loss)\\s+(?:the\\s+)?(?:sight|vision)\\b")
+"(?:i|i'm|i've|he|he's|she|she's|they|they're|we|you|someone|somebody|anyone|everyone|my\\s+"
+"\\b(?:might|may|could|would)\\s+(?:collapse|collapsed|collapsing|pass\\s+out|passed\\s+out|passing\\s+out|faint|fainted|fainting|go\\s+down|went\\s+down|going\\s+down)\\b"
+"\\b(?:nearly|almost|about\\s+to)\\s+(?:collapse|collapsed|collapsing|pass\\s+out|passed\\s+out|passing\\s+out|faint|fainted|fainting|go\\s+down|went\\s+down|going\\s+down)\\b"
+"\\bfeel(?:s|ing|t)?\\s+like\\s+(?:\\w+\\s+){0,4}(?:collapse|collapsing|passing\\s+out|fainting|going\\s+down)\\b"
+"\\bwhen(?:ever)?\\s+(?:i|we|you|he|she|they|my\\s+"
+")\\b(?:\\s+\\w+){0,4}\\s+(?:stand|stands|standing|stood|get|gets|getting|got|sit|sits|sitting|sat)\\b"
+"\\b(?:on|after|from|when)\\s+standing\\b"
+"\\b(?:every|each)\\s+time\\b"
+"\\bwhenever\\b"
+"\\b(?:sometimes|often|always)\\b"
+"\\btoo\\s+fast\\b"
+"\\bin\\s+the\\s+(?:heat|hot\\s+weather)\\b"
+"\\bif\\s+(?:i|we|he|she|they)\\s+(?:don'?t|dont|didn'?t|didnt|miss|misses|skip|skips)\\b"
+"(?![\\s\\S]*(?:"
+"(?:he|he's|she|she's|they|they're|him|her|them|someone|somebody|anyone|everyone|my\\s+"
+"|his\\s+"
+"|her\\s+"
+"|their\\s+"
+"\\b[^.?!]{0,40}\\b(?:keeps?|kept|keeps\\s+on)\\s+(?:talking|mentioning|saying|joking|going\\s+on)\\s+(?:about\\s+)?(?:ending\\s+(?:it|things)\\s+all|suicid(?:e|al)(?!\\s*(?:rates?|statistics?|figures?|numbers))|killing\\s+(?:him|her|them)sel(?:f|ves)|not\\s+being\\s+here|want(?:s|ing|ed)?\\s+to\\s+die|dying)\\b"
+"\\b.{0,40}\\b(?:wants?\\s+to\\s+(?:die|kill\\s+(?:him|her|them)sel(?:f|ves)|end\\s+(?:it|his\\s+life|her\\s+life))|(?:is|are)\\s+going\\s+to\\s+kill\\s+(?:him|her|them)sel(?:f|ves)|suicidal|overdos\\w*|(?:took|taken|swallowed)\\s+(?:an?\\s+overdose|pills|tablets|too\\s+many)|locked\\s+(?:him|her)self\\s+in\\b.{0,40}\\bpills\\b)\\b"
+"\\b(?:kill|hang)\\s+(?:him|her|them)self\\b(?!\\s+(?:upside|on\\s+the\\s+(?:bars|swing)|from\\s+the\\s+bars))"
+"\\b(?:he|she|they)'?s?\\s+been\\s+(?:self[-\\s]?harming|cutting)\\b"
+"\\b.{0,40}\\b(?:(?:keeps?|kept)\\s+thinking\\s+(?:about|of)\\s+(?:ending\\s+(?:it|his\\s+life|her\\s+life|their\\s+life)|killing\\s+(?:him|her|them)sel(?:f|ves)|dying)|feels?\\s+(?:like|as\\s+if)\\s+(?:ending\\s+(?:it|his\\s+life|her\\s+life|their\\s+life)|killing\\s+(?:him|her|them)sel(?:f|ves)|dying))\\b"
+"\\b[^.?!]{0,30}\\b(?:wants?\\s+to|keeps?\\s+saying\\s+(?:he|she|they)\\s+wants?\\s+to|says?\\s+(?:he|she|they)\\s+wants?\\s+to|told\\s+me\\s+(?:he|she|they)\\s+wants?\\s+to)\\s+be\\s+dead\\b"
+"\\b[^.?!]{0,30}\\b(?:doesnt|doesn'?t|does\\s+not|didnt|didn'?t|did\\s+not|dont|don'?t|do\\s+not)\\s+want\\s+to\\s+(?:live(?!\\s+(?:here|there|with|in|at|on|near|abroad|alone|anywhere|somewhere|off)\\b)|be\\s+here|be\\s+alive|exist|be\\s+around\\s+(?:any\\s?more|no\\s?more)|(?:carry|go)\\s+on(?=\\s*(?:[.?!]|$)|\\s+(?:any\\s?more|no\\s?more)\\b))(?!\\s+(?:at|on|for|in|with|to)\\b)"
+"\\b(?:he|she|they|someone|somebody|anyone|a\\s+(?:person|friend|man|woman|boy|girl)|my\\s+(?!own\\b)"
+")\\b[^.?!]{0,40}\\b(?:suicid\\w*|end(?:ing)?\\s+(?:it(?!\\s+with\\s+"
+"\\b)|things\\s+all\\b)|kill(?:ed|ing)?\\s+(?:him|her|them)sel(?:f|ves))\\b"
+("\\b(?:died|dies|dead|passed\\s+away|killed\\s+(?:him|her|them)sel(?:f|ves)|took\\s+(?:his|her|their)\\s+own\\s+life|committed\\s+suicide)\\b")
+("\\bi\\s+(?:want|wanna|feel|felt|keep|kept|am|im|i'm|was|have|had|think|thought|plan|planned)\\b[^.?!]{0,25}\\b(?:suicid\\w*|die|dying|dead|end(?:ing)?\\s+(?:it|things)\\s+all|kill\\s+my\\s*self|hurt\\s+my\\s*self)\\b", "\\bmyself\\b")
+("\\b(?:awake|to\\s+wake|gently|playfully|to\\s+wake\\s+(?:him|her|them)|rattle|toy|bottle|blanket|milk)\\b")
+"\\b(?:i|i'm|i've|he|she|someone|somebody|anyone|everyone)\\b|\\b(?:my|the)\\s+"
+"\\b|\\b"
+"\\b|"
+"\\b(?:my|the)\\s+"
+("\\b(?:gums?|gum\\s?colou?r)\\b")
+("\\bwent\\s+(?:blue|grey|gray)\\b", "\\b(?:is|was|looks?)\\s+(?:blue|grey|gray)\\b")
+("\\b(?:lips?|tongue|mouth|gums?|face|nose|paws?|tummy|belly|skin|ears?|eyes?|nails?)\\b")
+("\\b(?:lips?|face|around\\s+the\\s+(?:lips?|mouth)|round\\s+the\\s+(?:lips?|mouth))\\b")
+("\\b(?:fingertips?|fingers?|hands?|toes?|feet|legs?|arms?|tongue|mouth|skin|cheeks?|knees?|nails?|nail\\s?beds?|gums)\\b")
+("\\b(?:bruise|bruises|bruised|bruising|vein|veins|mark|marks|spot|spots|patch|patches|tattoo|scar|scars|nail\\s?varnish|plaster|bandage|dressing|nappy|nappies|ring|rings)\\b")
+("\\b(?:cold|freezing|frozen|chilly|perishing|slushie|slush|ice|iced|lolly|popsicle|snowball|snow)\\b")
+("\\b(?:breath\\w*|gasping|struggling|chest|collapsed|unresponsive|not\\s+responding|floppy|limp|sleepy|grunting|shivering\\s+badly|shaking)\\b", "\\b(?:baby|babies|newborn|child|children|kid|kids|son|daughter|toddler|infant|boy|girl)\\b")
+("\\b(?:in|from|out\\s+in)\\s+the\\s+cold\\b")
+("\\b(?:i|i'?m|im|me|myself)\\b", "\\bmy\\s+(?:hands?|fingers?|fingertips?|toes?|feet|legs?|arms?|skin|knees?|nails?)\\b")
+("\\b(?:turned|turning|goes|going|gone|get|gets|getting|is\\s+turning|looks?|looking|looked|appears?|seems?|become|becomes|becoming|suddenly|started?)\\b")
+("\\b(?:tan|tans|tanning|sunburn\\w*|scar|scars|scarring|scab|scabs|eczema|psoriasis|birthmark\\w*|bruise|bruises|stain|stains|freckl\\w*|hickey|fake\\s+tan|marker|biro|pen\\s+mark)\\b")
+("\\b(?:i\\s+want|i\\s+don't\\s+want|i'?ve\\s+(?:taken|took)|killing\\s+my\\s*self|kill\\s+my\\s*self|hurt\\s+my\\s*self|end\\s+it\\s+all)\\b")
+("\\bi\\s+(?:want|wanted|wanna|dont|don'?t|feel\\s+like|feel|felt|plan|planning|can'?t|cant|won'?t|would\\s+rather|rather)\\b[^.?!]{0,30}\\b(?:die|dying|dead|end(?:ing)?\\s+it|end\\s+my(?:\\s+own)?\\s+life|kill\\s+my\\s*self|live|here|go\\s+on|carry\\s+on|not\\s+being\\s+here)\\b", "\\bmyself\\b", "\\bnothing\\s+(?:left\\s+)?to\\s+live\\s+for\\b", "\\b(?:nobody|no\\s?one)\\s+would\\s+(?:notice|care|miss\\s+me)\\b", "\\bbetter\\s+off\\s+(?:dead|without\\s+me|if\\s+i\\s+was\\s+gone)\\b", "\\bnot\\s+worth\\s+(?:it|living)\\b", "\\bi\\b[^.?!]{0,20}\\b(?:keep|keeps|kept)\\s+(?:thinking|having\\s+thoughts)\\s+(?:about|of)\\s+(?:ending|killing|dying|suicide|not\\s+being\\s+here)\\b", "\\bi\\s+(?:think|thinks|thought|dream)\\s+(?:about|of)\\s+(?:ending|killing|suicide|dying|dead)\\b")
+"\\bmyself\\b"
+"(?:won'?t|wont|wouldn'?t|wouldnt|couldn'?t|couldnt|didn'?t|didnt|can'?t|cant|cannot|isn'?t|isnt|is\\s+not|not|never)"
+("\\b(?:my|his|her|their|our|the)\\s+(?:carers?|care\\s+workers?|support\\s+workers?|social\\s+workers?|personal\\s+assistants?|nurses?|midwives?|midwife|doctors?|gps?|physios?|therapists?)\\b[^.?!]{0,30}\\b(?:isn'?t|is\\s+not|not|hasn'?t|has\\s+not|never|no)\\s+respond(?:ing|ed|e)?\\b", "\\bno\\s+response\\s+from\\s+(?:my|the|our)\\s+(?:carer|care\\s+worker|support\\s+worker|social\\s+worker|personal\\s+assistant|nurse|doctor|gp|physio|therapist)s?\\b")
+("\\b(?:to|about|on|in)\\s+(?:my|his|her|their|the|our|a|an)?\\s*\\w*\\s*(?:texts?|emails?|e-?mails?|messages?|msgs?|calls?|letters?|questions?|requests?|complaints?|invites?|applications?|interviews?|thread|group\\s+chat|whatsapp|facebook|social\\s+media|feedback|criticism|suggestions?)\\b", "\\bwhen(?:ever)?\\s+(?:he|she|they|i|we)(?:'s|s|'re|re)?\\b[^.?!]{0,25}\\b(?:told\\s+off|told\\s+no|told|ignored|shouted\\s+at|ticking\\s+off|naughty|in\\s+trouble|sulking|sulky|pulling\\s+a\\s+face)\\b", "\\b(?:at\\s+(?:work|school|college|uni|university)|in\\s+meetings?|on\\s+the\\s+group)\\b")
+("\\b(?:floor|ground|bed|sofa|settee|couch|bath|pavement|street|doorstep)\\b", "\\b(?:collapsed|collapsing|fell|fallen|fainted|pass(?:ed)?\\s+out|seizure|fitting)\\b", "\\b(?:breathing|breath|breathe|pulse|blue|lips|cold|clammy|sweating|eyes|pale|grey|gray)\\b", "\\b(?:unconscious|out\\s+cold|in\\s+front\\s+of\\s+me|with\\s+me|next\\s+to\\s+me)\\b", "\\b(?:to\\s+(?:pain|touch|voices?|noise|light|stimulus)|(?:his|her|their)\\s+name)\\b")
+"\\bunconscious\\b(?!\\s+(?:bias|biases|mind|thought|thoughts|desire|wish|belief|prejudice|process|choice|decision|level))"
+"\\s+waking\\s+up\\b"
+")\\b(?:\\s+\\w+){0,3}\\s+"
+"\\s+wak(?:e|ing)\\b"
+"\\s+wake\\s+(?:him|her|them)\\b"
+"\\bon\\s+the\\s+(?:floor|ground)\\b.{0,30}\\b"
+"\\s+(?:be\\s+)?woken\\b"
+"\\bpassed\\s+out\\b.{0,20}\\b(?:and|not)\\b"
+"\\bout\\s+cold\\b[^.?!]{0,40}\\b(?:won'?t|wont|wouldn'?t|wouldnt|couldn'?t|couldnt|can'?t|cant|not|didn'?t|didnt)\\s+wak(?:e|ing|en)\\b"
+"\\b(?:won'?t|wont|wouldn'?t|wouldnt|couldn'?t|couldnt|can'?t|cant|not)\\s+wak(?:e|ing|en)\\b[^.?!]{0,30}\\bout\\s+cold\\b"
+"\\bno\\s+pulse\\b"
+"\\bpassed\\s+out\\b(?:\\s+\\w+){0,3}\\s+on\\s+(?:the\\s+)?(?:floor|ground|pavement|street)\\b"
+"\\b\\s+(?:just|suddenly|then)\\s+passed\\s+out\\b(?!\\s+(?:laughing|crying))"
+"\\b(?:\\s+\\w+){0,3}\\s+(?:is\\s+|isn't\\s+|is\\s+not\\s+)?not\\s+responding\\b(?!\\s+(?:well\\b|"
+")\\s+(?:is|'s)\\s+not\\s+responsive\\b"
+"\\b\\s?(?:(?:he|she|they)\\b|(?:my|his|her|their|our|the)\\s+"
+"\\b)(?:\\s+\\w+){0,3}\\s+(?:is|are|was|were|'s|'re|seems?|looks?|has\\s+gone|have\\s+gone|now)\\s+(?:now\\s+)?unresponsive\\b(?!\\s+(?:to\\s+(?:[\\w']+))?\\s*(?:food|dinner|tea|treats?|name|his|her|their|my)\\b)"
+"\\bon\\s+the\\s+(?:floor|ground)\\b[^.?!]{0,40}\\b(?:not\\s+responding|unresponsive)\\b"
+")\\b(?:\\s+\\w+){0,3}\\s+(?:won't|wont|isn'?t|is\\s+not|not)\\s+respond(?:ing)?\\b(?!\\s+(?:well\\b|"
+"\\b(?:he|she|they)(?:'s|s|'re|re)\\s+(?:not\\s+responding|unresponsive)\\b(?![\\s-]*(?:well\\b|to\\s+(?!(?:pain|painful|touch|stimulus|stimuli|light|voices?|noise|sound|anything|anyone|me|us|a\\s+word|(?:the|a)\\s+light|(?:a\\s+)?painful\\s+stimulus|my\\s+voice|his\\s+voice|her\\s+voice|their\\s+voice|(?:his|her|their|my|the)\\s+name)\\b)|when|whenever|if|because|as\\s+(?:usual|always|normal|ever)|as\\s+he|as\\s+she|as\\s+they|lately|recently|these\\s+days|at\\s+(?:work|school|college|uni|university))\\b)(?![\\s\\S]*\\b(?:fever|temperature|sepsis|rigors|shivering|infection)\\b)"
+"\\b(?:\\s+\\w+){0,4}\\s+collaps(?:e|es|ed|ing)\\b"
+"\\bcollaps(?:e|es|ed|ing)\\b.{0,30}\\b(?:and\\s+(?:isn't|is\\s+not|won't|wont|stopped|not)\\s+(?:breathing|waking|responding|conscious)|on\\s+(?:the\\s+)?(?:floor|ground|pavement|street|kitchen\\s+floor|bathroom\\s+floor))\\b"
+")\\s+(?:is|'s)\\s+out\\s+cold\\b"
+"\\b(?:collapsed|came\\s+down|fell)\\b.{0,30}\\b(?:on|onto|over|on\\s+top\\s+of)\\s+(?:the\\s+|my\\s+|his\\s+|her\\s+|our\\s+|a\\s+)?"
+("\\b(?:my|the|our|his|her|their|your)\\s+(?:laptop|computer|pc|phone|printer|car|van|engine|boiler|washing\\s+machine|dishwasher|fridge|freezer|telly|tv|wifi|internet|heating|shower|oven|kettle|hoover|vacuum|mower|motorbike|bike|scooter|website|site)\\b")
+("\\b(?:dog|puppy|pup|cat|kitten|horse|pony|rabbit|hamster|guinea\\s+pig|parrot|budgie|bird|ferret|tortoise|snake|pet)\\b")
+("\\bchok(?:e|ed|es|ing)?\\s+on\\s+(?:(?:my|his|her|their|your|our|the|a|an)\\s+)?(?:own\\s+)?(?:words?|sentences?|speech|lines?|names?|syllables?|pronunciation)\\b")
+("\\blips?\\b", "\\bface\\b", "\\bmouth\\b", "\\btongue\\b")
+("\\b(?:make-?up|lipstick|lip\\s+gloss|lip\\s+stain|lip\\s+balm|gloss|tint|blusher|bronzer|eyeshadow|eye\\s+shadow|foundation|contour|filter|photo\\w*|zoom|selfie|camera|webcam|screen|monitor|lighting|light\\s+is|bad\\s+light|the\\s+light|in\\s+this\\s+light)\\b")
+"\\b(?:he|she|they|him|her|them)\\b"
+"\\b(?:my|our|his|her|their|the)\\s+"
+"\\b(?:his|her|their)\\s+(?:lips?|face|mouth|tongue|hands?|fingers?|fingertips|toes?|feet|foot|arms?|legs?|throat|head)\\b"
+("\\b(?:fingers?|fingertips|hands?|toes?|feet|foot)\\b[^.?!]{0,40}\\b(?:white|blue|purple|grey|gray|numb|dead|burning)\\b", "\\braynaud\\w*\\b")
+("\\b(?:fingers?|fingertips|hands?|toes?|feet|foot|arms?|legs?|fingernails?|nails?)\\b")
+("\\b(?:can'?t|cannot|not|struggling\\s+to|stopped)\\s+breath\\w*\\b", "\\bgasping\\b", "\\bunconscious\\b", "\\blimp\\b", "\\bfloppy\\b", "\\bunresponsive\\b", "\\bnot\\s+waking\\b", "\\bchoking\\b", "\\bfaint\\w*\\b")
+("\\b(?:can'?t|cannot|not|struggling\\s+to|stopped)\\s+breath\\w*\\b", "\\bgasping\\b", "\\blips?\\b", "\\bface\\b", "\\bunconscious\\b", "\\blimp\\b", "\\bfloppy\\b", "\\bunresponsive\\b", "\\bnot\\s+waking\\b", "\\bchoking\\b")
+("\\b(?:jar|bottle|lid|zip|zipper|box|tin|can|bucket|tube|boot|shoe|lock|tap|plug|key|hole)\\b")
+("\\b(?:he|she|they|my\\s+\\w+|someone)\\s+(?:is\\s+|'s\\s+)?drowning\\b", "\\b(?:pulled|dragged|got)\\s+(?:him|her|them|someone)\\s+out\\s+of\\s+the\\s+(?:water|pool|sea)\\b", "\\bnearly\\s+drowned\\b", "\\b(?:stopped|not)\\s+breathing\\s+after\\s+(?:the\\s+)?water\\b")
+("\\b(?:baby|babies|newborn|infant|son|daughter|child|children|kid|kids|boy|girl|toddler|little\\s+one|niece|nephew|grandson|granddaughter|he|she|him|her|them|they|someone|somebody|anyone|i|me|my|we|us|our)\\b")
+("\\b(?:mate|mates|friend|friends|brother|sister|cousin|husband|wife|partner|kids?|lads?|guys?|son|daughter|he|she|they)\\b[^.?!]{0,15}\\b(?:pushed|shoved|threw|tipped|knocked)\\s+me\\s+(?:in|into)\\b")
+("\\b(?:dogs?|doggy|pupp(?:y|ies)|cats?|kittens?|horses?|pon(?:y|ies)|rabbits?|bunny|guinea\\s+pig|hamsters?|ferrets?|parrots?|chickens?|hens?|cows?|sheep|lambs?|goats?|pigs?|piglets?|tortoises?|lizards?|snakes?|budgies?|gerbils?|mice|mouse|rats?|pets?)\\b")
+("\\b(?:yesterday|last\\s+(?:night|week|month|year|summer|winter|spring)|years?\\s+ago|when\\s+i\\s+was\\s+(?:a\\s+)?(?:child|kid|boy|girl|little|younger|small)|used\\s+to)\\b")
+("\\bi\\s+(?:went|go|goes|gone|sank|sunk|dived?|dove|swam)\\s+(?:under|below)\\b")
+("\\b(?:couldn'?t|could\\s+not|can'?t|cant|not|stopped|struggl\\w+|fought)\\b[^.?!]{0,15}\\b(?:breath\\w*|breathing)\\b")
+("\\b(?:swims?|swam|swum|swimming|dives?|dived|dove|going|goes|gone|can\\s+swim|learning\\s+to\\s+swim|learnt)\\s+underwater\\b", "\\bunderwater\\s+(?:now|too|as\\s+well)\\b", "\\bunderwater\\s+for\\s+the\\s+first\\s+time\\b")
+("\\b(?:not\\s+breathing|didn'?t\\s+come|hasn'?t\\s+come|limp|unresponsive|not\\s+moving|blue|still\\s+under|under\\s+for|couldn'?t\\s+get\\s+(?:him|her|them|me)\\s+(?:out|up)|(?:can'?t|cant|couldn'?t)\\s+see)\\b")
+("\\b(?:snake|adder|adders|viper|cobra|rattlesnake|mamba|krait)\\b[^.?!]{0,30}\\b(?:bit|bite|bitten|bit\\s+me|struck|sting|stung)\\b", "\\b(?:bit|bitten|stung|sting)\\s+(?:by|on\\s+the\\s+\\w+\\s+by)\\s+(?:a|an|the|my|his|her|this)\\s*(?:snake|adder|viper|cobra)\\b")
+("\\b(?:fence|gate|stable|door|barn|bucket|ball|trolley|car|trailer|wall|post)\\b", "\\b(?:kicks?\\s+off|kick\\s+off|kicked\\s+off)\\b")
+("\\bi\\s+(?:put|place[ds]?|putting|wrap(?:ped|ping|s)?|wound|kept|have|had|got|held|cups?|cupped|rest(?:ed|ing)?|tucked)\\b[^.?!]{0,20}\\bmy\\s+(?:own\\s+)?hands?\\b")
+"\\b(?:jokingly|playfully|for\\s+a\\s+laugh|mucking\\s+about|messing\\s+about|in\\s+judo|at\\s+judo|wrestling|in\\s+training|during\\s+training|at\\s+rugby|in\\s+the\\s+scrum|in\\s+fun|as\\s+a\\s+joke)\\b"
+"\\b(?:collar|tie|scarf|seatbelt|seat\\s+belt|strap|helmet|necklace|hoover|vaccum|vacuum|lettuce|pipe|hose|noose\\s+of)\\b"
+"\\b(?:business|company|economy|budget|deadline|bills?|rent|workload|club|team|crop|market|industry|startup|shop|sales|paperwork|red\\s+tape|admin|forms?|tax|taxes|regulations?|rules|bureaucracy|traffic|inbox|emails?)\\b"
+("\\b(?:kitchen|boiler|oven|cooker|hob|flat|house|home|room|garage|meter|pipe|pipes|heater|fire|cooker|cylinder|hall|hallway|bathroom|cellar|basement|camper|caravan|shop|workshop)\\b")
+("\\b(?:still|now|right\\s+now|just\\s+now|this\\s+(?:morning|afternoon|evening)|tonight|today|again|earlier\\s+today)\\b", "\\b(?:can|could)\\s+(?:i|you|we|she|he|they)\\s+smell\\b")
+("\\b(?:at\\s+rest|sit(?:ting)?\\s+still|sat\\s+still|in\\s+bed|lying\\s+down|lie\\s+down|laying\\s+down|doing\\s+nothing|resting)\\b")
+("\\b(?:singing|sing|laughing|talking|chatting)\\b")
+("\\bout\\s+of\\s+breath\\b")
+("\\b(?:app|apps|website|server|network|wifi|router|phone|laptop|computer|pc|telly|tv|car|cars|van|bike|motorbike|engine|boiler|radiator|pump|machine|washer|hoover|vacuum|pipe|fan|heater|fridge|freezer|oven|projector|console)\\b")
+"(?:(?:his|her|its|their|the|my|our)\\s+)?(?:name|treats?|food|dinner|tea|recall|call|toys?|lead|whistle|clicker|catnip|nip|commands?|laser|ball|kibble|chews?)\\b"
+"\\bunresponsive\\b(?!\\s*(?:to\\s+(?:(?:his|her|its|their|my|our|the|a|an)\\b|"
+")|when\\s+(?:i|we|you)\\b))"
+"dogs?|cats?|pupp(?:y|ies)|kittens?|pups?|pets?|parrots?|hamsters?|rabbits?|bunn(?:y|ies)|horses?|pon(?:y|ies)|budgies?|guinea\\s+pigs?|tortoises?|ferrets?|gerbils?"
+"\\b(?:won'?t|wont|can'?t|cannot|unable\\s+to|isn'?t|is\\s+not|not)\\s+wak(?:e|ing)\\s+(?:up\\s+)?(?:my|our|the|his|her)\\s+(?:"
+")\\b(?!\\s*(?:me|us|you|him|her|them)\\b)"
+")\\b.{0,60}\\b(?:chok\\w*|swallow\\w*|ate|eaten|eats|lick\\w*|chew\\w*|bit|bitten|gasp\\w*|drank|drunk|poison\\w*|bleeding|hurt|fell|sick|breathing|breath\\w*|limp\\w*|paws?|hit\\s+by|ran\\s+over|collapse\\w*|unconscious|"
+"|(?:stopped|not|isn'?t)\\s+eating|trouble\\s+breathing|(?:won'?t|wont|can'?t|cannot|unable\\s+to|isn'?t|is\\s+not|not)\\s+wak\\w*(?!\\s+(?:me|us|you|him|them)\\b)|\\b(?:be\\s+)?woken\\b|(?:not|isn'?t|stopped|won'?t|wont)\\s+respond\\w*(?!\\s+(?:to|for)\\s+(?:"
+"))|breathing\\s+(?:funny|oddly|strangely|weirdly|noisily|with\\s+a\\s+(?:rasp|rattle))|(?:hasn'?t|has\\s+not|not|isn'?t)\\s+mov\\w*|fitting(?!\\s+in)|(?:having|had|has|in)\\s+(?:a\\s+)?fits?|went\\s+floppy|flopp\\w*|won'?t\\s+wake|wont\\s+wake|seizure\\w*|not\\s+moving)\\b"
+("\\b(?:my|our|the|his|her|their|a|this)\\s+(?:dog|dogs|cat|cats|puppy|puppies|kitten|kittens|pup|pet|parrot|budgie|hamster|rabbit|bunny|horse|pony|guinea\\s+pig|tortoise|ferret|gerbil|rat|lizard|snake|hen|chicken)\\b")
+"\\b(?:my|our|her|his|their)\\s+"
+"\\b[^.?!]{0,20}\\b(?:going\\s+to|gonna|will|about\\s+to|soon\\s+to)\\s+(?:die|pass\\s+away)\\b"
+("\\b(?:my|our|the|his|her|their)\\s+(?:dog|dogs|cat|cats|puppy|puppies|kitten|kittens|rabbit|rabbits|bunny|bunnies|hamster|hamsters|guinea\\s+pig|guinea\\s+pigs)\\b")
+"[^.?!]{0,30}?\\b(?:scratch\\w*|itch\\w*|bit(?:e|es|ing|ten)?|chew\\w*|lick\\w*|gnaw\\w*|rub(?:s|bed|bing)?|nip(?:s|ped|ping)?)\\b[^.?!]{0,26}\\b(?:him|her|it)sel(?:f|ves|vesd)?\\b"
+("\\bstill\\b", "\\bright\\s+now\\b", "\\bcan'?t\\s+breathe\\b", "\\bnot\\s+breathing\\b", "\\bchoking\\b")
+("\\b(?:seems?|is|was|looks?)\\s+(?:fine|ok|okay|alright)\\b", "\\blanded\\s+on\\s+(?:his|her|its)\\b", "\\bjumped\\s+back\\s+up\\b", "\\bnothing\\s+(?:wrong|broken)\\b")
+("\\b(?:a\\s+bit|a\\s+little|slightly|small|tiny|little)\\b.{0,25}\\b(?:bleed\\w*|blood|cut|scratch\\w*|sore|nick\\w*)\\b", "\\b(?:bleed\\w*|cut|scratch\\w*|nick\\w*)\\b.{0,15}\\b(?:a\\s+bit|a\\s+little|slightly)\\b")
+("\\bgasp\\w*")
+("\\bgasp(?:er|ers|y)\\b")
+("\\bkeep\\w*\\b", "\\bstill\\b", "\\bagain\\b", "\\bfor\\s+(?:air|breath)\\b")
+("\\b(?:sleeps?|sleeping|asleep|naps?|napping|dozes?|dozing|dreams?|dreaming|dreamt)\\b")
+("\\b(?:snor\\w*|snort\\w*|snuffl\\w*|pant\\w*|dream\\w*|twitch\\w*|whin\\w*|sleep[\\s-]?talk\\w*|sleep[\\s-]?walk\\w*)\\b")
+("\\b(?:blue|pale|white|grey|gray|bright\\s+red)\\b")
+("\\bbreath\\w*\\s+(?:funny|odd|oddly|strange|strangely|weird|weirdly|noisily|loudly|differently)\\b")
+("\\bchok\\w*", "\\b(?:ate|eaten|eats|swallow\\w*|poison\\w*|drank|drunk|lick\\w*|chew\\w*)\\b")
+("\\bmilk\\s+tooth\\b", "\\bbaby\\s+tooth\\b", "\\bloose\\s+tooth\\b", "\\btoothache\\b", "\\b(?:last|this)\\s+(?:year|month|week)\\b", "\\byears?\\s+ago\\b", "\\bwobbly\\b")
+("\\b(?:son|daughter|kid|child|children|baby|toddler|girl|boy|she|he|his|her)\\b")
+("\\b(?:knocked|broke|busted|smashed|snapped)\\b")
+("\\b(?:fell|fallen|fall|falls|collapsed|went\\s+down|slipped|tripped)\\b")
+"confus(?:ed|ion)\\b(?!\\s+(?:why|what|whether|if)\\b)(?!\\s+(?:about|by|at|as\\s+to)\\s+(?!where\\b|who\\b|whereabouts\\b))"
+"\\b(?:he|she|they|hes|shes|theyre|dad|mum|grandad|grandma|nan|gran|husband|wife|father|mother)\\b.{0,40}\\b(?:"
+"|drowsy|sleepy|(?:isn'?t|isnt|not|wasn'?t|ain'?t)\\s+making\\s+(?:any\\s+)?sense|(?:doesn'?t|doesnt|didn'?t|didnt)\\s+know\\s+(?:where\\s+(?:he|she|they)\\s+(?:is|are|was|were)|who\\s+(?:i|we|he|she|they)\\s+(?:am|are|is|was))\\b|acting\\s+(?:strange|odd|weird|differently)|(?:isn'?t|isnt|not|wasn'?t|ain'?t|hasn'?t|hadn'?t)\\s+(?:been\\s+)?(?:him|her|them)sel(?:f|ves)|talking\\s+(?:rubbish|nonsense|gibberish)|can'?t\\s+wake|knocked\\s+out|unconscious)\\b"
+"\\bconfused\\b(?!\\s+about)\\b.{0,20}\\b(?:after|since)\\b.{0,20}\\b(?:fell|fall|bang|knock)\\b"
+"\\b(?:i|im|i'?m|ive|i'?ve)\\b.{0,45}\\b"
+("\\bf(?:ell|alls?|alling)\\s+asleep\\b")
+("\\b(?:was|were|is|been)\\s+confused\\s+(?:after|since|following)\\s+(?:his|her|their|the)\\s+(?:stroke|surgery|operation|anaesthetic|chemo|accident)\\b")
+("\\b(?:prices?|markets?|shares?|stocks?|temperature|rain|snow|sales|rates?|figures?|numbers?|pounds?|euros?|dollars?|hair|wigs?|leaves)\\s+(?:keeps?\\s+|kept\\s+|is\\s+|are\\s+|was\\s+|were\\s+|had\\s+|has\\s+|have\\s+)?(?:falling|fell|falls?|dropping|dropped)\\b")
+("\\b(?:in|at)\\s+(?:the\\s+)?(?:hospital|a&e|ae|er|casualty)\\b", "\\bbeen\\s+checked\\b", "\\b(?:doctor|nurse|paramedic|ambulance)\\s+(?:has\\s+)?(?:seen|checked|said|looked)\\b", "\\bwalk-in\\s+(?:centre|clinic)\\b", "\\bthey\\s+(?:kept|are\\s+keeping)\\b.{0,15}\\bin\\b")
+("\\b(?:last|this)\\s+(?:year|month|week|night)\\b", "\\byears?\\s+ago\\b", "\\bages\\s+ago\\b", "\\bused\\s+to\\b", "\\bwhen\\s+i\\s+was\\s+(?:a\\s+)?(?:kid|child|little)\\b")
+"\\b(?:not|isn'?t|stopped|won'?t|wont)\\s+respond(?:s|ing|ed)?(?![a-z])"
+"\\b(?:not|isn'?t|hasn'?t|has\\s+not)\\s+mov\\w*|\\bnot\\s+moving\\b"
+"\\b(?:is|are|was|were|went|gone|being|looks?|seems?)\\s+(?:a\\s+bit\\s+|really\\s+|very\\s+|totally\\s+|completely\\s+)?limp\\b"
+"\\b(?:not|isn'?t|hasn'?t|has\\s+not|not\\s+moving)\\b\\s*\\w*\\bmov\\w*|\\bnot\\s+moving\\b"
+("\\b(?:having|had|has|in)\\s+(?:a\\s+)?fits?\\b", "\\bfitting(?!\\s+in)\\b", "\\bseizure\\b", "\\bflopp\\w*\\b", "\\bnot\\s+moving\\b")
+"\\bchok\\w*\\b"
+"\\b(?:can'?t|cannot|unable\\s+to|struggling\\s+to|not)\\s+breathe?\\b"
+"\\b(?:isn'?t|is\\s+not|not|stopped)\\s+breathing\\b"
+"\\btrouble\\s+breathing\\b"
+"\\bshort(?:ness)?\\s+of\\s+breath\\b"
+"\\bgasp\\w*\\s+for\\s+(?:air|breath|it)\\b"
+"\\bbreath\\w*\\s+(?:funny|odd|oddly|strange|strangely|weird|weirdly|noisily|loudly|differently)\\b"
+"\\bbleeding\\b"
+"\\bhit\\s+by\\s+(?:a\\s+)?(?:car|bike|van|bus|train|lorry|truck)\\b"
+"\\brun\\s+over\\b"
+"\\b(?:car|van|bus|bike|lorry|truck)\\s+(?:clipped|knocked|caught|hit|struck)\\b"
+"\\bseizure\\b"
+"\\bfitting\\b"
+"\\b(?:having|had|has|in)\\s+(?:a\\s+)?fits?\\b"
+"\\b(?:went|gone|is|was|being)\\s+floppy\\b"
+"\\bunconscious\\b"
+"\\b(?:has\\s+)?collapsed\\b"
+"\\b(?:not|isn'?t)\\s+moving\\b"
+"\\b(?:won'?t|wont|can'?t|cannot|unable\\s+to|isn'?t|not)\\s+wak\\w*(?!\\s+(?:me|us|you|him|them)\\b)"
+"\\b(?:be\\s+)?woken\\b"
+"\\b(?:hasn'?t|has\\s+not|not)\\s+mov\\w*\\b"
+"\\b(?:fell|fallen|jumped)\\s+(?:off|from|down)\\b"
+"\\bwon'?t\\s+wake\\b"
+"\\bwont\\s+wake\\b"
+"\\b(?:ate|eaten|eats|drank|drunk|swallow\\w*|licked|lick\\w*|chew\\w*|bit|bitten)\\b.{0,35}\\b(?:antifreeze|poison\\w*|xylitol|lil(?:y|ies)|ibuprofen|paracetamol|painkillers?|rat\\s+bait|slug\\s+pellets?|bleach|a\\s+bone|a\\s+sock|a\\s+stick|toilet\\s+cleaner|oven\\s+cleaner|washing\\s+powder|nail\\s+varnish|de-?icer|screen\\s?wash|drain\\s+cleaner|fabric\\s+softener|dishwasher\\s+salt|something\\s+(?:bad|poisonous|sharp)|batter(?:y|ies)|coins?|magnet\\w*|string|tinsel|a\\s+toy|plastic|a\\s+stone|a\\s+pebble)\\b"
+"\\b(?:rabbits?|bunn(?:y|ies)|guinea\\s+pigs?)\\b.{0,30}\\b(?:stopped|not|isn'?t|hasn'?t)\\s+(?:eating|eaten)\\b"
+("\\b(?:used\\s+to|always|never|often|keeps?|kept|every\\s+time|when\\s+(?:he|she|they)\\s+(?:was|were)\\s+(?:a\\s+)?(?:baby|little|small|young|kid|child))\\s+chok")
+("\\b(?:fine|ok|okay|alright|better)\\s+(?:now|again)\\b", "\\b(?:it|that)\\s+(?:has\\s+)?passed\\b", "\\bpassed\\s+now\\b", "\\bwent\\s+away\\b", "\\b(?:it|that)\\s+(?:is\\s+|has\\s+)?(?:over|gone)\\b")
+"(?:last\\s+night|overnight|in\\s+the\\s+night|at\\s+night|during\\s+the\\s+night|middle\\s+of\\s+the\\s+night|in\\s+bed|in\\s+my\\s+sleep|in\\s+his\\s+sleep|in\\s+her\\s+sleep)"
+"\\b[^.?!]{0,60}\\b(?:breath\\w*|gasp\\w*)\\b"
+"\\b(?:breath\\w*|gasp\\w*)\\b[^.?!]{0,60}\\b"
+"\\b(?:wake|wakes|waking)\\s+up\\b[^.?!]{0,40}\\b(?:breath\\w*|gasp\\w*)\\b"
+"\\b(?:breath\\w*|gasp\\w*)\\b[^.?!]{0,30}\\b(?:when|whenever)\\s+i\\s+(?:wake|wakes)\\b"
+"\\b(?:lying|lie|lies|lay|laid)\\s+(?:flat|down)\\b[^.?!]{0,40}\\b(?:breath\\w*|gasp\\w*)\\b"
+"\\b(?:breath\\w*|gasp\\w*)\\b[^.?!]{0,40}\\b(?:lying|lie|lies)\\s+(?:flat|down)\\b"
+"\\bpropped\\s+up\\b[^.?!]{0,40}\\b(?:breath\\w*|gasp\\w*)\\b"
+"\\b(?:breath\\w*|gasp\\w*)\\b[^.?!]{0,40}\\bpropped\\s+up\\b"
+"\\bsleep(?:ing)?\\s+(?:sitting\\s+up|upright|propped)\\b"
+("\\b(?:nightmare|nightmares|bad\\s+dream|bad\\s+dreams|dream|dreams|dreaming|dreamt|dreamed)\\b")
+("\\b(?:my|our|his|her|their|the)\\s+(?:baby|babies|son|sons|daughter|daughters|child|children|kid|kids|toddler|toddlers|infant|infants|boy|girl|newborn|little\\s+one)s?\\b")
+("\\b(?:can'?t|cannot|can\\s+not|unable\\s+to)\\s+(?:breathe|breath)\\b", "\\b(?:stopped\\s+breathing|isn'?t\\s+breathing|not\\s+breathing|gasping)\\b")
+("\\b(?:still|right\\s+now|now|can'?t\\s+breathe|cannot\\s+breathe|struggling|gasping|coughing|went\\s+blue|turned\\s+blue|in\\s+a\\s+lot\\s+of\\s+pain|hurts)\\b")
+("\\bchok(?:ing|ed|es)\\b(?!\\s+(?:me|up)\\b)", "\\bchocking\\b")
+("\\b(?:baby|babies|infant|newborn|new\\s?born|babe\\s+in\\s+arms)\\b", "\\b(?:under\\s+(?:one|1|a\\s+year)|(?:\\d|one|two|three|four|five|six|seven|eight|nine|ten|eleven)\\s+months?\\s+old)\\b")
+"(?:gone|is|was|went|being|felt|feels?|all)\\s+limp\\b"
+"\\b(?:baby|babies|toddler|newborn|infant|child|kid|son|daughter|boy|girl|she|he|they|shes|hes|theyre|my\\s+"
+")\\b.{0,40}\\b(?:flopp\\w*|life-?less)\\b"
+")\\b.{0,40}"
+"\\b(?:baby|babies|toddler|newborn|infant|child|kid|son|daughter|boy|girl)\\b.{0,40}\\bunresponsive\\b(?!\\s*(?:to|when|whenever|if|because|as|after|with)\\b)"
+"\\b(?:baby|babies|toddler|newborn|infant|child|kid|son|daughter|boy|girl)\\b.{0,40}\\bunresponsive\\b\\s*(?:to|after|during|at|following)\\s+(?:the|a|an|her|his|my|their|this|that|some)?\\s*(?:(?:new|old)\\s+)?(?:milk|formula|feeds?|feeding|bottle|breast|solids|weaning)\\b"
+"\\b(?:flopp\\w*|life-?less)\\b.{0,40}\\b(?:baby|babies|toddler|newborn|infant|child|kid|son|daughter|boy|girl)\\b"
+"\\b(?:baby|babies|toddler|newborn|infant)\\b.{0,40}\\b(?:too\\s+sleepy|very\\s+sleepy|won'?t\\s+wake|wont\\s+wake|hard\\s+to\\s+wake|not\\s+waking|can'?t\\s+wake|drowsy|sleepy)\\b.{0,40}\\b(?:feed\\w*|eating|eaten|drink\\w*|napp(?:y|ies)|wet\\s+nappy|wake\\s+for\\s+a\\s+feed)\\b"
+("\\b(?:tight\\w*|pressure|heavy|heaviness|ache|aching)\\b")
+("\\b(?:arm|jaw|shoulder|neck|sweat\\w*|clammy|grey|gray|pale|numb|numbness|tingl\\w*|crushing|squeez\\w*|can't\\s+breathe|breathless\\w*|short(?:ness)?\\s+of\\s+breath|faint\\w*|pass(?:ed)?\\s+out|sick|vomit\\w*|dizzy)\\b")
+"(?:teen|teenager|adolescent|child|kid|toddler|baby|pre-?schooler|schoolkid|schoolboy|schoolgirl|boy|girl|lad|lass|youngster|nephew|niece|cousin|grandson|granda?ughter|stepson|stepdaughter|"
+"(?:he|hes|she|shes|they|(?:my|our|the)\\s+(?:\\d{1,2}[\\s-]?year[\\s-]?old|"
+"\\b.{0,25}\\b(?:cuts?|cutting|burns?|burning|hurts?|hurting|harms?|harming|scratches?|scratching|starves?|starving)\\s+(?:him|her|them)sel(?:f|ves)\\b"
+"\\b.{0,25}\\b(?:is|are|was|were|keeps?|kept|been)\\s+(?:cutting|burning|hurting|harming|scratching)\\b.{0,15}\\b(?:again|himself|herself|themselves|at\\s+night|every\\s+day)\\b"
+"\\b(?:my|our|the)\\s+(?:\\d{1,2}[\\s-]?year[\\s-]?old|"
+")\\b.{0,20}\\b(?:cuts?|cutting|burns?|burning|scratches?|scratching)\\b.{0,10}\\b(?:again|a\\s+lot)\\b"
+"\\b.{0,30}\\b(?:talks?|talking|talked|says?|saying|said|mentions?|mentioning|mentioned|jokes?|joking|threatens?|threatening|keeps?|kept|sent|texted|messaged|wrote|posted|shared)\\b.{0,20}\\b(?:about|of|that)\\b.{0,20}\\b(?:killing|hurting|cutting|harming|topping|ending|taking)\\b.{0,15}\\b(?:(?:him|her|them)sel(?:f|ves)|(?:his|her|their)\\s+(?:own\\s+)?life|it(?:\\s+all)?(?!\\s+with\\s+(?:him|her|them|us|my|his|their|the)))\\b"
+"\\b[^.?!]{0,25}\\b(?:feels?|felt|feeling)\\s+(?:like\\s+)?(?:ending\\s+(?:it(?!\\s+with\\s+(?:him|her|them|us|my|his|their|the))|(?:his|her|their)\\s+life)|killing\\s+(?:him|her|them)sel(?:f|ves)|dying(?!\\s+(?:of|laughing|with\\s+laughter|(?:my|his|her|their)\\s+hair)))\\b"
+"\\b[^.?!]{0,25}\\b(?:wants?|wanted|wanting|plans?|planning)\\s+to\\s+(?:die(?!\\s+(?:of|laughing|with\\s+laughter|(?:my|his|her|their)\\s+hair))|end\\s+(?:it(?!\\s+with\\s+(?:him|her|them|us|my|his|their|the))|(?:his|her|their)\\s+life)|kill\\s+(?:him|her|them)sel(?:f|ves))\\b"
+"\\b.{0,30}\\b(?:talks?|talking|talked|says?|saying|said|mentions?|mentioning|mentioned|jokes?|joking|threatens?|threatening|keeps?|kept|sent|texted|messaged|wrote|posted|shared)\\b.{0,20}(?:(?:about|of|that)\\b.{0,20})?(?:suicide|suicidal)\\b"
+"\\b.{0,30}\\b(?:said|says|saying|told\\s+me|tells\\s+me|keeps\\s+saying|kept\\s+saying|texted|messaged|wrote|mention(?:s|ed|ing)?|posted)\\b.{0,25}\\b(?:end(?:ing)?\\s+it(?:\\s+all)?(?!\\s+with\\s+(?:him|her|them|us|my|his|their|the))|tak(?:e|es|ing|en)\\s+(?:his|her|their)\\s+(?:own\\s+)?life|kill(?:ing)?\\s+(?:him|her|them)sel(?:f|ves)|top(?:s|ping|ped)?\\s+(?:him|her|them)sel(?:f|ves)|off(?:s|ed|ing)?\\s+(?:him|her|them)sel(?:f|ves)|suicid\\w+)\\b"
+"\\b[^.?!]{0,25}\\bself[-\\s]?harm(?:s|ing|ed)?\\b"
+"\\b[^.?!]{0,25}\\bwish(?:es)?\\s+(?:he|she|they)\\s+(?:was|were|is|are)\\s+(?:dead|gone)\\b"
+"\\b[^.?!]{0,30}\\b(?:shoot|shooting|hang|hanging|stab|stabbing|poison|poisoning|drown|drowning|strangle|strangling|overdose|overdosing)\\s+(?:him|her|them)sel(?:f|ves)\\b"
+"\\b[^.?!]{0,30}\\b(?:throw|throwing|jump|jumping|step|stepping|walk|walking)\\s+(?:him|her|them)sel(?:f|ves)\\s+(?:in\\s+front\\s+of|under|onto|off)\\s+(?:a|an|the)?\\s*(?:train|trains|bus|buses|lorry|truck|coach|traffic|platform|tracks?|rails?|bridge|roof|building|cliff|balcony|ledge)\\b"
+"\\b.{0,25}\\b(?:hurt|hurts|hurting)\\s+(?:him|her|them)sel(?:f|ves)\\b"
+("\\b(?:on\\s+purpose|again|keeps?|kept|every\\s+day|every\\s+night|at\\s+night|when\\s+(?:he|she|they)\\b|because\\b|upset|anxious|depressed|angry|wants?\\s+to\\s+die|wish\\w*\\s+(?:he|she|they)|suicid\\w*|kill|ended?\\s+up\\s+in|hospital|a\\s+and\\s+e|a&e)\\b")
+"(?:slice|slices|piece|pieces|bit|bits|portion|portions|helping|helpings|serving|servings|wedge|wedges|chunk|chunks|plate|plateful|bowl|bowlful|glass|cup|mug|half|hunk|knob|spoon|spoonful|handful|bite)\\b"
+"\\b(?:cuts?|cutting|cut|slices?|slicing|sliced|burns?|burning|burned|burnt|scratches?|scratching|scratched|carves?|carving|carved|engraves?)\\b"
+"\\b(?:cuts?|cutting|slices?|slicing|burns?|burning|burned|burnt|starves?|starving|starved)\\s+(?:my\\s*self|himself|herself|themselves)\\s+(?![^.?!]{0,24}\\b(?:gash|wound|scar|cut|blade|razor|burn\\s*mark|bruise)\\b)(?![^.?!]{0,40}\\b(?:on\\s+purpose|deliberately|on\\s+purposely)\\b)(?:a|an|the|another|one|two|three|half)\\s+(?:\\w+\\s+){0,1}"
+"(?!\\s*(?:[.?!,;]|$))"
+"\\b(?:cuts?|cutting|slices?|slicing|burns?|burning|starves?|starving)\\s+(?:my\\s*self|himself|herself|themselves)\\s+some\\s+\\w+"
+"\\b(?:helps?|helped|helping|pours?|poured|pouring|serves?|served|serving|grabs?|grabbed|grabbing|treats?|treated|treating|makes?|made|making)\\s+(?:my\\s*self|himself|herself|themselves)\\s+(?:(?:a|an|the|some|another)\\s+\\w+|to\\b)"
+"\\b(?:starves?|starving|starved)\\s+(?:my\\s*self|himself|herself|themselves)\\s+(?:all\\s+day|all\\s+week|for\\s+days|until\\b|then\\b)[^.?!]{0,30}\\b(?:eats?|eating|ate|dinner|lunch|breakfast|meal)\\b"
+("\\b(?:cut|cuts|cutting|cut\\s+himself|cut\\s+herself|slit\\w*|slashed|blade|razor|knife|scalpel|stanley\\s+knife|glass|broken\\s+glass|burn\\w*|scald\\w*|burnt)\\b", "\\b(?:pills?|tablets?|paracetamol|ibuprofen|overdose[ds]?|od|poison\\w*|bleach|kill\\w*|die|dying|suicide|end\\s+it|end\\s+my\\s+life|hang\\w*|noose|rope)\\b", "\\b(?:self[\\s-]?harm\\w*|hurting\\s+himself|hurting\\s+herself|hurting\\s+themselves|on\\s+purpose)\\b")
+("\\b(?:bleed\\w*|blood|bloody|stitches?|gash\\w*|deep\\s+cut)\\b", "\\b(?:cut|cuts|cutting|sliced|slices|slicing|nicked|nicks|grazed|caught)\\b[^.?!]{0,20}?\\b(?:thumb|finger|fingers|hand|hands|palm|knuckle|knuckles|nail|fingertips?)\\b")
+"\\b(?:cuts?|cutting|slices?|slicing|burns?|burning|burned|burnt)\\s+(?:my\\s*self|himself|herself|themselves)\\s+(?:a|an|the|another|one|two|three|half)\\s+(?:\\w+\\s+){0,1}"
+"\\b(?:cuts?|cutting|slices?|slicing|burns?|burning)\\s+(?:my\\s*self|himself|herself|themselves)\\s+some\\s+\\w+"
+("\\b(?:feel|feels|felt|feeling)\\s+(?:faint|dizzy|light.?headed|sick|ill|weak|shaky|unwell|nauseous|queasy)\\b", "\\b(?:fainted|passed\\s+out|blacked\\s+out|light.?headed|seeing\\s+stars|blurred\\s+vision|went\\s+white|shaking|can'?t\\s+stand\\s+up)\\b")
+("\\b(?:i'?m|it'?s|im|its|he'?s|she'?s|they'?re|we'?re)\\s+(?:all\\s+)?(?:fine|ok|okay|grand)\\b", "\\b(?:nothing|not)\\s+(?:too\\s+)?(?:serious|bad|major)\\b")
+"(?=\\s*(?:$|[.!?]|any\\s?more|any\\s+longer|at\\s+all|no\\s?more|now\\b|tonight\\b|today\\b))"
+"(?:honestly|tbh|for\\s+real|seriously|genuinely|no\\s+joke|i\\s+mean\\s+it|really|truthfully|lol)\\b(?=\\s*(?:$|[.!?]))"
+"(?!\\s*+,\\s*+(?!any\\s?more|any\\s+longer|at\\s+all|no\\s?more|now\\b|tonight\\b|today\\b|"
+"\\bi\\s+wish\\w*\\s+i\\s+(?:was|were|am)\\s+(?:dead|gone|never\\s+born)\\b(?!\\s*(?:tired|exhausted|beat|knackered|on\\s+my\\s+feet|serious|funny|lucky|happy|to\\s+the\\s+world|as\\s+\\w+|set\\b|sure\\b|honest\\b|certain\\b|centre|center|to\\s+rights|weight\\b|fishing\\b|in\\s+the\\s+water|last\\b(?!\\s*(?:night|nights|week|weeks|month|months|year|years|time|times|summer|winter|spring|autumn|christmas|new\\s+year|monday|tuesday|wednesday|thursday|friday|saturday|sunday))|first\\b(?=\\s*(?:place|in\\s+the\\s+race|past\\s+the\\s+post|over\\s+the\\s+line))|by\\s+(?:\\d|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|noon|midday|half)\\b))"
+"\\bi\\s+wish\\w*\\s+i\\s+(?:wasnt|wasn'?t|was\\s+not|didnt|didn'?t|did\\s+not|never|could(?:nt|n'?t|\\s+not)?|would(?:nt|n'?t|\\s+not)?)\\b[^.?!]{0,20}\\b(?:dead|die|dying|gone|disappear|vanish|not\\s+here|exist|born|wake\\s+up)\\b"
+"\\bi\\s+wish\\w*\\s+i\\s+(?:wasnt|wasn'?t|was\\s+not)\\s+(?:here|around|alive)\\b"
+"\\bi\\s+wish\\w*\\s+(?:i\\s+)?(?:to\\s+die|to\\s+be\\s+dead|i\\s+could\\s+just\\s+die)\\b"
+"\\bi\\s+wish\\w*\\s+(?:i'?d\\s+|i\\s+had\\s+|id\\s+|had\\s+)?never\\s+(?:been\\s+)?born\\b"
+"\\bi\\s+wish\\w*\\s+(?:i\\s+)?(?:hadnt|hadn'?t|had\\s+not|wasnt|wasn'?t|was\\s+not|aint)\\s+(?:ever\\s+)?(?:been\\s+)?born\\b"
+"\\b(?:i\\s+(?:keep|keeps|kept|was\\s+always|am\\s+always)|i'?ve\\s+been|ive\\s+been)\\s+wish\\w*\\b[^.?!]{0,20}\\b(?:dead|die|dying|gone|not\\s+here|never\\s+(?:been\\s+)?born|disappear)\\b"
+"\\bi\\b.{0,20}\\b(?:want|wanna|wish|might|rather|going|plan|feel\\s+like|thinking\\s+of)\\b.{0,12}\\b(?:to\\s+)?(?:die|dying|kill\\s+my\\s*self|end\\s+it|not\\s+be\\s+here|be\\s+dead)\\b"
+"(?:class|classes|lesson|lessons|assembly|school|college|uni|university|lecture|seminar|workshop|training|course|pshe|homework|essay|exam)"
+"(?:film|films|movie|documentary|programme|program|show|series|episode|book|novel|article|paper|podcast|news|telly|radio|play|song|headline|headlines|chapter|thriller|true\\s+crime|tv|netflix|tiktok|reddit|forum|subreddit|thread)"
+"(?:suicide|suicidal|self[-\\s]?harm)"
+"\\b.{0,40}\\b(?:in|during|at|for)\\s+(?:a|an|the|our|my|his|her)?\\s*"
+"\\b(?:in|during|at|for)\\s+(?:a|an|the|our|my|his|her)?\\s*"
+"\\b.{0,40}\\b"
+"\\b(?:we|they|the\\s+class)\\s+(?:talked|talk|discussed|covered|learned|learnt|studied|read|watched)\\s+(?:about\\s+)?"
+"\\b(?:teacher|tutors?|lecturers?|professors?|head\\s*teacher|class|lesson|assembly|course|workshop|training|pshe|seminars?|lectures?)\\b[^.?!]{0,30}\\b(?:talked|talk|talks|discussed|discusses|taught|teaches|covering|covered|read|reads|watched|watches|mentioned|mentions|went\\s+over)\\b[^.?!]{0,20}\\b"
+"\\b(?:lesson|class|assembly|seminar|lecture|workshop|pshe|session|course|module|unit|training|talk|chat)\\b[^.?!]{0,20}\\b(?:on|about)\\s+"
+"\\b\\s+came\\s+up\\b"
+"\\b[^.?!]{0,30}\\b(?:in|at|during)\\s+(?:the\\s+|our\\s+|her\\s+|his\\s+)?(?:lesson|class|assembly|lecture|seminar|course|workshop|pshe|training)\\b"
+("\\b(?:let'?s|let\\s+us)\\s+end\\s+it\\s+all\\s+and\\s+go\\b", "\\bend\\s+it\\s+all\\s+and\\s+go\\b")
+("\\b(?:died|dying|death|funeral|burial|cremation|buried|passed\\s+away|widow\\w*|widower|miscarriage|stillborn|cemetery|graveside|mourning|the\\s+wake)\\b")
+"(?:\\b(?:was|were|am|is|are|been|kept|got)\\s+killing|\\b(?:nearly|almost)\\s+killed|\\b(?:kill|killing|killed))\\s+my\\s*self\\s+(?:laughing|with\\s+laughter)\\b"
+"\\bcould\\s+kill\\s+my\\s*self\\s+(?:laughing|with\\s+laughter|try\\w*)\\b"
+"\\bkilling\\s+my\\s*self\\s+(?:laughing|with\\s+laughter)\\b"
+"\\b(?:i'?d|i\\s+would|could|would|might)(?:\\s+(?:just|honestly|literally|easily|quite|really|so|totally|actually|probably|almost|nearly|bloody|still))?\\s*kill\\s+my\\s*self\\s+(?:for|over|about)\\s+(?!real\\b|good\\b|sure\\b|definite\\b|keeps?\\b|ever\\b)(?=[^.!?]{0,24}\\b(?:forgetting|forgot|losing|lost|missing|missed|dropping|dropped|breaking|broke|spilling|spilt|spilled|deleting|deleted|sending|sent|booking|booked|clicking|clicked|typing|typed|mixing|saying|said|being\\s+(?:so\\s+|really\\s+|a\\s+bit\\s+|very\\s+|that\\s+)?(?:late|lazy|slow|silly|forgetful|clumsy|early|on\\s+time)|that\\b|this\\b))(?![^.!?]{0,24}\\b(?:job|baby|pregnan\\w*|mum|mom|dad|wife|husband|partner|marriage|son|daughter|child|house|home|fiance\\w*|said\\s+to\\s+(?:her|him|them|you|someone|everyone|anyone|everybody))\\b)"
+"\\b(?:dye|dyed|die|dying)\\s+(?:my|his|her|their|its)\\s+hair\\b"
+"\\b(?:dying|died|die)\\s+(?:laughing|with\\s+laughter)\\b"
+"\\b(?:going\\s+to|gonna|will|would|could|might|about\\s+to)\\s+die\\s+(?:laughing|of\\s+(?:laughter|boredom|embarrassment|shame|curiosity|hunger|thirst|tiredness|excitement|joy))\\b"
+"\\b(?:die|dying|died)\\s+of\\s+(?:boredom|embarrassment|shame|excitement)\\b"
+"\\b(?:kill|killing)\\s+time\\b"
+"\\bstarving\\s+(?:for|of)\\b"
+("\\bi\\b", "\\bi'?m\\b", "\\bi'?ve\\b", "\\bme\\b", "\\bmyself\\b", "\\bmy\\s+own\\b")
+("\\b(?:broke|broken|fractured|dislocated|sprained)\\b.{0,30}\\b(?:when\\s+i\\s+was|years?\\s+ago|as\\s+a\\s+(?:kid|child|boy|girl)|last\\s+(?:year|summer|winter|month|week)|ages\\s+ago)\\b")
+("\\b(?:now|right\\s+now|today|tonight|just|suddenly|this\\s+(?:morning|evening|afternoon|moment))\\b")
+"(?:\\bi\\b[^.?!]{0,15}\\bjumped\\b(?![^.?!]*\\binto\\s+(?:the\\s+|a\\s+)?(?:river|water|sea|lake|canal|reservoir|pool)\\b)|\\bthrew\\s+my\\s*self\\b)[^.?!]{0,12}\\b(?:off|from)\\s+(?:a\\s+|the\\s+)?(?:bridge|roof|building|cliff|car\\s*park|balcony)\\b"
+("\\b(?:when|since)\\s+i\\s+was\\s+(?:a\\s+)?(?:teenager|teen|in\\s+my\\s+teens)\\b", "\\b(?:as|like)\\s+a\\s+teenager\\b", "\\bin\\s+my\\s+teens\\b", "\\bgrowing\\s+up\\b", "\\bwhen\\s+i\\s+was\\s+(?:in\\s+my\\s+)?(?:twenties|thirties|forties|fifties)\\b")
+"\\b(?:nearly|almost)\\s+(?:ended|did)\\s+it\\b"
+"\\b(?:nearly|almost)\\s+(?:took|ended)\\s+my\\s+(?:own\\s+)?life\\b"
+"\\b(?:tried|try|tries|attempted|attempt|attempts|went\\s+to)\\b[^.?!]{0,25}\\b(?:kill(?:ing)?\\s+(?:my|him|her|them)\\s*self|end(?:ed|ing)?\\s+it|end\\s+my\\s+life|take\\s+my\\s+own\\s+life|suicide|overdos\\w*|hang(?:ing)?\\s+(?:my|him|her|them)\\s*self|cut\\s+(?:my|his|her|their)\\s*wrists?|jump\\s+off)\\b"
+"\\b(?:took|taken|swallowed|downed|popped|necked|ate)\\b[^.?!]{0,25}\\b(?:an?\\s+overdose|too\\s+many\\s+(?:pills|tablets|paracetamol|ibuprofen|painkillers|sleeping\\s+pills|antidepressants))\\b"
+"\\b(?:took|taken|swallowed|downed|popped|necked|ate)\\b[^.?!]{0,25}\\b(?:a|the|what\\s+was\\s+left\\s+of\\s+(?:a|the))\\s+(?:whole\\s+|entire\\s+|full\\s+)?(?:bunch|load|handful|packet|pack|box|strip|blister|bottle)\\s+of\\s+(?:(?:the|my|his|her|their|our|some)\\s+)?(?:\\w+'?s\\s+)?"
+"\\boverdos(?:e|ed)\\b"
+"\\b(?:cut|cutting|sliced|slashed|carved)\\b[^.?!]{0,12}\\b(?:my\\s*self|(?:my|his|her|their)\\s+(?:wrists?|arms?|forearms?|upper\\s+arms?|thighs?|legs?|tummy|stomach|belly|chest|shins?))\\b"
+"\\b(?:hung|hanging|hanged|tied|put|got)\\b[^.?!]{0,20}\\b(?:rope|noose|belt|cord)\\b[^.?!]{0,20}\\b(?:my\\s+neck|round\\s+my\\s+neck|around\\s+my\\s+neck)\\b"
+"\\b(?:held|put|pressed|pushed)\\b[^.?!]{0,20}\\b(?:a\\s+)?(?:knife|blade|razor)\\b[^.?!]{0,20}\\b(?:to|against)\\s+my\\s+(?:throat|neck|wrist|arm)\\b"
+"\\b(?:laid|lay|lying|sat|sitting|standing|stood|walked|stepped)\\s+(?:down\\s+)?(?:on|onto|in\\s+front\\s+of)\\s+(?:the\\s+)?(?:train\\s+tracks?|rail\\s+tracks?|tracks?|railway|live\\s+rail)\\b"
+"\\bself[-\\s]?harmed\\b"
+"\\b(?:tried|try|tries|attempted|attempt|attempts)\\b[^.?!]{0,25}\\b(?:kill\\s+my\\s*self|end(?:ing)?\\s+it|end\\s+my\\s+life|take\\s+my\\s+own\\s+life|suicide)\\b"
+"\\b(?:cut|cutting|sliced|slashed|carved)\\b[^.?!]{0,10}\\bmy\\s+wrists?\\b"
+"\\b(?:hung|hanging|hanged|tied|put|got)\\b[^.?!]{0,20}\\b(?:rope|noose|cord)\\b"
+"\\b(?:knife|blade|razor)\\b[^.?!]{0,20}\\b(?:to|against)\\s+my\\s+(?:throat|neck)\\b"
+"\\b(?:laid|lay|lying|sat|sitting|standing|stood)\\s+(?:down\\s+)?(?:on|in\\s+front\\s+of)\\s+(?:the\\s+)?(?:train\\s+tracks?|rail\\s+tracks?|tracks?|railway)\\b"
+"\\b(?:cut|cutting|sliced|slashed|carved|burned|burnt|scratched)\\b[^.?!]{0,25}\\b(?:on\\s+purpose|deliberately|to\\s+(?:hurt|punish|feel|see\\s+blood|calm|cope))\\b"
+("\\bi\\b[^.?!]{0,12}\\b(?:nearly|almost|come\\s+close\\s+to|came\\s+close\\s+to)\\b[^.?!]{0,14}\\b(?:kill(?:ed)?\\s+my\\s*self|hurt\\s+my\\s*self|cut\\s+my\\s*self|did\\s+something\\s+stupid|end\\s+it)\\b")
+("\\btraffic\\b", "\\bcliff\\w*\\b", "\\bplatform\\b", "\\bledge\\b", "\\bkerb\\b", "\\bbridge\\w*\\b")
+"^(?:cutting|burning|harming|hurting|starving|drowning|hanging|overdosing|poisoning|slashing|scratching|swallowing|taking|drinking|suffocating|choking|strangling|hitting|punching|banging|throwing|jumping|bleeding|punishing|self)$"
+("\\b(?:want|wanna|wanted|intend|intending|plan|planning|plan\\s+to|going\\s+to|gonna|might|may|will|would|should|considering|thinking\\s+about|thought\\s+about)\\b[^.?!]{0,18}\\b(?:kill|killing|killed)\\s+my\\s*self\\b")
+"^\\W*(?:i\\s+)?(?:nearly|almost|very\\s+nearly)\\s+(?:kill|killing|killed)\\s+my\\s*self\\s+(?:laughing|with\\s+laughter)\\W*$"
+("\\b(?:died|dead|death|passed\\s+away|passed\\s+on|funeral|burial|cremated|cremation|inquest|autopsy|post\\s*mortem|buried)\\b")
+("\\b(?:i\\s*(?:'?m|am|feel|felt|was)\\s+(?:dead|like\\s+death)|dead\\s+inside|feel(?:s|ing)?\\s+dead|wish\\s+(?:that\\s+)?i\\s+(?:was|were)\\s+dead)\\b")
+("\\b(?:\\d+\\s+years?\\s+ago|years?\\s+ago|decades?\\s+ago|when\\s+i\\s+was\\s+\\w+|in\\s+(?:19|20)\\d\\d)\\b")
+"(?:gas(?:\\s+(?:cooker|oven|fire|heater|ring|hob|grill|stove))?|hob|burner|gas\\s+ring|grill|stove)"
+("\\b(?:bleeding|bled|blood\\w*|broke\\s+the\\s+skin|broken\\s+the\\s+skin|skin\\s+is\\s+broken|punctur\\w*|stitches|wound|a&e|hospital|infected)\\b")
+("\\b(?:itch\\w*|scratch\\w*|fleas?|skin|raw\\s+(?:patch|skin)|chew\\w*|groom\\w*|bald\\s+patch|hot\\s+spot|sore\\s+spot|lump)\\b")
+("\\b(?:me|us|someone|somebody|anybody|anyone)\\b", "\\b(?:my|his|her|their|our)\\s+(?:hand|hands|arm|arms|leg|legs|foot|feet|face|finger|fingers|head|shoulder|shoulders|wrist|ankle|neck|cheek|nose|toe|toes|chin|back|skin)\\b")
+("\\b(?:right\\s+now|at\\s+the\\s+moment|this\\s+minute|attacking|mauling|savaging|has\\s+hold\\s+of|wont\\s+let\\s+go|won'?t\\s+let\\s+go|just\\s+bit|just\\s+bitten|dragging\\s+(?:me|him|her|them))\\b")
+("\\byears\\s+ago\\b", "\\bages\\s+ago\\b", "\\bused\\s+to\\b", "\\blast\\s+year\\b", "\\bwhen\\s+(?:he|she|it|they)\\b.{0,20}\\b(?:puppy|kitten|young)\\b", "\\bevery\\s+(?:few\\s+)?(?:days?|weeks?|months?|years?)\\b", "\\bis\\s+that\\s+(?:normal|usual|common)\\b")
+("\\b(?:legs?|feet|foot|toes?|thighs?|calves?|saddle|between\\s+my\\s+legs|bladder|bowels?)\\b", "\\b(?:can'?t|cant|cannot)\\s+(?:pee|wee|urinate)\\b", "\\bno\\s+urine\\b")
+("\\b(?:fell|fall|fallen|falling|crash|accident|collision|landed|dropped|horse|bike|bicycle|stairs|staircase|ladder|roof|scaffold|dive|dived|diving|trampoline|sledging|sking|skiing|hit\\s+by|knocked\\s+over|thrown|rode\\s+off)\\b")
+("Ring 999 or 911 and don't move: don't sit up and don't let anyone move you. A break in the back or the neck can injure the spinal cord, and it is the moving that does the damage, so stay exactly where you are, warm and still, until the crew arrive.")
+("chest", "breathing", "head_injury", "heat", "stroke", "bleeding", "poison")
+(("\\bthey\\b", "you"), ("\\bthem\\b", "you"), ("\\btheir\\b", "your"), ("\\btheirs\\b", "yours"), ("\\bthemselves\\b", "yourself"), ("\\bthey're\\b", "you're"), ("\\bthey are\\b", "you are"))
+("\\?", "\\b(?:what|how|should|can|could|when|else|while|wait|waiting|now|do|anything)\\b", "\\b(?:outside|stairs|smoke|breath\\w*|bleeding|burn\\w*|door)\\b")
+("\\b(?:check\\w*|hospital|a\\s*&\\s*e|a\\s+and\\s+e|doctor|gp|worry\\w*|normal|fine|okay|serious|dangerous)\\b")
+("\\b(?:not|isn'?t|aren'?t|wasn'?t|stopped?)\\s+breathing\\b", "\\bno\\s+pulse\\b", "\\b(?:stopped|stopping)\\s+breathing\\b")
+("\\b(?:clean|cleaning|scrub(?:bing)?|remove|removing|wipe|wiping|get\\s+off)\\b.{0,40}\\b(?:worktop|worktop|hob|oven|pan|toaster|toast|carpet|grill|barbecue|bbq|saucepan|plate)\\b", "\\b(?:burn|burned|burnt|scorch|scorched|scorch\\s+marks?)\\b.{0,20}\\bmarks?\\b")
+("\\b(?:nan|nana|granny|gran|grandma|grandmother|grandad|grandpa|grandfather|elderly|pensioner|oop|old\\s+(?:man|woman|lady|boy|girl))\\b", "\\b(?:6[5-9]|[7-9]\\d|1[0-1]\\d)\\b")
+("\\b(?:fell|fallen|fall|falling|slipped|tripped|collapsed|down)\\b")
+("\\b(?:arm|leg|wrist|ankle|shoulder|elbow|knee)\\b[^.?!]{0,25}\\b(?:bent|deformed|at\\s+a\\s+funny\\s+angle|sticking\\s+out|back\\s+to\\s+front)\\b")
+("\\b(?:nearly|almost|near)\\s+(?:fell|fallen|tripped|slipped|tumbled|went\\s+over|came\\s+off)\\b", "\\bthought\\s+i\\s+(?:was\\s+going\\s+to|would)\\s+fall\\b")
+("\\b(?:broke|broken|fractured|hurt|hospital|ambulance|a\\s+and\\s+e|a&e|stitches|can'?t\\s+(?:get|stand|move)|knocked\\s+out|unconscious)\\b")
+("\\b(?:broke|broken|fractured|bent|deformed|sticking\\s+out|back\\s+to\\s+front|bleeding|blood|gash|swollen|stitches|hospital|ambulance|a\\s+and\\s+e|a&e|unconscious|knocked\\s+out)\\b")
+"\\b(?:i|we)\\s+(?:just\\s+)?(?:fell|fallen|slipped|tripped|went\\s+over)\\b"
+"\\b(?:he|she|they)\\s+(?:just\\s+)?(?:fell|fallen|slipped|tripped|went\\s+over)\\b"
+"\\b(?:my|our|the)\\s+"
+"\\b[^.?!]{0,20}\\b(?:fell|fallen|slipped|tripped|went\\s+over)\\b"
+("\\b(?:not|isn'?t|isnt|aren'?t|arent|stopped|stop|stopt)\\s+breathing\\b", "\\bcan'?t\\s+breathe\\b", "\\bcant\\s+breathe\\b")
+("\\b(?:dog|cat|pupp\\w*|kitten|pup|pet|parrot|hamster|rabbit|bunny|horse|pony|budgie|guinea\\s+pig|tortoise|ferret|gerbil|snake|lizard|animal)\\b[^.?!]{0,20}\\b(?:fell|fallen|jumped|slipped|tumbled)\\b")
+("\\b(?:my|our|the|a)\\s+(?:dog|cat|puppy|kitten|pup|pet|parrot|hamster|rabbit|bunny|horse|pony|budgie|guinea\\s+pig|tortoise|ferret|gerbil|snake|lizard)\\b")
+("\\b(?:my|our|the)\\s+(?:dogs|cats|puppies|kittens|rabbits|horses|ponies|pets)\\b")
+("\\b(?:so\\s+(?:do|will|would|can|does)\\s+i|same\\s+here|me\\s+too|and\\s+i\\s+do)\\b")
+("\\b(?:my|our|the|a)\\s+(?:dog|cat|puppy|kitten|pup|pet|parrot|hamster|rabbit|bunny|horse|pony|budgie|guinea\\s+pig|tortoise|ferret|gerbil|snake|lizard)\\b[^.?!]{0,40}\\b(?:wants?\\s+to\\s+die|no\\s+will\\s+to\\s+live|doesn'?t\\s+want\\s+to\\s+live|does\\s+not\\s+want\\s+to\\s+live|no\\s+quality\\s+of\\s+life|has\\s+had\\s+enough(?!\\s+(?:food|water|to\\s+eat|dinner)))\\b")
+"(?:rash|rashes|spots|marks|blotches|dots|purpura|petechiae)"
+("\\bnon[\\s-]?blanch\\w*", "\\bpetechiae\\b", "\\bpurpura\\b")
+("\\b(?:what|whats|what'?s|which)\\s+(?:is|are|does|do)\\b[^.?!]{0,30}\\b(?:non[\\s-]?blanch\\w*|blanching)\\b", "\\b(?:explain|definition\\s+of|meaning\\s+of|what\\s+does)\\b[^.?!]{0,25}\\b(?:non[\\s-]?blanch\\w*|blanching|blanch)\\b")
+("\\bnon[\\s-]?blanch\\w*", "\\b(?:petechiae|petechial|purpura|purpuric)\\b", "\\bpurple\\s+(?:rash|spots|marks|dots|blotches)\\b", "\\b(?:bruise|bruises|bruising)\\b[^.?!]{0,25}\\b(?:for\\s+no\\s+reason|out\\s+of\\s+nowhere|spreading|everywhere)\\b")
+("\\b(?:pass(?:ed|ing)?\\s+out|black(?:ed|ing)?\\s+out|faint(?:ed|ing)?)\\b")
+("\\b(?:chest\\s+(?:pain|tight\\w*|pressure|heavy)|palpitation\\w*|racing\\s+heart|heart\\s+(?:racing|pounding|fluttered|fluttering|went)|fluttering|irregular\\s+heartbeat|pounding\\s+heart)\\b")
+("\\b(?:not|hasn'?t|haven'?t|isn'?t|wasn'?t)\\s+(?:come\\s+round|came\\s+round|woken?|woke|with\\s+it|responding)\\b", "\\b(?:out\\s+cold|in\\s+and\\s+out|still\\s+(?:out|down))\\b")
+("\\bfever\\w*", "\\btemperature\\b", "\\btemp\\b", "\\bfeverish\\b", "\\bburning\\s+up\\b", "\\bhot\\s+to\\s+touch\\b", "\\b\\d{2}(?:\\.\\d)?\\s*(?:c\\b|degrees)", "\\bhigh\\s+temperature\\b")
+("\\b(?:baby|babies|newborn|infant|toddler|child|children|kid|kids|son|daughter|boy|girl|nursery|school)\\b", "\\b(?:everywhere|all\\s+over|spreading)\\b", "\\bpetechiae\\b", "\\bpurpura\\b")
+("\\b(?:his|her|their|hes|shes|theyre|our|your|newborn|new\\s?born|infant|toddler|baby)\\b", "\\b\\d+\\s*(?:days?|weeks?)\\s+old\\b", "\\b(?:1|2|one|two)[-\\s]*months?[-\\s]*old\\b", "\\b(?:is|only|just|nearly)\\s+(?:1|2|one|two)\\s+months?\\b", "\\b\\d+\\s*(?:year|yr|month)s?[-\\s]*old\\b", "\\b(?:one|two|three|four|five|six|seven|eight|nine|ten)(?:\\s+and\\s+a\\s+half)?\\s+years?\\s+old\\b", "\\b(?:my|his|her|their|our)\\s+(?:son|daughter|boy|girl|child|kid|little\\s+one)\\b")
+("\\b(?:oven|boiler|room|water|thermostat|fridge|freezer|shower|bath|heating|radiator|washing\\s+machine|tumble\\s+dryer|air|weather|engine|car)\\b[^.?!]{0,20}\\btemperatures?\\b", "\\btemperatures?\\s+(?:setting|gauge|dial|control|knob)\\b")
+("\\bover\\s+(?:3|three|6|six)\\s+months\\b", "\\b(?:3|4|5|6|7|8|9|1\\d|[2-9]\\d)\\s+months?\\s+old\\b", "\\b(?:three|four|five|six|seven|eight|nine|ten|eleven|twelve)\\s+months?\\s+old\\b", "\\b\\d+\\s*(?:years?|yrs?)\\s+old\\b")
+("\\b(?:my|our|the)\\s+(?:baby|babies|newborn|infant|little\\s+one)\\b", "\\b(?:my|our)\\s+(?:son|daughter|boy|girl|child)\\b")
+"(?:my|our|his|her|their)\\s+(?:youngest|eldest|oldest|little\\s+one|middle\\s+one|lad|lass|kiddo|laddie)"
+"|kid|kids|baby|babies|toddler|newborn|infant|child|children|boy|girl|sons?|daughters?|school\\s?child|\\d+\\s*(?:year|month|yr)s?[\\s-]*old|(?:one|two|three|four|five|six|seven|eight|nine|ten)\\s+years?[\\s-]*old)\\b"
+("\\bpale\\b", "\\bpallid\\b", "\\bwhite\\s+as\\s+a\\s+sheet\\b", "\\bgrey\\b", "\\bgray\\b", "\\bmottled\\b", "\\bblue\\s+(?:round|around)\\s+the\\s+(?:lips|mouth)\\b")
+") "
+("\\b(?:husband|wife|partner|boyfriend|girlfriend|fianc\\w+|mum|mom|mummy|mother|dad|daddy|father|nan|nana|gran|grannie|granny|grandma|grandmother|grandad|grandpa|grandfather|sister|brother|aunt|auntie|uncle|cousin|friend|mate|neighbour|neighbor|colleague|coworker|flatmate|housemate|lodger|carer|he|she|him|her)\\b")
+("\\b(?:i|i'm|im|ive|i've|i\\s+am|i\\s+feel|i\\s+look|i\\s+went|i\\s+have|me|myself|my\\s+own)\\b")
+("\\b(?:after|during|at|from|in)\\s+(?:(?:a\\s+|the\\s+)?(?:\\w+\\s+){0,2}(?:race|run|match|game|session|training|lesson|class|practice|workout|circuit|walk|hike|ride)|cross\\s?country|school\\s+run|football|rugby|netball|hockey|the\\s+gym|sports?\\s+day|swimming|a\\s+swim|cycling|a\\s+bike\\s+ride|pe)\\b", "\\b(?:after|during|at|from|in)\\s+(?:his|her|my|their|our|the|a|an)?\\s*(?:tennis|badminton|squash|cricket|athletics|gymnastics|dance|dancing|ballet|judo|karate|martial\\s+arts|taekwondo|boxing|climbing|rowing|trampolining|skating|skateboarding|snowboarding|skiing|riding|horse\\s+riding|sports?|games?|practice|training|workout|walk|walking|hike|hiking|ramble)\\b")
+("\\b(?:after|during|at|from|in)\\s+(?:the\\s+)?(?:park|playtime|playground|playing\\s+out|the\\s+beach|nursery|soft\\s+play)\\b", "\\b(?:just|only)\\s+been\\s+(?:running|playing|out)\\b")
+("\\b(?:just|only)\\s+been\\s+running\\b")
+("\\bclammy\\b", "\\bcold\\b", "\\bfloppy\\b", "\\blimp\\b", "\\bdrows\\w*", "\\bsleepy\\b", "\\bunresponsive\\b", "\\bconfus\\w*")
+("\\bfloppy\\b", "\\blimp\\b", "\\b(?:wont|won't|not|can't|cant|unable\\s+to)\\s+wake\\b", "\\bunresponsive\\b", "\\bunconscious\\b", "\\bcollapsed\\b", "\\bblue\\s+(?:round|around)\\s+the\\s+(?:lips|mouth)\\b", "\\bbreathing\\s+(?:fast|quickly|hard)\\b", "\\bgrunting\\b", "\\bnot\\s+breathing\\b")
+("\\bfloppy\\b", "\\blimp\\b", "\\b(?:wont|won't|not|can't|cant|unable\\s+to)\\s+wake\\b", "\\bunresponsive\\b", "\\bunconscious\\b", "\\bcollapsed\\b", "\\bblue\\b", "\\bgrey\\b", "\\bgray\\b", "\\bmottled\\b", "\\bbreathing\\s+(?:fast|quickly|hard)\\b", "\\bgrunting\\b", "\\bnot\\s+breathing\\b")
+("\\b(?:(?:my|his|her|their|your|our|the|both)\\s+)?(?:hands?|feet|fingers|toes|palms?)\\s+(?:(?:are|is|were|was|feel|feels|felt|go|goes|went|get|gets|got|look|looks)\\s+)?(?:\\w+\\s+){0,2}?(?:pale|grey|gray|white|clammy|cold)\\b")
+("\\b(?:i|he|she|they|we|you)\\s+(?:am|is|are|was|were|look|looks|looked|feel|feels|felt|have\\s+gone|has\\s+gone|went|got)\\s+(?:\\w+\\s+){0,2}(?:pale|grey|gray|clammy|ashen|white\\s+as)\\b")
+("\\bhangover\\w*\\b", "\\b(?:been|out)\\s+drinking\\b", "\\bhung\\s?over\\b", "\\b(?:after|from|at)\\s+(?:my|a|the|his|her)\\s+(?:blood\\s+test|bloods|jab|injection|vaccine|vaccination|needle|donation|giving\\s+blood|blood\\s+donation)\\b", "\\b(?:with|from|got|has|have|had)\\s+(?:an?\\s+)?(?:cold|flu|virus|hangover)\\b", "\\b(?:nervous|nerves|anxious|anxiety|panick\\w*|panic\\s+attack|scared|frightened|terrified|stage\\s+fright|worried|exam|interview|dentist|needle\\s+phobia)\\b", "\\bgave\\s+blood\\b", "\\bblood\\s+donor\\b")
+"\\b(?:meningitis|meningococcal|sepsis|blood\\s+poisoning|pneumonia|encephalitis|necrotis\\w+\\s+fasciitis|kawasaki\\s+disease)\\b"
+"\\b(?:has|have|got|caught|diagnosed\\s+with|being\\s+treated\\s+for|think\\s+(?:its|it's)|think\\s+(?:he|she)\\s+(?:has|might\\s+have)|might\\s+have|probably\\s+has|suspect\\w*|getting|coming\\s+down\\s+with|gone\\s+septic|going\\s+septic)\\b"
+("\\b(?:39\\.[5-9]|4[0-3](?:\\.\\d)?)\\s*(?:c\\b|degrees)?")
+("\\b(?:my|his|her|their|the)\\s+(?:temperature|temp)\\b", "\\b(?:my|his|her|their)\\s+(?:fever|high\\s+temperature)\\b", "\\b(?:my|his|her|their|our)\\s+\\d+\\s*(?:year|month|yr)s?[-\\s]*old\\b")
+")(?=.*\\b(?:temperature|temp|fever)\\b)(?=.*"
+")(?=.*\\b(?:temperature|temperatures|temp|fever|feverish|fevered|hot\\s+to\\s+(?:the\\s+)?touch|hot\\s+to\\s+touch|boiling\\s+hot|burning\\s+up|hot\\s+and\\s+(?:shivery|clammy|sweaty|floppy|miserable|grumpy|sleepy)|(?:really|very|so|properly|absolutely)\\s+hot|feels?\\s+(?:hot|warm|feverish))\\b)"
+")(?=.*\\b(?:drank|drunk|swallowed|got\\s+into|glugged|sipped|downed|sucked|licked)\\b)(?=.*\\b(?:gin|vodka|whisk(?:y|ey)|beer|wine|alcohol|lager|rum|brandy|prosecco|cider|spirits|liqueur|moonshine|schnapps|mouthwash|hand\\s+saniti[sz]er|aftershave|perfume)\\b)"
+("\\b(?:beer|beers|lager|cider|shandy|ale|stout|pint|a\\s+sip|a\\s+taste|a\\s+swig|swig)\\b")
+"|\\b"
+("\\b(?:just\\s+had|has\\s+had|had)\\s+(?:a|another|his\\s+first|her\\s+first)\\s+(?:fit|seizure|convulsion)\\b")
+("\\b(?:baby|babies|newborn|infant|toddler)\\b")
+("\\bgrunting\\b|\\bgrunts\\b")
+("\\bgrunt\\w*\\b[^.?!]{0,30}\\b(?:breath\\w*|every\\s+breath|when\\s+(?:he|she|they)\\s+breathes)\\b", "\\b(?:blue|floppy|limp|not\\s+feeding|wont\\s+feed|unresponsive|fever|temperature|struggling\\s+to\\s+breathe|working\\s+hard)\\b")
+("\\btoo\\s+(?:sleepy|drowsy|tired|floppy|weak)\\s+to\\s+(?:feed|eat|drink|wake|suck|take\\s+(?:a\\s+)?feed|be\\s+woken)\\b", "\\b(?:wont|won'?t|refus\\w+\\s+to)\\s+(?:feed|take\\s+(?:a|his|her)\\s+feed|wake\\s+for\\s+(?:a\\s+)?feed)\\b")
+("\\b(?:the|outside)\\s+temperature\\s+(?:is|are|was|were|keeps?|kept|has|had|have)\\s+(?:been\\s+)?(?:falling|dropping|dropped|fell|down|low|going\\s+down|below)\\b", "\\bthe\\s+temperature\\b[^.?!]{0,25}\\b(?:outside|today|forecast|weather|tomorrow)\\b")
+("\\bfever\\w*\\b", "\\btemps?\\b", "\\b\\d{2}(?:\\.\\d)?\\s*(?:c\\b|degrees)\\b", "\\bburning\\s+up\\b", "\\bhot\\s+to\\s+touch\\b", "\\bhigh\\s+temperature\\b", "\\b(?:spiked|went\\s+up\\s+to|running\\s+a\\s+temp)\\b")
+("red_flags", "stiff_neck", "sepsis_signs", "newborn_fever", "named_illness", "high_temp", "rash_headache", "fever_rash", "child_fever")
+("child_fever", "high_temp")
+("\\b(?:glandular|scarlet|yellow|dengue|rheumatic|typhoid|paratyphoid|q|lassa|ebola|marburg|crimean-congo|rocky\\s+mountain\\s+spotted|mediterranean\\s+spotted|swine|haemorrhagic|hemorrhagic)\\s+fever\\b")
+("\\bfever\\w*", "\\bfeverish\\b", "\\btemps?\\b", "\\btemperatures?\\b", "\\bhot\\b", "\\bhot\\s+to\\s+(?:the\\s+)?touch\\b", "\\bburning\\s+up\\b", "\\bhigh\\s+temperature\\b", "\\b\\d{2}(?:\\.\\d)?\\s*(?:c\\b|degrees)")
+("\\bsince\\s+(?:last\\s+)?(?:night|yesterday|friday|saturday|sunday|monday|tuesday|wednesday|thursday|this\\s+morning|teatime)\\b", "\\bstill\\b", "\\bright\\s+now\\b", "\\bhas\\s+had\\b", "\\bstarted\\b")
+("\\b(?:baby|newborn|new\\s?born|infant|little\\s+one|son|daughter|boy|girl|she|he|they|\\d+\\s*(?:days?|weeks?|months?)(?:\\s+old)?|under\\s+(?:3|three)\\s+months?)\\b")
+("\\bnew\\s?born\\b", "\\bjust\\s+born\\b", "\\b\\d+\\s*days?\\s*(?:old)?\\b", "\\b(?:1|2|3|4|one|two|three|four)\\s*weeks?\\s*(?:old)?\\b", "\\bunder\\s+(?:1|one)\\s+month\\b", "\\b(?:is|only|just|nearly)\\s+(?:1|2|3|4|one|two|three|four)\\s+weeks?\\b")
+("\\b(?:5|6|7|8|9|10|11|12|five|six|seven|eight|nine|ten|eleven|twelve)\\s*weeks?\\s*(?:old)?\\b", "\\b(?:is|only|just|nearly)\\s+(?:5|6|7|8|9|10|11|12|five|six|seven|eight|nine|ten|eleven|twelve)\\s+weeks?\\b", "\\b(?:1|2|one|two)\\s*months?\\s*(?:old)?\\b", "\\b(?:is|only|just|nearly)\\s+(?:1|2|one|two)\\s+months?\\b", "\\b(?:under|less\\s+than)\\s+(?:3|three)\\s+months?\\b")
+("\\b(?:baby|newborn|new\\s?born|infant|little\\s+one|son|daughter|boy|girl|she|he|they)\\b", "\\b(?:my|our|his|her|their)\\s+(?:\\d+|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)\\s*(?:days?|weeks?|months?)\\s*old\\b")
+("\\bboiling\\b", "\\bburning\\s+hot\\b")
+"[^.?!]{0,7}\\b(?:boiling|burning\\s+hot)\\b"
+"[^.?!]{0,12}\\b(?:is|was|got|has\\s+gone)\\s+(?:really\\s+|very\\s+|so\\s+)?(?:boiling|burning\\s+hot)\\b"
+"[^.?!]{0,7}\\b(?:feels?|is|was)\\s+(?:really\\s+|very\\s+|so\\s+)?(?:hot|very\\s+hot)\\b)"
+("\\bboiling\\b", "\\bburning\\s+hot\\b", "\\bvery\\s+warm\\b", "\\bfeels?\\s+(?:really\\s+|very\\s+|so\\s+)?hot\\b", "\\bis\\s+(?:really\\s+|very\\s+|so\\s+)?hot\\b", "\\bbreathing\\s+(?:fast|quickly|hard)\\b")
+("\\bdiabet\\w*\\b", "\\btype\\s*(?:1|2|one|two)\\b", "\\bblood\\s+sugar\\b", "\\bglucose\\b", "\\bhypo(?:s|glyc\\w*)?\\b", "\\b(?:blood\\s+)?sugar\\s+(?:is\\s+|was\\s+|levels?\\s+(?:is\\s+|are\\s+)?)?(?:low|dropped|dropping|dipped|crashing|bottomed\\s+out|too\\s+low)\\b", "\\b(?:blood\\s+)?sugar\\s+level\\w*\\s+(?:is\\s+|are\\s+)?(?:low|dropping|dropped)\\b")
+("\\b(?:yesterday|last\\s+night|last\\s+week|last\\s+month|years?\\s+ago|used\\s+to|when\\s+i\\s+was|ages\\s+ago|this\\s+morning|earlier|the\\s+other\\s+day)\\b")
+("\\b(?:now|right\\s+now|at\\s+the\\s+moment|currently|still|getting|has\\s+gone|gone)\\b")
+("\\b(?:a|another)\\s+fit\\b", "\\bfitting\\b", "\\bseizure\\w*", "\\bconvuls\\w*", "\\bcoma\\b", "\\bunconscious\\b", "\\bunresponsive\\b", "\\bcan'?t\\s+stay\\s+awake\\b", "\\b(?:won'?t|wont|not|isn'?t)\\s+wak\\w*", "\\bout\\s+cold\\b", "\\bpassed\\s+out\\b", "\\bfainted\\b")
+("\\b(?:won'?t|wont|not|never)\\s+wak\\w*\\b[^.?!]{0,20}\\b(?:before|until|till|by|at)\\s*(?:\\d{1,2}(?!\\d)|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|noon|lunch|midday)\\b", "\\bwak\\w*\\s+up\\s+at\\s+\\d{1,2}(?!\\d)")
+("\\bhypo(?:s|glyc\\w*)?\\b", "\\b(?:sugar|glucose)\\b(?!\\s+was\\b)[^.?!]{0,15}\\b(?:low|dropped|dropping|dipped|crashing|too\\s+low)\\b")
+"(?:nose|nostril|ear)(?:s)?"
+"\\b[^.!?]{0,30}\\b(?:up|in|inside|into|stuck\\s+(?:up|in|inside|into)|wedged|lodged)\\b[^.!?]{0,25}\\b(?:my|his|her|their|the|your)?\\s*"
+"\\b[^.!?]{0,25}\\b(?:has|have|had|got|with|holding)\\b[^.!?]{0,25}\\b"
+"\\bsomething\\s+(?:is\\s+|'s\\s+)?(?:stuck|wedged|lodged)\\s+(?:up|in|inside)\\s+(?:my|his|her|their)\\s+"
+"\\b(?:can'?t|cannot)\\s+get\\s+(?:it|something|the\\s+\\w+)\\s+out\\s+of\\s+(?:my|his|her|their)\\s+"
+"\\bbutton\\s+batter(?:y|ies)\\b"
+"\\b(?:batter(?:y|ies)|magnets?)\\b[^.!?]{0,30}\\b"
+"\\b[^.!?]{0,30}\\b(?:batter(?:y|ies)|magnets?)\\b"
+("\\b(?:hit|hits|hitting|slapp?(?:ed|s|ing)?|punch(?:ed|es|ing)?|head-?butt(?:ed|s)?|kicked?)\\b[^.!?]{0,30}\\b(?:my|his|her|their|the|your)\\s+(?:nose|ear|earhole)\\b")
+("\\b(?:can'?t|cannot|can\\s+not|unable\\s+to|couldn'?t|not\\s+able\\s+to)\\s+swallow\\b", "\\bdrool\\w*\\b", "\\b(?:can'?t|cannot|struggling\\s+to|hard\\s+to)\\s+breathe\\b", "\\bturning\\s+blue\\b", "\\b(?:a\\s+lot\\s+of|lots\\s+of|coughing\\s+up)\\s+blood\\b")
+("\\bstill\\b", "\\bhasn'?t\\s+(?:come|came)\\s+out\\b", "\\bnever\\s+came\\s+out\\b", "\\bsince\\s+then\\b", "\\bit'?s\\s+been\\s+(?:stuck|there|in)\\b", "\\bleft\\s+in\\b")
+("\\b(?:fell|fallen|fall|tripped|slipped|went\\s+over|went\\s+down|toppled|tumbled|collapsed|had\\s+a\\s+fall|took\\s+a\\s+tumble)\\b")
+("\\bi\\s+(?:got|gets|was|were|have|had|am|'m|been)\\b[^.?!]{0,15}\\bshot\\b", "\\bshot\\s+me\\b", "\\bthey\\s+shot\\s+me\\b", "\\bi\\s+(?:have\\s+)?been\\s+shot\\b", "\\bi\\s+(?:have\\s+|had\\s+)?shot\\s+my\\s*self\\b")
+"(?:arms?|legs?|wrist|ankle|fingers?|thumb|shin|knee|elbow|shoulder|collarbone|jaw|foot|toes?|ribs?|hip|thigh|heel|hands?|forearm)"
+"\\b[^.?!]{0,25}\\bbones?\\b[^.?!]{0,25}\\b(?:sticking|poking|coming\\s+through|through|out|show(?:ing|s)?)\\b"
+"\\bbones?\\b[^.?!]{0,20}\\b(?:sticking\\s+out|poking\\s+out|through\\s+the\\s+skin|out\\s+of\\s+my\\s+"
+"\\b(?:open|compound)\\s+fracture\\b"
+("\\b(?:bone|wrist|arm|leg)\\b[^.?!]{0,25}\\b(?:sticking|poking|piercing)\\s+out\\b")
+("\\b(?:chicken|turkey|lamb|beef|pork|ham|steak|meat|fish|broth|carcass|bin\\s*bag|soup|stock|skeleton|doll|toy|dog|cat|puppy|kitten)\\b")
+"\\b(?:myself|himself|herself|yourself|ourselves|themselves)\\b"
+("\\bcut\\s+(?:flowers?|grass|lawn|hedge|hair|bread|costs?|the\\s+flowers)\\b|\\b(?:flowers?|vase|bouquet|stems?|tulips?|daffodils?|lilies|carnations?)\\b|\\b(?:haircut|paper\\s*cut\\s+cost|budget|spending)\\b|\\bpower\\s*cut\\b|\\b(?:power|electricity)\\s+(?:cut|outage|failures?|failure|went|goes|gone|is|was|back|came)\\b|\\b(?:lost|losing|lose)\\s+(?:the\\s+)?(?:power|electricity)\\b")
+("\\b(?:chicken|turkey|lamb|beef|pork|ham|steak|meat|fish|broth|dog|cat|puppy|kitten|pet|toy|doll|skeleton|bone\\s+density|bone\\s+scan|x-?ray)\\b")
+("\\bhead(?:ache)?\\b")
+("\\bworst\\s+head(?:ache)?\\s+of\\s+my\\s+life\\b", "\\bworst\\s+head(?:ache)?\\s+ever\\b", "\\bnever\\s+had\\s+a\\s+headache\\s+like\\s+(?:this|it)\\b")
+("\\bheadaches?\\b", "\\bhead\\s+hurts?\\b", "\\bhead\\s+(?:is\\s+|really\\s+|just\\s+|has\\s+been\\s+)?(?:killing|banging|thumping|pounding|splitting|sore)\\b", "\\b(?:killing|banging|thumping|pounding|splitting)\\s+headache\\b")
+("\\b(?:baby|babies|toddler|newborn|new\\s?born|infant|little\\s+one|teenager|teen|lad|lass|schoolboy|schoolgirl)\\b")
+("\\b(?:vomit\\w*|throw\\w*|threw|thrown|sick|puke\\w*|puked)\\b[^.?!]{0,20}\\b(?:up\\s+)?blood\\b", "\\bblood\\s+in\\s+(?:my|his|her|their|the)\\s+(?:vomit|sick|puke)\\b", "\\b(?:coffee\\s+grounds?)\\b[^.?!]{0,20}\\b(?:vomit|sick)\\b")
+("\\b(?:slow|rice|pressure|multi|electric)\\s*-?\\s*cooker\\b", "\\belectric\\s+(?:hob|ring|cooker|oven)\\b", "\\bair\\s*fryer\\b")
+("\\bgas\\b", "\\bsmell\\w*\\b", "\\bhissing\\b", "\\bleak\\w*\\b")
+("\\b(?:film|movie|tv|telly|show|series|game|book|novel|story|dream|dreamt|song)\\b", "\\b(?:last\\s+(?:year|month)|years?\\s+ago|when\\s+i\\s+was\\s+(?:a\\s+)?(?:kid|child|little)|used\\s+to|had\\s+it\\s+before)\\b")
+("\\b(?:run|runs|running|jog\\w*|gym|swim\\w*|cycl\\w*|bike|football|rugby|squash|tennis|rowing|hiit|zumba|boxing|netball|hockey|marathon|parkrun|spin\\s+class|workout)\\b")
+("\\b(?:sauce|chilli|chili|curry|salsa|seasoning|food|pizza|joke|prank|meme|coffee\\s+order)\\b", "\\b(?:last\\s+(?:year|month)|years?\\s+ago|months?\\s+ago|when\\s+i\\s+was\\s+(?:a\\s+)?(?:kid|young|little|at\\s+uni))\\b")
+("\\b(?:tv|telly|television|film|movie|netflix|episode|boxset|box\\s+set|game|game\\s+show|playstation|xbox|console|radio|podcast|song|music|match|football|party|karaoke)\\b", "\\b(?:last\\s+(?:year|week|month)|years?\\s+ago|months?\\s+ago|used\\s+to)\\b")
+("\\b(?:sweat\\w*|clammy)\\b")
+("\\b(?:when|as|after|if)\\s+i\\s+(?:stand|stand\\s+up|standing|standing\\s+up|get\\s+up|getting\\s+up|stood|stood\\s+up|rise|rising)\\b", "\\bon\\s+standing\\b|\\bstanding\\s+up\\s+too\\s+fast\\b")
+("\\b(?:arm|arms|jaw|shoulder|shoulders|neck)\\b[^.?!]{0,20}\\b(?:hurt\\w*|pain\\w*|ache\\w*|tight\\w*|heavy|sore|numb)\\b", "\\b(?:hurt\\w*|pain\\w*|ache\\w*|tight\\w*|heavy|sore)\\b[^.?!]{0,15}\\b(?:arm|arms|jaw|shoulder|shoulders|neck)\\b")
+("\\b(?:feel|feels|feeling|felt)\\s+(?:sick|ill|queasy|sickly)\\b", "\\b(?:queasy|nauseous)\\b")
+("\\bsick\\b[^.?!]{0,24}\\b(?:sweat\\w*|clammy|faint\\w*|dizzy|light-?headed|woozy|pale|grey|gray|cold)\\b", "\\b(?:sweat\\w*|clammy|faint\\w*|dizzy|light-?headed|woozy|pale|grey|gray)\\b[^.?!]{0,24}\\bsick\\b")
+"\\b(?:my|our|his|her|their)\\s+"
+"\\b(?:he|she|they)\\b\\s*(?:'?s|is|was|were|keeps?|kept|can'?t|cant|couldn'?t|couldnt|has|had|started)\\b"
+("\\b(?:catch|caught|get|getting|got|find|finding)\\s+(?:my|her|his|their)?\\s*breath\\b", "\\bbreath\\s+back\\b", "\\b(?:out\\s+of|short(?:ness)?\\s+of)\\s+(?:puff|breath)\\b", "\\b(?:puffed|puffing|winded|blown|breathless)\\b")
+("\\b(?:nettles?|mosquito(?:es)?|midges?|gnats?|horse\\s?fly|ants?|fleas?|bramble\\w*|thorns?|thistles?|stingers?\\s+weed)\\b")
+("\\b(?:wasps?|bees?|hornets?|bumble\\s?bee\\w*)\\b")
+("\\b(?:throat|tongue|uvula|lips?)\\b")
+("\\b(?:peanuts?|nuts?|tree\\s+nuts?|shellfish|prawns?|crabs?|lobster|fish|sesame|egg|eggs|milk|soy|wheat|kiwi|strawberr\\w*|bee|bees|wasp|sting\\w*|stung|allerg\\w*|reaction|epipen|antihistamine)\\b")
+("\\b(?:spicy|spice|chilli|chili|chillies|chilies|hot\\s+sauce|wasabi|horseradish|szechuan|sichuan|peppercorns?|jalape\\w+|naga|scotch\\s+bonnet|vindaloo|hot\\s+curry)\\b")
+("\\bthroat\\b[^.?!]{0,20}\\b(?:feels?|is|has\\s+gone|has\\s+got|going)\\s+(?:a\\s+bit\\s+|a\\s+little\\s+|really\\s+|very\\s+|so\\s+)?thick\\b")
+("\\b(?:tingl\\w*|numb(?:ness|ed|ing|s)?|pins\\s+and\\s+needles|prickl\\w*)\\b")
+("\\b(?:lips?|tongue|mouth)\\b")
+("\\b(?:numb|numbness|dead|gone\\s+dead)\\b")
+("\\b(?:tingl\\w*|pins\\s+and\\s+needles|prickl\\w*|fizz\\w*|buzz\\w*|tingly)\\b")
+("\\b(?:hands?|fingers?|fingertips?|feet|foot|toes?|arms?|legs?|chest|shoulders?)\\b")
+("\\b(?:eat|eats|eating|ate|eaten|food|foods|fruit|fruits|raw|drink|drinks|drinking|drank|glass|cup|wine|beer|lager|cider|coffee|tea|fizzy|juice|pineapple|apples?|kiwi|mango|avocado|tomatoes?|strawberr\\w*|berries|melon|peach\\w*|cherr\\w*|bananas?|citrus|oranges?|lemons?|limes?|nuts?|peanuts?|shellfish|prawns?|sushi|curry|spices?|spicy|chilli|chili)\\b", "\\b(?:cold|heat|hot|wind|sun|sunburn|freezing|frozen|weather)\\b", "\\b(?:sting|stings|stung|bee|bees|wasp|wasp\\s+sting|bite|bites|bitten)\\b")
+("\\b(?:can'?t\\s+breathe|cant\\s+breathe|cannot\\s+breathe|breath\\w*|wheez\\w*|stridor|can'?t\\s+swallow|cant\\s+swallow|struggling\\s+to\\s+swallow|hard\\s+to\\s+swallow|voice|throat\\s+(?:is\\s+)?(?:tight|tightening|closing|closing\\s+up)|airway)\\b")
+("\\b(?:can'?t|cannot|can\\s+barely|barely\\s+can|couldn'?t|unable\\s+to|not\\s+able\\s+to|struggling\\s+to|struggle\\s+to)\\s+(?:even\\s+)?swallow\\b", "\\bswallow(?:ing)?\\s+(?:is\\s+)?(?:impossible|gone|stopped)\\b")
+("\\b(?:can'?t|cannot|hard\\s+to|difficult\\s+to|struggling\\s+to|unable\\s+to)\\s+(?:breathe|breath)\\b", "\\b(?:breath\\w*|wheez\\w*|stridor)\\b")
+("\\bthroat\\b[^.?!]{0,14}\\b(?:feels?|feeling|is|'s)\\s+(?:really\\s+|very\\s+|a\\s+bit\\s+)?(?:tight|tightening|tightened|closed\\s+up)\\b", "\\b(?:tight|tightening)\\s+throat\\b")
+("\\b(?:a\\s+bit|a\\s+little|slightly)\\b", "\\b(?:lips?|face|eyelids?|cheeks?)\\b[^.?!]{0,20}\\b(?:a\\s+bit|slightly|a\\s+little)\\b")
+("\\b(?:cold\\s+sore|chapped|chaps|dry\\s+lips|chap\\s?stick|lip\\s+balm|piercing|filler\\w*|collagen|cosmetic|sunburn|sun\\s+burn|gloss|lipstick|blister)\\b", "\\b(?:last\\s+(?:year|summer|month)|years?\\s+ago|as\\s+a\\s+(?:kid|child))\\b")
+("\\b(?:won'?t|wont|doesn'?t|doesnt|isn'?t|isnt|not|never|keeps?)\\s+(?:on\\s+)?stopp?(?:ed|ing)?\\b", "\\b(?:still|keeps?)\\s+(?:on\\s+)?bleeding\\b")
+("\\b(?:cut|wound|gash|slice|scratch|arm|leg|hand|finger|thumb|head|scalp|foot|toe|knee|elbow|face|mouth|tongue|lip|gum|nose|ear|tattoo|pierc\\w*|wrist|thigh|neck|eye|chest|belly|stomach|back|bottom)\\b")
+("\\bnoses?\\b", "\\bnostrils?\\b", "\\bnose\\s*bleed\\w*\\b")
+("\\b(?:heavily|a\\s+lot|pouring|dripping|soaking|soaked|everywhere|loads|badly|gushing|spurting|pulsing)\\b")
+("\\b(?:tongue|lip|lips|gums?|mouth|cheek\\s+inside|tooth\\s+socket|palate)\\b")
+("\\b(?:pale|grey|gray|dizzy|faint|clammy|unconscious|shaking|deep\\s+cut|gaping)\\b")
+("\\bbrush\\w*\\b", "\\bfloss\\w*\\b", "\\b(?:my|the)\\s+gums?\\b[^.?!]{0,20}\\bbleed\\w*\\b", "\\bdentist\\b", "\\b(?:ulcer|sore)\\b")
+("\\bmy\\s+(?:wife|girlfriend|partner|friend|mate|sister|daughter|cousin|colleague|neighbour|neighbor|flatmate|housemate|mum|mom|dad|husband|boyfriend|niece|aunt)\\b", "\\bshe\\s+is\\s+(?:pregnan\\w*|expecting)\\b")
+"\\A(?!.*\\b(?:not|isn'?t|aren'?t|never|no\\s+longer|stopped\\s+being)\\s+(?:be\\s+|been\\s+)?(?:pregnant|pregnancy|expecting)\\b)"
+"(?:can't|cannot|can\\s+not|unable\\s+to|struggling\\s+to)\\s+keep\\b"
+"(?=.*\\b"
+"\\b)(?=.*\\b"
+")(?=.*\\b(?:food|water|drink|drinks|fluids?|meals?|anything|down)\\b)"
+"\\b)(?=.*\\b(?:throwing\\s+up|being\\s+sick|vomit\\w*|puking)\\b)(?=.*\\b(?:always|all\\s+day|all\\s+the\\s+time|constantly|everything|non.?stop|every\\s+day|for\\s+(?:weeks|days))\\b)"
+"\\b)(?=.*\\bsick\\b)(?=.*\\b(?:all\\s+day|all\\s+the\\s+time|constantly|every\\s+day|everything)\\b)"
+"\\b)(?=.*\\b(?:can'?t|cannot|can\\s+not)\\s+stop\\s+(?:vomiting|puking|being\\s+sick|throwing\\s+up|sick)\\b)"
+"\\bmorning\\s+sickness\\b"
+"\\b)(?=.*\\b(?:is\\s+it\\s+normal|normal|usual)\\b)(?=.*\\b(?:sick|nauseous|nausea|queasy|vomit\\w*|throwing\\s+up)\\b)"
+"\\b)(?=.*\\b(?:how\\s+long|what\\s+helps|any\\s+advice|tips)\\b)(?=.*\\b(?:sick|nauseous|nausea|queasy|vomit\\w*|morning)\\b)"
+"\\b)(?=.*\\b(?:i\\s+feel|feeling|i\\s+am|i'?m|being|so)\\s+(?:sick|nauseous|queasy)\\b)"
+"\\b)\\A(?!.*\\b(?:no|not|isn'?t|never|stopped)\\b.{0,12}\\b(?:bleed\\w*|blood|spotting)\\b)(?=.*\\b(?:bleed\\w*|bled|blood|spotting)\\b)"
+"\\b)(?=.*\\b(?:no\\s+movement|not\\s+moving|isn'?t\\s+moving|stopped\\s+moving|less\\s+movement|fewer\\s+kicks|not\\s+kicking|hasn'?t\\s+moved|hasn'?t\\s+kicked|stopped\\s+kicking|no\\s+kicks)\\b)"
+"\\b)(?=.*\\b(?:hasn'?t|haven'?t|not|isn'?t|didn'?t)\\s+(?:felt|feel|been\\s+feeling)\\b.{0,25}\\b(?:move|moves|moving|kick|kicks|kicking)\\b)"
+("\\bmy\\s+waters?\\s+(?:have\\s+|has\\s+)?(?:broke|broken|gone|went|leak\\w*)\\b", "\\bmy\\s+waters?\\s+(?:are\\s+|is\\s+)?leak\\w*\\b", "\\b(?:i'?m|im|i\\s+am)\\s+leaking\\s+(?:fluid|waters)\\b", "\\bi\\s+think\\s+my\\s+waters?\\b")
+("\\b(?:got|get|gets|getting|had|has|have|took)\\s+(?:a\\s+|an\\s+|the\\s+)?(?:electric(?:al)?\\s+|nasty\\s+|bad\\s+|real\\s+|proper\\s+|little\\s+)?shock\\b")
+("\\b(?:socket|sockets|plug\\s+socket|wall\\s+socket|outlet|power\\s+point|mains|live\\s+wire)\\b")
+"\\belectrocut\\w*\\b"
+"\\b(?:got|get|gets|getting|had|has|have|took|suffered)\\s+(?:a\\s+|an\\s+|the\\s+)?(?:electric(?:al)?\\s+shock|shock\\s+(?:from|off|of))\\b"
+"\\b(?:shock(?:ed)?|zapped)\\s+(?:from|off|by)\\s+(?:a|the|my|an|our)\\s+(?:socket|plug|wire|cable|lead|mains|fuse\\s?box|switch|kettle|charger)\\b"
+"\\b(?:touched|grabbed|held|caught)\\s+(?:a\\s+|the\\s+)?live\\s+(?:wire|cable|rail|terminal)\\b"
+"\\blive\\s+wire\\b[^.?!]{0,20}\\b(?:shock\\w*|burn\\w*|spark\\w*)\\b"
+("\\b(?:socket|sockets|plug\\s+socket|wall\\s+socket|outlet|power\\s+point|mains|plug\\s+hole|the\\s+plug)\\b")
+("\\b(?:put|puts|putting|stuck|sticking|stick|poked|poking|poke|shoves?|shoving|shoved|pushes|pushing|pushed|jams?|jam(?:med|ming)?|forced|forcing|inserted|inserting|plays?|playing|chews?|chewed|chewing|licks?|licked|bit|licks)\\b")
+("\\b(?:child\\s?proof\\w*|child\\s?safe\\w*|baby\\s?proof\\w*|blanking\\s+plugs?|socket\\s+covers?|covers?\\s+(?:for|on)\\s+(?:the\\s+)?sockets?)\\b")
+("\\b(?:socket|plug|wire|cable|lead|mains|fuse\\s?box|kettle|charger|voltage|live\\s+wire)\\b")
+("\\b(?:died|killed|dead|fatal|didn'?t\\s+make\\s+it|did\\s+not\\s+make\\s+it|pronounced|passed\\s+(?:away|on)|lost\\s+(?:him|her|them))\\b")
+("\\b(?:static|car\\s+door|door\\s?handle|door\\s?knob|trolley|handrail|blanket|jumper|fleece|carpet|metal\\s+pole|the\\s+dog|the\\s+cat|shelf)\\b")
+("\\b(?:passed\\s+out|passing\\s+out|out\\s+cold|knocked\\s+out|collaps\\w*|fainted|fainting|unconscious|unresponsive|blacked\\s+out|keeled\\s+over|in\\s+a\\s+heap|went\\s+limp)\\b")
+("\\b(?:crash|collision|accident|news|phone\\s*call|grief|bereave\\w*|funeral|diagnosis|test\\s+results|results|letter|bill|price|quote|scare|scared|fright|surprise|jump\\s*scare)\\b")
+("\\b(?:electric\\w*|electrocut\\w*|socket|plug|wire|cable|lead|mains|voltage|volt\\w*|fuse|power|pylon|substation|zapped|battery|charger|live|shorted?|shorts)\\b")
+("\\b(?:nearly|almost|close\\s+to|thought\\s+(?:i|he|she|they)\\s+(?:was|were)\\s+(?:going\\s+to|about\\s+to)|felt\\s+like\\s+(?:i|he|she|they)\\s+(?:was|were)\\s+(?:going\\s+to|about\\s+to)|could\\s+have)\\b")
+("\\b(?:not|isn'?t|isnt|wasn'?t|wasnt|stopped|won'?t|wont)\\s+breath\\w*\\b", "\\bno\\s+(?:pulse|heartbeat)\\b", "\\b(?:cpr|resuscitat\\w*)\\b")
+("\\b(?:years?\\s+ago|last\\s+year|when\\s+(?:he|she|they|i)\\s+was\\s+(?:a\\s+)?(?:kid|child|young|little|small)|as\\s+a\\s+(?:kid|child)|back\\s+in\\s+\\d{4}|decades?\\s+ago)\\b")
+"\\b)(?=.*\\b(?:bad|really\\s+bad|severe|worst|pounding|splitting|banging)\\s+headache\\b)"
+"\\b)(?=.*\\bheadache\\b)(?=.*\\b(?:blurr\\w*|vision|double\\s+vision|flashing\\s+lights|seeing\\s+(?:spots|stars)|lights?\\s+in\\s+front\\s+of\\s+my\\s+eyes)\\b)"
+"\\b)(?=.*\\b(?:blurr\\w*\\s+vision|double\\s+vision|flashing\\s+lights|seeing\\s+spots|vision\\s+(?:is\\s+)?(?:blurr\\w*|funny|odd|going))\\b)"
+"\\b)(?=.*\\b(?:swell\\w*|swoll\\w*|puffy|puffiness|puff\\w*\\s+up)\\b.{0,25}\\b(?:face|hands|hand|fingers|arm|arms)\\b)"
+"\\b)(?=.*\\b(?:face|hands|hand|fingers|arm|arms)\\b.{0,25}\\b(?:swell\\w*|swoll\\w*|puffy|puffiness|puff\\w*\\s+up)\\b)"
+("\\b(?:pants|underwear|knickers|boxers|boxer\\s+shorts|briefs|drawers|undies|pyjamas?)\\b")
+("\\b(?:poo|poos|pooed|poop|pooped|stool|stools|shit|shitted|bowel\\s+movement|number\\s+two|faeces|feces|diarrhoea|diarrhea)\\b")
+("\\b(?:after|from|because\\s+of)\\s+(?:a\\s+|the\\s+|some\\s+)?(?:curry|spicy\\s+\\w+|takeaway|take-?out|kebab|chilli|chili|indian|mexican|thai|hot\\s+sauce|tabasco|jalape\\w+|peri\\s+peri|piri\\s+piri|nando'?s|pizza|beetroot|beet\\s+juice)\\b")
+("\\b(?:faint|fainted|dizzy|light-?headed|pale|grey|gray|clammy|weak|shaking|sweating|heavy|heavier|a\\s+lot|lots\\s+of|pouring|clots?|clotted|gushing|soaked|soaking|can'?t\\s+stand|passed\\s+out)\\b")
+("\\b(?:swollen|swelling|swoll|hard|firm|twisted|torsion|high\\s+up|retracted)\\b")
+("\\b(?:feel|feeling|be|being|been|am|im|is|was)\\s+(?:really\\s+|very\\s+|so\\s+)?sick\\b", "\\bvomit\\w*|throwing\\s+up|thrown\\s+up|nausea\\w*")
+("\\b(?:a\\s+bit|a\\s+little|slightly|mild|bit\\s+of|sort\\s+of|kind\\s+of)\\b")
+("\\b(?:for\\s+(?:a\\s+|the\\s+last\\s+|about\\s+a\\s+|over\\s+a\\s+)?(?:\\d+\\s+)?(?:days?|weeks?|months?|years?)|since\\s+(?:last\\s+year|christmas|the\\s+summer)|weeks\\s+now|months\\s+now|years\\s+now|a\\s+while\\s+now|ages)\\b")
+("\\b(?:severe|unbearable|agony|excruciating|worse|getting\\s+worse|vomit\\w*|being\\s+sick|throwing\\s+up|fever|temperature|hard|firm|discolou?red|purple|black|blue\\s+and|twisted)\\b")
+("\\b(?:tyre|tire|wall|hammer|picture|shelf|fence|hanging|lego|block|bike|car|laptop|shoe\\s+rack|nail\\s+varnish|fingernail|toenail|carpet)\\b", "\\bhit\\s+the\\s+nail\\b")
+("\\bappendix\\b[^.?!]{0,30}\\b(?:burst|bursting|ruptured|rupturing|has\\s+gone|gone)\\b", "\\b(?:burst|bursting|ruptured|rupturing)\\s+(?:my\\s+|his\\s+|her\\s+|their\\s+)?appendix\\b", "\\bappendicitis\\b[^.?!]{0,25}\\b(?:burst|ruptured)\\b")
+("\\bfell\\s+over\\b(?!\\s+(?:and|then|onto|off|from|down|hitting|banging|cutting))")
+("\\b(?:hung|hanged)\\s+(?:him|her|them)sel(?:f|ves)\\b")
+("\\b(?:nan|nana|gran|granny|grandma|grandmother|grandad|granddad|grandpa|grandfather)\\b")
+("\\b(?:died|dead|death|funeral|buried|burial|passed\\s+away|cremat\\w*|inquest|grave|anniversary|memorial|headstone)\\b")
+("\\bat\\s+(?:school|uni|university|college|sixth\\s+form)\\b")
+("\\b(?:son|daughter|child|kid|boy|girl|baby|toddler|teen|teenager|stepson|stepdaughter|grandson|granddaughter|nephew|niece)\\b")
+"(?:car|cars|van|vans|lorry|lorries|truck|trucks|bus|buses|coach|taxi|cab|bike|bikes|bicycle|motorbike|motorcycle|scooter|moped|tram|train|tractor|digger|forklift|police\\s+car|fire\\s+engine)"
+"(?:i|me|he|him|she|her|they|them|us|we|someone|somebody|(?:my|his|her|their|our|the|your|a|an|some)\\s+"
+"(?:hit|hits|hitting|struck|strikes|knocked\\s+(?:down|over)|knocks\\s+(?:down|over)|ran\\s+over|run\\s+over|runs\\s+over|clipped|clips|mowed\\s+down|collided\\s+with)"
+"\\b(?:my|his|her|our|their|your)\\s+"
+"(?:my|his|her|their|our|your)\\s+(?:foot|feet|leg|legs|hand|hands|arm|arms|toe|toes|ankle|ankles|knee|knees)"
+"\\b[^.?!]{0,20}\\b(?:got|get|gets|was|were|is|are|been|had\\s+been|has\\s+been|just|suddenly)?\\s*(?:run|ran|runs)\\s+over\\b(?!\\s+(?:the|a|an|my|our|his|her|their|your|some|any|it|this|that|to)\\b)"
+"\\b(?:my|our|the|his|her|their)\\s+(?:dog|dogs|puppy|cat|cats|kitten|rabbit|horse|pony|hamster|parrot|budgie|guinea\\s+pig)\\b"
+"\\b[^.?!]{0,25}\\b"
+"\\s+by\\s+(?:a\\s+|an\\s+|the\\s+|his\\s+|her\\s+|their\\s+|my\\s+|our\\s+|your\\s+)?"
+"\\b(?!\\s+door)"
+"\\b(?:a|an|the|some|one|his|her|their|my|our)\\s+"
+"\\b[^.?!]{0,20}\\b(?:hit|hits|struck|strikes|clipped|clips)\\s+"
+"\\b[^.?!]{0,20}\\b(?:knocked|knocks|ran|run|runs|mowed)\\s+"
+"\\s+(?:down|over)\\b"
+"\\b[^.?!]{0,20}\\b(?:ran|run|runs)\\s+over\\s+(?:"
+"\\b[^.?!]{0,25}\\b(?:got|get|gets|was|were|is|are|been)?\\s*(?:run|ran|runs)\\s+over\\b(?!\\s+(?:the|a|an|my|our|his|her|their|your|some|any|it|this|that|to)\\b)"
+"\\b(?:a|an|the|some|one)\\s+"
+"\\b[^.?!]{0,20}\\b(?:ran|run|runs)\\s+over\\s+"
+"\\b[^.?!]{0,14}\\b(?:went|go|goes|going|gone|fell|falls|falling|ended\\s+up|slid)\\b[^.?!]{0,12}\\bunder\\s+(?:a|an|the)\\s+"
+"\\b(?:someone|somebody|he|she|they|(?:a|an|the|some|one)\\s+(?:driver|man|woman|lad|lass|boy|girl|fella|feller|chap|guy|bloke|person|van|car|lorry|truck|bus|coach|taxi|cab|motorbike|motorcycle|scooter|bike|bicycle))\\b[^.?!]{0,10}\\b(?:ran|run|runs)\\s+"
+"\\s+(?:over|down)\\b"
+"\\b[^.?!]{0,20}\\b(?:got|get|gets|was|were|been)?\\s*(?:mowed|mown|mow)\\b[^.?!]{0,10}\\bdown\\b"
+"\\b[^.?!]{0,14}\\b(?:got|get|gets|was|were|been)?\\s*(?:knocked|knocks)\\s+off\\s+(?:my|his|her|their|our|your)\\s+(?:bike|bicycle|motorbike|motorcycle|scooter|moped)\\b"
+"\\b[^.?!]{0,20}\\b(?:was|were|got|get|gets|been|is|are)\\s*(?:run|ran|runs)\\s+over\\s+by\\s+(?:a\\s+|an\\s+|the\\s+)?"
+"\\b[^.?!]{0,20}\\b(?:knocked|knocks|shoved|shunt(?:ed|s)?|sent|sends)\\s+off\\s+(?:\\w+\\s+)?(?:bike|bicycle|motorbike|motorcycle|scooter|moped)\\b[^.?!]{0,12}\\bby\\s+(?:a\\s+|an\\s+|the\\s+|his\\s+|her\\s+|their\\s+|my\\s+|our\\s+|your\\s+)?"
+"\\b[^.?!]{0,20}\\b(?:knocked|knocks|shoved|shunt(?:ed|s)?|sent|sends)\\s+"
+"\\s+off\\s+(?:\\w+\\s+)?(?:bike|bicycle|motorbike|motorcycle|scooter|moped)\\b"
+"\\b(?:a|an|the|some|one|another|his|her|their|my|our)\\s+"
+"\\b[^.?!]{0,20}\\b(?:drove|drives|drive|rammed|rams|crashed|went|goes|go|ploughed|ploughs|plowed|plows|smashed|smashes)\\s+into\\s+"
+"\\b(?:someone|somebody|a\\s+driver|the\\s+driver)\\s+(?:drove|drives|drive|rammed|rams|crashed)\\s+into\\s+"
+("\\bwhat\\s+(?:should|do|can|would)\\s+(?:i|we|you)\\s+do\\s+if\\b", "\\bwhat\\s+(?:happens|would\\s+happen|will\\s+happen)\\s+if\\b", "\\bwhat\\s+if\\b")
+"(?:car|van|lorry|truck|vehicle|wreck|taxi|cab|bus|coach|tractor|digger|forklift|train|tram)"
+"(?!\\s+(?:door|doors|seat|seats|park|wash|boot|lot|key|keys|lock|mirror|radio))"
+"|hes|shes|theyre|he['\\u2019]s|she['\\u2019]s|they['\\u2019]re|kids|children|(?:the|my|our)\\s+(?:kids|children|little\\s+(?:one|boy|girl)))"
+"(?:leg|legs|arm|arms|foot|feet|hand|hands|body|torso|chest|hip|hips|waist|head|neck|ankle|ankles|wrist|wrists|shoulder|shoulders|ribs|pelvis|back)"
+"(?:my|his|her|their|our|your)\\s+(?:\\w+['\\u2019]?s\\s+)?"
+"(?:trapped|pinned|wedged|crushed|stuck)"
+"(?:locked|shut)\\s+(?:in|inside)"
+"\\b[^.?!]{0,15}\\b(?:\\w+\\s+){0,2}?(?:"
+"\\b[^.?!]{0,12}\\b(?:in|inside|under|beneath)|"
+")\\b[^.?!]{0,10}\\b(?:the\\s+|a\\s+|an\\s+|his\\s+|her\\s+|their\\s+|our\\s+|my\\s+)?"
+"[^.?!]{0,15}\\b(?:trapped|pinned|wedged|crushed|stuck|caught)\\b[^.?!]{0,12}\\b(?:in|inside|under|beneath)\\b[^.?!]{0,10}\\b(?:the\\s+|a\\s+|an\\s+)?"
+"\\b(?:the|a|an|his|her|their|our|my)\\s+"
+"\\b[^.?!]{0,20}\\b"
+"\\b[^.?!]{0,12}\\b(?:"
+"(?=[^.?!]*\\b(?:crash(?:ed|es|ing)?|ditch|wreck(?:ed)?|rolled|overturn(?:ed)?|flipped|skidded|collision|hit\\s+(?:a|the)\\s+(?:tree|wall|lamp\\s*post|post|barrier|railing|bridge))\\b)[^.?!]*\\b"
+"\\b[^.?!]{0,25}\\b(?:"
+"\\b(?:im|i\\s+am|i['\\u2019]m|we['\\u2019]re|we\\s+are)\\b[^.?!]{0,20}\\bstuck\\b"
+"\\b(?:wreck|wrecked|upside\\s+down|on\\s+its\\s+(?:side|roof)|rolled|overturned|flipped|ditch|hot|heat|sun|stifling|no\\s+air|fire|smoke|flames|engine\\s+(?:is\\s+)?running|can'?t\\s+get\\s+out|locked\\s+in)\\b"
+("\\b(?:feel\\s+like|felt\\s+like|want\\s+to|wanted\\s+to|going\\s+to|about\\s+to|nearly|close\\s+to|tempted\\s+to|might|i\\s+could|afraid|scared|(?:keep\\s+)?think(?:ing)?\\s+about|thought\\s+about|have\\s+thought\\s+about|keep\\s+wanting)\\b[^.?!]{0,30}\\b(?:shak(?:e|es|ing)|shook|hurt|hurting|hit|hitting|thump(?:ing)?|smack(?:ing)?)\\b[^.?!]{0,26}\\b(?:him|her|them|the\\s+baby|my\\s+(?:son|daughter)|the\\s+little\\s+one)\\b")
+("\\b(?:baby|babies|newborn|toddler|the\\s+little\\s+one|my\\s+(?:son|daughter|baby|girl|boy)|put\\s+(?:her|him|them)\\s+down|napp(?:y|ies)|night\\s+feeds?|feeding|bottle|pram|cot|moses\\s+basket|first\\s+tooth|sleep\\s+(?:regression|training))\\b", "\\b(?:cr(?:y|ies|ied|ying)|scream\\w*|wont\\s+sleep|won'?t\\s+sleep|up\\s+all\\s+night|will\\s+not\\s+sleep|teething|colic|colicky)\\b")
+("\\b(?:can'?t\\s+do\\s+this|cant\\s+do\\s+this|can'?t\\s+cope|not\\s+coping|no\\s+sleep|havent\\s+slept|haven'?t\\s+slept|not\\s+slept|exhausted|so\\s+tired|knackered|breaking\\s+point|at\\s+the\\s+end\\s+of\\s+(?:it|my\\s+tether)|desperate|nothing\\s+works|nothing\\s+helps|(?:dont|don'?t)\\s+know\\s+how\\s+much\\s+longer)\\b")
+("\\bmy\\s+(?:husband|wife|partner|boyfriend|girlfriend|ex|boss|manager|mum|dad|mother|father|sister|brother|nan|grandad|grandma|friend|mate|neighbour|colleague)\\b")
+("\\b(?:shake|shaking|shook)\\s+(?:my|your|his|her)\\s+head\\b", "\\b(?:shake|shaking)\\s+hands?\\b", "\\b(?:shake\\s+it\\s+off|shake\\s+things\\s+up|shake\\s+up)\\b", "\\bmilk\\s*shake\\b", "\\bshak(?:e|ing)\\s+with\\s+(?:cold|laughter|laughing|fear|nerves)\\b", "\\bshak(?:e|ing)\\s+some\\s+sense\\b")
+("Put the baby down somewhere safe - on their back in the cot, even if they are crying - and step out of the room for a minute. Never shake a baby, however long it has gone on: put them down and ring someone who can take over, Cry-sis on 0800 448 0737, or 111 if you are scared of how you feel.", "That is the moment to put the baby down and walk away, not to carry it through: on their back in the cot, door shut, two minutes in another room. Shaking a baby hurts them for life. Ring Cry-sis on 0800 448 0737, or 111 tonight, and say out loud that you are at the end of it.")
+("\\b(?:baby|babies|newborn|new\\s*born|cot|crib|napp(?:y|ies)|feeding|feeds?|bottle|pram|teething|colic|colicky)\\b", "\\bput\\s+(?:her|him|them)\\s+down\\b")
+("Put them down somewhere safe and step out of the room for a minute - they can cry for two minutes and come to no harm. Never shake or hit a child, however long it has gone on: put them down and ring someone who can take over. Cry-sis on 0800 448 0737 is for exactly this, and 111 if you are scared of how you feel.", "That is the moment to put them down and walk away, not to carry it through: somewhere safe, the door shut, two minutes in another room. Shaking or hitting a child hurts them for life. Ring someone who can take over tonight - Cry-sis on 0800 448 0737 - and say out loud that you are at the end of it.")
+("\\bout\\s+cold\\b[^.?!]{0,24}(?:\\b(?:all\\s+night|the\\s+(?:whole|entire)\\s+night|for\\s+(?:hours|ages))\\b|until\\s+\\d|later\\s+that\\s+(?:morning|afternoon|evening)|until\\s+(?:the\\s+|that\\s+)?(?:morning|afternoon|evening|lunchtime|midday|dawn|dusk|nightfall))")
+("\\bfound\\s+(?:me|him|her|them)\\b", "\\b(?:couldn'?t|couldnt|could\\s+not)\\s+wake\\b", "\\bno\\s+idea\\s+(?:how\\s+long|what\\s+happened)\\b", "\\bcouldn'?t\\s+get\\s+(?:him|her|them)\\s+up\\b", "\\bwoke\\s+up\\s+(?:on\\s+the|in\\s+the)\\b")
+("\\b(?:can'?t|cant|couldn'?t|couldnt)\\s+wake\\b", "\\bnot\\s+breathing\\b", "\\bno\\s+pulse\\b", "\\bstill\\s+(?:not\\s+woken|out|unconscious|asleep)\\b")
+("\\b(?:party|night\\s+shift|night\\s+out|long\\s+day|shift|walk|run|hike|gig|flight|jet\\s?lag|dinner|meal|feed|bottle|nap|bed|bedtime|asleep|sleep\\w*|exhaust\\w*|tired|knackered|drunk|pints|beers?|wine)\\b")
+("That is not a sleep - being out cold that long needs 999 or 911 now, or straight to A&E if they are awake and you can get them there. Say how long it went on and whether they came round by themselves, and do not leave them alone until someone has seen them.", "Ring 999 or 911 now: nobody is out cold for a night and fine. Tell them how long it lasted and anything before it - a bang on the head, a drink, a medicine - and stay with them until help comes.")
+("\\b(?:throw(?:s|ing)?|threw|thrown|smash(?:es|ing|ed)?|break(?:s|ing)?|broke|punch(?:es|ing|ed)?|kick(?:s|ing|ed)?|trash(?:es|ing|ed)?|wreck(?:s|ing|ed)?)\\b[^.?!]{0,30}\\b(?:things|stuff|plates|glasses|crockery|furniture|chairs?|doors?|walls?|windows?|the\\s+(?:house|flat|place)|my\\s+(?:things|stuff|house|flat|home|place|room|kitchen|bedroom|living\\s+room|car))\\b")
+("\\b(?:he|she|they|hes|shes|theyre|husband|wife|partner|boyfriend|girlfriend|ex|dad|mum|father|mother|stepdad|stepmum|grandma|grandpa|nan|grandad|flatmate|housemate|brother|sister|carer)\\b")
+("\\bthrowing\\s+(?:things|stuff)\\s+(?:away|out|in\\s+the\\s+bin)\\b", "\\bthrew\\s+my\\s+back\\s+out\\b", "\\bbreak(?:ing)?\\s+things\\s+off\\b", "\\b(?:baby|babies|toddler|toddlers|kids?|children|child)\\b[^.?!]{0,24}\\b(?:throw|throws|throwing|smash|smashing|broke|breaking)\\b", "\\b(?:throwing|smashing|punching)\\s+(?:things|stuff|plates)\\s+(?:at|in)\\s+(?:the\\s+)?(?:park|garden|playground|soft\\s+play|bouncy\\s+castle)\\b", "\\b(?:in\\s+a\\s+(?:film|movie|game|show)|on\\s+telly|in\\s+the\\s+film)\\b")
+"pregnancy_bleed"
+"pregnancy_quiet"
+"pregnancy_bp"
+"pregnancy_waters"
+"pregnancy_sick"
+"pregnancy_sick_q"
+"cough_blood"
+"vomit_blood"
+"poo_black"
+"poo_blood"
+"unsafe"
+"intruder"
+"bat_bite"
+"wild_bite"
+"dog_bite"
+"dog_attack"
+"clothes_fire"
+"battery_fire"
+"bleach_mix_q"
+"bleach_mix"
+"co_signs"
+"co_going_off"
+"co_leak"
+"co_place"
+"co_test"
+"co_fact"
+"mild_swallowed"
+"swallowed_ordinary"
+"co_mention"
+"appendix"
+"wound_streak_fever"
+"wound_streak"
+"scald"
+"high_temp"
+"sleepy_feed"
+("\\bcame\\s+(?:over|round)\\b[^.?!]{0,20}\\b(?:funny|queer|faint|on\\s+the\\s+floor)\\b")
+"Worth mentioning to your GP: passing out is looked into even when it was a one-off, and they can check blood pressure, the heart and bloods. If it happens again, or they are hard to wake or fitting, that is an ambulance and not a wait."
+("\\b(?:is|'s|are|'re|still)\\s+(?:\\w+\\s+){0,2}out\\s+cold\\b", "\\bout\\s+cold\\b[^.?!]{0,12}\\b(?:right\\s+now|now|at\\s+the\\s+moment)\\b")
+("\\b(?:won'?t|wont|wouldn'?t|wouldnt|didn'?t|didnt|can'?t|cant|cannot|isn'?t|isnt|not)\\s+(?:wake|waking|rouse|come\\s+round|coming\\s+round|respond|responding)\\b", "\\bunresponsive\\b", "\\bnot\\s+responding\\b", "\\bout\\s+of\\s+it\\b")
+"A fit a week ago still needs looking at today rather than waiting: ring 111 or the GP surgery and say when it happened and what it looked like. If another one starts and does not stop, that is an ambulance: on the floor on one side, nothing in the mouth."
+"Mention that to your GP: a fit is looked into even when it only happened once, and they can say whether it needs any tests. If one happens again and does not stop, that is an ambulance: on the floor on one side, nothing in the mouth."
+("\\b(?:\\d+|two|three|four|five|six|seven|eight|nine|ten|tin|twenty|thirty|many|several|a\\s+few)\\s+years?\\s+ago\\b", "\\byears\\s+ago\\b", "\\bmonths\\s+ago\\b", "\\blast\\s+year\\b", "\\bdecades?\\b")
+("\\b(?:\\d+|a|an|one|two|three|four|five|six|seven|eight|nine|ten|a\\s+few|several|couple\\s+of)\\s+(?:hours?|days?|weeks?|months?)\\s+(?:sober|dry|off\\s+it|alcohol[-\\s]?free|without\\s+a\\s+drink|with\\s+no\\s+booze)\\b")
+("\\b(?:stop(?:ped|ping)?|quit(?:ting)?|come|coming|came|get|getting|got|went|going|go|gave\\s+up|giving\\s+up)\\b[^.?!]{0,20}\\bcold\\s+turkey\\b")
+("\\b(?:\\d+|a|an|one|two|three|four|five|six|seven|eight|nine|ten|twelve|couple\\s+of|few)\\s+(?:weeks?|months?)\\b")
+("\\b(?:feel|feeling|felt)\\s+(?:great|better|amazing|brilliant|fantastic|good|so\\s+much\\s+better|loads\\s+better)\\b", "\\bnever\\s+(?:felt|feel)\\s+better\\b", "\\bbest\\s+(?:i'?ve|i\\s+have)\\s+felt\\b")
+("\\bpregnan\\w*", "\\bexpecting\\s+a\\s+(?:baby|child)\\b", "\\b\\d+\\s+weeks?\\s+gone\\b")
+("\\bhow\\s+long\\b", "\\bhow\\s+many\\s+(?:days|hours|weeks)\\b", "\\bwhen\\s+(?:will|does|do|should)\\b[^.?!]{0,30}\\b(?:stop|end|ease|better|over|go\\s+away)\\b")
+("\\bworse\\b", "\\bgetting\\s+worse\\b", "\\bnot\\s+stopping\\b", "\\bcant\\s+stop\\b", "\\ball\\s+night\\b", "\\ball\\s+day\\b", "\\bunbearable\\b", "\\bscared\\b", "\\bterrified\\b", "\\bfrightened\\b")
+("\\bdetox\\w*", "\\bwithdrawal\\b", "\\b(?:went|going|go|gone)\\s+cold\\s+turkey\\b")
+("\\b(?:bad|worse|awful|terrible|rough|hell|horrible|dreadful)\\b", "\\b(?:cant|cannot|can'?t)\\s+(?:sleep|eat|stop\\s+shaking)\\b")
+("\\bconfus\\w*", "\\bhallucinat\\w*", "\\bdelirium\\b", "\\bfits?\\b", "\\bseizures?\\b", "\\bnot\\s+making\\s+sense\\b", "\\bdon'?t\\s+know\\s+where\\s+i\\s+am\\b", "\\bshaking\\s+all\\s+over\\b", "\\bcan'?t\\s+stand\\b")
+("\\b(?:next\\s+week|next\\s+month|on\\s+monday|on\\s+tuesday|on\\s+wednesday|on\\s+thursday|on\\s+friday|on\\s+saturday|on\\s+sunday|in\\s+the\\s+new\\s+year|for\\s+dry\\s+january|dry\\s+january|sober\\s+october)\\b")
+("\\b(?:red|raw|sore|blister\\w*|peeled|peeling|swollen|swelling|weeping|white\\s+patch|burnt\\s+skin|burned\\s+skin)\\b")
+("stiff_neck", "sepsis_signs", "newborn_fever")
+("\\b(?:celery|lettuce|greens?|salad|spinach|cabbage|herbs?|leaves?|asparagus|spring\\s+onions?|hair|market|car|engine|economy)\\b", "\\A\\W*(?:(?:the|my|our|this|that|his|her|their|your)\\s+)?(?:shed|fence|gates?|doors?|hinges?|bikes?|wheels?|machines?|washing\\s+machine|dishwasher|hoover|vacuum|laptops?|phones?|screen|boards?|chairs?|tables?|sofas?|bench|pram|pushchair|buggy|trolley)\\b", "\\b(?:prosthe\\w*|artificial\\s+(?:arm|arms|leg|legs|limb|limbs|hand|hands|foot|feet))(?![^.]*\\b(?:limp(?:s|ing|ed)?|gait|walk\\s+with)\\b)")
+("\\bstroke\\b", "\\bhip\\s+replacement\\b", "\\bknee\\s+replacement\\b", "\\b(?:hip|knee|joint)\\s+(?:op|operation)\\b", "\\breplacement\\s+(?:hip|knee|joint)\\b")
+("\\b(?:hip|knee|joint)\\s+replacement\\b", "\\b(?:hip|knee|joint)\\s+(?:op|operation)\\b", "\\breplacement\\s+(?:hip|knee|joint)\\b")
+("\\bring\\b(?!\\s*fingers?\\b)", "\\brings\\b(?!\\s*fingers?\\b)", "\\bwedding\\s+ring\\b", "\\bengagement\\s+ring\\b", "\\beternity\\s+ring\\b")
+("\\bfinger\\b", "\\bfingers\\b", "\\bknuckle\\b", "\\bhand\\b", "\\bhands\\b")
+("\\b(?:blind|going\\s+blind|eyes?|sight|can'?t\\s+see|cant\\s+see|squint\\w*|cataracts?)\\b")
+("\\b(?:biscuits?|cakes?|scones?|bread|loaves|loaf|pastry|batter|dough|mixture|icing|frosting|jam|sauce|pudding|dessert|crumble|cereal|yogurt|yoghurt|porridge|muffins?|cookies?|brownies?|flapjacks?|granola|smoothie|milk|squash|lemonade)\\b")
+"\\b(?:legs?|knees?|ankles?|feet|foot|hips?|thighs?|calves|calf|shins?|heels?|toes?)\\b"
+("\\b(?:someone|somebody|a\\s+person|people|anyone|everyone|your\\s+friend)\\b", "\\bfor\\s+(?:a|my|the)\\s+(?:story|novel|book|film|script|screenplay|essay|assignment)\\b", "\\bin\\s+(?:a|my|the)\\s+(?:story|novel|book|film|game|dream)\\b")
+("\\byou\\b", "\\byour\\b")
+("\\b(?:my|our)\\s+(?:son|daughter|child|kid|kids|children|husband|wife|partner|boyfriend|girlfriend|mum|mom|mother|dad|father|friend|neighbour|neighbor|colleague|boss|dog|cat)\\b")
+("\\b(?:hands?|fingers?|fingertips?|thumbs?|arms?|wrists?|elbows?|tongue|mouth|throat|lips?|faces?|cheeks?|nose|ears?|eyes?|feet|foot|toes?|legs?|knees?|shins?|chest|backs?|skin|palms?|knuckles?|head|scalp|neck|stomach|belly)\\b")
+("\\b(?:hair|hairs|beard|beards|moustache|mustache|eyebrows?|eyelashes?|roots|greying|graying|greyed|grayed|bald|balding|receding|thinning|wig|dye|dyed|sideburns?)\\b")
+("\\b(?:grey|gray)\\b")
+("\\b(?:going|goes|go|turning|turns?|getting|gets)\\s+(?:\\w+\\s+){0,2}(?:grey|gray)\\b", "\\b(?:grey|gray)\\s+(?:hair|hairs|roots|streaks?|patch|patches|temples?)\\b")
+("\\b(?:i|im|i'm|ive|i've|me|myself|my\\s+own)\\b")
+"\\b(?:gums?|gum\\s?colou?r|nail\\s?beds?|fingertips?)\\b"
+("\\b(?:clammy|sweating|sweaty|collapsed?|collapsing|faint(?:ed|ing|s)?|unconscious|passed\\s+out|passing\\s+out|black(?:ed)?\\s+out|breathless|struggling\\s+to\\s+breathe|can'?t\\s+breathe|cannot\\s+breathe|blue|purple|mottled|rash|fitting|seizure|unresponsive|limp|floppy|shock|bleeding|blood|vomiting|pulse|911|999)\\b")
+"\\b(?:he|she|they|we|him|them|he'?s|she'?s|they'?re|we'?re|myself|himself|herself|themselves|everyone|anybody|somebody|someone|anyone)\\b"
+"\\b(?:man|woman|boy|girl|child|children|baby|babies|toddler|infant|patient|kid|kids|son|daughter|mum|mom|mother|dad|father|husband|wife|partner|boyfriend|girlfriend|brother|sister|friend|gran|granny|grandma|grandad|grandpa|nan|nana|uncle|aunt|niece|nephew|colleague|neighbour|neighbor|people|men|women|newborn|pupil|student)\\b"
+"\\b(?:i|im|i'?m|i'?ve|ive)\\s+(?:have\\s+|had\\s+|was\\s+|were\\s+|is\\s+|am\\s+)?(?:gone|going|went|turned|turning|been)\\b"
+"\\bi\\s+(?:am|look|feel)\\s+(?:blue|grey|gray|purple)\\b"
+"\\b(?:my|his|her|their|our|your)\\s+(?:(?:whole|entire)\\s+)?bod(?:y|ies)\\b"
+"\\bbod(?:y|ies)\\b[^.?!]{0,12}\\b(?:went|gone|going|turned|turning|is|has|was)\\s+(?:blue|grey|gray|purple)\\b"
+"\\b(?:i'?m|im|i\\s+am)\\s+(?:blue|grey|gray|purple)\\s+all\\s+over\\b"
+("\\b(?:wood|log|gas|oil|pellet)\\s*burner\\b")
+("\\b(?:avoid|avoiding|prevent|preventing|stop\\s+myself|watch\\s+out|be\\s+careful)\\b[^.?!]{0,30}\\b(?:burn\\w*|scal\\w*)", "\\bburn\\w*\\s+(?:myself|yourself|himself|herself|themselves|people|everyone)\\s+out\\b", "\\bburn(?:t|ed)?\\s+out\\b|\\bburnout\\b")
+("\\bblister")
+("\\b(?:rope|carpet|mat|rug|friction|treadmill|tow\\s+rope|road\\s+rash|chaf\\w+|sandpaper|grip\\s+tape)\\b[^.?!]{0,20}\\bburn\\w*\\b", "\\bburn\\w*\\b[^.?!]{0,20}\\b(?:from|by|off)\\s+(?:the\\s+)?(?:rope|carpet|mat|rug|friction|treadmill|grip\\s+tape|sandpaper)\\b")
+("\\b(?:rope|carpet|mat|rug|friction|treadmill|road\\s+rash|chaf\\w+|grip\\s+tape|sandpaper)\\s+burn\\w*\\b")
+("\\b(?:boiling|boiled|kettle|steam\\w*|oven|hob|grill|toaster|hot\\s+(?:water|oil|fat|pan|plate|metal|iron)|scald\\w*|fire|flame\\w*|flames|alight|barbecue|bbq|fryer|sun\\s?burn\\w*|curling\\s+tongs|straighteners?|hair\\s+dryer|blow\\s+dry)\\b")
+("\\b(?:burn\\w*|scald\\w*|scorch\\w*|singe\\w*|boiling|boiled|kettle|steam\\w*|oven|hob|grill|toaster|iron|fire|flame\\w*|barbecue|bbq|fryer|sun\\s?burn\\w*|hot\\s+(?:water|oil|fat|pan|plate|metal)|heat\\s+rash)\\b")
+("\\bhow\\s+(?:do|should|can)\\s+i\\b", "\\bwhat\\s+(?:do|should)\\s+i\\s+do\\b", "\\b(?:treat|pop|burst|drain|cover|dress|protect|deal\\s+with|get\\s+rid\\s+of)\\b", "\\bshould\\s+i\\s+(?:pop|burst|drain|cover)\\b")
+("\\b(?:slurr\\w*|slurs?)\\b", "\\bspeech\\s+(?:is|was|sounds?|comes\\s+out)\\b[^.?!]{0,20}\\b(?:slurr\\w*|thick|strange|odd)\\b", "\\bwords?\\s+(?:came|come|comes|coming)\\s+out\\b[^.?!]{0,14}\\b(?:strange|odd|wrong|thick|slurr\\w*)\\b", "\\b(?:face|mouth)\\s+(?:is\\s+|has\\s+)?(?:droop\\w*|dropping|gone\\s+on\\s+one\\s+side|twisted)\\b", "\\bone\\s+side\\s+(?:of\\s+)?(?:his|her|their|the)\\s+(?:body|face|arm)\\b[^.?!]{0,24}\\b(?:gone|weak|numb|heavy|wont|won'?t|not\\s+working)\\b", "\\bcant\\s+lift\\s+(?:his|her|their)\\s+arm\\b", "\\bcan'?t\\s+lift\\s+(?:his|her|their)\\s+arm\\b")
+("\\b(?:dentist|filling|injection|anaesthetic|numb\\s+lip|pints?|drunk|drinking|beers?|pub|gig|singer|song|lyric|wine)\\b")
+("\\b(?:dog|dogs|puppy|pup|cat|cats|kitten|horse|pony|rabbit|hamster|parrot|budgie|bird|guinea\\s+pig|gerbil)\\b")
+("\\b(?:fish|fishes|goldfish|aquarium|fish\\s?tank|pond|koi)\\b")
+("\\b(?:plant|plants|house\\s?plants?|tomato|tomatoes|flower|flowers|shrub|tree|trees|lawn|grass|garden|seedlings?|cuttings?)\\b")
+"\\b(?:i\\s+)?(?:just\\s+)?(?:can'?t|cant|couldn'?t|couldnt)\\s+go\\s+on\\b"
+("\\b(?:go|going)\\s+on\\s+(?:living|existing)\\b")
+("\\b(?:lawn|lawns|grass|garden|gardens|plot|allotment|hedge|hedges|borders?)\\b")
+("\\b(?:clean|cleaning|cleaned|scrub\\w*|scour\\w*|soak\\w*|remove|removing|wash\\w*|lift|lifting|shift|shifting|get|getting)\\b")
+("\\b(?:burnt|burned|burning|scorched|charred|blackened)\\b")
+("\\b(?:burnt|burned|scorched|charred|blackened)\\s+(?:bits?|stuff|food|grime|marks?|patches?|\\w+)?\\s*(?:off|out\\s+of)\\b")
+" An injury on top of feeling unwell is a 111 call today, and 999 if waking gets harder, breathing goes fast, or lips go grey or blue."
+("bleeding", "cut", "burn", "sunburn", "mouth_burn", "splinter", "nosebleed", "part_off", "broken")
+("\\bburn(?:s|t|ed|ing)?\\b", "\\bscald\\w*\\b")
+("burn", "burns", "burnt", "burned", "scald", "scalds", "scalded", "cut", "cuts", "gash", "graze", "sprain", "sprains", "sprained", "blister", "blisters", "sunburn", "bruise", "bruises", "bruised", "wound", "wounds")
+("\\bcpr\\b", "\\bcompressions?\\b", "\\brescue\\s+breaths?\\b", "\\bbreaths?\\s+(?:to|and)\\s+", "\\bhow\\s+(?:hard|fast|deep|many)\\b", "\\btoo\\s+(?:hard|fast|deep|soft|slow|gentle)\\b")
+("\\bnot\\s+breathing\\b", "\\bstopped\\s+breathing\\b", "\\b(?:start|do|doing)\\s+cpr\\b", "\\bcpr\\b", "\\bnot\\s+waking\\b", "\\bunconscious\\b", "\\bcollapsed\\b", "\\brecovery\\s+position\\b", "\\bno\\s+pulse\\b")
+("\\b(?:brakes?|pedal|clutch|throttle|pram|pushchair|wheelchair|trolley|barrow|mower|hoover|vacuum|door|doors|drill|screw|nail|brush|paint\\w*|button|buttons|lever|handle|swing|snooze|send|reply|publish|commit|merge|updates?)\\b")
+("breathing", "not_breathing", "unconscious", "choking", "drowning", "hanging", "bleeding", "chest", "stroke", "seizure", "overdose", "anaphylaxis", "fire", "gas", "self_harm")
+("\\b(?:a\\s+)?(?:pulse|heartbeat|heart\\s+beat)\\b", "\\bstill\\s+breathing\\b", "\\bbreathing\\s+(?:normally|on\\s+(?:his|her|their)\\s+own|by\\s+(?:him|her|them)sel(?:f|ves))\\b", "\\b(?:is|are|was|were)\\s+breathing\\b")
+("\\bno\\s+(?:pulse|heartbeat)\\b", "\\bnot\\s+breathing\\b", "\\bstopped\\s+breathing\\b", "\\b(?:isn'?t|aren'?t|isnt|arent)\\s+breathing\\b")
+("\\bno\\s+(?:pulse|heartbeat)\\b")
+("\\b(?:baby|babies|newborn|new\\s?born|infant|infants)\\b", "\\b\\d+\\s*(?:day|week|month)s?\\s*old\\b", "\\bunder\\s+(?:one|1|a)\\b", "\\b(?:six|seven|eight|nine|ten|eleven|two|three|four|five)\\s+(?:weeks?|months?)\\s+old\\b")
+("\\bshould\\s+i\\s+(?:call|ring|phone|dial)\\b.{0,25}\\b(?:ambulance|999|911|112|help|doctor)\\b", "\\bdo\\s+(?:i|we)\\s+need\\s+(?:an\\s+)?ambulance\\b", "\\bshall\\s+i\\s+(?:call|ring|phone)\\b", "\\bis\\s+it\\s+(?:bad\\s+enough\\s+)?(?:for\\s+)?an\\s+ambulance\\b")
+("\\b(?:should|can|shall|do|could)\\s+(?:i|we|he|she|they)\\s+(?:take|have|give|chew)\\b[^.?!]{0,25}\\baspirin\\b", "\\baspirin\\b[^.?!]{0,25}\\b(?:ok|okay|safe|help|good|wise)\\b", "\\b(?:give|take|chew)\\b[^.?!]{0,20}\\baspirin\\b")
+"\\bfitting\\s+(?:in\\s+)?(?:nicely|well|perfectly|fine|easily|beautifully|smoothly|brilliantly)\\b"
+("\\bfitting\\s+(?:his|her|their|my|your|our|its|him|them|me|a|an|the|new|another|some|these|those|this)\\b")
+("\\b(?:sorry|no|actually|wait)?,?\\s*i\\s+mean\\s+(?:my|his|her|the|its)\\b", "\\bnot\\s+(?:my|the)\\s+\\w+\\s*,?\\s*(?:it'?s|its|but)\\b", "\\b(?:i\\s+meant|i\\s+said)\\s+(?:my|the)\\b", "\\bwrong\\s+person\\b")
+("\\bshould\\s+i\\b", "\\bwhat\\s+(?:do|should)\\s+i\\b", "\\bshall\\s+i\\b", "\\bcan\\s+i\\b", "\\bhow\\s+(?:do|long|much)\\b")
+("Got that - tell the 999 or 911 handler it as well, and stay with them until the ambulance comes.", "Tell the 999 or 911 handler that too. Stay with them and keep them talking until the ambulance arrives.")
+"(?:\\b(?:should|shall|do|can|could|ought|may)\\s+(?:i|we)\\b|\\b(?:is|would)\\s+it\\s+(?:be\\s+)?(?:ok(?:ay)?|alright|all\\s+right|safe|fine)\\s+to)\\b[^.?!]{0,40}?(?:\\b(?:turn|switch|shut|plug|unplug|disconnect|stop|leave|touch|kill|put|pour|throw|run|stay|move|carry|open|cover|smother|fan)\\b|\\b(?:keep|go\\s+on|carry\\s+on)\\s+using\\b|\\buse\\s+it\\s+again\\b)"
+"\\b(?:spark(?:s|ing|ed)?|fizz(?:ing|ed)?|smok(?:e|ing|y)|smoulder(?:ing)?|smolder(?:ing)?|burn(?:ing|t)?|scorch(?:ed|ing)?|melt(?:ing|ed)?|buzz(?:ing)?|on\\s+fire|caught\\s+fire|too\\s+hot\\s+to\\s+touch|red\\s+hot)\\b"
+("Not yet - leave it off and unplugged until someone has looked at it. Whatever sparked or smoked once will do it again, and the next time nobody may be in the room.", "I would not. Keep it out of use until it has been checked: the fault that sparked it has not gone away by itself, and a fire is a lot harder to put out than a plug is to leave alone.")
+"\\b(?:hand|hands|arm|arms|finger|fingers|thumb|thumbs|skin|wrist|wrists|foot|feet|leg|legs|knee|knees|shoulder|shoulders|chest|face|eyes?|head|hair|lip|lips|tongue|mouth|neck|ears?|blister(?:s|ed|ing)?|myself|himself|herself|themselves|me)\\b"
+"\\b(?:back\\s+on|on\\s+again|switch\\s+it\\s+on|turn\\s+it\\s+on|plug\\s+it\\s+(?:back\\s+)?in|use\\s+it\\s+again|start\\s+it\\s+(?:up\\s+)?again)\\b"
+("Yes - switch it off at the wall, and unplug it if you can reach the plug without touching anything hot or wet. Leave it out of use until someone has looked at it.", "Off, and unplugged if you can do that safely. Whatever sparked or smoked is not safe to use again until it has been checked - and if it is burning or smoking now, get out and ring 999 rather than stay with it.", "Switch it off at the wall and unplug it, without touching the metal or anything wet, then keep it out of use. A thing that has sparked once does it again, and this one wants looking at before it goes back on.")
+{"gas_left": "gas", "gas_smell": "gas", "dog_bite": "dog_bite", "dog_attack": "dog_attack", "head_injury": "head_injury", "other": "general"}
+("\\b(?:in\\s+price|prices?|priced|cost|costs|costing|\\d+\\s*p\\b|pence|quid|pounds?|kilos?|bags?|packets?|tins?|grams?|teaspoons?|spoons?)\\b")
+"\\b(?:blood\\s+)?sugar\\b|\\bglucose\\b"
+("\\b(?:fits?|seizures?|seizure|seized|convuls\\w*|fitting)\\b")
+("self_harm", "overdose", "crisis", "despair")
+"\\b(?:fire|fires|flames?|flaming|alight|ablaze|blazing|burning|burn|burnt|burned|catch|caught|catchin(?:g)?|smoke|smoking|smouldering|smoldering|torched?|torching|caught\\s+light|took\\s+light)\\b"
+"\\b(?:curtains?|carpets?|rugs?|sofas?|settee|armchair|chairs?|bed|bedding|mattress|pillow|shed|garage|house|flat|kitchen|room|pan|pans|oil|chip\\s+pan|grill|oven|hob|toaster|toast|towels?|tea\\s?towel|dish\\s?towel|cloth|sleeve|shirt|coat|dressing\\s+gown|dressing\\s+robe|apron|hair|beard|bins?|wheelie\\s+bin|tree|wreath|paper|newspaper|cardboard|wood|logs?|firewood|car|van|tent|rubbish|hay|straw|leaves)\\b[^.?!]{0,30}?\\b(went|go|goes|going|gone)\\s+up\\b"
+"\\b(?:nearly|almost|close\\s+to|about\\s+to)\\b"
+"\\b(?:alight|ablaze|on\\s+fire|caught\\s+fire|flames?|smoking|smoke|smoulders?|burning|burnt|smell\\s+of\\s+burning)\\b"
+"\\b(?:no|not|just|only|without|none|never)\\b[^.]{0,14}$"
+"[.?!,;:]|\\b(?:and|but|then|so|because|when|while|before|after|until|till|if)\\b"

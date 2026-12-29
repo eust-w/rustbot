@@ -1,0 +1,4 @@
+""
+"understood"
+"subject_unclear"
+("I'm not sure which {word} you mean - a word or two about it and I'll answer the right one.", "Which {word} do you mean? Tell me a bit more and I'll take it from there.", "There's more than one thing '{word}' could mean. What's the one you're asking about?")

@@ -1,0 +1,69 @@
+""
+".,"
+","
+"."
+"s"
+" "
+"’"
+"'"
+".,!?;:"
+("a", "an", "per", "each", "every")
+"'s"
+"turns"
+"bot"
+("hour", "hr")
+"day"
+"week"
+"month"
+"temperature"
+"minutes"
+"hour"
+"minute"
+"time"
+("c", "°c")
+"\\D"
+"[a-z]{4,}"
+("", False)
+"user"
+("time", "cooking time", "oven time", "long")
+("temperature", "heat")
+("that", "this", "it", "which")
+("change", "changed", "changes", "affect", "affects", "alter", "alters", "impact", "matter", "difference", "make", "makes", "made", "a", "an", "any", "to", "for", "the", "on", "of", "in", "with", "much", "long", "time", "cooking", "oven")
+"week month day year hour minute second mile km kilo stone pound percent\n    session run portion time glass cup litre pint degree inch cm metre gram ml"
+"zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred"
+"couple"
+"few"
+"once"
+"twice"
+"thrice"
+"\\b(\\d[\\d,]*(?:\\.\\d+)?|"
+"|"
+")(?:\\s+("
+")s?\\b)?"
+"so and but or then ok okay right still is are was were am that\n    this it they those these the a an of in on at for to do does did will would can could should\n    my i me you we our yeah yes no anymore any more both quite really actually true correct\n    stand stands work works hold holds apply applies changed change mean means all that's its\n    it's again now today currently nowadays even just also too much very bit little"
+"^\\W*(?:(?:so|and|but|ok|okay|then|right|oh|also|now)\\W+)*(?:is|are|was|were|does|do|did|will|would|should|can|could)\\b"
+"\\b(?:still|right|correct|true|ok|okay|the same|sure)\\b|\\?"
+"(?<=[.!?])\\s+"
+("Still right: {reason}", "That has not changed: {reason}", "Yes - and that is where it comes from: {reason}")
+("Still right - {figure}.", "Yes, {figure} is still the number.", "That holds: {figure}, as before.")
+"\\b(?:does|do|will|would|should|did)\\b[^.?!]{0,24}?\\b(?:change|affect|alter|make (?:a|any) difference to|matter (?:to|for)|impact)\\b"
+{"time": ("minute", "hour", "day", "week", "month"), "long": ("minute", "hour", "day", "week", "month"), "temperature": ("degree"), "heat": ("degree")}
+"\\b(?:the|my|our|its)\\s+("
+"|cooking time|oven time|time)\\b"
+"\\b(?:boiler|thermostat|programmer|clock|timer|heating|timer\\s+on)\\b"
+"\\b(\\d[\\d,.]*(?:\\s*(?:to|or|-)\\s*\\d[\\d,.]*)?)\\s*(hours?|hrs?)\\s+(\\d[\\d,.]*)\\s*(minutes?|mins?)?\\b(?!\\s*(?:g|kg|ml|cl|lb|lbs|oz|cm|degrees?)\\b)|\\b(\\d[\\d,.]*(?:\\s*(?:to|or|-)\\s*\\d[\\d,.]*)?)\\s*(minutes?|mins?|hours?|hrs?|days?|weeks?|months?|degrees?|C\\b|\\u00b0C)"
+{"minute": "time", "min": "time", "hour": "time", "hr": "time", "day": "time", "week": "time", "month": "time", "degree": "temperature", "c": "temperature", "°c": "temperature"}
+{"time": ("No - {figure} was the time and it stays that. What changed is what goes in it, not how long it takes.", "That does not move it: {figure}, same as before.", "Same time - {figure}. The swap changes what is in it, not how long it is in for.", "The time holds: {figure}. It is the dish that sets it, not the filling.", "No change there - {figure}, and that is the figure to cook to."), "temperature": ("The heat holds: {figure}, same as before.", "No change to the heat - {figure}, and that is the oven to cook it at.", "Same heat - {figure}. The swap changes what goes in the dish, not the oven.", "That does not move it: {figure}, the heat it was already to be cooked at.")}
+{"time": ("That moves it: {figure} now, not the time from before.", "It does - {figure} for this version.", "Yes - {figure}. The swap changes how long it takes.", "It does move it: {figure}, so cook to that instead."), "temperature": ("The heat moves too: {figure} for this version.", "It does - {figure} now, not the oven from before.", "Yes, the heat changes: {figure}.")}
+"minute minutes hour hours second seconds day days week weeks\n    month months degree degrees oven ovens tray tins pan pans tin dish dishes cook cooking cooked\n    bake baked roast roasted about until when then they this that with from your yours each every\n    before after while total same time times heat high medium low fan"
+"\\b(?:slow cooker|crock ?pot|pressure cooker|instant pot|air ?fryer|microwave|steam\\w*|sous ?vide|barbecue|bbq|grill\\w*|poach\\w*|deep[- ]?fr(?:y|ied|ying)|boil\\w*|on the hob|in the oven instead|oven instead)\\b"
+"\\b(?:instead|rather than|without|swap\\w*|switch\\w*|replace\\w*|substitut\\w*|veggie|vegetarian|vegan|gluten|dairy|free from|omitted|skipped|cut out|left out|leave out|made it with|no [a-z]+)\\b"
+"(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|fifteen|twenty|thirty|\\d+)"
+"(?:of us|people|guests?|kids?|portions?|slices|servings?|adults?|children)"
+"\\b(?:bigger|larger|smaller|double|doubled|halve|halved|batch|twice as|half as)\\b|\\b(?:more|extra|less|fewer)\\s+"
+"\\b|\\bfor\\s+"
+"\\b|\\bfor\\s+(?:\\w+\\s+)?"
+"\\b|\\b(?:feed|feeding|cooking for)\\s+(?:"
+")\\b|\\b"
+"\\s*"
+"\\b|\\b(?:there will be|there are|its|it's|so its|so it's|now)\\s+(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|twenty|\\d+)\\b"

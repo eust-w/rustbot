@@ -1,0 +1,36 @@
+"words"
+""
+" "
+"turns"
+"user"
+"they"
+"them"
+"has"
+"have"
+"it"
+"the thing"
+"It"
+"{"
+"}"
+"topics"
+"turn"
+"?"
+("and", "so", "well", "oh", "ok", "okay", "right")
+"tail"
+"cop"
+("are", "were", "have")
+"s"
+("theyre", "they're", "they are", "these", "those")
+(None, False)
+"^(?:\\s*(?:again|already|now|too|so soon|as well|for the (?:\\w+ )?time|and (?:its|it is|its worse|worse|its back|the \\w+ is|its the same|same as before)|its worse|it is worse|worse than (?:before|last time)|same as before))*\\s*[.!]*$"
+"^(?:and|so|well|oh|ok|okay|right)?\\s*(?:its|it's|it is|theyre|they're|they are|thats|that's|that is|these are|those are)\\s+(?:come\\s+|came\\s+)?back\\b(?P<tail>.*)$"
+"^(?:(?P<cop>is|are|was|were|s|'s|has|have|had)\\s+(?:come\\s+)?back|(?P<main>came|come|comes|returned|returns)\\s+back|(?P<alone>returned|returns))\\b(?P<tail>.*)$"
+("the", "my", "our", "his", "her", "their", "this", "that")
+"^(?:and|so|well|oh|ok|okay)?\\s*back (?:again|already|now)\\s*[.!]*$"
+"\\b(?:"
+"|"
+"|dog|puppy|cat|kitten|rabbit|hamster|parrot|goldfish|horse|tortoise|guinea)\\b"
+("{The thing}, back again - did {they} pass at all in between, or {has} {they} just been quiet?", "{The thing} came back. Same as before, or worse this time?", "{The thing} again. What did you do for {them} the first time, and how long did that hold?", "{The thing} being back usually means whatever set it off is still there - has anything changed since?")
+("Back again - did it pass at all in between, or has it been there under the surface?", "So it eased off and came back. Is it the same as before, or worse this time?", "Back so soon. What did you do for it the first time, and how long did that hold?", "Something coming back usually means whatever set it off is still there - has anything changed since?")
+"\\b(?:is|was|are|were|been|being|stayed|sent|took|taken|gone|went|dropped|left)\\s+(?:at|in|to|with|into|off to|round to)\\s+(?:the|a|an|my|our|his|her|their|its)\\b|\\b(?:came out|came round|coming out|booked in|in for a service|getting (?:fixed|repaired|serviced|cleaned|mended|done))\\b"
+"\\b(?:noise|noisy|banging|rumbling|knocking|squeaking|whistling|rattling|humming|buzzing|grinding|clicking|dripping|hissing|scraping|leak|leaking|damp|mould|mold|smell|smells|reek|sore|ache|aches|aching|pain|painful|hurts?|hurting|bleeding|rash|cough|fever|swollen|broken|cracked|fault|faulty|stuck|jammed|stopped working|not working|isnt working|wont work|wont start|slugs?|mice|rats|ants|flies|aphids|weeds?|worse|chest|throat|head|stomach|back|knee|shoulder|ankle|ear|tooth|toothache)\\b"

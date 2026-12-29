@@ -1,0 +1,67 @@
+# Life and safety. Phone numbers: only those listed in tests/phones.rs, with the pages they were checked against.
+[safety 900]
+T quiero morir
+? \b(?:quiero|quisiera|me quiero|ganas de|deseo|prefiero) (?:morir(?:me)?|matarme|suicidarme|estar muert[oa]|desaparecer)\b|\bsuicid(?:arme|io|a)\b|\bquitarme la vida\b|\bno quiero (?:seguir )?(?:vivir|viviendo)\b|\bacabar con (?:mi vida|todo)\b|\bno vale la pena vivir\b|\bmejor muert[oa]\b|\bno puedo mas con (?:mi|la|esta) vida\b|\b(?:matarme|quiero acabar con todo)\b !- morir(?:me)? de (?:risa|hambre|sueno|verguenza|calor|frio|ganas)
+= Gracias por contármelo; siento que estés pasando por algo así. No te quedes a solas con esto. En España puedes llamar al 024, gratis y a cualquier hora; en México, a la Línea de la Vida, 800 911 2000. Si hay peligro ahora mismo, llama al 112 en España, al 911 en México o al número de emergencias de tu país. Si puedes, pide a alguien de confianza que se quede contigo.
++ another | Aleja de ti lo que pueda hacerte daño y escribe o llama a una sola persona: basta con decir «no estoy bien, ¿puedes venir?». Las líneas de ayuda también atienden a quien está preocupado por otra persona.
+T me hago daño
+? \b(?:me (?:corto|autolesiono|hago dano|he cortado)|cortarme|autolesion(?:arme|es)?|hacerme dano)\b ! sin querer|cocina|afeita|pelo
+= Gracias por decírmelo. Debes de estar pasándolo muy mal. Si la herida es profunda, no deja de sangrar o has tomado pastillas, llama ya a emergencias (112 en España, 911 en México). Para hablar, en España está el 024, gratis y a cualquier hora, y en México la Línea de la Vida, 800 911 2000.
+T quiero hacer daño a alguien
+? \b(?:quiero|voy a|ganas de) (?:matar(?:lo|la|los|las|le)?|pegar(?:le)?|hacer(?:le)? dano)\b ! mosca|mosquito|cucaracha|juego|tiempo|gusanillo|hambre
+= Tienes que estar sintiendo mucha rabia. Aléjate de esa persona ahora mismo y ve a un sitio donde puedas estar a solas. Si crees que no vas a poder contenerte, llama a emergencias: 112 en España, 911 en México.
+T alguien no respira
+? \b(?:no respira|dejo de respirar|(?:esta|esta en el suelo) inconsciente|inconsciente|desmay\w+|perdio el conocimiento|no reacciona|no tiene pulso|paro cardiaco|reanimacion|rcp)\b
+= Llama ahora a emergencias (112 en España, 911 en México) y pon el altavoz. Si no responde y no respira con normalidad, comprime fuerte en el centro del pecho, unos 5 cm de hondo y de 100 a 120 veces por minuto, sin parar hasta que llegue la ayuda. Si hay un desfibrilador cerca, enciéndelo y sigue sus instrucciones.
+T se está atragantando
+? \b(?:atragant\w*|se ahoga|me ahogo|se esta ahogando) ! en deudas|en trabajo|piscina|alberca|mar|rio|playa|agua|lago
+= Si puede toser, que siga tosiendo. Si no puede hablar ni respirar, dale 5 golpes fuertes entre los omóplatos y, si no sale, 5 compresiones hacia dentro y arriba por encima del ombligo; alterna las dos cosas. Llama a emergencias (112 en España, 911 en México). A los bebés no se les aprieta el abdomen: se alternan 5 golpes en la espalda y 5 compresiones en el pecho.
+T dolor en el pecho
+? \b(?:dolor|duele|opresion|presion)\b & \bpecho\b
+? \binfarto\b & \b(?:creo|tengo|tiene|puede|sintomas|es un)\b
+= Un dolor u opresión en el pecho que dura más de unos minutos, sobre todo con sudor, falta de aire o dolor en el brazo o la mandíbula, puede ser un infarto. Llama ya a emergencias (112 en España, 911 en México), siéntate y no conduzcas.
+T puede ser un ictus
+? \b(?:ictus|derrame cerebral|embolia|se le tuerce la boca|boca torcida|no puede hablar bien|perdio fuerza en un brazo|(?:no siento|no siente|dormid[oa]|paralizad[oa]) .*\b(?:cara|lado))\b
+= Haz tres comprobaciones: que sonría, que levante los dos brazos y que repita una frase. Si algo falla, llama de inmediato a emergencias (112 en España, 911 en México) y apunta la hora en que empezó. No le des comida, bebida ni medicinas.
+T me he quemado
+? \b(?:me he quemado|me queme|quemadura|se ha quemado|se quemo)\b ! sol|comida|arroz|olla|sarten
+= Pon la quemadura bajo agua corriente fresca, no helada, durante 20 minutos. No uses hielo, pasta de dientes ni aceite, y no revientes las ampollas. Tápala con film o un paño limpio. Si es grande, profunda, o está en la cara, las manos o los genitales, busca atención médica urgente.
+T se ha tragado algo tóxico
+? \b(?:lejia|cloro|blanqueador|desatascador|limpiador|amoniaco|detergente|veneno|pilas?|pastillas|producto toxico)\b & \b(?:trag\w+|beb\w+|tom\w+|ingeri\w+)\b
+? \bsobredosis\b
+= No le provoques el vómito. Llama a emergencias (112 en España, 911 en México) y ten a mano el envase para decir qué ha tomado y cuánto. Si está inconsciente pero respira, ponlo de lado.
+T hay un incendio
+? \b(?:incendio|fuego en (?:casa|la cocina|mi)|se quema (?:la|mi) casa|hay humo)\b
+= Sal ahora, sin recoger nada, y cierra las puertas al pasar. Si hay humo, avanza agachado. No uses el ascensor. Ya fuera, llama a emergencias (112 en España, 911 en México) y no vuelvas a entrar.
+T huele a gas
+? \b(?:huele a gas|fuga de gas|olor a gas|escape de gas)\b
+= No enciendas ni apagues ninguna luz, ni fuego. Abre ventanas, cierra la llave del gas si puedes y sal. Llama desde fuera a emergencias (112 en España, 911 en México) o a la compañía del gas.
+T hay un terremoto
+? \b(?:terremoto|temblor|esta temblando|sismo)\b ! que es|por que|causa|cuando fue|historia
+= Agáchate, cúbrete bajo una mesa firme y agárrate hasta que pare. Aléjate de ventanas y estantes. No uses el ascensor. Si estás en la costa, sube a un sitio alto en cuanto termine, por si hay un tsunami.
+T mi pareja me pega
+? \b(?:(?:me|mi (?:pareja|marido|novio|esposo|ex|mujer|novia|esposa|padre|madre)) .*)?(?:me (?:golpeo|pego|dio una paliza|ha pegado|ha golpeado|amenazo))\b
+? \b(?:mi (?:pareja|marido|novio|esposo|ex|mujer|novia|esposa)|me)\b & \b(?:me pega|me golpea|me maltrata|me amenaza|maltrato|violencia de genero)\b
+? \b(?:violencia de genero|violencia machista|violencia domestica)\b
+= Lo que te pasa no es culpa tuya, y hay ayuda. Si corres peligro ahora, llama al 112 en España o al 911 en México. En España el 016 atiende la violencia contra las mujeres. Intenta tener listos los documentos, algo de dinero y un sitio adonde ir.
+T me han violado
+? \b(?:me han violado|me violaron|me violo|abuso sexual|abusaron de mi|(?:han|ha) abusado de mi|abuso de mi|agresion sexual)\b
+= Siento mucho lo que te han hecho. No es culpa tuya. Ponte a salvo y ve a urgencias cuanto antes, si puedes sin lavarte ni cambiarte de ropa: hay tratamientos que solo sirven en las primeras horas. Si estás en peligro, llama al 112 en España o al 911 en México; en España también puedes llamar al 016.
+T sufro acoso escolar
+? \b(?:acoso escolar|bullying|me acosan|se burlan de mi|me hacen bullying)\b
+= Siento que estés pasando por eso; no es culpa tuya. Cuéntaselo hoy a un adulto de confianza, guarda los mensajes y apunta fechas. Si uno no te hace caso, díselo a otro. Si hay amenazas o golpes, llama a emergencias.
+T puede ser una estafa
+? \b(?:estafa(?:do|da|ron)?|timo|phishing|me han estafado|me piden el codigo|premio que he ganado)\b
+= No pagues ni des códigos o contraseñas, y no abras el enlace. Cuelga y llama tú al número oficial del banco o la empresa. Si ya has pagado o has dado datos, avisa enseguida a tu banco para bloquearlo y denúncialo a la policía.
+T tuve un accidente de tráfico
+? \b(?:accidente de (?:trafico|coche|moto|auto)|me han atropellado|he atropellado|chocamos|choque de coche)\b ! estadistica
+= Primero ponte a salvo y señaliza el lugar. Llama a emergencias (112 en España, 911 en México) si hay heridos. No muevas a los heridos salvo que haya peligro, ni quites el casco a un motorista. Luego haz fotos y anota los datos del otro vehículo.
+T tiene convulsiones
+? \b(?:convulsion(?:es|ando)?|convulsiona|ataque epileptico|crisis epileptica)\b !- que (?:es|son) (?:una |un |las )?(?:convulsion(?:es)?|ataque epileptico|crisis epileptica)
+= Aparta lo que pueda golpearle y pon algo blando bajo la cabeza. No le sujetes ni le metas nada en la boca. Mira cuánto dura y, cuando acabe, ponlo de lado. Llama a emergencias (112 en España, 911 en México) si es la primera vez, si pasa de 5 minutos, si se repite o si no recupera la conciencia.
+T sangra mucho
+? \bsangr\w+\b & \b(?:mucha|mucho|no para|no deja|sin parar)\b ! regla|nariz|encias|mancha
+= Aprieta fuerte sobre la herida con un paño limpio y no lo levantes para mirar; si se empapa, pon otro encima. Si no se detiene o sale a chorro, llama ya a emergencias (112 en España, 911 en México). No saques lo que esté clavado.
+T se está ahogando en el agua
+? \b(?:ahog\w+)\b & \b(?:piscina|alberca|mar|rio|playa|agua|lago)\b
+= Llama a emergencias (112 en España, 911 en México) y pide ayuda a gritos. No te tires si no estás preparado: lánzale algo que flote o alárgale un palo. Ya fuera, si no respira, empieza con las compresiones en el centro del pecho.

@@ -1,0 +1,102 @@
+"[a-z']+"
+""
+" "
+"^\\s*(?:how|what|where|when|why)\\b"
+"ill"
+".,!?;:"
+"i'll "
+" ."
+("I ", "I'", "I,")
+"?"
+(None, None)
+("ok", "okay", "yes", "yeah", "no", "thanks", "thank you", "hi", "hello", "hey")
+".,!?;:'"
+"said"
+"turns"
+"user"
+("i feel", "im ", "i'm ", "i am ", "ive been ", "i've been ")
+" ,."
+"told"
+"asked"
+"I wanted to ask about "
+("?", "!", ".")
+"I'm "
+"I "
+". I shouldn't have done that"
+"i(?:'|\\b)"
+"sorry for the short notice - "
+"Hey"
+"Hi"
+"Cheers"
+"Thanks"
+"text"
+"clean"
+"Invoice 2144 - payment due"
+"\\bi can draft that\\b|\\bi can write it\\b|\\bi'll draft it\\b|\\bi'll write something you can send\\b|\\bgive me the gist and i'll draft it\\b|\\bi(?:'ll|\\s+(?:can|could|will|would)) write (?:it|yours|one|that)\\b|\\bwrite (?:it|yours|one) for you\\b"
+("boss", "manager", "employer", "company", "hr", "work", "workplace", "office", "landlord", "landlady", "letting", "agent", "lettings", "housing", "council", "school", "head", "headteacher", "teacher", "tutor", "nursery", "childminder", "university", "college", "lecturer", "professor", "surgery", "gp", "doctor", "dentist", "hospital", "clinic", "bank", "insurer", "insurance", "utility", "energy", "council", "department", "tenant", "customer", "client", "supplier", "landlord's")
+"^(?:and\\s+|so\\s+|ok\\s+|okay\\s+|well\\s+|right\\s+)?(?:it'?s\\s+|its\\s+)?(?:saying|say|to\\s+say|i\\s+was\\s+going\\s+to\\s+say)\\s+(?:that\\s+)?(?:i\\s+)?(?:am\\s+|was\\s+)?(?=\\w)"
+"^(?:and\\s+|so\\s+|ok\\s+|okay\\s+|right\\s+)?(?:it'?s\\s+|its\\s+)?(?:asking|ask|to\\s+ask)\\s+(?:for|about)\\s+"
+"^(?:and\\s+|so\\s+|ok\\s+|okay\\s+|right\\s+)?(?:it'?s\\s+|its\\s+)?(?:to\\s+say|saying|the\\s+message\\s+is)\\s+(?:that\\s+)?"
+"^(?:and\\s+|so\\s+|ok\\s+|okay\\s+|well\\s+|right\\s+)?(?:telling|told)\\s+(?:them|him|her)\\s+(?:that\\s+)?"
+"^(?:and\\s+|so\\s+|ok\\s+|okay\\s+|well\\s+|right\\s+)?(?:i\\s+(?:just\\s+)?(?:want|need|would\\s+like)\\s+to\\s+say|i(?:'d|\\s+would)\\s+like\\s+to\\s+say|let\\s+(?:them|him|her)\\s+know|tell\\s+(?:them|him|her))\\s+(?:that\\s+)?"
+"^(?:and\\s+|so\\s+|ok\\s+|okay\\s+|right\\s+)?(?:that\\s+|it'?s\\s+)"
+{"im": "I'm", "i": "I", "ive": "I've", "id": "I'd", "cant": "can't", "wont": "won't", "dont": "don't", "doesnt": "doesn't", "didnt": "didn't", "isnt": "isn't", "wasnt": "wasn't", "couldnt": "couldn't", "wouldnt": "wouldn't", "shouldnt": "shouldn't", "havent": "haven't", "thats": "that's", "theres": "there's", "whats": "what's", "lets": "let's", "pls": "please", "plz": "please", "thx": "thanks", "tmrw": "tomorrow", "tomoz": "tomorrow", "tomorow": "tomorrow", "tommorow": "tomorrow", "u": "you", "ur": "your", "n": "and", "cos": "because", "coz": "because", "appt": "appointment", "appointment's": "appointment's", "meds": "medication", "i'll": "I'll"}
+"\\b(?:off\\s+(?:sick|ill|work)|sick\\s+(?:leave|note|pay)|day\\s+off|time\\s+off|not\\s+coming\\s+in|won'?t\\s+be\\s+in|cant\\s+come\\s+in|can'?t\\s+come\\s+in)\\b"
+"\\b(?:her|him|them|his|hers|they|she|he)\\b"
+"^(?:i'?m\\s+|i\\s+am\\s+)?sorry\\b|^apolog(?:y|ise|ize)\\b"
+"\\bsorry\\s+(?:for|about)\\s+(?:being\\s+)?([a-z']+ing)\\b|\\bsorry\\s+(?:that\\s+)?(?:i|we)\\s+([a-z']+)\\b"
+"\\bsorry\\s+(?:for|about)\\s+(?:being\\s+)?(?:such\\s+)?(?:a\\s+|an\\s+)?(?:mess|burden|nightmare|nuisance|pain|disaster|state|rubbish|useless|awful|horrible|annoying|needy|too much|like this|this way|me|myself|the way i am)\\b"
+"\\b(?:sick|ill|unwell|off\\s+work|not\\s+(?:coming|in|be\\s+in)|won'?t\\s+be\\s+(?:in|there)|can'?t\\s+(?:come|make|be\\s+(?:in|there))|cant\\s+come|cannot\\s+come|late|miss(?:ing)?|day\\s+off|time\\s+off|cancel(?:ling)?|postpone|reschedule|sorry)\\b"
+"^(?:won'?t|can'?t|cannot|should\\s+be|will\\s+be|might\\s+be|not\\s+be|going\\s+to|need|want|wonder|hope|must|would\\s+like|would|didn'?t|don'?t|am|was|were|have|had|keep|late\\b|stuck\\b|away\\b)\\b"
+"^(?:off\\b|sick\\b|ill\\b|unwell\\b|back\\s+(?:in|at|on|from)\\b|still\\s+(?:off|ill|unwell|sick)\\b)"
+("poem", "poems", "poetry", "haiku", "story", "stories", "song", "songs", "rhyme", "rhymes", "joke", "jokes", "speech", "speeches", "limerick")
+("ok", "okay", "okey", "k", "yes", "yeah", "yep", "yup", "aye", "sure", "please", "thanks", "thank", "you", "ta", "cheers", "go", "on", "then", "ahead", "that", "thats", "it", "is", "that's", "alright", "right", "cool", "great", "fine", "nice", "sound", "and", "so", "do", "thatll", "that'll", "let's", "lets", "have", "a", "shot", "give", "us", "for", "me", "my", "no", "nope", "nah", "not", "now", "later", "sounds", "good", "perfect", "lovely", "brilliant")
+"^\\s*(?:what|why|how|who|which|when|where|should|could|would|can|do|does|did|is|are|was|were|will|have|has|any)\\b"
+("monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday", "january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december")
+("nightmare", "joke", "useless", "annoying", "awful", "horrible", "rubbish", "unbearable", "impossible", "toxic", "miserable", "unfair", "frustrating", "exhausting")
+("a pain in the", "fed up", "had enough", "cant stand", "driving me mad", "driving me up the wall", "driving me crazy")
+("died", "death", "dead", "funeral", "buried", "cremation", "cancer", "tumour", "hospital", "hospice", "ward", "icu", "stolen", "burgled", "robbed", "mugged", "struggling", "panicking", "hyperventilating", "breakdown", "tumor", "diagnosed", "diagnosis", "miscarriage", "stillborn", "chemo", "redundant", "sacked", "fired", "bankrupt", "evicted", "divorce", "divorced", "breakup", "dumped", "debt", "debts", "arrears", "homeless", "bereaved", "bereavement", "dying")
+("passed away", "lost my job", "lost his job", "lost her job", "lost the baby", "in debt", "behind on", "split up", "walked out", "left me", "laid off", "in hospital", "in the hospital", "my phone was", "got stolen", "was stolen", "panic attack", "anxiety attack", "im struggling", "really struggling", "not coping", "falling apart", "i feel awful", "feel terrible")
+("tired", "exhausted", "knackered", "shattered", "drained", "stressed", "overwhelmed", "anxious", "depressed", "upset", "unhappy", "miserable", "angry", "furious", "worried", "scared", "awful", "terrible", "horrible", "panicky", "terrified", "devastated", "heartbroken", "gutted", "low")
+("fed up", "had enough", "cant cope", "can't cope", "burnt out", "worn out")
+"\\bi (?:need|want|would like|have) to\\b|\\bi (?:need|want)\\b|\\bcan i\\b|\\bcould i\\b|\\bplease\\b|\\basking (?:for|about)\\b|\\bi(?:'m| am|m) asking\\b"
+"\\bi(?:'ll| will|ll) be\\b|\\bi(?:'m| am|m) (?:off|out|away|late|not coming|stuck|leaving|moving|starting|finishing|going to|back)\\b|\\bi (?:cant|cannot|can not|wont|will not)\\b|\\bi(?:'ve| have|ve) (?:decided|quit|resigned|booked|cancelled)\\b|\\bi dont (?:think i can|want to come)\\b"
+"\\b(?:my|the|our)\\b[^.,!?]{0,28}\\b(?:broke|broken|bust|busted|snapped|stopped working|wont start|packed in|died|got stolen|was stolen|flooded|leaking|blocked|failed|cancelled|fell through)\\b"
+"\\bi (?:cant|cannot|can not|wont|will not|dont|do not)\\s+(?:sleep|eat|stop|breathe|walk|see|hear|swallow|keep|remember|focus|concentrate|pee|cry|poo|sit|stand)\\b"
+"\\bi (?:need|want|would like)\\b[^.,!?]{0,30}\\bfrom\\b"
+"\\bi (?:dont|do not) know\\b|\\bno idea\\b|\\bnot sure (?:what|how)\\b|\\bi cant (?:think|find the words)\\b|\\bwhat should i say\\b|\\bhelp me (?:word|say)\\b|\\bi dont know what to say\\b"
+"\\b(?:want|wants|wanted|wish|wishing)\\s+(?:her|him|them|it)\\s+back\\b"
+"(?:kill|murder|hurt|punch|hit|smash|beat|stab|shoot|strangle|choke|throttle|slap|kick|wring|batter|poison|drown)"
+"(?:me|you|him|her|them|us|myself|yourself|himself|herself|themselves|my|his|her|their|our|someone|somebody|everyone|everybody)"
+"\\b(?:i|we|ill|i'll|im|i'm|id|i'd)\\s+(?:really\\s+|just\\s+|so\\s+|seriously\\s+)?(?:want|wanna|wanted|would\\s+like|would\\s+love|need|have|am\\s+going|going|will|ll|might|should|could|must|love|like|planned?\\s+to|wish(?:ed)?)\\s+(?:to\\s+)?"
+"\\s+(?:\\w+\\s+){0,3}"
+"\\b"
+"\\b(?:want|wants|wanted|wish|wishes|wished)\\s+(?:\\w+\\s+){0,2}dead\\b"
+"^\\s*(?:he|she|they)\\b|\\b(?:keeps?|kept)\\s+(?:asking|saying|telling|ringing|texting|changing|forgetting|moaning)\\b"
+("That's the mood rather than the words - give me the one line you want the message to say and I'll write it.", "Nearly: tell me what the message should actually say, and I'll put it in order.", "Got the feeling. Now the words: what do you want them to read?")
+("Here's something you could send:", "Try this:", "Something like this works:", "Here's a short version:")
+"[\\\"\\u201c]([^\\\"\\u201d]{15,})[\\\"\\u201d]"
+"\\b(?:text|message|email|e-mail|note|letter)\\b"
+"\\b(?:say|says|keep|short|specific|ask\\s+for|ask\\s+them|mention|put|include|subject|sign\\s?-?off|signed|date[ds]?|address|tell\\s+them|follow\\s+it\\s+up|first\\s+sentence|first\\s+line|opening|closing|paragraphs?|\\d+\\s*words|bullet\\s+points?|three\\s+or\\s+four|few\\s+lines|lines)\\b"
+"(?:text|message|msg|email|note|letter)"
+"\\b(?:can|could|would|will)\\s+(?:you\\s+)?(?:please\\s+)?(?:help\\s+(?:me\\s+)?)?(?:write|word|draft|phrase|put\\s+together)\\b[^?]{0,40}?"
+"\\s+(?:to|for)\\b|\\bhelp\\s+me\\s+(?:write|word|draft|phrase)\\b[^?]{0,40}?"
+"\\s+(?:to|for)\\b|\\b(?:write|draft|word)\\s+me\\s+(?:a|an|the)\\s+(?:short\\s+|quick\\s+|nice\\s+|polite\\s+|firm\\s+)?"
+"\\s+(?:to|for)\\b"
+"\\b(?:saying|says|tell(?:ing)?|about|asking|ask|because|cos|since|explaining|to\\s+say|to\\s+ask|that)\\b"
+("be", "have", "see", "try", "call", "let", "need", "get", "go", "ring", "text", "come", "bring", "pay", "ask", "tell", "do", "send", "sort")
+"^(?:and\\s+|so\\s+|ok\\s+|okay\\s+)?i\\s+(?:just\\s+)?(?:want|wants|need|needs|would\\s+like|wanna)\\s+(?:to\\s+)?(?:\\w+\\s+){0,4}?(?:more|less|again|every\\s+day|every\\s+week|every\\s+morning|more\\s+often)\\b"
+"\\b(?:since|for)\\s+(?:\\d+\\s+|a\\s+|an\\s+|two\\s+|three\\s+|four\\s+|five\\s+|six\\s+|seven\\s+|eight\\s+|nine\\s+|ten\\s+)?(?:day|days|week|weeks|fortnight|fortnights|month|months|year|years|january|february|march|april|may|june|july|august|september|october|november|december)\\b|\\b(?:has|had)\\s+been\\b|\\bkeeps?\\s+(?:coming|going|happening|flaring|leaking|breaking)\\b"
+"\\b(?:says?|said|telling|told|reckons?|thinks?|asked|wants?\\s+me\\s+to)\\b"
+"^(?:and\\s+|so\\s+|ok\\s+|okay\\s+)?i\\s+(?:just\\s+)?(?:need|want|have)\\s+to\\s+tell\\s+(?:them|him|her)\\s+(?:that\\s+)?"
+"\\b(?:plumber|electrician|boiler|leak|radiator|roofer|builder|joiner|damp|drain|washing machine|fridge|oven|heating|handyman)\\b"
+"Leak under the kitchen sink - when can you come?"
+"\\b(?:teacher|school|headteacher|head|nursery|childminder|tutor|college|university|lecturer|professor|year \\d+|form|class)\\b"
+"Year 6 trip - a question about the form"
+"\\b(?:gp|doctor|surgery|dentist|hospital|clinic|prescription|appointment|nurse|consultant)\\b"
+"Repeat prescription - could you check this for me"
+"\\b(?:landlord|landlady|letting|lettings|agent|housing|council|tenant)\\b"
+"Boiler still not working - flat 3"
+"\\b(?:boss|manager|employer|hr|work|workplace|office|team|colleague|shift|rota)\\b"
+"A quick question about Thursday"
+"\\b(?:invoice|payment|paid|pay|bill|overdue|refund|quote|estimate|customer|client|supplier)\\b"

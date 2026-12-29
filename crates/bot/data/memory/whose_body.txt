@@ -1,0 +1,7 @@
+"turns"
+""
+"user"
+"(?:dad|daddy|father|mum|mummy|mother|mam|nan|nanna|gran|granny|grandma|grandad|grandpa|granddad|son|daughter|child|kid|boy|girl|baby|little one|husband|wife|partner|other half|boyfriend|girlfriend|brother|sister|niece|nephew|cousin|aunt|uncle|friend|mate|neighbour|carer|flatmate|housemate|in laws|in-law)"
+"\\b(?:he|she|they|hed|shed|theyd)(?:'s|s|\\s+is|\\s+has|\\s+had|\\s+got|\\s+has\\s+got|\\s+keeps\\s+getting|\\s+was|\\s+been)\\b[^.!?]{0,26}?\\b(?:bad|sore|dodgy|gammy|weak|dicky|knackered|broken|cracked|twisted|swollen|stiff|aching|hurting|hurts?|soreness|pain|stiffness|giving\\s+him\\s+trouble)\\b|\\b(?:his|her|their)\\s+(?:[a-z]+\\s+){0,2}(?:hip|knee|back|shoulder|leg|arm|foot|feet|hand|wrist|ankle|neck|stomach|chest|head|eye|ear|joints?)\\b[^.!?]{0,18}?\\b(?:is|are|feels?|has\\s+been|keeps)\\b"
+"\\b(?:my|our)\\s+(?:[a-z]+\\s+){0,2}(?:hip|knee|back|shoulder|leg|arm|foot|feet|hand|wrist|ankle|neck|stomach|chest|head|eye|ear|joints?)\\b"
+"\\b(?:dog|dogs|puppy|pup|cat|cats|kitten|rabbit|bunny|hamster|guinea\\s+pig|horse|pony|budgie|parrot|bird|fish|tortoise|snake|lizard|ferret|gerbil)\\b"

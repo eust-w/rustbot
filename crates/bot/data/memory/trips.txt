@@ -1,0 +1,230 @@
+""
+"thing"
+" "
+"s"
+",.;:!?"
+("the", "a", "an")
+("with", "and", "for", "next", "this")
+" ,.;:!?"
+"^(?:the|a|an)\\s+"
+"\\bbook"
+("a", "an", "the", "my", "our", "his", "her")
+" .,;:!?"
+"-"
+("beach", "beaches", "coast", "seaside", "sea", "shore")
+"the "
+("CITIES", "BEST_TIME")
+"?"
+"place"
+"month"
+"when"
+"who"
+"how_long"
+"by"
+"turns"
+"user"
+"pets"
+"pets_gone"
+"places"
+"plans"
+"plan"
+"facts_log"
+"key"
+"value"
+"turn"
+"text"
+"trip"
+"\\bwent\\b|\\bhave been\\b|\\bwas in\\b|\\blast year\\b"
+"\\b(?:when|where|how|what|why|should|shall|can|could|would|will|worth)\\b"
+"\\b(?:we're|were|we are|i'm|im|i am)\\b"
+"visit"
+"meal"
+"baby"
+"name"
+("", "")
+"bot"
+"{0} with {1}. {2}"
+("my", "our", "ours")
+"ours"
+"your"
+"yours"
+"mine"
+"The "
+"(?<=[.!?])\\s+"
+"\\b"
+"_MONTH_PICKS"
+"weekend"
+"night|\\bday"
+"week|fortnight|month"
+"\\bkids?\\b|\\bchild|\\bchildren\\b|\\bbaby\\b|\\btoddler"
+"\\b(?:two|three|four|five|six|\\d+)\\b"
+"two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|fortnight|\\d"
+"understood"
+"ref"
+"there"
+"a weekend away"
+"fortnight"
+"a fortnight away"
+"\\bweek"
+"a week away"
+"\\bmonth"
+"a month away"
+"\\bday"
+"a few days away"
+("a ", "an ", "the ", "my ", "our ")
+"a weekend"
+" ?.!,"
+"for "
+"^(?:its|it's|thats|that's|were|we're|we are|there|were there|its for|its about|we're there)\\s+"
+"person"
+"poss"
+"’"
+"'"
+"'s"
+"your "
+"A day {0} the {1}, {2}. "
+"in"
+"at"
+" in "
+" on "
+" with "
+"{0} is booked, then. "
+"{0}, {1}. "
+"Get the big days out booked now too, and you can take the rest as it comes."
+"flying"
+"driving"
+"either"
+"To {0}: the car or the train if it is a few hours, a flight if it is not - the train is the one you can leave late on."
+("driving", "by car")
+"Driving to {0}, so leave early and take the break halfway - the last hour is the one that drags."
+("flying", "by plane")
+"Flying to {0} - take the early flight, because the day you lose waiting around is the first day of the trip."
+("getting the train", "on the train", "by train", "getting a train")
+"Taking the train to {0} is the easy way in - book it now, the cheap seats go first."
+("taking the ferry", "getting a ferry", "sailing", "by ferry")
+"On the ferry to {0}, so book it now - the summer crossings fill up."
+"\\b(?:we're|we\\s+are|were|we've|weve|we\\s+have|we|i'm|i\\s+am|im|i've|ive|i\\s+have|i|they're|theyre|they\\s+are|they've|theyve|they|he's|shes|she's|hes)\\b\\s*(?:(?:thinking\\s+of|planning|hoping\\s+to|looking\\s+at|off|away)\\s+)?(?:going|off|heading|flying|driving|sailing|travelling|traveling|booked|booking)\\b"
+"^\\s*(?:and\\s+|so\\s+|oh\\s+|right\\s+|ok(?:ay)?[ ,]+)*(?:thinking\\s+of\\s+|planning\\s+|hoping\\s+to\\s+|looking\\s+at\\s+)?(?:going|off|heading|flying|driving|sailing|travelling|traveling|booked|book|booking)\\b"
+"\\b(?:to|into)\\s+((?:the\\s+)?[a-z][a-z'\\u2019-]*(?:\\s+[a-z][a-z'\\u2019-]*){0,3})"
+"\\bin\\s+((?:the\\s+)?[a-z][a-z'\\u2019-]*(?:\\s+[a-z][a-z'\\u2019-]*){0,3})"
+"\\b(?:booked|book|booking)\\s+(?:us\\s+)?((?:the\\s+)?[a-z][a-z'\\u2019-]*(?:\\s+[a-z][a-z'\\u2019-]*){0,3}?)\\s+(?:for|from)\\b"
+"^\\s*(?:a|an|the|my|our|his|her)\\s+(?:wedding|party|concert|gig|festival|funeral|match|game|show|play|hen|stag|birthday|christening|meeting|conference|interview|appointment|course|class|exam|test)\\b"
+"half halves quarter quarters third thirds two three four five six ten\ntwenty hundred dozen bits pieces lumps chunks squares slices rounds"
+"be get got go going do see try have check sort pick take make book\nlose losing lost sell selling sold lose win won keep quit leave leaving start stop manage afford\nask tell call look find put buy eat drink work bed sleep town home hospital doctor dentist\nprison jobcentre funeral crematorium coroner interview solicitor tribunal\ndrive fly stay visit meet leave arrive catch ride walk swim camp pitch collect drop fetch\nplay watch celebrate shop rest\n# A body failing is not a place: \"i'm going to pass out\", \"going to faint\", \"im going to be sick\"\n# are read as a trip to Pass Out and said back as \"{place}, lovely. When is it?\". The verbs are\n# here with the other things nobody travels to.\npass faint collapse vomit throw sick black die choke bleed fit seizure\n# Going round the same ground is not a journey: \"im going round in circles at work\" was read as\n# a trip to a place called Circles and answered \"Circles - nice. When are you going?\", which is the\n# last thing a person who has just said they are stuck wants to hear. The words a loop is said with\n# are nobody's destination.\ncircles circle loops loop\n# \"book recommendations for my dad\" is a person asking for a book to read, not a trip with their\n# father in it: \"book\" is the noun here, so the word behind it was read as the place and the reply\n# was \"Recommendations is booked, then. Get the big days out booked now too\". A word that asks for\n# a pick is never somewhere to go.\nrecommend recommends recommended recommendation recommendations suggest suggests suggested\nsuggestion suggestions ideas idea picks tips\n# A person going to harm themselves is not a trip to a place called Kill Themselves: with no\n# person named in the chat, \"they are going to kill themselves\" was answered \"Kill Themselves,\n# lovely. When is it?\".\nkill kills killing killed suicide overdosing overdose hang hanging harm hurt hurting starve\nmyself yourself himself herself ourselves themselves\nschool work church gym shop shops tesco asda aldi lidl mum mums dad dads nan gran grandparents\nkids children baby partner wife husband friend friends sister brother them him her you me us\nit that this there somewhere anywhere out in on up down back again now later today tomorrow\ntonight yesterday first last next"
+"^(?:my|our|his|her|their)\\s+(?P<person>(?:"
+"|"
+("kids", "children", "grandparents", "grandchildren", "family", "relatives", "folks", "twins", "mate", "in laws", "in-laws", "inlaws", "in law", "in-law", "inlaw")
+"))(?P<plural>s)?(?P<poss>['\\u2019]s?)?(?!\\w)"
+("in", "on", "at", "for", "with", "from", "to", "by", "during", "after", "before", "and", "or", "but", "next", "this", "last", "tomorrow", "today", "tonight", "soon", "later", "again", "now", "then", "there", "here", "every", "each", "all", "week", "weekend", "month", "year")
+"\\b(?:adopt\\w*|adoption)\\b"
+"\\b(?:on|for)\\s+(?:a\\s+|the\\s+|our\\s+)?(holiday|holidays|trip|break|cruise|weekend away)\\b"
+"\\bwith\\s+((?:the|my|our|his|her|both|all|a|an|two|three|four|\\d+)\\s+[a-z0-9](?:(?!\\b(?:for|on|at|next|this|during|over|until)\\b|\\bin\\s+(?!law\\b))[a-z0-9' -])*)"
+"(?:\\d+|a\\s+few|a\\s+couple\\s+of|few|several|a|an|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|fifteen|twenty|thirty)"
+"\\bfor\\s+("
+"\\s+(?:day|days|night|nights|week|weeks|fortnight|month|months)?s?|the weekend)\\b"
+"^(?:(?:just|only|about|maybe|probably)\\s+)?("
+"\\s+(?:day|days|night|nights|week|weeks|fortnight|month|months))$|^(?:(?:just|only|maybe)\\s+)((?:a|the)\\s+weekend)$"
+"morning afternoon evening night today tomorrow yesterday\nminute minutes moment moments hour hours second seconds bit while sec secs min mins"
+"^(?:"
+"\\s+)?(?:second|minute|moment|hour|bit|while|day|week|month|fortnight)s?$"
+"^(?:and\\s+|also\\s+|oh\\s+)?(?:what|anything)\\s+(?:should|shall|do|would|will|to)?\\s*(?:we|i|you)?\\s*(?:pack|bring|take)\\b(.*)$"
+"^(?:and\\s+|also\\s+|oh\\s+)?(?:should|shall|do|does|would|will|can|could)\\s+(?:we|i|you)\\s+(?:need\\s+to\\s+)?(?:pack|bring|take|need)\\b(.*)$"
+"^(?:and\\s+|also\\s+|oh\\s+)?(?:should|shall|do|does|would|will|can|could)\\s+(?:we|i|you)\\s+need\\s+(?!to\\b)(?:a\\s+|an\\s+|my\\s+|our\\s+|some\\s+|any\\s+)?(?P<thing>[a-z]+)"
+"anything something nothing much else more anymore any\nanother"
+("october")
+"picnic barbecue bbq party wedding funeral christening festival\nconcert gig show play match game race hen stag birthday dinner lunch barbecue"
+"^(?:for\\s+(?:the\\s+)?(?:kids?|children|us|me|him|her|them|wife|husband|partner|trip|holiday|week|weekend|walk|beach|evenings?)|for\\s+(?:a|one|two|three|four|five|six|ten|\\d+)\\s+(?:day|days|night|nights|week|weeks|fortnight|months?)|this time of year)$"
+("for {place} in {month}: layers for the evenings, one warm thing whatever the forecast says, and shoes you can walk in.", "pack light for {place} in {month} - a waterproof, something warm for the evening, and half the clothes you think you need.")
+("for {place}: layers, one warm thing for the evening, and shoes you can walk in.")
+("for {kind} in {month}: layers, one warm thing for the evening, a waterproof and shoes you can walk in - and half the clothes you think you need.", "{kind} in {month} fits in one bag: a change of clothes for each day, something warm for the evening, a waterproof and shoes you can walk in.")
+("for {kind}: layers, one warm thing for the evening, a waterproof and shoes you can walk in.")
+"with the kids, one change of clothes each per day and a bag for the wet things covers it."
+("for {place}, nothing much: something for the table - a bottle, a pudding or flowers - and a bag for the night if you are staying over.", "{place} is the easy kind of visit to pack for: a bottle or a pudding for the table, and check whether they want you for the whole day or just the evening.", "for {place}: what you would bring to a table, and a bag only if you are staying the night.")
+("take a bottle and something for after - a pudding, cheese and biscuits, or a box of chocolates - so you are not competing for their oven. Ask what they are cooking, then bring the thing that goes with it.", "a bottle for the table and something for after, and ask what they are cooking so what you bring goes with it rather than fighting for the oven.")
+("nothing for the baby - they have more than they can use. Take food: a meal for the freezer or something for lunch, and keep the visit to an hour unless they ask you to stay.", "what a house with a new baby wants is a cooked meal and short visits, so take dinner in a dish you do not want back, and ask before you hold the baby.")
+"\\bhow (?:long|many (?:nights|days)) (?:should|shall|do|would|will) (?:we|i) (?:stay|stop|be there|go for)\\b"
+("two nights is the sweet spot for family - long enough to settle in, short enough that you are missed.", "one night the first time, two if it is a long drive. Leave while everyone is still enjoying it rather than when the conversation has run out.", "a weekend is plenty unless there is something on: arrive Saturday, go home Monday, and say when you are leaving before you get there.")
+("a week with family is a long visit: agree the leaving day before you go, and keep an afternoon or two that are just yours.", "a week is plenty to be in somebody else's house - say when you are leaving, and plan one day of it that is just yours.")
+("a night or two is the easy length for a visit: enough to catch up, short enough that nobody is hosting for too long.", "one or two nights is right for family: bring something for the table, and leave while you are both still enjoying it.")
+("a weekend is the classic visit - one evening together, one day out, and home before the week starts.", "the weekend is enough for most visits: Friday night to Sunday afternoon, and say on the Friday when you are heading back.")
+"\\b(?:dinner|lunch|tea|supper|brunch|barbecue|bbq|roast)\\b"
+"\\b(?:new\\s?born|new baby|just had a (?:baby|girl|boy)|had a baby|baby (?:is|was) (?:born|due)|\\dbaby)\\b|\\bnewborn\\b"
+"\\bhow (?:long|far) (?:is|does) the flight\\b"
+"\\bhow (?:long|far)\\b"
+"\\bhow (?:do|are) we get(?:ting)? there\\b"
+"\\bhow (?:long|far) (?:is|does) the (?:drive|journey|trip)\\b|\\bhow (?:long|far) (?:will|would) the (?:drive|journey|trip) (?:take|be)(?:\\b|$)|\\bhow do we get there\\b|\\bhow are we getting there\\b"
+"\\bhow\\s+(?:long|far)\\s+(?:will|would|does|do|did|is|are|might)\\s+(?:it|that|this|the\\s+(?:drive|journey|trip|flight|train))?\\s*(?:take|be|takes)?\\s*(?:to\\s+)?(?P<mode>drive|get\\s+there|get\\s+to|travel|walk|sail|go)\\b|\\bhow\\s+(?:long|far)\\s+(?:it|is\\s+it)\\b[^?]{0,20}\\b(?P<mode2>driving|drive|flight|train)\\b|\\bhow\\s+long\\s+to\\s+(?P<mode3>get\\s+there|drive|fly|travel)\\b"
+"\\bhow\\s+long\\s+(?:are|is|were|was)\\s+(?:we|you|i|it)\\s+(?:there|away|staying|going|going\\s+for|staying\\s+for|away\\s+for)\\b|\\bhow\\s+long\\s+(?:are|is|were)\\s+(?:the|our|my|your)\\s+(?:trip|holiday|break|stay)\\b|\\bhow\\s+many\\s+(?:nights|days)\\s+(?:are\\s+we|is\\s+it|will\\s+we|do\\s+we|have\\s+we|should\\s+we|would\\s+we)\\b|\\bhow\\s+many\\s+(?:nights|days)\\s*[?.]?\\s*$|\\bhow\\s+long\\s+for\\s*[?.]?\\s*$"
+("You haven't said how long - how many nights are you thinking?", "Nothing said about how long yet - how many nights are you thinking?", "How many nights are you thinking? The plan hasn't got the length on it yet.")
+("You haven't said how long - how many nights are you thinking for {named}?", "How many nights are you thinking for {named}? Nothing said about that yet.")
+("The nights decide what you can book, so it's worth settling that first.", "Once the nights are fixed the place to stay and the packing both follow.", "Get the nights settled and the rest of it falls into place.")
+"\\bdriv\\w*|\\bby\\s+car\\b|\\bin\\s+the\\s+car\\b"
+"\\b(?:we're|we are|were|i'm|im|i am)\\s+(driving|flying|getting the train|on the train|taking the ferry|sailing)\\b"
+("july", "august")
+("april", "may", "june", "september", "october")
+("november", "december", "january", "february", "march")
+("{month} is the busiest, priciest few weeks of the year, so book the place to stay now.", "{month} takes the school holidays, so the prices only go one way - book soon.", "that is the height of the season: book the place to stay now, and expect slow roads on the way down.")
+("at the height of the season the popular places fill up, so book the big days out now too.", "that is the busiest few weeks of the year, so get the days out booked now as well.")
+("it misses the worst of it: cheaper and calmer than August, and the weather is usually decent.", "you have timed it well - {month} is quieter and cheaper than the school holidays.")
+("that is out of season, so it will be quiet and cheap, and dark by half four.", "out of season: quiet, cheap, and short days.")
+("that is the season for it, so book soon - the weeks people want go first.", "{month} is the good time there: warm days, cool evenings, and the prices know it.", "{month} is when it is at its best, so the flights and the rooms are the first thing to sort.")
+("canaries", "lanzarote", "tenerife", "gran canaria", "fuerteventura", "la palma", "cape verde", "madeira", "egypt", "red sea", "dubai", "abu dhabi", "marrakesh", "morocco", "cape town", "gambia", "thailand", "maldives", "sri lanka", "goa", "barbados", "jamaica", "caribbean", "cancun", "mexico", "florida", "orlando")
+("with kids in tow, plan one thing a day and keep a wet-day backup up your sleeve.", "with the kids, the beach early and something under cover for the afternoon works best.", "kids on a trip like that want one big thing a day and somewhere to dry out afterwards.")
+("{who}: one big thing a day is plenty, and line up something indoors for the wet afternoon.", "with {who}, plan one thing a day and keep a wet-day backup up your sleeve.")
+"with kids in tow, plan one thing a day and keep a wet-day backup up your sleeve."
+("a week gives you time for the beach days and a couple of trips out without rushing.", "a week is about right: long enough to settle, short enough to want to go back.")
+("a week gives you room for two or three places rather than one, without a day lost to moving each time.", "a week is about right there: enough for the big one and a quiet day either side.")
+"spring springtime summer summertime autumn autumntime winter wintertime"
+"cornwall devon dorset sussex kent norfolk suffolk wales pembrokeshire\nanglesey skye iona jersey guernsey crete cyprus malta sicily sardinia mallorca majorca ibiza\ntenerife lanzarote fuerteventura gran canaria madeira algarve portugal spain greece turkey\ncroatia italy france"
+("that many days is room for a couple of big things and a slow morning in between.", "with that many days, pick the two things that matter and let the rest happen.")
+("a weekend away gives you two nights, so pick one thing to do properly rather than three.", "for a weekend, one big thing a day and a slow breakfast is the whole trick.")
+("a trip that long means you can stop rushing: a couple of lazy days and one proper day out each.", "with that many days you can plan the big day out for the middle, when everyone has settled.")
+("{place} - nice. When are you going?", "{place}, lovely. When is it?")
+("{place}, nice - tell me when and I can help you work out what to do with it.", "{place}, lovely. Say when it is and I will help you plan the days.")
+"^the (beach|coast|seaside|park|woods|forest|hills|countryside|lido|zoo|museum|aquarium)$"
+("take more food and water than you think, and check the tide before you set off.", "a change of clothes and a towel in the boot covers most of what goes wrong by the sea.", "go early for the parking, and take a bag for the wet things on the way back.")
+("take more food and water than you think, and go early if you are driving there.", "sturdy shoes and a bag for the wet things covers most of what goes wrong.", "check the opening times before you set off, and take a coat even on a warm morning.")
+("check the opening times and book the timed slot if they have one - it saves the queue.", "buy the tickets online the night before, and go at opening rather than the middle of the day.")
+("beach", "coast", "seaside", "lido")
+("zoo", "museum", "aquarium")
+("park", "woods", "forest", "hills", "countryside")
+("what do you want to sort out first, where to stay or what to do while you are there?", "what are you hoping to do while you are there?", "have you sorted where you are staying, or is that still open?")
+("what are you doing while you're there?", "what's the plan for the visit?", "is it a flying visit or are you staying a while?")
+"^\\s*(?:and\\s+|oh\\s+|also\\s+|plus\\s+)?(?:with\\b|for\\s+(?:a|one|two|three|four|\\d|the\\s+(?:week|weekend|month|fortnight))\\b|(?:a|one|two|three|four|five|six|seven|eight|nine|ten|\\d+)\\s+(?:day|days|night|nights|week|weeks|fortnight|months?)\\b|(?:we're|were|we are|i'm|im|i am)\\s+(?:driving|flying|getting the train|getting a\\s+(?:train|flight|ferry)|taking the (?:train|ferry|plane)|sailing|going by\\s+(?:car|train|ferry|plane)|on the (?:train|ferry))\\b|by\\s+(?:car|train|ferry|plane)\\b|(?:a|one|two|three|four|five|six|seven|eight|nine|ten|\\d+)\\s+(?:kids?|children|adults)\\b|what\\s+(?:should|shall|do|would)\\s+(?:we|i|you)\\s+(?:pack|bring|take)\\b|what\\s+to\\s+(?:pack|bring|take)\\b|how\\s+(?:long|far)\\s+(?:is|does|will|would)\\s+the\\s+(?:drive|journey|trip|flight)\\b|how\\s+(?:do|are)\\s+we\\s+get(?:ting)?\\s+there\\b)"
+("lovely", "nice", "good one")
+"[a-z0-9'\\u2019]+"
+"\\bbook\\w*\\b"
+"\\bbooked\\b"
+"\\bbook\\w*\\b[^.!?]{0,40}?\\bin\\s+((?:the\\s+)?[a-z][a-z'\\u2019-]*(?:\\s+[a-z][a-z'\\u2019-]*){0,3})"
+"\\b(?:booked|book|booking)\\s+(?:us\\s+)?((?:the\\s+)?[a-z][a-z'\\u2019-]*(?:\\s+[a-z][a-z'\\u2019-]*){0,3}?)\\s+in\\s+(?:"
+"|next|this|a\\s+(?:few|couple)|\\d)"
+"grandparents parents kids children siblings relatives inlaws\n    grandchildren"
+"^(?:my|our|his|her|their|the)\\s+([a-z]+(?:\\s+in\\s+law)?)(?:'s|\\u2019s|s)?$"
+"^(?:the\\s+|a\\s+|an\\s+)?(?:hospital|hospice|care home|nursing home|residential home|clinic|infirmary|surgery|ward|a&e|ae|icu|intensive care|high dependency|coronary care)\\b"
+"table tables ticket tickets seat seats row taxi cab minicab\nhaircut appointment appointments slot court pitch room rooms booth class classes lesson\nlessons dinner lunch breakfast delivery takeaway table tennis\nphysio physiotherapist dentist dental doctor doctors gp optician hygienist chiropractor\nosteopath vet vets clinic scan xray x-ray bloods surgery consultation checkup\nmot service servicing boiler plumber electrician garage engineer gas"
+"caravan cottage villa apartment flat hotel lodge cabin tent campervan\ncamper motorhome house boat ferry crossing tunnel shuttle flight flights cruise\napartment"
+"on in at for from with and next this that the a an to by until\ntill near around over through tomorrow tonight today later soon\nagain anyway then first"
+"\\b(?:next|this|at|over|for|in the|after)\\s+(?:month|week|weekend|summer|winter|spring|autumn|christmas|xmas|easter|half term|new year|bank holiday)\\b|\\b(?:tomorrow|tonight|the day after tomorrow|this afternoon|this morning)\\b"
+"\\b("
+("weekend")
+")\\b"
+"(?:kids?|children|child|adults?|grown-?ups?|teenagers?|bab(?:y|ies)|toddlers?|boys?|girls?|year\\s+olds?|pensioners?|grandparents?|parents?)"
+"(?:a|an|one|two|three|four|five|six|seven|eight|nine|ten|\\d+)"
+"^\\s*(?:and\\s+|oh\\s+|also\\s+|plus\\s+)?((?:"
+"\\s+"
+"|\\d+\\s+year\\s+olds?)(?:\\s+(?:and|plus)\\s+(?:an?\\s+|our\\s+|my\\s+|their\\s+|the\\s+)?(?:"
+"\\s+)?"
+")*)\\b"
+"of the and on in de du van der le la"
+"^\\s*(?:(?:and|also|plus|then|oh|ok|okay)\\s+)?(?:somewhere|a place|anywhere)\\s+(?:good\\s+|nice\\s+|decent\\s+)?to\\s+(?:eat|have lunch|have dinner|get food|get something to eat|grab a bite)\\b"
+"^\\s*(?:(?:and|also|plus|then|oh|ok|okay)\\s+)?(?:somewhere|a place|anywhere)\\s+(?:good\\s+|nice\\s+|cheap\\s+)?to\\s+(?:stay|sleep|stop over|kip)\\b|^\\s*(?:(?:and|also|plus|then)\\s+)?(?:a|any)\\s+(?:good\\s+|decent\\s+|cheap\\s+)?(?:hotel|b&b|guesthouse|bed for the night)\\b"
+("I cannot name a place in {place} without guessing, so narrow it yourself: set a budget a head and how far you will walk, then pick the shortest menu - a short one usually means the kitchen is cooking it fresh.", "{place} is not a town I can name places in, so go by the street: the shortest menu, and the place with people in it at six rather than the one with photos of the food outside.")
+("I cannot name a hotel in {place} without guessing, so go by the area rather than the stars: near the station if it is one night, near where you will spend the evening if it is two, and reviews from this year rather than the rating.", "{place} is not a town I can name hotels in. Pick the area first - the station for one night, wherever you are eating for two - then check the recent reviews for noise.")
+("Where are you off to? With a town I can point you at an end of it. Without one: set a budget a head and how far you will walk, then pick the shortest menu - a short one usually means the kitchen is cooking it fresh.", "Tell me the town and I will narrow it down. Failing that: a short menu, and the place that is busy at six rather than the one with photos of the food outside.")
+("Set a budget per head and how far you will walk, then pick the shortest menu - a short one usually means the kitchen is cooking it fresh, and the place with people in it at six beats the one with photos of the food outside.")
+("Go by the area rather than the stars: near the station if it is one night, near where you will spend the evening if it is two, and read reviews from this year rather than the rating.")
+("Where will you be? With a town I can say which area to look in. Without one: near the station if it is one night, near where you will eat if it is two, and reviews from this year rather than the star rating.", "Tell me where and I will point at an end of it. Failing that: go by the area rather than the hotel - the station for one night, the evening's end of town for two.")
+"\\b(?:weekend away|weekend break|long weekend|mini ?break|short break|few days away|going away|get away|(?:away|off) for (?:a|two|three|four|five|\\d+) (?:week|weeks|fortnight|days?|months?)|for (?:a fortnight|two weeks))\\b"
+"\\b(?:bab(?:y|ies)|newborns?|toddlers?|infants?|napp(?:y|ies)|prams?|pushchair|changing bag|baby bag|nurser(?:y|ies)|breastfeed\\w*|formula|due date|expecting|pregnan\\w*)\\b"
+"^\\s*(?:in\\s+|next\\s+|this\\s+|maybe\\s+|probably\\s+|its\\s+|it's\\s+|er,?\\s+)*([a-z]+)\\s*[.!]?\\s*$"
+("parents", "grandparents", "children", "kids", "family", "relatives", "folks", "friends", "twins", "in laws", "in-laws", "inlaws")

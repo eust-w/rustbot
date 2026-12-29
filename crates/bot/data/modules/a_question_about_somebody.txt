@@ -1,0 +1,14 @@
+"turns"
+()
+""
+"user"
+" "
+"’"
+"'"
+"?"
+("Who do you mean?", "Who's that, then?", "Who are we talking about?")
+"\\b(?:he|she|him|her|his|hers|they|them|their|theirs)\\b"
+"\\b(?:i|i'm|im|me|my|mine|myself|we|us|our|ours|you|your|yours|yourself|yourselves|someone|somebody|anyone|anybody|everyone|everybody|people|nobody|no one)\\b"
+"\\b(?:my|our|the|this|that|these|those)\\s+[a-z][a-z'-]{1,}"
+"\\bhow (?:old|tall|big|heavy|far|long)\\b|\\b(?:what|whats|what's)\\b[^?]*\\b(?:name|age|job|birthday|number|address)\\b|\\bwhere (?:does|do|did|is|was)\\b[^?]*\\b(?:live|work|come from|from|stay|based)\\b|\\b(?:is|are|was|were)\\s+(?:he|she|they)\\b|\\bhow (?:is|are|was|were)\\s+(?:he|she|they)\\b"
+"^\\s*(?:how|what|whats|what's|where|when|which|why|is|are|was|were|does|do|did|has|have|can|could|would|will)\\b"

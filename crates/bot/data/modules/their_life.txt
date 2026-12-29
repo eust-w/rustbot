@@ -1,0 +1,87 @@
+""
+("0", "1")
+"’"
+"'"
+" .,!;:-\"'"
+"\\s+"
+" "
+"?"
+"where"
+"place"
+"what"
+" ,"
+"siblings:"
+"age"
+"age:"
+"num"
+"two_pets"
+"pet"
+":"
+"rel"
+"rest"
+"someone:"
+"work:"
+"hours:"
+"hours"
+"kids:"
+"her"
+"him"
+"them"
+("siblings", "age", "someone")
+("pet", "two_pets")
+"turns"
+"user"
+"siblings"
+"{What}"
+"{Age}"
+"{Next}"
+"{Where}"
+"someone"
+"The"
+"{Pets}"
+"{Pet}"
+"aeiou"
+"An "
+"A "
+"work"
+"{Place}"
+"{them}"
+"{Hours}"
+"{Num}"
+"s"
+("fish", "sheep", "deer")
+"y"
+"ies"
+"bot"
+("{Where} - what's it like there?", "How long have you been there?", "{Where}, then. Is it handy for what you need?")
+("{Pet} - what's their name?", "How long have they been with you?", "{Pet} - who spoils them most?")
+("{Pets} - do they get on?", "{Pets} - what are their names?", "{Pets} - who spoils them most?")
+{"two": "Two", "three": "Three", "four": "Four", "five": "Five", "six": "Six"}
+"\\b(?:pain|pains|painful|hurt|hurts|hurting|ill|sick|poorly|dying|died|dead|death|cancer|chemo|radiotherapy|tumour|tumor|dementia|alzheimers|alzheimer's|stroke|hospital|hospice|funeral|buried|passed away|lost|loss|bereave\\w*|griev\\w*|depress\\w*|anxious|anxiety|panic|suicid\\w*|self harm|crisis|emergency|broken|leaking|damp|mould|flood\\w*|evicted|eviction|arrears|debt|bailiff\\w*|divorce|separated|affair|abusive|violent|police|social services)\\b"
+"\\b(?:that|which|who|and|but|because|so|when|while|if|keeps?|kept|started|stopped|barking|bites|bit|chewed|escaped|ran|went|got|needs?|needed|wants?|made|makes|cost|costs|comes?|came|goes?|going|has|have|had|is|are|was|were|will|would|can|could)\\b"
+"(?:\\s+(?:tbh|tho|though|now|anyway|actually|really|literally|honestly|i\\s+suppose|i\\s+guess|still|also|too|by\\s+the\\s+way|btw|atm|at\\s+the\\s+moment|lol|ha|haha|lmao|so\\s+yeah|yeah|innit|mate|dude|as\\s+well))+$"
+"^(?P<who>i|we)\\s+(?:live|stay)\\s+(?P<where>(?:in|near|on|by|above|below|behind|next\\s+to|opposite|at)\\s+(?:a|an|the|my|our|their|his|her)?\\s*[a-z][a-z' -]{0,24})$"
+"^(?:in|near|on|by|above|below|behind|next\\s+to|opposite|at)\\s+(?:a|an|the|my|our)?\\s*(?:flat|house|home|place|bungalow|cottage|farm|boat|caravan|car park|park|river|canal|sea|coast|beach|woods|wood|common|high\\s+street|village|town|city|estate|council\\s+estate|block|tower\\s+block|camper|motorhome|shop|pub|office|station|hospital\\s+car\\s+park|school|church|allotment)$"
+"^(?P<who>i|we)(?:'ve\\s+got|\\s+(?:have|got|own))\\s+(?P<num>a|an|one|two|three|four|five|six|\\d+|\\d+\\s+)?\\s*(?P<pet>dogs?|cats?|puppies|puppy|kittens?|kitten|rabbits?|hamsters?|budgies?|parrots?|horses?|pony|guinea\\s+pigs?|tortoises?|snakes?|lizards?|geckos?|fish|gerbils?|ferrets?|chickens?|hens?|ducks?|goats?|bees)$"
+"^(?P<who>i|we)(?:'ve\\s+got|\\s+(?:have|got))\\s+(?P<what>(?:(?:a|an|one|two|three|four|five|six|seven|eight|\\d+|older|younger|little|big|twin|step|half)[\\s-]+)*(?:brother|sister|brothers|sisters)(?:\\s*(?:,|and)\\s*)?(?:(?:a|an|one|two|three|four|five|six|seven|eight|\\d+|older|younger|little|big|twin|step|half)[\\s-]+)*(?:brothers?|sisters?)?)$"
+("{What} - older or younger than you?", "{What} - do you see much of them?", "{What}, and do you get on?")
+"^(?:im|i'm|i\\s+am)\\s+(?P<age>\\d{1,2})(?:\\s*(?:years?\\s+old|yrs?\\s+old|y/?o|yo|now|today))?$"
+"\\b(?:weeks?|days?|months?|pregnan\\w*|kilos?|kg|stone|pounds?|lbs?|miles?|minutes?|hours?|degrees?|percent|%|cm|feet|foot|ft)\\b"
+("{Age} - how's this year treating you?", "{Age}, then. Anything you'd like to be different by {Next}?", "{Age} - a good age to be, or not?")
+"mother\\s+in\\s+law|father\\s+in\\s+law|son\\s+in\\s+law|daughter\\s+in\\s+law|sister\\s+in\\s+law|brother\\s+in\\s+law|step\\s?mum|stepmum|step\\s?dad|stepdad|step\\s?daughter|stepdaughter|step\\s?son|stepson|mum|mom|mother|mam|dad|father|gran|granny|grandma|nan|nana|grandad|grandpa|grandfather|sister|brother|son|daughter|aunt|auntie|uncle|cousin|niece|nephew|wife|husband|partner|boyfriend|girlfriend|grandson|granddaughter|grandchild"
+"^(?P<who>my|our)\\s+(?P<rel>"
+")\\s+(?P<rest>[a-z0-9 ']+)$"
+"^works?\\s+(?:in|at|for)\\s+(?:a|an|the)?\\s*(?P<place>[a-z][a-z' ]{1,24})$"
+"^works?\\s+(?P<hours>nights?|days?|night\\s+shifts?|shifts|weekends?|evenings?|weekdays|part\\s+time|full\\s+time|(?:two|three|four|five|six)\\s+days\\s+a\\s+week|long\\s+hours|away\\s+a\\s+lot)$"
+"^is\\s+(?P<age>\\d{1,2})(?:\\s*(?:years?\\s+old|yrs?\\s+old|y/?o|yo|now|today))?$"
+("son", "daughter", "kid", "kids", "child", "children", "boy", "girl", "eldest", "youngest", "grandson", "granddaughter", "grandchild", "grandchildren", "grandkids", "stepson", "stepdaughter", "step son", "step daughter", "son in law", "daughter in law", "niece", "nephew")
+"^has\\s+(?P<num>\\d+|one|two|three|four|five|six|seven|eight)\\s+(?P<kids>kids|children|child|boys?|girls?|sons?|daughters?|twins?)$"
+("mum", "mom", "mother", "mam", "gran", "granny", "grandma", "nan", "nana", "sister", "daughter", "aunt", "auntie", "niece", "wife", "girlfriend", "stepmum", "step mum", "stepdaughter", "step daughter", "mother in law", "daughter in law", "sister in law", "granddaughter")
+("dad", "father", "grandad", "grandpa", "grandfather", "brother", "son", "uncle", "nephew", "husband", "boyfriend", "stepdad", "step dad", "stepson", "step son", "father in law", "son in law", "brother in law", "grandson")
+("A {Place}, then. What's that like for {them}?", "{Place} - is that new for {them}?", "A {Place}, then. Do you hear much about it from {them}?")
+("{Hours} - does that leave much time for {them}?", "{Hours}, then. What's that like for {them}?", "{Hours} - does it suit {them}?")
+("{Age} - do you see {them} much?", "{Age}, then. Do you get to see {them} often?", "{Age} - how often do you get to see {them}?")
+("{Num} kids - how old are they?", "{Num} kids, then. Do they live near you?", "{Num} kids - what are they into?")
+{"1": "One", "2": "Two", "3": "Three", "4": "Four", "5": "Five", "6": "Six", "7": "Seven", "8": "Eight"}
+("two", "three", "four", "five", "six")
+"\\b(?:ill|unwell|poorly|sick|dying|died|death|passed away|funeral|bereave\\w*|griev\\w*|cancer|chemo\\w*|radiotherap\\w*|tumou?r|dementia|alzheim\\w*|stroke|sepsis|surgery|operation|transplant|hospice|palliative|terminal|hospital|icu|ambulance|diagnos\\w*|bully\\w*|bullied|depress\\w*|suicid\\w*|self harm|miscarr\\w*|stillborn|addict\\w*|relapse\\w*|overdose\\w*|sectioned|in pain|suffering)\\b"

@@ -1,0 +1,21 @@
+" "
+""
+"user"
+("plan", "goal", "aim", "diet")
+("plans", "goals")
+"turns"
+"how"
+()
+"{X}"
+"{x2}"
+"lost"
+"progress"
+("weight", "some weight")
+"\\b(?:i|ive|i have)\\s+lost\\s+(?P<how>half\\s+a\\s+stone|a\\s+stone|(?:\\d+|one|two|three|four|five|six|seven|eight|nine|ten)\\s*(?:kilos?|kg|kgs|pounds?|lbs?|stone)|(?:some|a\\s+lot\\s+of)\\s+weight|weight)\\b"
+"\\b(?:lose|losing|lost|slim|slimming|diet|dieting|weight|kg|kilos?|pounds?|lbs?|stone|calories|cutting\\s+down|get\\s+fitter|fitness)\\b"
+"(?<=\\d)(kgs?|kilos?|pounds?|lbs?|stone)\\b"
+("{X} off is a real loss, and slow is the way it stays off. It is on file.", "{X} down is the plan working, which is the only thing that matters here.", "That is {x2} of the plan doing its job. I'll keep the meals on the lean side when you ask.")
+("{X} off - good going, and at a rate that stays off. What is working so far?", "{X} down is real progress: slow enough to keep, which is the part most people miss.", "Nice one: {X} off, and no starving yourself for it. Say if you want meal ideas that hold up.")
+"^(?:so\\s+|and\\s+|ok(?:ay)?\\s+,?\\s+)?(?:how\\s+am\\s+i\\s+(?:doing|getting\\s+on|going)|how\\s+(?:is|s)\\s+it\\s+going|how\\s+am\\s+i\\s+getting\\s+on|how\\s+is\\s+the\\s+(?:diet|plan)\\s+going|how\\s+much\\s+have\\s+i\\s+lost|how\\s+much\\s+weight\\s+have\\s+i\\s+lost|(?:is|was)\\s+that\\s+(?:good|ok|okay|alright|any\\s+good)\\s+(?:going|so\\s+far)?|am\\s+i\\s+doing\\s+(?:well|ok|okay|alright|it))\\s*[.!?]*$"
+("{X} so far, by your own count - and slow is the rate that stays off, so that is going well. Say if you want the meals tightened up.", "{X} down and still going, which is the part most people lose. Nothing to change if it is still coming off slowly.", "You have {x2} off since you started. That is on the good side of the pace, so keep the plan as it is unless it stalls.")
+{1: "one", 2: "two", 3: "three", 4: "four", 5: "five", 6: "six", 7: "seven", 8: "eight", 9: "nine", 10: "ten"}

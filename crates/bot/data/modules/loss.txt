@@ -1,0 +1,13 @@
+"about_bot"
+"clean"
+"words"
+"turns"
+"feeling"
+"missing"
+"turn"
+"heavy_reply"
+"understood"
+" "
+"topics"
+"negative"
+("loss", "grief")

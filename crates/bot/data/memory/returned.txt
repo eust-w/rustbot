@@ -1,0 +1,21 @@
+" "
+""
+"turns"
+"module"
+"bot"
+",.;:"
+("if ", "when ", "once ")
+"\\b(?:it|that|this|they|the (?:same )?(?:problem|trouble|issue|fault|leak|smell|noise|pain|spot|mould|damp|drip|mark|stain|rash|ache|cough|itch|swelling|spots|noises|pains|leaks|smells|rashes|aches|coughs|itches)s?)\\s+(?:(?:'s|is|was|has|had|have|came|comes|come|keeps coming|kept coming|keep coming)\\s+)(?:\\w+\\s+){0,2}back\\b|\\b(?:its|it's|they're|theyre)\\s+back\\b|\\b(?:it|that|this)\\s+has\\s+(?:come|came)\\s+back\\b|\\bback again\\b"
+"\\b(?:it|its|it's|that|thats|that's|they|theyre|they're|this|the (?:same )?(?:problem|trouble|issue|fault|leak|smell|noise|pain|ache|rash|drip|mould|damp|blockage|spots?|pains?|noises?|leaks?|spots?))\\s+(?:has |have |had |is |was |keeps? |kept |just |only |still |all |already |again )*(?:dropped|drop|drops|dropping|started|starting|starts|happened|happens|happening|come back|came back|comes back|come|came|gone|gone off|returned|return|done it|does it|doing it|played up|plays up|playing up|acting up|acts up|acted up|flared up|flares up|flaring up|stopped working|broken|broke|failed|fails|failing|blocking|blocked|back|no better|not better|not clearing|not cleared|just as bad|as bad|worse|better)\\b"
+"\\b(?:again|still|no better|not better|worse than before|just as bad|as bad as before)\\b"
+"\\b(?:returned|return|came back|come back|coming back|keeps? coming|kept coming|keeps? (?:dropping|failing|blocking|breaking|playing up|acting up|flaring up)|flared up|flaring up|back again)\\b"
+"^(?:will|would|does|do|did|is|are|was|were|can|could|should|why|when|how|what|where|who|shall)\\b"
+"\\b(?:if|when|once)\\s+(?:it|that|this|they|things)\\s+(?:keeps?|still|comes? back|come back|returns?|happens? again|does it again|doesn'?t|does not|hasn'?t|has not|has been|have been|lasts?|persists?|keeps up|won'?t|will not|is no better|isn'?t better|isn'?t clearing|is not clearing|gets worse)"
+"(?<=[.!?])\\s+"
+("safety", "urgent", "grief", "loss")
+"^(?:and|but|so|then)?\\s*(?:what\\s+)?if\\s+(?:it|that|this|they|theyre|it's|things|the\\s+\\w+)\\s+(?:does\\s?n[o']?t|does not|did\\s?n[o']?t|did not|is\\s?n[o']?t|is not|has\\s?n[o']?t|has not|have\\s?n[o']?t|gets?|stays?|keeps?|lasts?|still|stops?|eases?|no better|not better|not clearing)\\b"
+"^(?:if|when|once)\\s[^,.;:]{0,80},\\s*(?=[A-Za-z])"
+("or", "and", "keeps", "keep", "kept", "comes", "come", "still", "lasts", "persists", "gets", "goes", "happens", "does", "hasn't", "has not", "isn't", "is not", "won't", "will not", "stops", "swells", "spreads", "bleeds", "hurts", "wakes")
+"\\b(?:again|still)\\b\\s*(?:(?:today|tonight|this morning|this afternoon|this evening|this week|already|now|too|though)\\b\\s*)*(?:[.!]*$|of\\b)"
+"\\b(?:remind|refresh my memory|what (?:was|is|were|did))\\b"
+"^(?:how|what|when|where|which|who|why|can|could|should|shall|will|would|may|might|do|does|did|is|are|am|was|were|have|has|any|is there|are there)\\b"

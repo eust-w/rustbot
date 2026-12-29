@@ -1,0 +1,116 @@
+""
+"'"
+"s"
+"es"
+"[a-z']+"
+" ,;:-"
+("", False)
+()
+"thing"
+" "
+" .,!?'\""
+"nothing"
+"ing"
+"ed"
+"turns"
+"bot"
+"?"
+"(?<=[.!?])\\s"
+":"
+("; ", ", ", " - ", " and ")
+("nothing", "nowt", "none", "neither", "of", "ok", "okay", "so", "well", "yeah", "yep", "yes", "and", "but", "oh", "right", "alright", "no", "nope", "nah", "still", "now")
+"user"
+"’"
+("", False, "")
+"^(?:and\\s+|but\\s+)?not\\s+(?P<thing>(?:a|an|any|the)\\s+[a-z][a-z' ]{0,24})$"
+"^(?:and\\s+|but\\s+)?not\\s+(?P<thing>[a-z][a-z' ]{0,20}s)$"
+"^(?:and\\s+|but\\s+)?not\\s+(?P<thing>[a-z][a-z' ]{0,20}\\s+related)$"
+"^(?:and\\s+|but\\s+)?not\\s+(?:too|much)\\s+(?P<thing>[a-z][a-z' ]{1,20})$"
+"^(?:and\\s+|but\\s+)?nothing\\s+(?P<thing>[a-z][a-z' ]{1,24})$"
+"^(?:and\\s+|but\\s+)?(?:i|we)\\s+(?:really\\s+|just\\s+|actually\\s+|personally\\s+)?(?:dont|don't|do\\s+not|didnt|did\\s+not|never)\\s+want\\s+(?P<thing>trouble|hassle|aggro|drama|upset|bother)$"
+"^(?:and\\s+|but\\s+)?(?:i|we)\\s+(?:really\\s+|just\\s+|actually\\s+|personally\\s+)?(?:dont|don't|do\\s+not|didnt|did\\s+not|never)\\s+want\\s+to\\s+(?P<thing>(?:fall\\s+out|falling\\s+out|argue|fight|quarrel|kick\\s+up\\s+a\\s+fuss|make\\s+a\\s+fuss|get\\s+into\\s+it))$"
+"^(?:and\\s+|but\\s+)?(?:i|we)\\s+(?:really\\s+|just\\s+|actually\\s+|personally\\s+)?(?:dont|don't|do\\s+not|didnt|did\\s+not|never)\\s+(?:like|want|have|own|use|need|rate|fancy)\\s+(?P<thing>(?:a|an|any|the|my|another)\\s+[a-z][a-z' ]{0,24})$"
+"^(?:and\\s+|but\\s+|no,?\\s+|nah,?\\s+)?(?:it|that|this)(?:'s|s)?\\s+(?:is\\s+not|isnt|isn't|not)\\s+(?P<thing>(?:a|an|any|the|my|another)\\s+[a-z][a-z' ]{0,24})$"
+"^(?:and\\s+|but\\s+|no,?\\s+|nah,?\\s+)?(?:it|that|this)(?:'s|s)?\\s+(?:is\\s+not|isnt|isn't|not)\\s+(?P<thing>[a-z][a-z' ]{1,20}s)$"
+("thing", "things", "anything", "something", "that", "this", "which", "what", "any", "more", "much", "needs", "need", "uses", "use", "takes", "take", "gets", "get", "has", "have", "requires", "require", "wants", "want", "please", "thanks", "really", "very")
+("bad", "good", "sad", "happy", "awful", "terrible", "horrible", "weird", "wrong", "fine", "ok", "okay", "sure", "nice", "lovely", "great", "better", "worse", "best", "worst", "big", "small", "little", "long", "short", "new", "old", "easy", "hard", "difficult", "expensive", "cheap", "different", "same", "busy", "tired", "stressed", "ill", "sick")
+("case", "point", "problem", "issue", "fact", "joke", "idea", "whole", "kind", "sort", "type", "way", "matter", "question", "answer", "reason", "truth", "deal", "end", "yet", "either", "though", "well", "thanks", "is", "are", "was", "were", "be", "been", "going", "happening", "happened", "here", "there", "now", "ever", "again", "else", "right", "left", "much", "more", "less", "least", "still", "even", "already", "quite", "rather", "able", "possible", "worth", "enough", "true", "false", "sure", "wrong", "fine")
+"\\s+(?:related|based|ish|esque)$"
+"\\s+(?:of|to|on|for|by|from|about)\\s+"
+"^(?:with|without|in|on|at|for|about|of|to)\\b"
+"^(?:and\\s+|but\\s+)?nothing\\s+(?:too|very|that|which|of)\\b"
+"^(?:a|an|any|the|my|another)\\s+"
+("There's no {thing} in that answer, so it still stands. {opening}", "That one never mentions {thing} at all, so nothing changes. {opening}", "Nothing there was about {thing}, so the answer holds. {opening}")
+("None of that was {thing} - the answer still stands. {opening}", "That one never mentions {thing} at all, so nothing changes. {opening}", "Nothing there was {thing}, so the answer holds. {opening}")
+("row", "fuss", "scene", "argument", "argy bargy", "argie bargie", "fight", "drama", "falling out", "fall out", "confrontation", "trouble", "hassle", "aggro", "upset", "bad feeling", "bad blood", "stink", "carry on", "atmosphere")
+{"fall out": "falling out", "falling out": "falling out", "argue": "argument", "quarrel": "argument", "get into it": "argument", "fight": "fight", "kick up a fuss": "fuss", "make a fuss": "fuss", "row": "row", "trouble": "trouble", "hassle": "hassle", "bother": "bother", "aggro": "aggro", "drama": "drama", "upset": "upset"}
+("Fair enough - no {thing} needed. {opening}", "Quite right, no {thing} wanted. {opening}", "Fair enough: one calm sentence, no {thing}. {opening}")
+("tablets", "pills", "painkillers", "painkiller", "medication", "medicine", "medicines", "drugs", "antibiotics", "supplements", "vitamins", "inhalers", "creams", "series", "episodes", "thriller", "thrillers", "horror", "comedies", "documentaries", "meat", "dairy", "gluten", "carbs", "carbohydrates", "sugar", "chemicals", "screens", "toys")
+"tablets"
+("paracetamol", "ibuprofen", "aspirin", "codeine", "antihistamine", "melatonin", "sertraline", "tablet", "pill", "painkiller", "dose")
+"pills"
+("paracetamol", "ibuprofen", "aspirin", "codeine", "antihistamine", "melatonin", "pill", "tablet", "painkiller")
+"painkillers"
+("paracetamol", "ibuprofen", "aspirin", "codeine", "painkiller")
+"painkiller"
+"medication"
+("paracetamol", "ibuprofen", "tablet", "pill", "dose", "prescription")
+"medicine"
+("paracetamol", "ibuprofen", "tablet", "pill", "dose")
+"medicines"
+"drugs"
+("paracetamol", "ibuprofen", "antibiotic", "painkiller", "tablet")
+"antibiotics"
+("antibiotic", "penicillin", "amoxicillin")
+"supplements"
+("supplement", "vitamin", "iron", "magnesium", "omega")
+"vitamins"
+("vitamin", "supplement", "iron", "magnesium", "omega")
+"creams"
+("cream", "ointment", "lotion", "gel")
+"series"
+("series", "episode", "episodes", "season", "seasons", "film", "films", "movie", "movies")
+"episodes"
+("episode", "series", "season", "film", "films", "movie", "movies")
+"thriller"
+("thriller", "murder", "mystery", "crime", "detective", "suspense", "serial", "killer")
+"thrillers"
+"horror"
+("horror", "scary", "ghost", "haunted", "frightening")
+"meat"
+("meat", "chicken", "beef", "pork", "lamb", "bacon", "sausage", "mince", "steak", "ham", "turkey")
+"dairy"
+("dairy", "milk", "cheese", "butter", "cream", "yoghurt", "yogurt")
+"gluten"
+("gluten", "bread", "pasta", "flour", "wheat", "couscous", "barley")
+"carbs"
+("rice", "pasta", "bread", "potato", "potatoes", "flour")
+"carbohydrates"
+"sugar"
+("sugar", "honey", "syrup", "sweetener", "jam")
+"chemicals"
+("vinegar", "bleach", "ammonia", "caustic", "solvent", "spray", "bicarbonate")
+"screens"
+("screen", "phone", "television", "tv", "laptop", "monitor", "tablet")
+"toys"
+("toy", "lego", "blocks", "play")
+"\\*[^*]{2,}\\*|\\\"[^\\\"]{2,}\\\"|\\u201c[^\\u201d]{2,}\\u201d"
+"\\b(?:999|911|112|111|ambulance|a&e|casualty|emergency|urgent care|999 line)\\b"
+"\\b(?:sorry|sad news|passed away|grief|grieving|bereave\\w*|condolence\\w*|miss (?:him|her|them))\\b"
+"(?:[\\s,!.?]*\\b(?:pls+|plz|please|pleas|plse|thx|thanx|thanks|thankyou|thank\\s+you|ta|ty|cheers|cheerio|mate|m8|fella|buddy|bud|pal|x|xx|xxx)\\b)+[\\s,!.?]*$"
+"[\\s,;:-]+(?:then\\s+|and\\s+)?(?:so\\s+)?(?:what|anything|something)\\s+else(?:\\s+[a-z']+){0,4}\\s*[.?!]*$"
+"^(?:and\\s+|but\\s+)?not\\s+(?P<thing>[a-z][a-z' ]{1,24})$"
+"^(?:no|nah|nope|no,|nah,|nope,)\\s+(?P<thing>(?:a|an|any|the)\\s+[a-z][a-z' ]{0,24})$"
+"^(?:no|nah|nope|no,|nah,|nope,)\\s+(?P<thing>[a-z][a-z' ]{1,24})$"
+"out off up down away back over through around about along\ntogether home here there it self selves"
+("sorry", "that sounds", "sounds like", "i'm listening", "i am listening", "got it", "thanks for telling", "no worries", "of course", "noted", "fair enough", "that's rough", "thats rough")
+"^\\W*(?:(?:ok|okay|so|well|yeah|yep|yes|and|but|oh|right|alright|no|nope|nah|still|now)\\W+)*(?:nothing|nowt|none\\s+of\\s+(?:it|that|them|these|those)|neither\\s+of\\s+(?:them|those|it))(?:\\s+\\w+){0,5}\\W*$"
+"at all so far yet again now still really just about on with me my it\nthis that them those these any more much either the a an of in for to day days week weeks moment\nwhile times time one bit lot lots out up down been has have had is was are were am do does did"
+("Then it is the next part that matters: {step}", "Then take it a step further: {step}", "Then the next step: {step}", "Next: {step}")
+"^(?:if|when|once|unless|before|after|until)\\b"
+"\\b(?:gp|doctor|nurse|pharmacist|chemist|dentist|vet|optician|midwife|health visitor|111|999|911|helpline|a&e|hospital|council|citizens advice|plumber|electrician|engineer|gas safe|mechanic|locksmith|roofer|builder|technician|specialist|repair shop)\\b"
+("The next thing to try: {step}", "Next: {step}", "Then the next check: {step}")
+"\\b(?:dog|dogs|puppy|puppies|pup|pups|cat|cats|kitten|kittens|rabbit|rabbits|bunny|bunnies|hamster|hamsters|gerbil|gerbils|guinea pig|guinea pigs|parrot|parrots|budgie|budgies|bird|birds|horse|horses|pony|ponies|fish|goldfish|tortoise|tortoises|snake|snakes|lizard|lizards|ferret|ferrets|pet|pets)\\b"
+"\\b(?:want|wants|wanted|would like|'d like|after|thinking (?:of|about)|considering|planning to get|should (?:i|we) get|can (?:i|we) get|shall we get|get (?:a|an)|getting (?:a|an)|looking at getting)\\b"
+"\\*[^*]{2,60}\\*"
+("horror", "scary", "frightening", "creepy", "comedy", "comedies", "funny", "romance", "romantic", "sad", "documentary", "gory")

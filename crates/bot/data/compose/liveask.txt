@@ -1,0 +1,7 @@
+""
+("", "")
+"understood"
+("I can't see the {kind} from here, sorry. {check} Then it's your call, and I can help you weigh it: what would each way cost you?", "I can't see the {kind} from here, sorry. {check} Nobody can call that but you — say what you'd lose either way and I'll lay both out with you.")
+{"weather": ("A weather app has the next few days in one tap, with the feels-like temperature.", "weather"), "hours": ("The venue's own page or its map listing has today's hours, holiday changes and all.", "opening times"), "prices": ("What it costs turns on which one it is, where you buy it and the day, and the seller's own site has today's figure.", "prices"), "news": ("A news site has the latest.", "news"), "travel": ("The operator's app or a journey planner has the next one and any disruption.", "times or delays")}
+"\\b(?:should i|shall i|is it worth|is it better|would it be better|do i need|do you think i should|what would you do|not sure|unsure|dont know|do not know|no idea|cant decide|torn between|in two minds|whether to|if i can)\\b"
+"['\\u2019`]"

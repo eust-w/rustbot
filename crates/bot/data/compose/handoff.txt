@@ -1,0 +1,18 @@
+" "
+""
+"thing"
+" ,.?!:-"
+"(?:(?:and|oh|ooh|ok|okay|so|right|ah|er|um|umm|hmm|sorry|also|just|plus|hey|ta|anyway|anyways|first|then|actually|also)\\b[\\s,]+)*"
+"(?:\\s+(?:actually|too|as well|then|now|first|ok|okay|sorry|thanks|tho|though|i think|i suppose|i reckon))?"
+"(?:one|two|three|a couple|a few|couple)(?: more| other| final| last) (?:things?|questions?|qs?|asks?|quer(?:y|ies)|bits?|points?|ones?)|another (?:things?|questions?|qs?|asks?|ones?|points?|quer(?:y|ies))|(?:one |the |a )?(?:last|final|next|other|second) (?:things?|questions?|qs?|asks?|ones?|bits?)|a? ?quick (?:ones?|questions?|qs?|asks?|things?|quer(?:y|ies))|(?:a |one |an )?(?:different|separate|unrelated|side) (?:questions?|ones?|asks?|things?|quer(?:y|ies))|one thing more|before i forget|while (?:im|i am) (?:here|at it)"
+"^"
+"(?:"
+")"
+"[\\s.?!,]*$"
+"[\\s,:-]*(?:about|on|to do with|regarding|around)\\s+(?P<thing>(?:(?:the|my|our|your|his|her|their|its|a|an|this|that)\\s+)?[\\w'-]+(?:\\s+[\\w'-]+){0,3})[\\s.?!,]*$"
+("it", "that", "this", "them", "they", "us", "you", "me", "him", "her", "there", "things", "thing", "stuff", "everything", "nothing", "something", "anything", "it all", "the lot")
+("whether", "if", "how", "what", "when", "why", "where", "who", "whom", "which", "that", "because", "so", "but", "and")
+("Go on — what about {thing}?", "Ask away about {thing}.", "{Thing} — right. What do you want to know?", "What about {thing}? I'm listening.")
+"\\b(?:question|questions|q|qs|ask|asks|query|queries)\\b"
+("Ask away.", "Sure — what is it you want to know?", "Go on, I'm listening.", "Yes, ask away — I'm here.")
+("Go on — what is it?", "Sure, go ahead.", "I'm listening — tell me.", "Yes, what else?", "Go ahead, I'm here.")

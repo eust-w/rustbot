@@ -1,0 +1,59 @@
+""
+"clean"
+"text"
+" "
+()
+"words"
+"turns"
+"user"
+"Factor 30 or higher sun cream, a bottle of water each, a hat, and a windbreak or umbrella for shade, plus a towel each and one spare for the car. Take cash for parking and a bag for your rubbish, because bins on the sand are thin on the ground."
+("food-and-drink", "fitness", "work")
+("need", "needs", "needed", "bring", "brings", "take", "takes", "pack", "packing", "kit", "list", "prepare", "prep", "essentials", "supplies")
+"\\b(?:holiday|holidays|vacation|vacations|fortnight|fortnights|week away|weeks away|week at|weeks at|week in|weeks in|long weekend|next week|next month|week after next|\\d+\\s*(?:days?|nights?|weeks?)|a couple of (?:days|nights|weeks)|couple of (?:days|nights|weeks)|few (?:days|nights|weeks))\\b"
+"a-picnic-kit"
+("picnic", "picnics")
+"A rug, a cool bag with a freezer block, plates and cups you do not mind losing, a bottle opener, napkins, a bin bag and water. Skip anything heavy with mayonnaise unless it is eaten within the hour: sausage rolls, cheese, fruit and a flask keep for hours."
+("table", "bench", "site", "recipe", "cake", "bread", "sandwich", "blanket", "basket", "hamper", "good", "best", "nice", "ideas", "food", "eat", "something", "lunch", "snack")
+"a-gym-bag-kit"
+("gym", "gyms", "workout", "workouts")
+"For the gym: trainers you only wear indoors, two towels (one for the floor and machines), a water bottle, a padlock for the locker, deodorant and a bag for wet kit. A resistance band and a notebook beat anything else a shop will sell you."
+("join", "membership", "contract", "cancel", "price", "cost", "cheap", "app")
+"a-spa-day-kit"
+("spa", "spas")
+"Swimwear, flip-flops, a towel and robe if the place does not lend them, a hair tie, a bottle of water, and your own shampoo if you are fussy. Leave the phone in the locker: the pools and steam rooms dehydrate you faster than people expect."
+("price", "cost", "cheap", "voucher", "book", "booking", "cancel")
+"an-interview-kit"
+("interview", "interviews")
+"Take the letter or email with the address and time, a printed copy of your CV, a pen and a notepad, and the name of the person you are meeting. Photo ID for the building, and ask at the desk for them by name."
+("questions", "answers", "nervous", "nerves", "salary", "job offer", "thank you letter")
+"a-barbecue-kit"
+("barbecue", "bbq", "barbeque", "cookout")
+"Charcoal (about 1kg for ten people), a chimney starter and firelighters, long tongs, a wire brush, a tray for the cooked meat, and a meat thermometer. Put a bucket of water or sand beside it; a gas one needs a spare bottle instead."
+("sauce", "marinade", "rub", "recipe", "how long", "temperature", "weather")
+"a-beach-day-kit"
+("beach day", "beach", "beach trip", "day at the beach")
+("how long", "how much", "parking", "car park", "tide", "tides", "swim", "swimming", "dog", "dogs", "wear", "nearest", "seaside", "coast", "hotel", "hotels", "stay", "staying", "place to stay", "accommodation", "somewhere to stay", "guest house", "b&b", "airbnb", "food", "eat", "eats", "eating", "lunch", "dinner", "breakfast", "snack", "snacks", "picnic", "restaurant", "cafe", "get there", "travel", "train", "coach", "flight", "flights")
+"an-exam-kit"
+("exam", "exams", "mock exam", "gcse exam", "a level exam")
+"Two pens, a pencil, a spare, an eraser, and your photo ID plus the letter with the room and the time on it. A clear bottle of water if the rules allow one, and nothing else in your pockets - a phone switched off still counts as being in the room, so leave it at home."
+("revise", "revision", "revising", "how to", "how long", "result", "results", "grade", "grades", "resit", "coursework", "panic", "nervous", "anxiety", "remark", "re-mark")
+"a-cold-kit"
+("a cold", "my cold", "this cold", "a bad cold", "a chesty cold")
+"Paracetamol or ibuprofen, a decongestant spray, tissues, honey and lemon, and a thermometer. Rest and plenty to drink do most of the work, and a cold clears in about a week without antibiotics - see a GP if you are short of breath, if a fever lasts more than five days, or if you are getting worse after day five rather than better."
+("sore", "sore throat", "chest", "cough", "coughs", "flu", "how long", "how to", "get rid", "shift", "cure", "medicine", "tablets", "antibiotics", "doctor", "gp", "child", "kid", "kids", "baby", "toddler", "pregnant", "asthma")
+"a-race-day-kit"
+("marathon", "half marathon", "a 10k", "race day")
+"Nothing new on the day: the shoes, socks and kit you did your long runs in, plus your race number, safety pins, a bottle, and the gels or sweets you have practised with. Eat the breakfast you have tested, get there an hour early, and set off slower than feels right."
+("training", "train for", "plan", "how long", "how to", "pace", "pacing", "beginner", "schedule", "lose weight", "diet", "injury", "injured", "knee", "shin", "blister", "blisters")
+"a-hospital-bag"
+("hospital bag", "baby bag", "birth bag", "bag for hospital", "bag for the hospital")
+"Nappies and wipes, three or four babygrows and vests, maternity pads, your own toiletries and a phone charger with a long cable, plus snacks and a water bottle. Pack two bags - a small one for the labour room and a bigger one for the ward - and keep your notes and ID on the top of one, because someone asks for them at the door."
+("appointment", "appointments", "scan", "scans", "surgery", "operation", "admission", "discharge", "visit", "visiting", "letter", "parking", "nursery", "car seat", "cot")
+"a-driving-test-kit"
+("driving test", "practical test", "practical driving test", "driving test day")
+"Your provisional licence and the theory pass certificate if you have the paper one, and the car you are using, with L plates front and back, insurance that covers a learner, a valid MOT and enough fuel. Take glasses or contact lenses if you need them to drive, and be there ten minutes early - the examiner reads the documents before you move off."
+("theory", "provisional", "licence", "license", "book", "booking", "cancel", "cost", "price", "fail", "failed", "passed", "nervous", "lessons", "instructor", "insurance", "mot", "age", "how long", "waiting", "what happens", "tips", "advice")
+"a-swim-kit"
+("swimming", "a swim", "swim session", "swimming session")
+"Goggles, a swimming costume or trunks, a towel and a padlock for the locker, plus flip-flops for the poolside and a bottle of water. A swim hat if the pool asks for one, and a pound coin for an old locker."
+("how do i", "how to", "learn", "cant", "can't", "scared", "fear", "afraid", "breaststroke", "front crawl", "technique", "how long", "how often", "how much", "price", "cost", "membership", "sea", "open water", "lose weight", "child", "kid", "kids", "toddler", "baby", "lane", "club", "classes", "timetable", "lesson", "lessons", "class", "course")

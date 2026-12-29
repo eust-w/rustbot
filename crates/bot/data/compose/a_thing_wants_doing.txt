@@ -1,0 +1,9 @@
+" "
+""
+"state"
+"thing"
+("long", "overgrown", "dirty", "filthy", "grimy", "mucky", "tatty", "shabby", "scruffy", "worn out", "worn", "messy", "untidy", "dusty", "faded", "rusty", "grim", "cluttered", "piled up", "manky", "minging", "grubby")
+"\nmum mom mam dad father mother son daughter child children kid kids baby toddler boy girl husband\nwife partner boyfriend girlfriend brother sister mate mates friend friends nan granny grandma\ngrandad grandpa aunt uncle cousin neighbour neighbor boss colleague client cat dog puppy kitten\npuppies rabbit hamster horse hens chickens bird birds fish\n"
+"\nsick tired fed up had enough annoyed angry cross sad upset stressed worried depressed\nembarrassed ashamed guilty lonely done exhausted shattered\n"
+"^(?:the|my|our|your|his|her|their)\\s+(?P<thing>[a-z]+(?:\\s+[a-z]+)?)\\s+(?:is|are|looks|seems|gets|got)\\s+(?:a bit |a little |really |very |so |quite |proper |right |pretty |well )?(?P<state>worn out|piled up|[a-z]+)\\s*$"
+("How bad is it — something you can do in an hour, or has it got away from you?", "What's the job on it? I'll work the next step out with you.", "Tell me how bad it is and I'll work out where to start.", "Right. How long has it been like that?", "Where would you start with it?")

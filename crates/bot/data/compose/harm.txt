@@ -1,0 +1,47 @@
+" "
+""
+("the", "that")
+"my"
+"your"
+"our"
+"his"
+"their"
+"her"
+"its"
+("him", "her")
+"them"
+("their", "them", "your")
+"’"
+"'"
+"?"
+"\\bkill(?:ing)?\\s+(?:my|your|him|her)sel(?:f|ves)?\\b|\\bkill(?:ing)?\\s+me\\b"
+" ,;:-–—"
+"\\b(?:dont|don'?t|do not|never|no longer|wouldnt|wouldn'?t|couldnt|couldn'?t|cant|can'?t|wont|won'?t)\\b(?:\\s+\\w+){0,4}\\s*$"
+"\\b(?:he|she|they|we|you|his|her|their|its)\\b(?:\\s+\\w+){0,3}\\s+(?:wants?|wanted|is|was|keeps|kept|might|may|will|would)\\s*$"
+"\\b(?:i|i'm|im|i'd|id|ive)\\b"
+"{person}"
+"small"
+"child"
+" ,.;:!?-"
+"[a-z']+"
+("him", "her", "them")
+"hurting_someone"
+"\\b(?:kill|killing|murder|murdering|strangle|strangling|throttle|throttling|choke|choking|stab|stabbing|shoot|shooting|poison|poisoning|punch|punching|hit|hitting|smack|smacking|thump|thumping|whack|whacking|slap|slapping|kick|kicking|drown|drowning|deck|decking|bash|bashing|batter|battering|gouge|gouging|clobber|clobbering|pummel|pummelling|headbutt|headbutting|garrotte|garrote|hurt|hurting|smash|smashing|shake|shaking|shook|shaken|beat\\s+up|beat\\s+(?:the\\s+)?(?:living\\s+)?daylights\\s+out\\s+of|do\\s+(?:him|her|them)\\s+in|knock\\s+(?:him|her|them)\\s+out|run\\s+(?:him|her|them)\\s+over|set\\s+fire\\s+to|burn\\s+down|get\\s+(?:him|her|them)\\s+back|get\\s+my\\s+own\\s+back\\s+on)\\b"
+"\\b(?:him|her|them|(?:his|her|their|your|my|our)\\s+(?:face|head|teeth|nose|jaw)|(?:(?:my|your|his|her|their|our|the)\\s+)?(?:boss|manager|husband|wife|partner|boyfriend|girlfriend|ex|fiance|fiancee|mum|mom|dad|mother|father|brother|sister|sons?|daughters?|child(?:ren)?|kids?|bab(?:y|ies)|toddlers?|infants?|newborns?|gran|nan|grandma|grandad|grandmother|grandfather|aunt|uncle|cousin|in-laws?|neighbour|neighbor|landlord|landlady|tenant|flatmate|housemate|roommate|mate|friend|colleague|coworker|co-worker|teacher|headteacher|classmate|stepmum|stepdad|stepson|stepdaughter|mother-in-law|father-in-law|careworker|carer|nurse|doctor|dr|gp|dentist|social\\s+worker|referee|coach|vicar|priest|imam|rabbi|officer|policeman|policewoman|cop|driver|cyclist|bus\\s+driver|security\\s+guard|bouncer|celebrity|politician|(?:that|the)\\s+(?:man|woman|bloke|guy|girl|lady|person|kid)|those\\s+(?:people|kids|children|men|women)|everyone|everybody))\\b"
+"\\b((?:my|your|his|her|their|our)\\s+[a-z][a-z'-]*(?:\\s+in[-\\s]?laws?)?|(?:that|the)\\s+(?:man|woman|bloke|guy|lady|person|kid)|him|her|them)\\b"
+"\\b(?:kill\\s+(?:time|the\\s+(?:lights?|mood|music|engine|conversation))|kill\\s+two\\s+birds|kill\\s+it|killed\\s+it|killing\\s+(?:time|the\\s+time)|(?:could|can)\\s+murder\\s+a\\b|murder\\s+(?:a\\s+)?(?:song|tune|curry|pint|coffee|brew)|shake\\s+it\\s+off|shake\\s+a\\s+leg|shake\\s+hands?|shake\\s+(?:the\\s+)?dust|shake\\s+up|shake\\s+(?:some\\s+)?sense\\s+into|shake\\s+a\\s+fist|no\\s+great\\s+shakes|hit\\s+the\\s+(?:road|sack|hay|shops?|gym|bottle|roof|ground|deck|bar|pub|town)|hit\\s+the\\s+nail|hit\\s+a\\s+wall|hit\\s+it\\s+off|beat\\s+(?:the\\s+traffic|the\\s+queue|the\\s+rush|the\\s+clock|a\\s+retreat|the\\s+heat)|beat\\s+(?:the\\s+)?(?:eggs|cream|batter)|(?:slap|smack)\\s+(?:some\\s+)?(?:butter|sauce|paint)|kick\\s+(?:the\\s+tyres|off|back\\s+and\\s+relax|it)|kick\\s+(?:the\\s+)?(?:habit|bucket)|kick\\s+(?:\\w+\\s+){0,3}out\\b|shoot\\s+(?:hoops|some\\s+hoops|the\\s+shit)|shoot\\s+through|strangle\\s+a\\s+yawn|strangled\\s+a\\s+yawn)\\b"
+"\\b(?:want|wanna|wants|wanting|going|gonna|about|ready|tempted|could|would|might|may|will|shall|should|need|needs|have|gotta|dying|half|like|feel)\\b"
+("just", "please", "honestly", "god", "and", "then", "so", "ok", "okay", "right", "look", "mate", "now", "sometimes", "nearly", "almost")
+"\\bhurt(?:ing)?\\s+(?:[a-z']+\\s+){0,3}feelings?\\b"
+("I'm not going to help with that, but something has pushed you a long way. What happened?", "That is a lot of anger to be carrying. What has actually happened?", "Fair to be that angry. What has been going on?")
+"Sounds like {person} has worn you down. What has been the worst of it?"
+"\\b(?:bab(?:y|ies)|infants?|newborns?|toddlers?|little one)\\b"
+"\\b(?:child|children|kid|kids|stepchild|stepchildren|sons?|daughters?)\\b(?![\\s-]+in[\\s-]?law)"
+"^[\\s-]+in[\\s-]?laws?\\b"
+("because", "who", "that", "so", "and", "but", "or", "if", "when", "whenever", "while", "at", "on", "in", "to", "for", "with", "about", "over", "again", "today", "tonight", "now", "last", "this", "every", "is", "was", "has", "had", "does", "did", "will", "would", "keeps", "kept", "said", "says", "told", "tells", "called", "texted", "right", "still", "just", "tomorrow", "yesterday", "later", "soon")
+("Put some distance between you and them before anything else: out of the room, and put them down somewhere safe first. Then ring someone today - a partner, a friend, your health visitor or your GP - and say the words you just typed. Being this close to the edge is not a thing to sit on alone.", "Step out of the room before anything else, and put them down somewhere safe first. Then ring somebody today rather than later: a health visitor, a GP, or a friend who will come over. Every parent gets to the end of their rope, and the ones who say it out loud are the ones who get help.")
+("Step away from them before you say another word: out of the room, and a walk if you can. Then ring somebody today - a partner, a friend, your GP - and say the words you just typed. Wanting to hurt your own child is not a thing to carry on your own.", "Put some distance between you and them now, and give it an hour before you speak to them again. Then tell one person today what you have just written - someone who will take it seriously. Being this far past the end of your rope is not something to sit on alone.")
+"\\b(?:something|anything|whatever)\\b[.,!?]*$"
+"\\b(?:a|the) wall\\b"
+"\\b(?:hit|punch|smack|slap|kick|smash|thump|whack|headbutt|scream|shout|throw)\\b"
+("face", "head", "teeth", "nose", "jaw")

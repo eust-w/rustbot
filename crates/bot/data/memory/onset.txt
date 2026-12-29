@@ -1,0 +1,41 @@
+""
+"\\s+"
+" "
+" .,!;:-"
+"?"
+"time"
+"turns"
+"user"
+"bot"
+"(?:\\b(?:it|this|that|they|these|those|everything|the\\s+\\w+)\\s+)?\\b(?:all\\s+)?(?:started|started\\s+off|began|begun|kicked\\s+off|came\\s+on|set\\s+off)\\b\\s*(?:off\\s+)?(?:(?:when|after|around|about|in|since|because|following|with|from|last|this)\\b|(?=\\d+|a\\b|an\\b|one\\b|two\\b|three\\b|four\\b|five\\b|six\\b|seven\\b|eight\\b|nine\\b|ten\\b|eleven\\b|twelve\\b|a\\s+couple\\b|a\\s+few\\b|several\\b))"
+("\\b(?:back|knee|knees|shoulder|hip|leg|arm|neck|wrist|ankle|foot|feet|hand|hands|head|stomach|chest|tooth|teeth|elbow|thigh|calf|joint|muscle)\\b(?:'s)?\\b|\\b(?:hurts?|hurting|ache|aches|aching|pain|painful|sore|swollen|injured|sprain\\w*)\\b")
+("\\b(?:sleep|sleeps|sleeping|slept|insomnia|wake|wakes|waking|awake|asleep|nightmare|nightmares|nap|naps|napping|tired|exhausted|knackered|drained|weary)\\b|\\b(?:anxious|anxiety|worried|worry|worrying|panic|panicking|stressed|stress|tense|down|low|depressed|depression|miserable|tearful|weepy|crying|hopeless|flat|numb|overwhelmed|burnt\\s+out|burned\\s+out)\\b|\\b(?:cant\\s+sleep|can'?t\\s+sleep|not\\s+sleeping|feel\\s+(?:\\w+\\s+)?(?:low|down|awful))\\b")
+("\\b(?:moved|moving|move)\\b.{0,24}\\b(?:house|home|flat|place|out|in|abroad|country|city|town)\\b|\\b(?:moved\\s+in|house\\s+move|new\\s+(?:house|flat|place|home))\\b")
+("\\b(?:lost|loss|losing|lose)\\b.{0,16}\\b(?:job|work|position|role)\\b|\\b(?:made\\s+redundant|redundancy|redundant|got\\s+the\\s+sack|sacked|laid\\s+off|fired|out\\s+of\\s+work|unemployed)\\b")
+("\\b(?:had|having|born|arrived|came\\s+home\\s+with)\\b.{0,20}\\b(?:baby|babies|twins|child|newborn|son|daughter)\\b|\\b(?:new\\s+baby|newborn|pregnan\\w+)\\b")
+("\\b(?:died|dying|passed\\s+away|death|funeral|bereave\\w*)\\b|\\blost\\s+(?:my\\s+)?(?:mum|mom|mother|dad|father|husband|wife|partner|son|daughter|brother|sister|friend|gran|nan|grandad|grandma|child)\\b")
+("\\b(?:split\\s+up|splitting\\s+up|broke\\s+up|broken\\s+up|break\\s+up|breaking\\s+up|divorce\\w*|separated|separation|left\\s+me|walked\\s+out|kicked\\s+me\\s+out)\\b")
+("\\b(?:debts?|arrears|overdraft|rent|mortgage|bills?|money|cost\\s+of\\s+living|can'?t\\s+pay|cant\\s+pay|council\\s+tax|evict\\w*|repossess\\w*)\\b")
+("\\b(?:accident|fell|fall|surgery|operation|operated|hospital|diagnos\\w*|chemo|treat\\w*|illness|ill\\b|unwell|pregnan\\w*|menopause|hormones?|birth|new\\s+shift|night\\s+shift|shift\\s+work|kids?|children|caring|carer|made\\s+homeless|eviction)\\b")
+"move"
+"job"
+"baby"
+"died"
+"split"
+"money"
+"other"
+("\\b(?:christmas|new\\s+year|easter|summer|winter|spring|autumn|last\\s+(?:year|summer|winter)|the\\s+summer|the\\s+winter)\\b")
+"\\b(?:about|around|nearly|almost|over|just\\s+over|a\\s+good|at\\s+least)?\\s*(\\d+|a|an|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|a\\s+few|a\\s+couple|several|many)\\s+(?:of\\s+)?(day|days|week|weeks|month|months|year|years)\\b"
+"^(day|days|week|weeks|month|months|year|years)\\b"
+{"a": 1, "an": 1, "one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10, "eleven": 11, "twelve": 12, "a few": 3, "a couple": 2, "several": 4, "many": 30}
+("Moving is one of the biggest upheavals there is - new room, new noises, a head full of boxes - so this is the usual bill for it. Hold on to your normal routine as far as you can and give it a few weeks.", "A house move unsettles people for a while: everything that used to be familiar is not. That is worth knowing, because it means this is a reaction to a change rather than something wrong with you.", "Nobody sleeps properly in the first weeks of a move - the room, the noises and the unpacking all keep the night shallow. It settles as the place becomes yours.")
+("Losing a job is exactly the kind of worry that keeps people awake and on edge, and that is the situation rather than anything wrong with you. Give the routine a few weeks; if it is still bad after a month, take it to a GP.", "A job going is a shock to the routine as much as the money, and it takes weeks for the days to settle again. Keep the wake-up time where it was - it is the part that holds the rest.", "That is a blow, and it lands on sleep and mood first. Being kind about the basics - food, daylight, someone to talk to - does more in the first weeks than trying to fix it all.")
+("A baby rewrites your nights, and that is the baby rather than a fault in you. Sleep when you can rather than when it is bedtime, and take any offer of help with the nights while it is offered.", "The first months with a baby are broken nights by design, so this is the shape of it rather than something to fix. If it is still this bad once they sleep through, then it is worth looking at yours.")
+("Losing someone close changes sleep and mood for months, and that is grief doing its work rather than a fault in you. Be gentle with the basics, and tell your GP if it is not shifting - they can help without turning it into a diagnosis.", "That kind of loss sits in the body as well as the head, so broken sleep and a low week are the usual shape of it. Company and daylight help more than anything clever, and a GP is there if it stays bad.")
+("A break-up turns everything over, and sleep and mood are the first things to go with it. It eases as the new shape of the days settles - which it does, though not in a straight line.", "That is the sort of upheaval that keeps people awake and swinging between angry and low. Keep the routine steady where you can; the rest catches up.")
+("Money worry is the kind that keeps people awake at 3am, and it is the worry rather than the sum that does it. Getting the numbers written down in one place usually makes the night quieter, and the free debt advice services are there for exactly this.", "That is a real weight, and it sits on sleep before it sits on anything else. One thing at a time - the smallest bill or the first call - is worth more than a plan you cannot start.")
+("That is the sort of thing that would do it - a change like that unsettles sleep and mood for a few weeks before it settles.", "That would unsettle anyone for a while, and it is the change rather than you. Give it a few weeks and keep the routine as steady as you can.")
+("That is the usual way to do it - a day of lifting, twisting and carrying is harder on a joint than it looks. Keep moving gently rather than resting it, and it usually eases over a couple of weeks.", "Strains like that come from exactly this kind of day, and the muscle settles faster if you keep gently active than if you sit still. Warmth and a painkiller are fine while it does.")
+("This long is long enough that waiting for it to pass is not a plan: if it has not eased by now, that is worth taking to a GP, and saying when it started is the useful bit.", "Since it has been going on this long, it is worth asking someone rather than sitting with it - a GP can check the ordinary causes, and being able to say how long it has been going on helps.")
+("job", "baby", "died")
+{"day": 1, "days": 1, "week": 7, "weeks": 7, "month": 30, "months": 30, "year": 365, "years": 365}

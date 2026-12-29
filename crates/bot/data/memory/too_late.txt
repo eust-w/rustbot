@@ -1,0 +1,11 @@
+"?"
+" ,;:-."
+"."
+""
+".!?"
+"^\\s*(?:and\\s+|so\\s+|but\\s+|ok\\s+|okay\\s+|well\\s+|right\\s+|hmm+\\s+|ah\\s+|oh\\s+)*(?:(?:is|isnt|isn'?t|would|will|was|does)\\s+(?:it|that|this|there)\\s+(?:be\\s+)?(?:too\\s+(?:late|old|young)|still\\s+(?:worth\\s+(?:it|doing|a\\s+go)|possible|an?\\s+option|on|fine|alright|ok|okay|any\\s+good)|worth\\s+(?:it|doing|a\\s+go))|(?:am|are|was|were)\\s+(?:i|we|you)\\s+too\\s+(?:old|late|young|far\\s+gone)|(?:am|are|is|was|were)\\s+(?:i|we|you|it|that|this)\\s+too\\s+(?:old|late|young)\\s+to\\s+(?:get|be|become|do|learn|start)\\s+(?:any\\s+)?(?:good|better|decent|anywhere)(?:\\s+(?:at|with)\\s+(?:it|that|this|[a-z'-]+))?\\b|(?:im|i'?m)\\s+too\\s+(?:old|late|young)\\s+to\\s+(?:get|be|become|do|learn|start)\\s+(?:any\\s+)?(?:good|better|decent|anywhere)(?:\\s+(?:at|with)\\s+(?:it|that|this|[a-z'-]+))?\\b|(?:can|could)\\s+(?:i|we|you|she|he|they)\\s+still\\s+(?:do|learn|start|join|try|manage|cope|go|take\\s+it\\s+up|get\\s+into)\\b(?:\\s+(?:it|that|this))?|(?:is|isnt|isn'?t)\\s+there\\s+(?:still\\s+)?(?:time|a\\s+chance|any\\s+point|a\\s+point)|too\\s+late(?:\\s+(?:for\\s+me|now|isnt\\s+it|right))?|(?:what|whats|what'?s)\\s+the\\s+point(?:\\s+(?:now|of\\s+it|in\\s+(?:it|trying)))?|any\\s+point(?:\\s+(?:now|in\\s+(?:it|trying))))(?:\\s+to\\s+(?:learn|start|begin|try|catch\\s+up|get\\s+any\\s+good|get\\s+going|improve|take\\s+it\\s+up|change|retrain|study|practise|practice|go\\s+back))?\\s*[?.!]*\\s*$"
+"\\b(?:complete\\s+beginners?|beginners?|any\\s+age|no\\s+age|never\\s+too\\s+late|at\\s+your\\s+own\\s+pace|whatever\\s+your\\s+age|whatever\\s+age|all\\s+ages|people\\s+start|just\\s+as\\s+at\\s+\\w+|the\\s+same\\s+at\\s+\\w+\\s+as\\s+at\\s+\\w+|adults?\\s+(?:who|pick|learn|learns|starting|start|started|take|took|can|could|are|do|in\\s+their|of\\s+any|taught|like)\\b)"
+("Not too late — {said}", "Never too late: {said}", "It is not too late — {said}")
+"\\btoo\\s+(?:old|late|young)\\s+to\\s+(?:get|be|become|do|learn|start)\\s+(?:any\\s+)?(?:good|better|decent|anywhere)\\b"
+("Not too late — what decides it is a regular slot in the week, not the year you start in", "Never too late: a short practice most days does more than a long one now and then", "It is not too late — adults who start later tend to know what they want from it")
+"\\b(?:not\\s+too\\s+late|never\\s+too\\s+late|no\\s+age\\s+limit|any\\s+age)\\b"

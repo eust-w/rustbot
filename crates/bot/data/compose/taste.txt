@@ -1,0 +1,91 @@
+("my", "our", "the", "a", "an", "your", "his", "her", "their", "it", "that", "this")
+("my", "our")
+""
+" "
+".,!;:"
+"like"
+"like_manner"
+"like_own"
+"dislike"
+"dislike_manner"
+"ie"
+"ying"
+"e"
+("ee", "ye", "oe")
+"ing"
+"verb"
+"rest"
+"s"
+"like_doing"
+"dislike_doing"
+"^to\\s+[a-z]"
+"like_pet"
+"dislike_pet"
+"^(?:hi|hey|hello|yo|so|well|oh|god|honestly|anyway)[,!\\s]+"
+" .!,"
+("one", "ones", "sort", "kind", "type")
+" .!,;:"
+"?"
+"dread"
+"wait"
+"thing"
+"the_bot_liked"
+"the_bot_disliked"
+"subj"
+("im", "i'm")
+("like", "liking")
+"prefer"
+"\\bto\\b"
+",."
+"^(my|our)\\b"
+"your"
+"{thing}"
+"{manner}"
+"\\b(?:my|his|her|their|our|your)\\s+(?:mum|mom|mam|dad|father|mother|wife|husband|partner|boyfriend|girlfriend|son|daughter|kid|kids|child|children|sister|brother|nan|nana|gran|granny|grandma|grandad|grandpa|aunt|uncle|cousin|friend|friends|mate|mates|boss|landlord|neighbours?|neighbors?|colleague|colleagues|coworker|in-laws?|family|stepson|stepdaughter|ex)\\b"
+"\\b(?:her|him|them|his|hers|theirs)\\b"
+"\\b(?:a|an|the|this|that|some)\\s+(?:girl|boy|man|woman|bloke|guy|lad|lady|fella|person|someone|somebody|child)\\b"
+"\\bmy\\s+(?:job|work|shift|shifts|career|line\\s+of\\s+work)\\b"
+"\\b(?:myself|my\\s+life|my\\s+body|my\\s+own\\s+body|being\\s+me|my\\s+(?:arms?|legs?|thighs?|tummy|belly|waist|hips?|shape|weight|looks|face|nose|teeth|smile|skin|hair|neck|chin|chest|shoulders?|hands?|feet|knees?|reflection)\\b)"
+"\\b(?:feeling\\s+like\\s+this|feeling\\s+this\\s+way|being\\s+ill|being\\s+sick|the\\s+way\\s+i\\s+feel|how\\s+i\\s+feel)\\b"
+"\\b(?:what|which|how|why|when|where|who|instead|should|could|would|recommend|suggest|else|any\\s+ideas?)\\b"
+"^(?:when|that|it\\s+when|the\\s+way|how)\\b"
+"\\b(?:because|but|although|though|and\\s+i|and\\s+then|so\\s+i)\\b"
+"(?P<subj>i|im|i'm)\\s+(?:(?:really|just|absolutely|totally|honestly|actually|properly|still|also|kind\\s+of|sort\\s+of)\\s+)?"
+"(?:i|im|i'm)\\s+(?:really\\s+|just\\s+|absolutely\\s+|honestly\\s+|actually\\s+|totally\\s+|seriously\\s+|properly\\s+|kind\\s+of\\s+|sort\\s+of\\s+)?"
+"^"
+"(?P<verb>hate|hating|love|loving|like|liking|adore|adoring|dislike|prefer|can'?t\\s+stand|cannot\\s+stand|can\\s+not\\s+stand|couldn'?t\\s+stand|(?:am\\s+)?not\\s+a\\s+(?:big\\s+)?fan\\s+of|don'?t\\s+(?:really\\s+)?like|do\\s+not\\s+(?:really\\s+)?like|never\\s+liked)\\s+(?P<thing>.+)$"
+"^(?P<verb>not\\s+(?:2|too|that|very|terribly|overly|really|a\\s+bit|a\\s+lot|much\\s+of\\s+a|a\\s+big)?\\s*(?:keen|fussed|bothered)\\s+(?:on|about|with)|never\\s+(?:been\\s+)?(?:that|too|very|really|overly)\\s+keen\\s+(?:on|about|with)|not\\s+(?:really\\s+|usually\\s+)?(?:much\\s+of\\s+)?(?:a\\s+)?(?:(?:big|huge|massive|great|the\\s+biggest)\\s+)?fan\\s+of|never\\s+(?:been\\s+)?(?:really\\s+|actually\\s+)?(?:a\\s+)?(?:big\\s+|huge\\s+)?fan\\s+of|never\\s+(?:really\\s+|actually\\s+)?liked|can'?t\\s+stand|cannot\\s+stand|can\\s+not\\s+stand|couldn'?t\\s+stand|can'?t\\s+stick|do\\s+not\\s+(?:really\\s+)?like|don'?t\\s+(?:really\\s+)?like)\\s+(?P<thing>.+)$"
+"(?:am\\s+)?(?:dreading|dread)\\s+(?P<thing>.+)$"
+"(?:can'?t\\s+wait\\s+for|cannot\\s+wait\\s+for|counting\\s+down\\s+to)\\s+(?P<thing>.+)$"
+"\\b(?:but|and|though|although)\\s+(?:i|im|i'm)\\s+(?:really\\s+|just\\s+|also\\s+)?(?:hate|love|like|prefer|adore|can'?t\\s+stand|don'?t\\s+like|dont\\s+like|do\\s+not\\s+like)\\b"
+("hate", "hating", "dislike", "can't stand", "cant stand", "cannot stand", "can not stand", "couldn't stand", "couldnt stand", "not a fan of", "am not a fan of", "not a big fan of", "am not a big fan of", "don't like", "dont like", "do not like", "don't really like", "dont really like", "do not really like", "never liked")
+("love", "loving", "like", "liking", "adore", "adoring", "prefer")
+("{thing} - I'm with you on that. What is the worst bit of it?", "{thing} would get to anyone. What is it that gets you about it?", "{thing}, yeah. That one gets a lot of people. What is it about it?", "You are not on your own there. What is it about {thing} that does your head in?", "Fair enough. What is it about {thing}?")
+("{thing} - good taste. What is it you like about that?", "Ah, {thing}. What got you into that?", "{thing}, nice one. What is the draw for you?", "Good choice. What is it about {thing} that you love?", "{thing} - that is a good thing to like. What do you like most about it?")
+("{thing} - I can see why. What do you like most about it?", "{thing}, that is a good thing to have. What is the best of it?", "{thing} - fair enough. What is it about it that you like?")
+("{thing} - I can see why. What do they get up to?", "{thing}, that is a good thing to have. How long have you had them?", "{thing} - fair enough. What is it about them that you love?", "{thing}, lovely. What is the best thing about them?")
+("{thing} - good one. How often do you get to do it?", "{thing}, nice. What got you into it?", "{thing} - I can see why. What is the best part?")
+("{thing} - I'm with you on that. What is the worst bit?", "{thing}, fair enough. What do you do instead?", "{thing} - honestly, same. How do you get out of it?")
+("{thing} - fair enough. What is it about them?", "{thing}, yeah. What do they do that gets you?")
+("{thing} - I do not blame you. What is the part you are least looking forward to?", "Fair enough - nobody looks forward to {thing}. What is the worst of it going to be?", "{thing}, yeah. What would make it easier?")
+("{manner}, then. What is it about {thing} that you like?", "{thing}, {manner} - that is the only way. What is the best of it?", "Good - {manner} it is. What do you like most about it?", "{thing}, {manner} - that is the right answer. What got you that way?")
+("{manner} - no wonder. What is it about {thing} that gets you?", "{thing}, {manner} - I am with you. What is the worst bit of it?", "Fair enough - nobody wants {thing} {manner}. What do you have instead?")
+("That is kind - thank you. What is it about it you like?", "Ha - thanks. What do you like most about it?", "Thank you - nice of you to say. What is it that works for you?")
+("Fair enough - point taken. What would land better?", "Sorry about that. How would you put it instead?")
+("{thing} cannot come soon enough. What have you got planned?", "Not long now. What are you looking forward to most about {thing}?", "{thing} - good. Anything nice lined up?")
+"^(?:your|you|ur|yours|yourself)\\b"
+("strong", "weak", "runny", "firm", "hard", "soft", "milky", "creamy", "sweet", "hot", "cold", "warm", "tepid", "flat", "fizzy", "sparkling", "thick", "thin", "crispy", "crunchy", "smooth", "black", "plain", "spicy", "mild", "salty", "sour", "bitter", "dry", "ripe", "rare", "tender", "tough", "loud", "quiet", "bright", "pale", "bold", "baggy", "tight", "loose", "short", "long", "heavy", "light", "soggy", "mushy", "lumpy", "gritty", "chewy", "rubbery", "juicy", "burnt", "raw", "fluffy", "dense", "chunky", "frothy", "sharp", "stodgy", "greasy")
+"\\b(?:well done|well-done|medium rare|over easy)\\b"
+("of", "in", "with", "and", "on", "for", "at", "to", "from", "that", "when", "but", "as", "by", "into", "over", "under")
+"^(?:my|our)\\b"
+("dog", "cat", "puppy", "kitten", "rabbit", "bunny", "hamster", "gerbil", "guinea", "pig", "horse", "pony", "donkey", "bird", "parrot", "budgie", "fish", "tortoise", "turtle", "snake", "lizard", "gecko", "chicken", "duck", "goat", "ferret", "rat", "mouse", "hedgehog", "chinchilla", "canary", "cockatiel")
+"^to\\s+(?P<verb>[a-z']+)(?:\\s+(?P<rest>[a-z' ]+))?$"
+("i", "im", "i'm", "me", "you", "he", "she", "it", "we", "they", "that", "this", "these", "those", "my", "your", "his", "her", "their", "our", "there", "if", "when", "about", "of")
+("think", "know", "believe", "remember", "forget", "be", "have", "seem", "suppose", "guess", "imagine", "feel", "want", "need", "say", "tell", "ask", "hear", "see", "understand", "mean", "hope", "wish", "expect", "assume", "pretend", "decide", "hesitate")
+("swim", "run", "sit", "shop", "stop", "get", "put", "cut", "hit", "dig", "plan", "chat", "jog", "nap", "hop", "win", "drop", "trim", "rub", "knit", "shut", "swing", "begin", "forget", "travel", "snorkel")
+{"be": "being", "die": "dying", "lie": "lying", "tie": "tying", "see": "seeing", "agree": "agreeing", "ski": "skiing", "free": "freeing"}
+("it", "that", "this", "them", "these", "those", "things", "everything", "anything", "stuff")
+"^(?:the\\s+|this\\s+|that\\s+|your\\s+|my\\s+|our\\s+|his\\s+|her\\s+|their\\s+)?(?:sound|idea|thought|look|smell|taste|prospect|notion|plan|suggestion|thinking|point|much|more|lots|plenty)\\b"
+"[\\s,]*\\b(?:btw|tbh|lol|tho|though|anyway|anyways|honestly|i\\s+guess|as\\s+well|so\\s+much|very\\s+much|a\\s+lot|to\\s+bits|heaps|loads|right\\s+now|at\\s+the\\s+moment)\\b[\\s.!?]*$"
+("this", "that", "these", "those")
+("monday", "mondays", "tuesday", "tuesdays", "wednesday", "wednesdays", "thursday", "thursdays", "friday", "fridays", "saturday", "saturdays", "sunday", "sundays", "january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december", "christmas", "xmas", "easter", "halloween", "new year", "new years", "valentines", "valentine's", "boxing day")

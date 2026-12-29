@@ -1,0 +1,84 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  # Pinned, so that a new compiler's lints do not fail an old commit.
+  RUST: 1.100.1
+  CARGO_TERM_COLOR: always
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+      - run: rustup toolchain install "$RUST" --profile minimal && rustup default "$RUST"
+      # First what needs no English rules, which take minutes to compile.
+      - name: Chinese edition
+        run: cargo test --release --locked -p rustbot --no-default-features --features zh
+      - name: Japanese edition
+        run: cargo test --release --locked -p rustbot --no-default-features --features ja
+      - name: Korean, Spanish, French, German, Russian and Arabic editions
+        run: |
+          for language in ko es fr de ru ar; do
+            echo "== $language"
+            cargo test --release --locked -p rustbot --no-default-features --features "$language"
+          done
+      - name: Runtime and the handwritten engines
+        run: cargo test --release --locked -p pyrt -p rules -p bot_cn -p bot_ja -p bot_intl
+      - name: English edition
+        run: cargo test --release --locked -p rustbot --no-default-features --features en
+      - name: Multilingual edition
+        run: cargo test --release --locked -p rustbot
+
+  lint:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+      - run: rustup toolchain install "$RUST" --profile minimal --component clippy,rustfmt && rustup default "$RUST"
+      # The rules in crates/bot are generated and not formatted.
+      - run: cargo fmt -p pyrt -p rules -p bot_cn -p bot_ja -p bot_intl -p rustbot -- --check
+      - run: cargo clippy --release --locked -p pyrt -p rules -p bot_cn -p bot_ja -p bot_intl --all-targets -- -D warnings
+      - run: cargo clippy --release --locked -p rustbot --all-targets --no-default-features --features zh -- -D warnings
+      - run: cargo clippy --release --locked -p rustbot --all-targets --no-default-features --features ja -- -D warnings
+      - run: cargo clippy --release --locked -p rustbot --all-targets --no-default-features --features ko,es,fr,de,ru,ar -- -D warnings
+      - run: cargo clippy --release --locked -p rustbot --all-targets -- -D warnings
+
+  # The Chinese engine against the original. The English one takes hours for the whole corpus, and its
+  # replies about the time differ when the clock moves between the two, so that check is run by hand.
+  parity-zh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with:
+          repository: eust-w/pybot-cn
+          ref: f78c1afe005bd1b2c06b8345e8034e2fc89b111c
+          path: target/pybot-cn
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: rustup toolchain install "$RUST" --profile minimal && rustup default "$RUST"
+      - run: cargo build --release --locked -p bot_cn --examples
+      - run: PYTHONHASHSEED=0 python tools/parity_cn.py target/pybot-cn --talks 3000 --seed 9

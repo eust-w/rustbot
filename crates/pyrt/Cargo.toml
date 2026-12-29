@@ -1,0 +1,20 @@
+[package]
+name = "pyrt"
+description = "The Python semantics rustbot relies on: values, `re`, `random`, sets, dates and formatting"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+num-bigint = "0.4"
+num-traits = "0.2"
+unicode-normalization = "0.1"
+
+[lints.clippy]
+# The set code follows CPython's probing loops by index; the rest are matters of taste here.
+needless_range_loop = "allow"
+type_complexity = "allow"
+len_without_is_empty = "allow"
+unnecessary_to_owned = "allow"
+chunks_exact_to_as_chunks = "allow"

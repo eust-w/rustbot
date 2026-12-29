@@ -1,0 +1,22 @@
+""
+"[a-z']+"
+("text", "clean", "line")
+"turns"
+"user"
+"bot"
+" "
+()
+"Something different then: "
+("entertainment", "creative")
+"film"
+"book"
+{"film": ("film", "films", "movie", "movies", "watch", "watching", "netflix", "telly", "tv", "series", "cinema"), "book": ("book", "books", "read", "reading", "novel", "novels", "author", "audiobook")}
+"\\*([^*\\n]{2,60})\\*"
+"^for (?:a|an|the)[^:\\n]{0,40}:\\s*"
+{"funny": ("light", "uplifting", "twist"), "light": ("uplifting", "funny", "short"), "uplifting": ("light", "funny", "romance"), "sad": ("romance", "think", "uplifting"), "think": ("twist", "true", "gripping"), "gripping": ("twist", "think", "true"), "twist": ("gripping", "think", "true"), "true": ("think", "gripping", "uplifting"), "short": ("light", "funny", "romance"), "romance": ("uplifting", "sad", "light"), "scary": ("think", "gripping", "twist")}
+("light", "uplifting", "funny", "think", "gripping", "twist", "true", "short", "romance", "scary", "sad")
+"series sitcom episodes episode netflix iplayer prime tv telly channel\nstreaming broadcast"
+"another-pick"
+(("any other film", "any other films", "any other movie", "any other movies", "any other book", "any other books", "any other series", "another film", "another movie", "another book", "something else to watch", "anything else to watch", "something to watch after", "one more film", "one more book"), ("film", "films", "movie", "movies", "book", "books", "series", "watch", "read"))
+("instead of", "rather than", "how do i", "how can i", "cancel", "stop", "delete", "hide", "cheaper", "free", "where can i")
+("other", "another", "else", "more", "after", "next")

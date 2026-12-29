@@ -1,0 +1,35 @@
+"\\b(?:%s)\\b"
+"|"
+""
+"telly"
+"screen"
+"sound"
+"light"
+"understood"
+"clean"
+"text"
+("health", "sleep")
+("telly", "phone", "screen", "laptop", "tablet", "ipad", "computer", "monitor")
+("radio", "podcast", "music", "white noise", "fan", "audiobook")
+("light", "lights", "lamp", "lamps", "streetlight", "street light", "daylight", "bright")
+("tv", "television", "telly")
+("sleep", "sleeping", "asleep", "fall asleep", "get to sleep", "go to sleep", "bed", "bedtime", "awake", "wake")
+("without", "with", "unless", "only", "need", "needs", "need it", "have to have", "got to have", "because", "keeps me", "helps me", "is on", "was on", "left on", "loud", "too bright", "too loud")
+("noise", "noisy")
+("outside", "street", "road", "main road", "outside my window", "outside the window")
+("next door", "next room", "other room", "another room", "upstairs", "downstairs")
+("washing machine", "dishwasher", "tumble dryer", "hoover", "vacuum", "music", "stereo", "party", "drilling", "diy")
+("cant", "can't", "cannot", "can not", "struggle", "struggling", "hard to", "unable", "need", "needs", "needed", "only", "have to", "got to", "keeps me awake", "waking me", "wake me", "better")
+"It isn't dangerous, but the light and the story keep your brain alert, so you fall asleep later and wake more in the night. If you need something playing, a podcast or radio set to a sleep timer is easier on sleep than a screen, and charging the phone across the room helps too."
+"It isn't dangerous, but the light and the story keep your brain alert, so you fall asleep later and wake more in the night. If you need something playing, a podcast or radio set to a sleep timer is easier on sleep than a screen."
+"A steady sound is easier on sleep than a screen, because there's nothing to watch. Keep the radio or podcast low and on a sleep timer; if it is a fan or white noise, point it away from your face. If the noise is a neighbour's, earplugs and a heavy curtain take the edge off."
+"If the noise is coming from outside your room, earplugs and a heavy curtain take the edge off, and a fan or white noise can mask it. If it is a neighbour and it happens often, your council's noise team can act on it; a short log of the times is what they ask for."
+"Light tells your brain it is still daytime, so keep the room as dark as you can: a blackout curtain or an eye mask, and turn the lamp off rather than dimming it. If a streetlight gets in, a curtain that reaches the floor helps."
+"Sound goes through a wall more than people expect: earplugs and a heavy curtain or a bookcase against the shared wall take the edge off, and a fan or white noise masks the rest. If it is the room next door, ask them once at a calm time to turn it down after a set hour; if it keeps happening, keep a short log of the times and your council's noise team can act on it."
+("neighbour", "neighbor", "neighbours", "neighbors", "next door", "next room", "other room", "another room", "outside", "upstairs", "downstairs", "people", "someone", "somebody")
+"a-sleep-that-needs-a-screen"
+"a-sleep-that-needs-the-telly"
+"a-sleep-that-needs-a-sound"
+"a-sleep-that-needs-a-light"
+"a-sleep-broken-by-a-thing-next-door"
+"a-sleep-broken-by-a-noise"

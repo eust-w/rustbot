@@ -1,0 +1,131 @@
+[knowledge 200]
+T cómo cocer un huevo
+? \bhuevos?\b & \b(?:cocer|cocid\w+|cuec\w+|cuezo|hierv\w+|hervir|duro|pasad\w+ por agua|cuanto tiempo)\b
+= Con el agua ya hirviendo: 6 minutos para la yema líquida, 8 para cremosa y 10 u 11 para huevo duro. Luego pásalos por agua fría y se pelan mejor.
+T cómo hacer arroz blanco
+? \barroz\b & \b(?:hacer|cocer|cocinar|hago|cocino|agua|blanco)\b
+= Una taza de arroz por dos de agua con sal. Cuando hierva, baja el fuego, tapa y déjalo unos 15 minutos sin remover. Apaga y deja reposar 5 minutos.
+T cómo hacer tortilla de patatas
+? \btortilla\b & \b(?:hacer|hago|receta|patatas?|papas?|espanola)\b
+= Fríe a fuego medio 600 g de patatas en láminas con una cebolla hasta que estén blandas, escúrrelas y mézclalas con 6 huevos batidos y sal. Deja reposar 5 minutos y cuaja la mezcla por los dos lados.
++ care | Al darle la vuelta usa un plato más grande que la sartén y hazlo sin dudar.
+T cómo hacer gazpacho
+? \bgazpacho\b
+= Tritura 1 kg de tomates maduros, medio pepino, medio pimiento verde y un diente de ajo con 50 ml de aceite de oliva, un chorro de vinagre y sal. Cuélalo y déjalo 2 horas en la nevera.
+T por qué lloro al cortar cebolla
+? \bcebollas?\b & \b(?:lloro|llorar|lagrimas|ojos|cortar)\b
+= Al cortarla se libera un gas que irrita los ojos. Enfríala 15 minutos en la nevera, usa un cuchillo bien afilado y corta cerca de la campana extractora.
+T cómo hacer café
+? \bcafe\b & \b(?:hacer|hago|preparar|cafetera|moka)\b
+= En cafetera italiana: agua hasta la válvula, café molido medio sin apretar y fuego bajo. Retírala en cuanto empiece a gorgotear para que no amargue.
+T no mezclar lejía
+? \b(?:lejia|cloro)\b & \b(?:mezclar|mezclo|amoniaco|vinagre|con)\b ! trag|beb
+= Nunca mezcles lejía con amoniaco, vinagre ni otros limpiadores: se forman gases tóxicos. Si ya ha pasado, sal, ventila y, si te cuesta respirar, llama a emergencias.
+T cómo quitar manchas de vino
+? \bmanchas?\b & \bvino\b
+= Seca sin frotar, echa agua con gas o fría y cubre con sal unos minutos. Después, agua fría con un poco de detergente, y a la lavadora según la etiqueta.
+T cómo quitar manchas de sangre
+? \bmanchas?\b & \bsangre\b
+= Siempre con agua fría, porque el calor la fija. Frota con jabón o, en ropa blanca, con agua oxigenada al 3 %, aclara y lava.
+T cómo quitar la grasa de la cocina
+? \bgrasa\b & \b(?:quitar|limpiar|cocina|campana|horno)\b
+= Agua caliente con lavavajillas o bicarbonato, déjalo actuar 10 minutos y pasa una esponja. Los filtros de la campana quedan bien en remojo con agua muy caliente y jabón.
+T cómo quitar la cal
+? \bcal\b & \b(?:quitar|limpiar|grifo|ducha|hervidor)\b
+= Vinagre blanco caliente con agua a partes iguales: déjalo 30 minutos y aclara. No lo uses sobre mármol y nunca lo mezcles con lejía.
+T cómo eliminar cucarachas
+? \bcucarachas?\b
+= Pon cebos en gel detrás de la nevera y bajo el fregadero, tapa grietas, y no dejes comida ni agua por la noche. Si aparecen de día o son muchas, llama a un profesional.
+T tengo un resfriado
+? \b(?:resfriad[oa]|resfriado|catarro|constipad[oa]|gripe)\b
+= Descansa, bebe líquidos y ventila la habitación. Los antibióticos no sirven contra el resfriado. Ve al médico si te cuesta respirar, si la fiebre dura más de 3 días o si empeoras después de mejorar.
+T tengo fiebre
+? \bfiebre\b ! resfriad|gripe
+= Bebe mucho, abrígate poco y descansa. Consulta al médico si pasa de 39 °C, si dura más de 3 días, o enseguida si hay rigidez de cuello, confusión, manchas en la piel o dificultad para respirar. Un bebé de menos de 3 meses con 38 °C necesita atención urgente.
+T me duele la cabeza
+? \b(?:dolor de cabeza|duele la cabeza|migrana|jaqueca)\b
+= Bebe agua, descansa a oscuras y deja la pantalla un rato. Ve a urgencias si es el peor dolor de tu vida, ha empezado de golpe, o viene con fiebre y cuello rígido, debilidad o problemas para hablar.
+T me duele la barriga
+? \b(?:duele|dolor)\b & \b(?:barriga|estomago|tripa|abdomen)\b
+= Descansa, bebe a sorbos y come suave. Ve a urgencias si el dolor es muy fuerte, se fija abajo a la derecha, el abdomen está duro, hay sangre, o estás embarazada.
+T tengo diarrea
+? \bdiarrea\b
+= Lo principal es no deshidratarse: suero de farmacia a sorbos frecuentes. Come arroz, plátano o tostadas. Ve al médico si hay sangre, fiebre alta, dura más de 2 o 3 días, o si es un niño pequeño o una persona mayor.
+T no puedo dormir
+? \b(?:no puedo dormir|insomnio|no duermo|dormir mejor)\b
+= Levántate siempre a la misma hora, evita el café desde la tarde y las pantallas en la última hora. Si no te duermes en unos 20 minutos, levántate y haz algo tranquilo. Si dura más de un mes, consúltalo.
+T tengo resaca
+? \bresaca\b
+= Agua o suero, comida suave y descanso; solo el tiempo la cura. Evita el paracetamol con alcohol en el cuerpo. Si alguien no despierta o respira muy despacio, llama a emergencias.
+T cuántas horas hay que dormir
+? \b(?:horas)\b & \bdormir\b
+= Un adulto necesita entre 7 y 9 horas; un adolescente, de 8 a 10, y un niño de primaria, de 9 a 12.
+T montaña más alta del mundo
+? \bmontana\b & \bmas alta\b
+= El Everest, en la frontera entre Nepal y China, con 8849 metros.
+T río más largo del mundo
+? \brio\b & \bmas largo\b
+= Suele decirse que el Nilo, con unos 6650 km; algunas mediciones ponen por delante al Amazonas, que es sin duda el más caudaloso.
+T país más grande del mundo
+? \bpais\b & \bmas (?:grande|extenso)\b
+= Rusia, con unos 17 millones de kilómetros cuadrados.
+T país más pequeño del mundo
+? \bpais\b & \bmas pequeno\b
+= La Ciudad del Vaticano, con menos de medio kilómetro cuadrado.
+T océano más grande
+? \boceano\b & \bmas grande\b
+= El Pacífico, que cubre cerca de un tercio de la Tierra.
+T quién escribió Don Quijote
+? \bquijote\b
+= Miguel de Cervantes. La primera parte salió en 1605 y la segunda en 1615.
+T quién escribió Cien años de soledad
+? \bcien anos de soledad\b
+= Gabriel García Márquez, en 1967. Recibió el Nobel de Literatura en 1982.
+T quién pintó el Guernica
+? \bguernica\b
+= Pablo Picasso, en 1937, tras el bombardeo de Gernika. Está en el Museo Reina Sofía de Madrid.
+T cuándo llegó Colón a América
+? \bcolon\b & \b(?:america|cuando|llego|descubri\w+)\b
+= El 12 de octubre de 1492.
+T guerra civil española
+? \bguerra civil\b & \b(?:espanola|espana|cuando)\b
+= Fue de 1936 a 1939 y terminó con la victoria de Franco, cuya dictadura duró hasta su muerte en 1975.
+T por qué el cielo es azul
+? \bcielo\b & \bazul\b
+= El aire dispersa mucho más la luz azul que la roja, así que nos llega luz azul desde todas partes. Al atardecer la luz recorre más aire, pierde el azul y se ve rojiza.
+T velocidad de la luz
+? \bvelocidad\b & \bluz\b
+= 299 792 458 metros por segundo en el vacío, casi 300 000 km/s.
+T distancia a la Luna
+? \b(?:distancia|lejos|kilometros)\b & \bluna\b
+= Unos 384 400 km de media.
+T planetas del sistema solar
+? \bplanetas\b
+= Ocho, desde el Sol: Mercurio, Venus, Tierra, Marte, Júpiter, Saturno, Urano y Neptuno.
+T qué es la fotosíntesis
+? \bfotosintesis\b
+= Es el proceso con el que las plantas, con la luz del sol, convierten agua y dióxido de carbono en azúcar y liberan oxígeno.
+T teorema de Pitágoras
+? \bpitagoras\b
+= En un triángulo rectángulo, el cuadrado de la hipotenusa es la suma de los cuadrados de los catetos: a² + b² = c². Por ejemplo, 3, 4 y 5.
+T área del círculo
+? \b(?:area|superficie)\b & \bcirculo\b
+= π × radio². Con un radio de 3 cm son unos 28,27 cm².
+T diferencia entre ser y estar
+? \bser\b & \bestar\b
+= «Ser» define lo que algo es (es alta, es médico); «estar» dice cómo o dónde está (está cansada, está en casa). Por eso «es aburrido» y «está aburrido» no significan lo mismo.
+T por qué, porque, porqué
+? \b(?:por que|porque)\b & \b(?:diferencia|se escribe|junto|separado|acento|tilde)\b
+= «Por qué» pregunta, «porque» responde, «el porqué» es el motivo y «por que» equivale a «por el que».
+T se me ha mojado el móvil
+? \b(?:movil|celular|telefono)\b & \b(?:mojad\w+|mojo|agua|cayo)\b
+= Apágalo, no lo cargues, quita la funda y la SIM, sécalo por fuera y déjalo 1 o 2 días en un sitio seco y aireado. El arroz no ayuda gran cosa.
+T el wifi no funciona
+? \b(?:wi ?fi|internet)\b & \b(?:no (?:funciona|va|conecta)|lento)\b
+= Apaga el router 30 segundos y vuelve a encenderlo, prueba con otro aparato y acércate. Si falla en todos, llama a tu operador.
+T contraseña segura
+? \bcontrasenas?\b & \b(?:segura|buena|crear|fuerte)\b
+= Larga y única: cuatro o cinco palabras al azar funcionan bien. No la repitas entre sitios, usa un gestor de contraseñas y activa la verificación en dos pasos.
+T qué es Rust
+? \brust\b & \b(?:que es|lenguaje|para que)\b
+= Un lenguaje de programación rápido que evita errores de memoria al compilar, sin recolector de basura. Yo estoy escrito en Rust.

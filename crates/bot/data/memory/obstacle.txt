@@ -1,0 +1,76 @@
+" "
+""
+"[a-z']+"
+"?"
+"thing"
+" .!,;:"
+"\\b(?:because|since|as|though|although|but|unless|if|when)\\b"
+"move"
+"^(?:be\\s+|have\\s+to\\s+|keep\\s+)"
+"[\\s,]+(?:though|tho|too|either|really|honestly|at\\s+all|as\\s+well|any\\s+more|now)$"
+()
+"[^a-z0-9]+"
+":"
+","
+",;:.-—–'\""
+"."
+"(?<=[,;:])\\s+"
+" ,;:-"
+"topic_own"
+"(?<=[.!?])\\s+"
+"turns"
+"user"
+"^\\W*(?:(?:and|but|so|oh|also|well|yeah|yep|ok|okay|right|alright)\\W+)*i\\s+(?:(?:just|really|properly|actually|kind of|sort of)\\s+)*(?:hate|hates|dislike|dislikes)\\s+(?P<thing>.+)$"
+"^\\W*(?:(?:and|but|so|oh|also|well|yeah|yep|ok|okay|right|alright)\\W+)*i\\s+(?:(?:just|really|properly|actually)\\s+)*(?:cant|cannot|can\\s*not|can'?t)\\s+stand\\s+(?P<thing>.+)$"
+"^\\W*(?:(?:and|but|so|oh|also|well|yeah|yep|ok|okay|right|alright)\\W+)*i\\s*(?:'m|m|am)?\\s*(?:not|n't)\\s+(?:a\\s+)?(?:fan|keen)\\s+(?:of|on)\\s+(?P<thing>.+)$"
+"^\\W*(?:(?:and|but|so|oh|also|well|yeah|yep|ok|okay|right|alright)\\W+)*i\\s+(?:(?:just|really|properly|actually)\\s+)*(?:dont|do\\s*not|don'?t)\\s+(?:like|love|fancy)\\s+(?P<thing>.+)$"
+"it its it's that this these those them him her you me everything\n    anything something stuff things thing more any all\n    myself yourself himself herself itself ourselves themselves"
+("Fair enough - this part doesn't need {thing}: {step}", "That's fine, this works without {thing}: {step}", "You can leave {thing} out of this one: {step}", "This one works without {thing}: {step}", "Then skip {thing} - the rest of it stands: {step}")
+("No {bare}, then - what could you do instead?", "So {thing} won't work - what else is there?", "Okay, so not {thing}: what could you do instead?")
+"^\\W*(?:(?:and|but|so|oh|also|well|yeah|yep|ok|okay|right|alright|honestly)\\W+)*i\\W+(?:(?:just|really|actually|honestly|properly|definitely|absolutely|kind\\s+of|sort\\s+of)\\W+)*(?:dont|do\\s*not|don'?t|wouldnt|would\\s*not|won'?t|wont)\\s+(?:want\\s+(?:to\\s+)?|wanna\\s+)?(?P<move>[a-z].*)$"
+"^\\W*(?:(?:and|but|so|oh|also|well|yeah|yep|ok|okay|right|alright|honestly)\\W+)*i(?:['\\u2019]?d|\\s+would)\\s+(?:really\\s+|much\\s+)?rather\\s+(?:not\\s+)?(?P<move>[a-z].*)$"
+"^\\W*(?:(?:and|but|so|oh|also|well|yeah|yep|ok|okay|right|alright|honestly)\\W+)*i\\s+(?:refuse\\s+to|wouldnt\\s+be\\s+able\\s+to|wont\\s+be\\s+able\\s+to)\\s+(?P<move>[a-z].*)$"
+("spot on", "flea treatment", "flea product", "flea collar", "flea tablet", "flea drop", "wormer", "dewormer", "shampoo", "permethrin", "fipronil", "imidacloprid", "frontline", "advocate", "drops")
+("pill", "tablet", "medicine", "medication", "dose", "drug", "supplement", "paracetamol", "ibuprofen", "aspirin", "painkiller", "antibiotic", "antihistamine", "steroid", "inhaler", "melatonin")
+"kill"
+("kill", "trap", "snap", "poison", "bait", "pest", "exterminat")
+"trap"
+("trap", "snap", "bait", "kill")
+"poison"
+("poison", "bait", "pesticide", "chemical", "spray", "fogger", "insecticide")
+"bait"
+("bait", "poison", "trap")
+"chemical"
+("chemical", "pesticide", "spray", "insecticide", "fogger", "poison")
+"spray"
+("spray", "pesticide", "chemical", "fogger", "insecticide")
+"fogger"
+("fogger", "spray", "pesticide", "chemical", "insecticide")
+"pellet"
+("pellet", "bait", "poison", "slug")
+"pill"
+"tablet"
+"medicine"
+"medication"
+"drug"
+"take"
+"swallow"
+("You don't have to {move} to start. {step}", "Start with the part that does not need you to {move}. {step}", "That comes later, if at all - this first: {step}")
+"\\bthis first\\b"
+"^(?:first|firstly|find|start|begin|sort)\\b"
+("You don't have to {move}. {step}", "None of this needs you to {move}. {step}", "Nobody is asking you to {move}. {step}")
+("You don't have to start with the {thing}. {step}", "Start with the part that needs no {thing}. {step}")
+("None of this needs {thing}. {step}", "Nobody is asking for {thing}. {step}", "You can leave {thing} out of this: {step}")
+"^(?:the|a|an|any|my|your|our|their|his|her|some|those|these)\\s+"
+"i dont don't do not want wanna to really just actually honestly\n    properly definitely absolutely kind of sort would much rather though tho too either at all as\n    well anymore now any and but so oh also yeah yep ok okay right alright"
+"the a an my our your their his her its some any and but so of to for at on\n    in with about really very quite just too"
+"do|use|afford|eat|have|get\\s+to|go\\s+to|join|manage|handle|attend|access|buy|pay\\s+for|reach|keep\\s+up"
+"^\\W*(?:(?:and|but|so|oh|also|well|yeah|yep|ok|okay|right|alright)\\W+)*(?:the\\s+problem\\s+is\\s+|its\\s+just\\s+that\\s+)?i\\s+(?:(?:just|really|actually|properly|kind\\s+of|sort\\s+of)\\s+)*(?:cant|cannot|can\\s*not|can'?t)\\s+(?:"
+")\\s+(?P<thing>.+)$"
+"^\\W*(?:(?:and|but|so|oh|also|well|yeah|yep|ok|okay|right|alright)\\W+)*(?:the\\s+problem\\s+is\\s+|its\\s+just\\s+that\\s+)?(?:i|we)\\s+(?:(?:just|really|actually)\\s+)*(?:dont|do\\s*not|don'?t|havent|have\\s*not|haven'?t)\\s+(?:got\\s+)?(?:have\\s+|own\\s+)?(?P<thing>(?:a|an|any|the|my|our)\\s+[a-z][a-z' ]{0,24})$"
+"time clue idea choice chance point reason way word answer option\n    money cash budget it that this them those these"
+"\nempty vacuum hoover dust brush scrub bleach seal strip snip trap bait sprinkle hang launder soak\n"
+"\nkill trap bait poison spray use take put set call pay buy hire throw burn bury dig cut wash fill\n"
+"in on at round around under over by near behind inside outside from\n    with about across through along"
+"^(?:the things? that (?:work|help|matter)|what (?:works|helps)|the fix|the trick|the plan|the short version|what i would do|the basics)\\b[^:.!?]{0,40}:\\s+\\S"
+"\\s*(?::|\\u2014|\\u2013|--|;)\\s*"

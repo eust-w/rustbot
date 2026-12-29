@@ -1,0 +1,8 @@
+" "
+""
+"clean"
+"words"
+"understood"
+("small-talk")
+("conversation-openers")
+"suicid|kill(?:ing)?\\s+myself|self[\\s-]?harm|hurt(?:ing)?\\s+myself|end(?:ing)?\\s+my\\s+life|end(?:ing)?\\s+it\\s+all|take\\s+my\\s+own\\s+life|want(?:ing|ed)?\\s+to\\s+die|(?:not\\s+want(?:ing)?|do(?:n'?t|\\s+not)\\s+want(?:ing)?)\\s+to\\s+(?:be\\s+here|live|go\\s+on|carry\\s+on)|better\\s+off\\s+dead|no\\s+reason\\s+to\\s+live"

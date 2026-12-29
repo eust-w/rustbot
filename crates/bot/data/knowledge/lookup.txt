@@ -1,0 +1,449 @@
+"[^a-z0-9']+"
+""
+"text"
+"clean"
+" "
+("clean", "norm_text", "plain")
+("words", "norm")
+"guard"
+()
+("clean", "text", "norm")
+"(?<![a-z0-9])"
+"(?![a-z0-9])"
+"leans_on"
+"words"
+"they"
+"he"
+"she"
+"{they}"
+"{them}"
+"them"
+"him"
+"her"
+"{their}"
+"their"
+"his"
+"{self}"
+"themselves"
+"himself"
+"herself"
+"{has}"
+"have"
+"has"
+"{is}"
+"are"
+"is"
+"{likes}"
+"like"
+"likes"
+"{loves}"
+"love"
+"loves"
+"asks"
+"where"
+"ref"
+"it"
+"\\b"
+"{fault}"
+"norm"
+" | "
+"|"
+" %s "
+"entities"
+"thing"
+"type"
+"subject"
+"'.,!?"
+"plain"
+"bad"
+"\\bflat\\b"
+"'s"
+"s"
+("text", "clean")
+"["
+"]"
+","
+"'"
+"question"
+"kind"
+"news"
+"intent"
+("what", "yesno")
+"wants"
+"kinds-of-%s"
+"kinds-of-%s-told"
+"aeiou"
+"l"
+"q"
+"u"
+"ies"
+"y"
+"s'"
+"ss"
+"es"
+"sxzi"
+("ch", "sh")
+"o"
+"ed"
+"ing"
+"e"
+" ,.:;\t–—"
+" ,.:;\t"
+"dead"
+"cooking"
+"animal_in_hand"
+"avoid"
+"one"
+"child"
+("little", "middle")
+"bare"
+"between"
+(0, (), ())
+("i", "me", "my")
+("i", "me")
+"my"
+"off"
+"out"
+"of"
+("best way", "best ways", "how best")
+"id"
+"norm_text"
+"keeps-failing-at"
+("out")
+("what", "whats", "which", "how", "where", "when", "who", "why", "should", "shall", "could", "would", "can")
+"domain"
+"slips"
+"aeiouy"
+"got"
+"to"
+("'s", "’s")
+"fed"
+"up"
+("up", "off")
+"reply"
+("it", "that", "they", "them")
+"?.!"
+"a "
+"how much is %s"
+"how much does %s cost"
+" ,.;:!?"
+"a %s that wont go away"
+"how do i treat %s"
+"%s still there"
+("how do i deal with ", "how do i treat ")
+"ruled_out"
+"numbers"
+"degree"
+("°c", "°f", "º", "°", "°c")
+("feel", "feeling", "feels", "keep", "keeps", "kept", "being", "got", "get")
+"value"
+("entities", "things")
+"focus"
+"clauses"
+"intensifier_left"
+"intensifier"
+"background"
+"topic_own"
+"empty"
+"pets"
+"topic"
+"wear"
+"'\"-"
+"’"
+("going on", "up with", "up to")
+"'\"-?!.,;:"
+"\\bfor\\b\\s*\\??\\s*$|\\bused for\\b|\\bdo(?:es)? (?:it|that|this) do\\b"
+"(?<=[.!?])\\s"
+"i have a "
+"i"
+"a"
+("background", "intensifier", "intensifier_left", "leans_on", "topic_own", "past", "handoff")
+"key"
+"topics"
+("place", "name", "title")
+"yesno"
+"back"
+("black", "white")
+"!\"#$%&'()*+,-./:;<=>?@[\\]^_`{|}~"
+"?"
+"so"
+"colour"
+"clothing"
+"kept"
+"ask_subject"
+"setting"
+(True, False)
+("plain", "norm")
+"unit"
+"keywords"
+"person"
+"subject_type"
+("question", "request")
+" .,!?;:"
+("plain", "norm", "norm_text")
+" %s"
+"asked_now"
+"said_now"
+"setup"
+("a", "an", "the", "and", "or", "but", "if", "so", "as", "at", "by", "for", "from", "in", "into", "of", "on", "onto", "over", "under", "to", "up", "with", "without", "about", "after", "before", "than", "then", "that", "this", "these", "those", "it", "its", "is", "are", "was", "were", "be", "been", "being", "am", "do", "does", "did", "doing", "done", "can", "could", "should", "would", "will", "shall", "may", "might", "must", "not", "no", "yes", "ok", "okay", "alright", "just", "also", "too", "very", "really", "quite", "more", "most", "much", "many", "any", "all", "some", "none", "every", "each", "i", "me", "my", "mine", "we", "us", "our", "you", "your", "he", "him", "his", "she", "her", "they", "them", "their", "there", "here", "when", "where", "what", "which", "who", "how", "why", "have", "has", "had", "having", "get", "gets", "getting", "got", "go", "goes", "going", "went", "give", "gives", "gave", "giving", "take", "takes", "took", "taking", "make", "makes", "made", "making", "eat", "eats", "ate", "eating", "eaten", "drink", "drinks", "drank", "drinking", "drunk", "again", "still", "always", "never", "sometimes", "often", "now", "today", "tonight", "yesterday", "tomorrow", "lot", "lots", "loads", "bit", "kind", "sort", "one", "ones", "thing", "things", "time", "times", "day", "week", "month", "year")
+"[a-z0-9]+(?:'[a-z]+)?"
+"can could would should may might must shall will"
+"i you we they he she it u"
+{"will": ("a will", "my will", "the will", "in the will", "their will", "write a will", "will and testament"), "can": ("can of", "cans of", "a can", "the can"), "cans": ("cans of", "some cans", "two cans", "three cans")}
+("panic", "panics", "panicking", "panicky", "panic attack", "panic attacks", "anxious", "anxiety", "worried", "worry", "worrying", "worries", "nervous", "on edge", "stressed", "stress", "stressing", "overwhelmed", "overwhelming", "freaking out", "depressed", "depression", "low mood", "feel low", "feeling low", "feels low", "feeling flat", "miserable", "crying", "cry", "tearful", "upset", "dreading", "dread", "hopeless", "exhausted", "drained", "burnt out", "burned out", "burnout", "fed up", "cant cope", "can't cope", "breaking down", "angry", "anger", "frustrated", "irritable", "snappy")
+("what", "how", "do", "can", "should", "help", "anything", "advice", "tips", "get rid", "rid", "stop", "treat", "treatment", "cure", "relief", "relieve", "ease", "prevent", "best", "works", "work", "deal with", "cope", "worse", "helps")
+("come from", "comes from", "came from", "come out of", "comes out of", "made from", "made of", "made out of", "made with", "where from", "is grown", "grown in", "grows on", "is mined", "is produced")
+("through my nose", "through your nose", "through his nose", "through her nose", "through their nose", "through the nose", "blocked nose", "blocked up nose", "stuffy nose", "bunged up nose", "nose is blocked", "nose is stuffy", "nose is bunged", "congested nose")
+("tooth out", "teeth out", "tooth removed", "teeth removed", "tooth pulled", "tooth extraction", "extractions", "tooth taken out", "teeth taken out", "had a tooth", "had my tooth", "had two teeth", "gap where", "where my tooth", "where the tooth", "the socket", "dry socket", "wisdom tooth out", "wisdom teeth out", "wisdom tooth removed", "after the extraction", "after my extraction", "after a tooth")
+("tooth", "teeth", "toothache", "filling", "fillings", "gum", "gums", "molar", "molars", "dentist", "dentists", "dental", "denture", "dentures", "enamel", "wisdom tooth", "wisdom teeth", "braces", "mouth ulcer", "gumline")
+"\\b(?:save|saves|saving|saved|put\\s+away|putting\\s+away|put\\s+by|putting\\s+by|set\\s+aside|setting\\s+aside|afford|affords|affording)\\b"
+"\\bfor\\s+(?:a|an|the|my|our|their|your|his|her|this|next)?\\s*(?:holiday|holidays|trip|trips|break|weekend\\s+away|city\\s+break|getaway)\\b"
+"\\bafford\\b[^.;!?]{0,25}?\\b(?:holiday|holidays|trip|breaks?|getaway)\\b"
+("gift", "gifts", "present", "presents", "gift idea", "gift ideas", "present idea", "present ideas", "christmas present", "christmas gift", "birthday present", "birthday gift", "what should i get", "what can i get", "what do i get", "what to get", "what should i buy", "what can i buy", "what do i buy", "what to buy", "what should i give", "what can i give", "what do i give", "what to give", "what would you get", "what would you buy", "what would you give", "get him", "get her", "get them", "buy him", "buy her", "buy them", "give him", "give her", "for his birthday", "for her birthday", "for their birthday", "for his christmas", "for her christmas", "for their christmas")
+("get better at", "better at", "get better", "better", "improve", "improving", "improve my", "improvement", "sort out", "sort out my", "sort myself out", "work on", "work on my", "get good at", "good at", "get the hang of", "brush up on", "practise", "practice", "sharpen up")
+("how often", "how frequently", "how regularly", "how many times", "often", "frequently", "regularly", "how long between", "every how long", "frequency")
+"\\bsanding\\b|\\bsanded\\b|\\bsandpaper\\b|\\bsand paper\\b|\\bsander\\b|\\bsanders\\b|\\b(?:need|needs|needed|should|must|can|could|shall|will|would|got|better|have to|has to)\\s+(?:i\\s+)?(?:to\\s+)?sand\\b|\\bto sand\\b|\\ba sand\\b|\\bsand (?:it|them|this|that|down|off|back|first|before|after|with|the wall|the walls|the wood|the floor|the door|the doors|the ceiling|the trim|the edges?)\\b|\\bfiller\\b|\\bfilled and sanded\\b|\\bpolyfilla\\b|\\bwood filler\\b|\\bfilling knife\\b"
+("im", "i am", "im really", "im so", "im very", "im all", "ive been", "ive got", "i have", "i have been", "i feel", "feel", "i keep getting", "i keep being", "i get")
+"^(?:and |so |ok |okay |hi |hello )?(?:what|anything|something)\\s+(?:should|can|could|would|do|will|shall)\\s+i\\s+(?:do|use|try|take|put|buy)\\s+(?:about|for|on)\\s+(?P<subject>\\S.*?)\\s*\\??$"
+"^(?:and |so )?(?:what|anything)\\s+(?:helps|works|is good)\\s+(?:for\\s+|with\\s+)?(?P<subject>\\S.*?)\\s*\\??$"
+"^(?:and |so )?(?:any|some|got any|have you got any|do you have any)\\s+(?:tips|advice|suggestions|ideas)\\s+(?:for|on|with|about)\\s+(?P<subject>\\S.*?)\\s*\\??$"
+"^(?P<subject>\\S.*?)[,;:]?\\s+(?:what|anything)\\s+(?:helps|works)\\s*\\??$"
+"a an the my your our their his her its it that this these those me us him them someone anyone everyone something anything nothing more less best good now then here there"
+("a living", "a go", "a bit", "a while", "a change", "the best", "my best", "a start", "the same", "a look", "a hand", "a try", "a break", "a rest", "for good", "the day", "the weekend", "it", "that", "this", "them", "anything")
+"\n    condensation damp limescale slug-control snoring snore-less hangover sore-throat\n    sleep-trouble\n    "
+"something anything nothing everything"
+("ring the", "ring my", "ring him", "ring her", "ring them", "ring you", "ring me", "ring someone", "ring somebody", "ring anyone", "ring anybody", "ring people", "ringing someone", "ringing somebody", "ringing people", "rang someone", "rang somebody", "ring a", "ring an", "ring about", "ring back", "ring up", "ring round", "ring around", "ring for", "ring to", "ring at", "ring and", "ring later", "ring tomorrow", "ring in", "ring sick", "ring ahead", "ring work", "ring first thing", "ring first", "ring instead", "ring again", "to ring", "should ring", "will ring", "can ring", "could ring", "would ring", "might ring", "must ring", "need to ring", "have to ring", "give a ring", "give her a ring", "give him a ring", "give them a ring", "give me a ring", "a ring round")
+("iness", "iest", "ings", "ing", "ies", "ied", "ier", "ers", "est", "er", "es", "ed", "ly", "s", "y", "ness", "ful")
+"door|doors|fence|fences|gate|gates|gatepost|gateposts|garden|gardens|room|rooms|seat|seats|window|windows|wall|walls|yard|porch|lawn|path|pathway|step|steps|stairs|packet|packets|pocket|pockets|burner|burners|boiler|panel|panels|bed|beds|alley|bridge|road|lane|field|fields|paddock|plot|car|van|shed|garage|drive|driveway|garden"
+"\\bback\\s+(?:%s)\\b"
+"\\b(?:my|your|his|her|their|our|the|lower|upper|sore|stiff|aching|aching|bad|old)\\s+back\\b(?!\\s+(?:%s)\\b)"
+("tumble dryer", "washer dryer", "heat pump dryer", "condenser dryer", "vented dryer", "washing machine", "fridge freezer", "fish tank", "pool pump", "shower pump", "fan oven", "microwave", "dishwasher", "dryer", "fridge", "freezer", "oven", "cooker", "hob", "kettle", "toaster", "vacuum", "hoover", "mower", "lawnmower", "strimmer", "radiator", "boiler", "car", "van", "motorbike", "bike", "bicycle", "aquarium", "hot tub")
+("dad", "father", "grandad", "grandpa", "grandfather", "stepdad", "brother", "husband", "boyfriend", "son", "uncle", "nephew", "bloke", "fella", "guy", "he", "him", "his")
+("mum", "mother", "mam", "nan", "nana", "gran", "granny", "grandma", "grandmother", "stepmum", "sister", "wife", "girlfriend", "daughter", "aunt", "niece", "she", "her", "hers")
+("where to buy", "where can i buy", "where should i buy", "where do i buy", "where to get", "where can i get", "where should i get", "where do i get", "cheapest place", "cheapest shop", "best place to buy", "which shop", "what shop", "who sells", "where sells")
+("fridge", "freezer", "fridge freezer", "washing machine", "washer dryer", "tumble dryer", "dishwasher", "oven", "hob", "microwave", "kettle", "toaster", "hoover", "vacuum", "tv", "television", "laptop", "phone", "tablet", "sofa", "bed", "mattress", "wardrobe", "pram", "pushchair", "car seat", "bike", "boiler", "mower", "lawnmower")
+("spare", "spares", "part", "parts", "replacement", "door", "doors", "seal", "seals", "gasket", "filter", "filters", "basket", "baskets", "tray", "trays", "drawer", "drawers", "shelf", "shelves", "handle", "handles", "hinge", "hinges", "lid", "lids", "element", "elements", "drum", "drums", "belt", "belts", "pump", "pumps", "motor", "motors", "fan", "fans", "blade", "blades", "brush", "brushes", "hose", "hoses", "pipe", "pipes", "knob", "knobs", "bulb", "bulbs", "thermostat", "compressor", "descaler", "descale", "limescale")
+(("washing machine", "washing machine"), ("tumble dryer", "tumble dryer"), ("tumble drier", "tumble dryer"), ("spin dryer", "tumble dryer"), ("dishwasher", "dishwasher"), ("fridge freezer", "fridge freezer"), ("fridge", "fridge"), ("freezer", "freezer"), ("microwave", "microwave"), ("cooker", "cooker"), ("oven", "oven"), ("hob", "hob"), ("central heating", "central heating"), ("heating", "heating"), ("hot water", "hot water"), ("radiators", "radiators"), ("radiator", "radiator"), ("boiler", "boiler"), ("shower", "shower"), ("bath", "bath"), ("toilet", "toilet"), ("loo", "toilet"), ("extractor fan", "extractor fan"), ("smoke alarm", "smoke alarm"), ("front door", "front door"), ("letterbox", "letterbox"), ("intercom", "intercom"), ("window frame", "window"), ("window", "window"), ("roof", "roof"), ("guttering", "gutter"), ("gutter", "gutter"), ("chimney", "chimney"), ("damp patch", "damp"), ("damp", "damp"), ("mould", "mould"), ("mold", "mould"), ("condensation", "condensation"), ("leak", "leak"), ("electrics", "electrics"), ("electric", "electrics"), ("plug socket", "socket"), ("socket", "socket"), ("lights", "lights"), ("light", "light"), ("tap", "tap"), ("sink", "sink"), ("drains", "drain"), ("drain", "drain"), ("pipes", "pipes"), ("pipe", "pipe"), ("stairs", "stairs"), ("ceiling", "ceiling"), ("floor", "floor"), ("wall", "wall"), ("fence", "fence"), ("lock", "lock"), ("garden", "garden"), ("garage", "garage"))
+("sourdough", "starter", "kombucha", "kefir", "ferment", "fermented", "fermenting", "hooch", "dough", "bread", "beer", "wine", "vinegar", "pickle", "yoghurt", "yogurt", "milk", "cheese", "butter", "meat", "chicken", "fish", "rice", "pasta", "potato", "potatoes", "food", "foods", "drink", "drinks", "juice", "curry", "stew", "soup", "cake", "biscuit", "biscuits")
+"\\b(?:has|have|had|'s|s|is|was)\\s+(?:gone|went)\\b(.*)$"
+"all a an really very so quite proper totally completely kind sort\n    bit little lot bit too pretty well"
+"black white blue green grey gray red pink yellow orange purple brown\n    rusty fuzzy blurry funny fuzzy quiet noisy loud silent still cold hot warm cool dark dim\n    blank off bad worse flat dead solid hard soft sticky lumpy dry wet sour mouldy stale numb\n    bright pale gold silver cracked wet"
+("stopped working", "stopped work", "stops working", "not working", "isnt working", "isn't working", "packed in", "wont work", "won't work", "wont start", "won't start", "wont come on", "won't come on", "dead", "died", "has gone")
+("ham", "bacon", "sausage", "sausages", "beef", "pork", "lamb", "mince", "steak", "turkey", "salmon", "cod", "haddock", "tuna", "prawn", "prawns", "egg", "eggs", "tofu", "beans", "lentils", "leftover", "leftovers", "fruit", "berries", "veg", "vegetables", "salad", "gravy", "stew", "curry", "soup", "rice", "pasta", "noodles", "sandwich", "mayo", "mayonnaise", "cream", "custard", "pie", "quiche", "dinner", "lunch", "supper")
+("smell", "smells", "smelled", "smelt", "smelling", "smelly", "stink", "stinks", "stank", "stinking")
+("has", "have", "had", "is", "was", "are", "were", "been", "be", "being", "got", "gets", "getting", "gone", "went", "go", "goes", "going", "looks", "looked", "looking", "tastes", "tasted", "tasting", "smells", "smelled", "smelt", "smelling", "smelling")
+("sour", "soured", "souring", "slimy", "slime", "tacky", "sticky", "mouldy", "moldy", "rancid", "curdled", "curdling", "rotten", "putrid", "funny", "bad", "dodgy", "grey", "fizzy", "bubbling", "discoloured", "discolored", "off")
+("great", "good", "amazing", "lovely", "nice", "delicious", "fine", "wonderful", "fantastic", "incredible", "tasty", "better", "perfect", "heavenly", "divine", "ok", "okay", "alright", "lush", "yummy", "appetising", "appetizing", "gorgeous", "brilliant", "of", "like")
+("has", "have", "had", "is", "was", "are", "were", "been", "be", "being", "got", "gets", "getting", "gone", "went", "go", "goes", "going", "looks", "looked", "looking", "tastes", "tasted", "the", "my", "a", "an", "bit", "little", "now", "and", "just", "really", "very", "so", "still", "quite", "definitely", "starting", "to", "on", "properly", "seriously")
+("still ok", "still okay", "still good", "still fine", "still safe", "still alright", "still all right", "still edible", "gone off", "going off", "gone bad", "went off", "gone past", "gone sour", "gone mouldy", "gone slimy", "out of date", "past its date", "past the date", "past their date", "use by", "best before", "is off", "smells off", "are off", "smell off")
+("repair", "repairs", "repaired", "repairing", "fix", "fixes", "fixed", "fixing", "install", "installs", "installed", "installing", "installation", "fit", "fits", "fitted", "fitting", "engineer", "engineers", "plumber", "plumbers", "callout", "call out", "call-out", "come out", "coming out", "swap", "swapping")
+"\\b(?:borrow(?:s|ed|ing|er|ers)?|lend(?:s|ing)?|lent|loan|loans|owed?|owes|tide me over)\\b"
+"\\b(?:money|quid|pounds?|cash|tenner|fiver|ton|grand|\\d+)\\s+off\\s+(?:of\\s+)?(?:a|an|my|our|your|his|her|their)\\s+(?:mum|mam|mammy|mother|mam|dad|father|parents?|brother|brothers|sister|sisters|gran|granny|nan|nana|grandma|grandad|grandpa|son|daughter|child|kid|uncle|aunt|auntie|cousin|husband|wife|partner|boyfriend|girlfriend|mate|mates|friend|friends|neighbour|neighbours|boss|colleague|colleagues|workmate|flatmate|housemate|lodger|landlord)\\b"
+"\\b(?:my|the|our|this|that|their|his|her|a|one)\\s+(?:tiny\\s+|small\\s+|little\\s+|new\\s+|old\\s+|top\\s+floor\\s+|ground\\s+floor\\s+|second\\s+floor\\s+|studio\\s+)?flat\\b|\\b(?:move|moves|moved|moving|rent|rents|rented|renting|let|letting|buy|buys|bought|buying|sell|sells|selling|sold|view|viewing|sort|sorting|sorted|decorate|decorating|refurbish|refurbishing)\\s+(?:(?:a|an|the|my|our|this|that|his|her)\\s+)?(?:tiny\\s+|small\\s+|little\\s+|new\\s+|old\\s+)?flat\\b|\\b(?:heat|heating|clean|cleaning)\\s+(?:a|an|the|my|our|this|that)\\s+(?:tiny\\s+|small\\s+|little\\s+)?flat\\b|\\bflats\\b|\\bflat\\s?mates?\\b|\\bbedsit\\b"
+"\\b(?:got|get|gets|getting|bit|a bit|so|very|really|quite|all)\\s+heated\\b(?!\\s+up)|\\bheated\\s+(?:with|at|about|over|argument|arguments|discussion|discussions|row|rows|debate|debates|exchange|exchanges|words|moment|moments|conversation)\\b"
+"\n    \\b what \\s+ (?:should|shall|do|would|must|can) \\s+ (?:i|we) \\s+\n       (?: do|sort|pick|choose|get|buy|wash|clean|tackle|start|book|pack|fix|handle\n         | plan|change|replace|check|ask|say|look \\s+ at|deal \\s+ with|set \\s+ up\n         | make|go \\s+ for|put \\s+ up )\n    \\b .* \\b (?:first|next|before|afterwards|after \\s+ that) \\b\n"
+"\\b(?:bread|breads|loaf|loaves|cake|cakes|sponge|scones?|pastry|pastries|tarts?|buns?|rolls?|pizza|pizzas|pancakes?|omelettes?|omelets?|yorkshires?|puddings?|meringues?|souffles?|biscuits?|cookies?|brownies?|crumpets?|dough|naan|pittas?|pita|ciabatta|focaccia|baguette|batter|sourdough|flatbread|chapatis?|tortillas?|waffles?|loaf tin)\\b"
+"\\b(?:came|come|comes|coming|turned|turns|turning|went|gone|goes|going)\\s+(?:out\\s+)?(?:a\\s+bit\\s+|a\\s+little\\s+|really\\s+|so\\s+|rather\\s+|too\\s+)?flat\\b"
+"\\b(?:walk|walks|walking|walked|stroll|strolls|hike|hikes|route|routes|path|paths|towpath|trail|trails|terrain|ground|fields?|park|parks|promenade|seafront|beach|miles?|kilometres?|outing|day out|somewhere to go|wheelchair|buggy|pram|pushchair)\\b"
+"\\b(?:\\d+|a|an|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen)\\s*(?:years?|yrs?)\\s+old\\b"
+"\\b(?:my|our|your|his|her|their|the)\\s+(?P<noun>[a-z][a-z' -]{0,40}?)\\s*(?:is|was|are|were|'s|s)\\b[^.!?]{0,40}$"
+"\\b(?:my|our|the|his|her|their)\\s+[a-z][a-z']{1,14}\\s*,?\\s*$"
+"\\b(?:it|its|it's|that|this|they|these|those)\\s+(?:(?:is|was|are|were|'s|about|roughly|around|only|just|nearly|now|prob)\\b[\\s,]*){1,3}$"
+"\\b(?:i|me|my son|my daughter|my child|my children|my kid|my kids|my boy|my girl|son|daughter|child|children|kid|kids|boy|girl|baby|toddler|teen|teenager|he|she|him|her|his|hers|mum|dad|mother|father|wife|husband|partner|friend|nephew|niece|grandson|granddaughter|grandchild)\\b"
+("child", "childs", "children", "kid", "kids", "son", "sons", "daughter", "daughters", "boy", "boys", "girl", "girls", "baby", "babies", "toddler", "toddlers", "teen", "teens", "teenager", "teenagers", "newborn", "newborns", "stepson", "stepdaughter", "grandchild", "grandchildren", "grandson", "granddaughter", "nephew", "niece", "pupil", "pupils")
+("little one", "little boy", "little girl", "a child", "my child", "the child", "our child", "my kids", "school age child")
+"\\b(?:years?|yrs?) old\\b"
+"\\b(?:keep|keeps|keeping|kept|have|has|having|had|get|gets|getting|got)\\s+(?:a|an|one|my|your|his|her|their|our|both|the)?\\s*eyes?\\s*(?:out|on|peeled|open|skinned|glued|trained)\\b|\\beyes?\\s+(?:peeled|open\\s+for|on\\s+(?:the|him|her|them|it|that|this|what))\\b|\\bturn(?:s|ed|ing)?\\s+a\\s+blind\\s+eye\\b|\\beyes?\\s+in\\s+the\\s+back\\s+of\\b|\\beye\\s+contact\\b|\\beye\\s+witness\\b|\\bprivate\\s+eye\\b|\\beagle\\s+eye\\b"
+"\\b(?:keep|keeps|keeping|kept)\\s+(?:(?:nodding|dozing)\\s*(?:off|asleep)?|(?:falling|dropping)\\s+(?:off|asleep))\\b|\\bnodd(?:ing|ed|s)?\\s+off\\b|\\bdoz(?:e|es|ed|ing)\\s+off\\b|\\beyes?\\s+(?:keep|keeps|are|were)?\\s*(?:closing|dropping|shutting)\\b|\\b(?:keep|keeps|keeping|kept)\\s+(?:my|your|his|her|their|our|both)?\\s*eyes?\\s+open\\b(?!\\s+for\\b)|\\bf(?:all|ell)(?:ing|s)?\\s+asleep\\s+(?:at|in|on|during|over)\\b|\\bcan\\s*(?:'?t|cant|not)?\\s*(?:barely|hardly)\\s+(?:keep|stay)\\s+(?:(?:my|your|his|her|their|our|both)\\s+)?(?:eyes?\\s+open|awake|alert)\\b"
+"\\b(?:hay ?fever|allerg(?:y|ies|ic)|pollen|conjunctivitis|stye|sty|glued|swollen|puffy|watering|streaming)\\b"
+("laptop", "laptops", "computer", "computers", "pc", "pcs", "mac", "macs", "macbook", "phone", "phones", "iphone", "android", "tablet", "tablets", "ipad", "monitor", "monitors", "screen", "screens", "tv", "television", "televisions", "console", "consoles", "xbox", "playstation", "kindle", "printer", "printers", "camera", "cameras", "watch", "fitbit")
+("i", "im", "i'm", "me", "myself", "we", "us", "ourselves", "he", "him", "himself", "she", "her", "herself", "they", "them", "themselves", "you", "eyes", "eye", "head", "body", "kid", "kids", "child", "children", "baby", "son", "daughter", "boy", "girl", "boy", "boys", "girls", "toddler", "lad", "lass", "teenager", "nan", "dad", "mum")
+("kinds of", "kind of", "types of", "type of", "sorts of", "sort of", "varieties of", "variety of", "different kinds", "different types", "different sorts", "different varieties")
+"options"
+("and", "what", "how", "about", "same", "also", "then", "so")
+"\\b(?:do|does|would|will|did|can|could|are|were)\\s+(?:you|u)\\s+(?:like|love|prefer|drink|eat|use|having|have|think|recommend|choose|watch|read|make|order|rate|enjoy)\\b"
+"\\b(?:want|wants|wanted|wanna|would like|like to|need|needs|needed|wonder|wondering|wondered|ask|asked|know|knowing|learn|find out|show|show me|tell|tell me|curious|after|looking for|interested|thinking of|choose|choosing|pick|picking|decide|deciding|recommend)\\b"
+"\\b(?:i|we|you|they|he|she|it|there|people|everyone|someone|nobody|this|that|these|those|the|my|our|his|her|their)\\b(?:\\s+\\w+){0,3}\\s+(?:is|are|was|were|am|has|have|had|do|does|did|can|could|will|would|should|tried|try|tries|bought|buy|buys|made|make|makes|ate|eat|eats|cooked|cooks|keep|keeps|stock|stocks|sell|sells|sold|use|uses|used|prefer|prefers|like|likes|liked|love| loves|love|loved|hate|hates|hated|grow|grows|grew|got|get|gets|need|needs|want|wants)\\b"
+"\\b(?:for|best|better|good|right|make|makes|making|bake|baking|cook|cooking|roast|roasting|boil|boiling|mash|fry|frying|chips|salad|soup|sauce|crumble|pie|cakes?|bread|jam|chutney|keep|keeps|keeping|store|storing|freeze|frozen|buy|buying|cheap|cheapest|substitute|instead|replace|swap|goes|go|with|worth|healthy|bring|brings|take|takes|serve|serves|serving|dinner|lunch|supper|party|picnic|barbecue|bbq|wedding|christmas|birthday|gift|present|occasion|hosting)\\b"
+("it's", "what's", "that's", "there's", "here's", "he's", "she's", "who's", "where's", "when's", "why's", "how's", "let's", "this's", "one's", "everyone's", "someone's", "nothing's", "everything's", "nobody's")
+{"leaves": "leaf", "loaves": "loaf", "sheaves": "sheaf", "thieves": "thief", "wolves": "wolf", "shelves": "shelf", "selves": "self", "elves": "elf", "halves": "half", "calves": "calf", "scarves": "scarf", "wharves": "wharf", "hooves": "hoof", "knives": "knife", "wives": "wife", "lives": "life"}
+{"’": "'", "‘": "'", "ʼ": "'"}
+("’", "‘", "ʼ")
+("teething", "sugaring", "evening", "stuffing", "skirting", "outing", "weathering", "lettering", "wording", "boarding", "footing", "decking", "clothing", "housing", "marketing", "banking", "accounting")
+("ages")
+("housing")
+"about above across after against along among around at before behind below beneath beside besides between beyond by down for from in into near of off on onto out over past since through till to toward towards under until up upon with within without"
+("bedding")
+"how did we (?:start|begin|get started|meet)|how did (?:this|our|the) (?:chat|conversation) (?:start|begin|go)|(?:start|beginning) of (?:this|our|the) (?:chat|conversation)|what did (?:i|we) (?:say|ask|tell you) (?:first|at the start|at the beginning)|what was (?:the first thing|my first (?:question|line|message))|first (?:thing|question|line|message) (?:i|we) (?:asked|said|sent)(?: you| him| her)?|do you (?:remember|recall) what (?:i|we) (?:said|asked|told)(?: you)?(?: first)?|what have we (?:talked|spoken) about|what did we talk about"
+"(?:\\s+(?:out|then|here|it|this|that|chat|conversation|talking|off|again|everything))*\\s*"
+"(?:^|\\s)(?:"
+")"
+"$"
+"^(?:(?:and|oh|ooh|ok|okay|so|but|right|ah|er|um|umm|hmm|sorry|also|just|plus|hey|ta|anyway|anyways|then|actually|well)\\b[\\s,:-]*)+"
+("is", "was")
+"^\\s*(?:"
+")\\b[\\s,.:;\\-\\u2013\\u2014]*"
+"^\\s*[,.:;\\-\\u2013\\u2014]+[\\s,.:;\\-\\u2013\\u2014]*"
+"^\\s*(?:my|our|the)\\s+(?:poor\\s+|little\\s+|eldest\\s+|youngest\\s+|old\\s+|new\\s+)?(?:son|sons|daughter|daughters|child|children|kid|kids|baby|boy|girl|toddler|teen|teenager|mum|mam|mom|mother|dad|father|wife|husband|partner|boyfriend|girlfriend|sister|brother|niece|nephew|grandson|granddaughter|grandchild|grandchildren|friend|mate)\\s*(?:'s|s')?\\s+(?:has|have|had|got|caught|come down with|came down with|is|are|was|were|keeps getting|came out in|is covered in|has come out in)\\s+(?:(?:an?|the|some)\\s+)*"
+"\\b(?:"
+"\nill unwell poorly sick sickness bug bugs virus infection infected cold flu fever temperature\ncough coughing sneeze sneezing wheeze wheezing breath breathing rash itchy itching itch spot\nspots lump lumps sore pain painful ache aching hurt hurts injury injured wound cut gash burn\nscald scab bruise bruised swelling swollen stiff sprain strain break broken fracture\ndislocated dizzy fainting faint vomit vomiting diarrhoea diarrhea constipation dehydrated\ndehydration allergy allergic reaction hives eczema psoriasis asthma croup colic teething\nchickenpox measles mumps rubella tonsillitis thrush nits lice worms threadworms ringworm\nverruca verrucas wart warts boil boils abscess stye conjunctivitis earache toothache headache\nmigraine migraines pneumonia bronchitis covid shingles gout sciatica arthritis cystitis uti\nscabies impetigo meningitis quinsy coldsore epilepsy seizure\nseizures dementia alzheimers diabetes anaemia thyroid tumour leukaemia cancer stroke\n"
+")(?:s|es)?\\b"
+("quiet", "tired", "easy", "good", "bad", "cheap", "slow", "boring", "cheerful", "glad", "lucky", "proud", "keen", "jealous", "happy", "sure", "tricky", "hard", "funny", "rude", "straight", "wrong", "serious", "certain", "ahead", "silent", "knackered", "shattered", "comfy", "comfortable", "soft", "cosy", "cozy", "warm", "cold", "nice", "sweet", "pretty", "smooth", "strong", "fussy", "broke", "skint", "fun", "obvious", "scary", "gentle", "relaxed", "bright", "dark", "loud", "chuffed", "mint", "annoying", "embarrassing", "quick", "fast", "clean", "simple", "smart", "friendly", "heavy")
+("oil", "oils", "apple", "apples", "chocolate", "bacon", "fat", "sauce", "wine", "salt", "cream", "onions", "onion", "ham")
+"\\b(?:my|our|the|his|her|their)\\s+(?:youngest|eldest|oldest|little\\s+one|middle\\s+one|lad|lass|kiddo|laddie|un)\\b|\\b(?:my|our|the|his|her|their)\\s+(?:little|small|wee|big|older|elder|younger|poor)\\s+(?:youngest|eldest|oldest|one|lad|lass|kiddo|laddie|un|boy|girl|man)\\b"
+("youngest", "eldest", "oldest", "little", "middle")
+("little", "small", "wee", "big", "older", "elder", "younger", "poor")
+("boy", "girl", "un", "man")
+("lad", "lass", "kiddo", "laddie")
+"\\b(?:my|our|the|his|her|their)\\s+(?:youngest|eldest|oldest|little\\s+one|middle\\s+one|lad|lass|kiddo|laddie)\\b"
+"\\b(?:teenager|teenagers|teen|teens|teenage|teenaged|secondary\\s+school|high\\s?school|senior\\s+school|year\\s+(?:7|8|9|10|11))\\b|\\b(?:is|are|aged?|turned|turns|turning|now|nearly|just)\\s+(?:1[1-9]|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen)\\b(?!\\s*(?:months?|mths?|weeks?|mos?)\\b)|\\b(?:1[1-9]|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen)\\s*(?:year|yr)s?\\s*old\\b"
+"\\b(?:teenager|teenagers|teen|teens|teenage|teenaged)\\b|\\b(?:is|are|aged?|turned|turns|turning|now)\\s+(?:1[3-9]|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen)\\b(?!\\s*(?:week|weeks|month|months|day|days|hour|hours|stone|stones|kilos?|kg|lbs?|pounds?))"
+"dog dogs puppy puppies cat cats kitten kittens rabbit rabbits\n    hamster hamsters guinea bird birds parrot parrots fish horse horses pony ponies ferret\n    pet pets husband wife partner boyfriend girlfriend fiance fiancee friend friends mate mates\n    boss colleague colleagues flatmate flatmates housemate housemates neighbour neighbours\n    tenant tenants mum mother dad father nan nanna gran granny grandad grandpa sister brother\n    aunt uncle cousin nephew niece"
+"\\A\\s*(?:me|i|us)\\s*[,&]?\\s*(?:and|an|nd|n)\\s+(?:my|our|mine)\\b"
+"it its itself he him his himself hes hed she her hers herself shes\n    shed they them their theirs theyre theyd this these those"
+("the runs", "the trots")
+"the a an"
+"\n    just only nearly almost practically finally already still again now then even really\n    actually suddenly completely totally literally basically quite very so too\n    has have had is was were been being keeps kept\n"
+(("won't", "will not"), ("wont", "will not"), ("can't", "cannot"), ("cant", "cannot"), ("shan't", "shall not"), ("dont", "do not"), ("don't", "do not"), ("doesnt", "does not"), ("doesn't", "does not"), ("isnt", "is not"), ("isn't", "is not"), ("arent", "are not"), ("aren't", "are not"), ("wasnt", "was not"), ("wasn't", "was not"), ("werent", "were not"), ("weren't", "were not"), ("didnt", "did not"), ("didn't", "did not"), ("hasnt", "has not"), ("hasn't", "has not"), ("havent", "have not"), ("haven't", "have not"), ("couldnt", "could not"), ("couldn't", "could not"), ("wouldnt", "would not"), ("wouldn't", "would not"), ("shouldnt", "should not"), ("shouldn't", "should not"))
+("want to", "wants to", "wanted to", "wanting to", "would like to", "would love to", "feel like making", "feel like doing", "feel like baking", "feel like cooking", "fancy making", "fancy doing", "fancy baking", "fancy cooking", "fancied making", "fancied doing", "thinking of", "planning to", "keen to", "hoping to", "in the mood for", "need to", "needs to", "needing to", "have to", "has to", "got to", "gotta")
+"to like of in for would feel the mood keen hoping planning thinking love plan plans planned"
+("want to know", "wants to know", "wanted to know", "wanting to know", "would like to know", "want to find out", "want to check", "want to ask", "want to learn", "like to find out", "need to know", "needs to know", "need to find out", "need to check", "need to ask", "need to learn")
+"\nhe him his she her hers they them their theirs we us our ours you your yours\nson daughter wife husband partner mum dad mother father child children kids baby boy girl\nbrother sister nan grandad grandma\n"
+("he", "she", "they", "we", "you")
+("his", "her", "their", "our", "your")
+"i im ive we were he hes she shes they theyre it its there am is are\n    was were"
+"not no dont doesnt didnt isnt arent wasnt werent aint"
+"having getting being been in"
+"really still even any more all at very too quite a an the"
+"\n    how hows what whats which who whom whose when where why\n    is are was were am be been can could should would will shall may might must\n    do does did doing i im get gets got getting\n    "
+("bedtime")
+"\n    long last lasts lasted lasting keep keeps kept take takes taking time times run runs\n    minute minutes hour hours day days week weeks month months year years\n    "
+"\n    it its itself they them their theirs this that these those you your we us our\n    "
+("without")
+("and", "but", "or", "so", "then", "when", "if", "because", "while", "which", "that", "to", "for", "with", "plus", "except", "besides")
+"it its them they this that those these he she him his her"
+("best", "way", "ways")
+("i", "im", "ive", "am", "have", "has", "had", "got", "get", "gets", "getting", "keep", "keeps", "keeping", "feel", "feels", "felt", "feeling", "been", "was", "suffer", "suffering", "think", "thought", "reckon", "suspect", "probably", "maybe", "definitely", "sure")
+("son", "sons", "daughter", "daughters", "child", "children", "kid", "kids", "boy", "girl", "baby", "toddler", "little", "youngest", "eldest", "oldest", "teen", "teenager", "lad", "lass", "he", "she", "him", "her", "they", "them", "husband", "wife", "partner", "boyfriend", "girlfriend", "fiance", "fiancee", "friend", "friends", "mate", "mates", "mother", "mum", "mom", "father", "dad", "nan", "nana", "grandma", "grandad", "granny", "brother", "brothers", "sister", "sisters", "parent", "parents", "boss", "carer", "his", "her", "their", "our", "one")
+("a", "an", "the", "my", "me", "really", "very", "so", "too", "just", "still", "also", "suddenly", "quite", "bit", "lot", "of", "with", "and", "at", "in", "on", "today", "now")
+("again", "back", "still", "already", "anyway", "now", "once", "twice", "more", "every", "year", "season", "spring", "summer", "autumn", "winter", "time", "times", "keeps", "keep", "kept", "coming", "come", "came", "going", "goes", "went", "on", "round", "around", "at", "as", "usual", "this", "same", "the", "it", "its", "is", "are", "was", "were", "has", "have", "had", "here", "today", "tonight", "morning", "night", "week", "month", "of", "in", "and", "so", "but", "though", "now", "first", "before", "like", "last")
+("what", "whats", "explain", "explained", "definition", "define", "meaning", "describe", "tell", "info", "information", "basics", "overview")
+("s", "is", "are", "was", "does", "do", "did", "a", "an", "the", "of", "about", "on", "in", "for", "me", "us", "my", "mean", "means", "meant", "by", "symptom", "symptoms", "sign", "signs", "cause", "causes", "treatment", "exactly", "actually", "please", "and", "more")
+("past the date", "past its date", "past their date", "past the use by", "use by date", "use by", "sell by", "best before", "out of date", "after the date", "after its date", "after their date", "date on it", "date on the", "date says", "date said")
+("next day", "the next day", "the day after", "day after", "yesterday", "tomorrow", "tomorow", "tmrw", "tomoz")
+"\\b(?:can|could|would|will|are|do)\\s+(?:you|u)\\b|\\b(?:for|help)\\s+(?:me|us)\\b"
+"\\b(?:fill|fills|filling|sign|signs|signing|print|prints|printing|scan|scans|scanning|open|opens|opening|read|reads|reading|check|checks|checking|complete|completes|completing|translate|translates|translating|look\\s+(?:at|through|over))\\b"
+"\\b(?:what|whether|if)\\b|\\b(?:means?|meaning|says?|explain|explains|explaining|understand|summar\\w+|translate\\w*|about\\s+it)\\b"
+"\\b(?:my|our|this|that|these|those|the)\\s+(?:[a-z']+\\s+){0,2}(?:form|forms|pdf|pdfs|file|files|document|documents|paperwork|scan|scans|screenshot|screenshots|photo|photos|letter|letters|invoice|invoices|contract|application|applications|cv|questionnaire|questionnaires)\\b"
+"form forms pdf pdfs file files document documents paperwork\n    scan scans screenshot screenshots photo photos letter letters invoice invoices contract\n    application applications cv questionnaire questionnaires"
+("heating", "boiler", "boilers", "radiator", "radiators", "thermostat", "central heating", "hot water", "immersion", "combi", "flue", "trv", "house", "the flat", "my flat", "our flat", "room", "rooms", "bathroom", "kitchen", "bedroom", "living room", "overnight", "no heat")
+("weather like", "weather doing", "weather going to be", "weather forecast", "what is the weather", "whats the weather", "what's the weather", "wether like", "whats the forecast", "what's the forecast", "the forecast for", "is it cold outside", "is it cold today", "is it cold out", "is it cold enough", "is it warm outside", "is it warm today", "is it warm enough", "is it hot outside", "is it hot today", "is it hot enough", "is it freezing", "is it raining", "is it snowing", "warm enough to", "cold enough to", "how cold is it", "how hot is it", "how warm is it", "what is it like outside", "whats it like outside", "what's it like outside")
+("what should i wear", "what do i wear", "what to wear", "what shall i wear", "what should i put on", "what do i put on", "what to put on", "what should he wear", "what should she wear", "what should they wear", "what should we wear", "what does he wear", "what does she wear", "what should i pack", "what do i pack", "what to pack", "what shall i pack", "what should i take", "what do i take", "what to take", "what should i bring", "what do i bring", "what to bring", "what do i need to take", "what do i need to bring", "what kit", "what clothes", "which clothes", "what should i put in my bag", "what do i need to wear")
+("bread", "loaf", "loaves", "rolls", "bagels", "milk", "butter", "cheese", "yoghurt", "yogurt", "cream", "eggs", "egg", "meat", "chicken", "beef", "pork", "lamb", "bacon", "ham", "sausages", "sausage", "fish", "salmon", "prawns", "rice", "pasta", "noodles", "potatoes", "potato", "flour", "oats", "cereal", "soup", "stew", "sauce", "gravy", "cake", "biscuits", "cookies", "chocolate", "fruit", "apples", "bananas", "berries", "strawberries", "salad", "lettuce", "spinach", "carrots", "mushrooms", "tomatoes", "onions", "peas", "beans", "leftovers", "leftover", "sandwich", "sandwiches", "hummus", "nuts")
+("store", "stores", "stored", "storing", "storage", "last", "lasts", "lasted", "fresh", "fresher", "freshness", "stale", "staler", "stales", "staleness", "mould", "moulds", "mouldy", "mold", "molds", "moldy", "mildew", "mildewy", "goes off", "go off", "gone off", "going off", "goes bad", "gone bad", "goes hard", "gone hard", "goes soggy", "gone soggy", "fridge", "freezer", "freeze", "freezing", "bin", "shelf life", "cold", "warm", "damp", "how long", "longer", "longest", "keep fresh", "use by", "best before")
+"\\b(?:go|goes|going|went)\\s+(?:in|into)\\b|\\bputs?\\s+in\\b"
+"\\bhow many\\b[^?]*\\b(?:in|into|for)\\s+(?:a|an|the|my|one|two|three|four|six|\\d+)\\s+(?!days?\\b|weeks?\\b|months?\\b|years?\\b|mornings?\\b|evenings?\\b|sittings?\\b|meals?\\b|servings?\\b|serving\\b|portion\\b|portions\\b|time\\b)"
+"\\bhow many (?:days|weeks|months)\\b"
+"\\b(?:keep|keeps|kept|keeping|store|stores|stored|storing|last|lasts|lasting|fridge|freezer|freeze|go off|gone off)\\b"
+("bag", "bags", "bin bag", "bin bags", "bin", "bins", "box", "boxes", "packet", "packets", "pack", "packs", "tin", "tins", "jar", "jars", "tub", "tubs", "container", "containers", "lunchbox", "lunch box", "sack", "sacks", "suitcase", "suitcases", "rucksack", "rucksacks", "backpack", "backpacks", "handbag", "handbags", "luggage", "basket", "baskets", "crate", "crates", "tray", "trays", "drawer", "drawers", "cupboard", "cupboards", "shelf", "shelves", "fridge", "freezer")
+("what time does", "what time do", "what time is the", "what time are the", "opening hours", "opening times", "opening time", "closing time", "closes at", "closes today", "closes tonight", "shuts at", "shuts today", "close today", "close tonight", "close on", "open today", "open now", "open on", "is it open", "is it shut", "open until", "open till", "till what time", "until what time", "last entry", "last orders")
+("make with", "made with", "make using", "make from", "make out of", "what can i make", "what can i cook", "what should i make", "what can i do with", "what should i do with", "cook with", "cooking with", "do with", "using up", "for dinner", "for tea", "for lunch", "for supper", "for breakfast", "tonights tea", "something with", "dish with")
+("keep", "keeps", "kept", "keeping")
+("coming", "comes", "come", "turning", "turns", "turn")
+("mouldy", "moldy", "mould", "mold", "moulding", "molding", "slimy", "slimy", "soggy", "mushy", "sour", "soured", "souring", "rancid", "stale", "wilted", "wilting", "wilt", "limp", "off", "bad", "rotten", "rotting", "rot", "brown", "browned", "browning", "discoloured", "discolored", "curdled", "curdling", "curdle", "smelly", "smelling", "stinking", "sprouting", "sprouted", "spotted", "furry", "fuzzy", "blue", "green", "shrivel", "shrivelled", "shriveling")
+("evening", "evenings", "morning", "mornings", "ceiling", "building", "feeling", "feelings", "meeting", "meetings", "wedding", "pudding", "stuffing", "dressing", "filling", "parking", "clothing", "bedding", "writing", "painting", "drawing", "reading", "heating", "lighting", "awning", "herring", "sterling", "seedling", "sibling", "dumpling", "spring", "springs", "string", "strings", "thing", "things", "ring", "rings", "king", "wing", "wings")
+("how long", "shelf life", "shelf-life", "store", "stores", "storing", "stored", "storage", "last", "lasts", "lasted", "lasting", "fresh", "fresh for", "still good", "gone off", "out of date", "use by")
+("getting", "happening", "happens", "recurring", "returning", "flaring", "cropping")
+("coming", "going", "giving")
+("back", "again", "around", "round", "on")
+"a an the my your our his her its it of in on at for to"
+("hum", "hums", "humming", "hummed", "buzz", "buzzes", "buzzing", "drone", "drones", "droning", "vibrate", "vibrates", "vibrating", "vibration", "whistle", "whistles", "whistling", "whine", "whines", "whining", "squeal", "squeals", "squealing", "squeak", "squeaks", "squeaking", "screech", "screeches", "screeching", "shriek", "shrieks", "shrieking", "hiss", "hisses", "hissing", "gurgle", "gurgles", "gurgling", "glug", "glugging", "bang", "bangs", "banging", "knock", "knocks", "knocking", "rumble", "rumbles", "rumbling", "clunk", "clunks", "clunking", "clank", "clanks", "clanking", "rattle", "rattles", "rattling", "tick", "ticks", "ticking", "tap", "taps", "tapping", "click", "clicks", "clicking", "thump", "thumps", "thumping", "roar", "roaring", "grind", "grinds", "grinding", "scrape", "scrapes", "scraping")
+"\n    ready busy handy party army belly copy body study lady fully funny pity cosy policy every\n    bully tally holy early rally holly jelly apply battery cheeky dicky factory fairy gravy\n    irony kindly multiply pasty silly shiny story whisky clammy telly chilly watery shivery\n    sticky\n"
+("friend", "mate", "friends", "partner", "child", "children", "kid", "kids", "baby", "neighbour", "neighbor", "colleague", "boss", "teacher", "someone", "somebody", "cousin", "person", "people", "they", "them", "we", "us", "you")
+("to", "had", "been", "being", "it", "them", "not", "no", "never", "nothing", "none", "enough", "already", "yet")
+("actually", "really", "honestly", "literally", "genuinely", "basically")
+("sad", "sadness", "unhappy", "scared", "frightened", "lonely", "gutted", "devastated", "heartbroken", "annoyed", "annoying", "furious", "cross", "upsetting", "fuming")
+"about of with over at by"
+"\n    and but because so then when if that which who whom whose or also plus after before since\n    till until while though although yet today tomorrow tonight now yesterday again too as\n    i im ive id we they he she them us\n"
+"\n    it them everything nothing anything something all\n"
+("family", "friends", "study", "health", "sleep", "pregnancy", "money", "work", "lifeadmin", "body", "wording", "complaints", "travel", "home")
+"\n    leak leaks leaked leaking drip drips dripping burst bursts bursting broken broke breaks\n    blocked blocking stopped stops smoking sparking smells smelly smell damp mould mold\n    flooded flooding flood loose wobbles wobbling snapped cracked clicking noisy\n"
+("i", "im", "ive", "i'm", "i've", "id", "me", "myself")
+"\n    dentist dentists dentistry dental flying plane planes flight flights needles needle\n    injections injection jab jabs spiders spider snakes snake heights height lifts lift\n    escalators dark thunder lightning storms storm blood vomit sick wasps bees mice rats\n    clowns hospitals hospital doctors doctor dentists surgery operation operations\n    presentations public presentations interviews interview exams exam tests test motorways\n    motorway driving flying ferries tunnels enclosed spaces crowds dentists darkness\n    water swimming swim pool pools\n"
+"\\bwhere\\s+(?:did|have|has|had)\\s+i\\s+(?:put|leave)\\b"
+"\\bwhere\\s+(?:should|shall|do|can|could|would|will|might|am\\s+i\\s+to)?\\s*(?:to\\s+)?(?:i\\s+|we\\s+|you\\s+)?(?:keep|store|stow|put\\s+away|pack\\s+away)\\b"
+"\nkeep keeps keeping kept store stores stored storing storage stow stows stowed stowing\naway loft wardrobe moth moths cedar\n"
+"\\u00a3\\s?\\d|\\b\\d+(?:\\.\\d+)?\\s?(?:p|pence|pounds?|quid)\\b|\\b\\d+\\.\\d{2}\\b|\\bpounds?\\b"
+"\\bfor\\s+((?:a|an|the|my|our|this|that|these|those)\\s+)?([a-z][a-z' ]{1,40})$"
+"\n    one ones it that this these those them they him her he she the thing things that one this one\n"
+"(?:,?\\s*(?:on|in|under|near|around|behind|above|below|beside|by|at|just (?:above|below|under|behind|over|beside|next to))\\s*(?:the\\s+)?(?:my|his|her|their|our|your|its|this|that)?\\s*(?:left|right|inner|outer|lower|upper|front|back of the|top of the|side of the)?\\s*([a-z]+))\\b"
+"\\b(?:has|have|had|is|are|was|were|does|did)?\\s*(?:not|n't|never)\\s+(?:gone|gone away|shifted|cleared|cleared up|eased|settled|improved|any better|got any better|got better|better)\\b|\\bno better\\b|\\bwont\\s+go\\b|\\bwon't\\s+go\\b|\\bwould\\s+not\\s+go\\b"
+"^(?:and|but|so|well|ok|okay|hi|hello|um|er)\\b[,\\s]*"
+"^(?:the|my|his|her|their|our|your|a|an|this|that|these|those)\\s+"
+"not a an the rather than instead of and but or please really\nactually just so though although is are was were be been do does did"
+"degree degrees"
+"\n    hot cold warm cool heat heating temperature weather forecast oven fan oven thermometer summer\n    winter sunny degrees\n"
+"what whats why how when where which who whose whom"
+"\n    what whats why how when where which who whose whom do does did should shall can could will\n    would may might must i me my we our us you your the a an is are was were be been being to\n    for of in on at it that this these those there here and or but if so then also just\n"
+"\n    flat house home room rooms kitchen bedroom bathroom lounge hall hallway office classroom\n    conservatory garage shed caravan cabin attic loft basement studio cottage\n"
+"cold freezing frozen chilly baltic perishing"
+"\n    is was are were get gets got been be feels feel really very so too absolutely\n    bit little always still\n"
+"\n    shiver shivers shivering shivery chilled freezing numb goosebumps\n"
+"i im ive id iam me myself"
+"^\\s*(?:so\\s+|ok\\s+|okay\\s+|and\\s+|but\\s+)?(?:what\\s*(?:'s|\\u2019s|s)?\\s+(?:is|are|was|were)\\s+(?P<thing>[^?.!,;:]{1,60}?)|what\\s*(?:'s|\\u2019s|s)\\s+(?P<thing2>[^?.!,;:]{1,60}?)|what\\s+(?:does|do)\\s+(?P<thing3>[^?.!,;:]{1,60}?)\\s+mean|define\\s+(?P<thing4>[^?.!,;:]{1,60}?))\\s*(?:\\?)?\\s*$"
+"\n    for mean means meant exactly then again please called thats it its in simple terms\n    supposed to do stand stands actually really even anyway though\n"
+"\n    there it that this these those he she they we you i someone anyone somebody nobody\n"
+"\n    wrong matter happening pain painful hurts hurt hurting ache aches aching smell smells smelling\n    leak leaks leaking noisy noise broken stuck faulty fix\n"
+"\n    a an the my your our their his her its some any this that these those of in on at to and or\n    for with from about it that this there here one ones thing things stuff kind sort type\n    what which who whom whose how why when where right best good\n    going happening wrong up on around next\n"
+"\n    is are was were means mean refers gives give costs cost covers cover keeps keep works work\n    helps help makes make takes take needs need holds hold comes come runs run lets let stops stop\n    protects protect lets replaces replace counts count serves serve\n"
+"is are was were"
+"a an the"
+"\n    of in on with at from your my our their its his her\n    cup mug glass slice piece bit bowl plate packet tin can bottle spoon teaspoon tablespoon\n    handful pinch taste sip bite\n"
+"family health body babyfood pregnancy"
+"what why how when where which who whom whose is are was were\n    am do does did can could should would will shall may might i im ive id you your u my mine\n    me we our us it its that this these those there they them he she him her his hers the a an\n    and or but if so then than about for with on in at to of from not no yes ok okay thanks\n    please help huh"
+"closed shut blocked swollen broken numb off blocked"
+"feel feels feeling felt gone went go goes going get gets\n    getting got gotten been being be keep keeps keeping kept start starts started starting\n    burn burns burning"
+("plan", "plans", "planning", "organise", "organize", "prepare", "preparing")
+"it its it's that this these those there them they he she him her"
+"\nabout actually alright anyway bad better change good happen happens idea instead mean means meant\nnow okay otherwise question really safe suppose then thing think true wait worse wrong\ncommon dangerous fine fix fixed happening happened knackered normal repair repaired ruined ruin\nsalvage salvaged save saved serious survive survived survives worrying worried worth next\n"
+"\n    what when where which who why how should could would can will shall may might must\n    is are was were be been being am do does did done doing have has had having\n    get gets got getting need needs want wants like likes make makes made take takes\n    go goes going put give gives tell say says know think use uses try tries\n    good best better bad worse right wrong sure possible worth\n    "
+("substitute", "substitutes", "substitution", "instead", "swap", "alternative", "alternatives", "replace", "replacement")
+"\n    is are was were be been am\n    im i'm youre you're hes he's shes she's theyre they're were we're\n    come comes came coming\n    go goes going went gone\n    get gets getting got gotten\n    walk walks walking walked\n    drive drives driving drove driven\n    fly flies flying flew flown\n    run runs running ran\n    head heads heading headed\n    move moves moving moved\n    travel travels travelling traveled\n    carry carries carrying carried\n    bring brings bringing brought\n    take takes taking took taken\n    send sends sending sent\n    call calls calling called\n    write writes writing wrote written\n    put puts putting\n    hand hands handing handed\n    pay pays paying paid\n    give gives giving gave given\n    kick kicks kicking kicked\n    sit sits sitting sat\n    lie lies lying lay lain\n    step steps stepping stepped\n    look looks looking looked\n    turn turns turning turned\n    think thinks thinking thought\n    bounce bounces bouncing bounced\n"
+("skin", "muscle", "muscles")
+{"heel": "foot", "ankle": "leg", "knee": "leg", "hip": "leg", "thumb": "hand", "finger": "hand", "knuckle": "hand", "wrist": "hand", "elbow": "arm", "shoulder": "arm", "jaw": "head", "tooth": "head", "ear": "head", "eye": "head", "rib": "chest", "belly": "stomach"}
+("lamb", "beef", "pork", "chicken", "turkey", "duck", "goose", "gammon", "veal", "venison", "meat", "steak", "joint", "roast", "roasting", "brisket", "mince", "sausage", "sausages", "ham", "bacon", "chops", "chop", "fillet", "breast", "thigh", "drumstick", "wing")
+("ok", "okay", "safe", "eat", "eats", "eating", "drink", "use", "still", "good", "gone", "off", "bin", "throw", "edible", "risky")
+("keep", "keeps", "kept", "keeping", "last", "lasts", "store", "stored", "storage", "freeze", "frozen", "reheat", "reheated", "mouldy", "sour", "slimy", "stale", "gone", "date", "bin", "throw", "overnight", "left")
+(" keeps ", " keep it ", " keep them ", " keeping it ", " in the fridge", " in the freezer", " in a sealed", " in an airtight", "bin it", "bin them", "throw it", "throw them", "no more than", "shelf life", "hours", "days in the", "a day in the", "day in the fridge", "within a day", "within the hour", "goes off", "gone off", "until the date", "use-by", "use by", "best before", "cold box", "cool it", "cool it fast")
+"\\bkeep(?:s)?\\s+(?:about|for|up to|until|till|roughly|around|no more than|a day|a week|a fortnight|a month|a year|two|three|four|five|six|seven|eight|ten|twelve|\\d)"
+"red orange yellow green blue indigo violet purple pink brown black white\n    grey gray beige cream tan navy gold golden silver amber turquoise lilac mauve crimson scarlet\n    burgundy maroon olive khaki teal cyan magenta peach coral rust blonde fair plum cherry lemon\n    lime salmon rose chestnut copper ochre ebony ivory pearl"
+"\\b(?:is|are|was|were|am|be|been|being|looks?|looked|seems?|seemed|got|gets|getting|goes|going|went|gone|turn(?:s|ed|ing)?|becom(?:e|es|ing)|became|keep|keeps|kept|painted|paint|dyed|dye|stained?)\\s+(?:very\\s+|really\\s+|so\\s+|too\\s+|quite\\s+|a bit\\s+|a little\\s+|all\\s+|still\\s+|now\\s+)?(?P<colour>[a-z]+)\\b"
+"is are am was can could should would will shall may might do does did\n    what which any anything how"
+"\\b(?:is|are|am|was|can|could|should|would|will|shall|may|might|do|does|did)\\b[^.?!]{0,30}?\\b(?:ok|okay|alright|all right|fine|suitable|appropriate|respectful|acceptable|allowed|rude|too much|not done|or|colour|color)\\b|\\b(?:what|which|any|anything|something)\\b[^.?!]{0,30}?\\b(?:wear|wearing|put on|outfit|clothes|colour|color|dress)\\b|\\b(?:%s)\\b[^.?!]{0,12}?\\b(?:or|vs|versus)\\b[^.?!]{0,12}?\\b(?:%s)\\b"
+("colour", "color", "colours", "colors")
+"wear wearing wore worn outfit outfits clothes clothing dressed dress dresses\n    suit suits tie frock gown hat hats shirt blouse trousers shoes heels"
+"\\b(?:weddings?|funerals?|wakes?|memorial service|christenings?|baptisms?|naming ceremony|proms?|graduations?|black tie|cocktail|interviews?)\\b"
+("tie")
+"\n    ok okay alright fine acceptable allowed appropriate suitable good bad wrong safe rude risky\n    smart casual formal warm cool nice better best right darker lighter brighter\n    to for at in on with and or too not is was are were should would could can will shall must\n    the a an this that there it i we they he she my our their his her\n    be been being have has had do does did\n    "
+"\n    wear outfit dress dresses frock gown suit suits tie ties shirt shirts blouse top tops trousers\n    pants skirt skirts jeans shorts leggings socks tights boots shoes trainers sneakers sandals\n    heels flats hat hats cap jumper jumpers cardigan hoodie coat coats jacket blazer scarf gloves\n    cotton linen silk wool satin lace leather denim velvet chiffon knit cashmere\n    ring rings necklace bracelets earrings jewellery jewelry band watch\n    "
+"a an the and or but if then than that this these those there here i\n    me my mine we us our you your yours he him his she her hers it its they them their is are was\n    were am be been being do does did done have has had got get gets getting go goes went gone\n    going make makes made just so not no yes very really quite too much many more most some any\n    all one two three last next night morning today tonight tomorrow now still also about of to in\n    on at for with from by as up down out off over again ever never always thing things bit lot\n    kind sort what when where which who how why"
+"funeral"
+"funeral funerals wake wakes memorial burial cremation"
+"wedding"
+"wedding weddings married marriage"
+"christening"
+"christening christenings baptism baptisms naming"
+"prom"
+("prom", "proms")
+"graduation"
+("graduation", "graduations")
+"interview"
+("interview", "interviews")
+{"we": "i", "us": "me", "our": "my", "ours": "mine", "ourselves": "myself", "weve": "ive", "we'd": "i'd", "we'll": "i'll", "we're": "i'm", "we've": "i've"}
+("kg", "kgs", "g", "gram", "grams", "kilogram", "kilograms", "kilo", "kilos", "lb", "lbs", "pound", "pounds", "oz", "ounce", "ounces")
+"he she they him them"
+("i", "im", "ive", "id", "ill")
+("say", "saying", "said", "tell", "telling", "answer", "answering", "agree", "agreeing", "refuse", "refusing", "nod", "nodding", "smile", "smiling", "laugh", "laughing", "apologise", "apologize", "explain", "explaining", "ask", "asking", "keep", "keeps", "always", "never", "just", "usually")
+"\\b(?:what|which|how)\\b[^.?!]{0,40}?\\b(?:wear|wearing|put on|dress code)\\b|\\b(?:what|which)\\b[^.?!]{0,25}?\\boutfit\\b"
+"\\b(?:no|not|without|havent|hasnt|hadnt|dont|doesnt|didnt|cant|cannot|isnt|arent|wasnt|wont|lack|lacks|lacking|empty|none|nothing|ran out|run out|out of)\\b"
+("smells", "smell", "smelly", "smelling", "stinks", "stinking", "slimy", "gone off", "went off", "going off", "has gone off", "have gone off", "gone bad", "has gone bad", "has gone slimy", "have gone slimy", "out of date", "past its date", "past the date", "past their date", "use by", "use-by", "best before", "still ok", "still good", "still fine", "ok to eat", "safe to eat", "is it off", "mouldy", "moldy", "funny smell", "off smell", "bin it", "bin them", "throw it away", "throw them away", "throw it out", "throw them out")

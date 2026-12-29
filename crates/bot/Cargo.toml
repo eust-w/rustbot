@@ -1,0 +1,21 @@
+[package]
+name = "bot"
+description = "PyBot's rules, ported from Python"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+pyrt = { path = "../pyrt" }
+
+[lints.rust]
+# The generated modules keep the original's names and its unreachable branches.
+unused = { level = "allow", priority = -1 }
+non_snake_case = "allow"
+non_upper_case_globals = "allow"
+
+[lints.clippy]
+all = { level = "allow", priority = -1 }
+
+[dev-dependencies]
+mimalloc = { version = "0.1", default-features = false }

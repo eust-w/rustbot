@@ -1,0 +1,4 @@
+""
+"\\b(?:i'?m listening|say more|not sure about that one|don'?t know enough|beyond what i know|rather not guess|everything i have on that one|not much (?:i can add|to go on)|which bit do you|tell me more|i'?m here if you want|anything you'?d like a hand with|thanks for telling me)\\b|\\u2014\\s*noted\\.|\\s-\\s*noted\\.|^noted[:.]|,\\s*good to know\\.?\\s*$"
+"out of your hands|when do you find out"
+"\\b(?:good to hear|glad to hear|best bit|nice one|sounds alright|sounds good|lovely|how lovely|brilliant)\\b"

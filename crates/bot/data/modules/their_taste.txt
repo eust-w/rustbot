@@ -1,0 +1,33 @@
+" "
+""
+"turns"
+"user"
+"^"
+"?"
+"like"
+"dislike"
+"\\s+"
+"thing"
+("to", "your", "our", "it", "that", "this", "them", "here", "there")
+"my"
+"^(?:your|this|that|these|those)\\s+"
+"your"
+"{Thing}"
+"{thing}"
+("Can't argue with {thing}. What do you like most?", "{Thing} - good taste. What is it about {thing} that you like?", "That is a good thing to like. What do you like most about {thing}?")
+("{Thing} - fair enough. What is it you don't like about {thing}?", "Nobody is going to talk you round on {thing}, and nobody needs to. What is it that puts you off?", "Plenty of people would say the same about {thing}. What is it you cannot take about {thing}?")
+("really like", "do like", "love", "like", "adore", "am mad about", "m mad about", "am into", "m into", "can't get enough of", "cant get enough of", "can not get enough of", "am a fan of", "m a fan of", "am obsessed with", "m obsessed with", "have always loved")
+("really don't like", "really dont like", "don't like", "dont like", "hate", "dislike", "can't stand", "cant stand", "can not stand", "am not a fan of", "m not a fan of", "am not keen on", "m not keen on", "have never liked", "have gone off")
+"(?:am|m)\\s+(?:a\\s+)?(?:\\w+\\s+){0,2}fan\\s+of"
+"(?:\\s+(?:tbh|tho|though|really|honestly|actually|literally|so\\s+much|a\\s+lot|as\\s+well|too|now|anyway|i\\s+suppose|i\\s+guess|lol|ha|haha|btw|atm|lately|these\\s+days|at\\s+the\\s+moment|right\\s+now|still|again))+$"
+"(?:(?:oh|god|god,|honestly|yeah|well|actually|man|christ|jesus|blimey)\\s+)*"
+"^(?P<thing>[a-z][a-z'\\-]*(?:\\s+[a-z][a-z'\\-]*){0,4})$"
+("it", "that", "this", "them", "these", "those", "him", "her", "you", "me", "us", "here", "there", "everything", "anything", "nothing", "everyone", "someone", "it all", "that one", "this one", "one", "ones", "things", "stuff", "life", "my life", "myself", "my job", "my work", "people", "the world", "the news", "him too", "her too", "your advice", "advice", "your help", "this recipe", "the recipe", "your recipes", "this place", "this app", "chatting to you", "talking to you", "you too", "you both", "your voice", "much more of this", "more of this", "much more", "any more of this", "it any more", "it anymore", "this any more", "this anymore")
+"\\b(?:girl|boy|woman|man|guy|lad|lass|bloke|fella|someone|somebody|people|person|her|him|them|she|he|they)\\b"
+"\\b(?:mum|mom|mother|dad|father|son|daughter|kid|kids|child|children|wife|husband|partner|baby|gran|grandma|grandmother|nan|nana|grandad|grandpa|grandfather|aunt|uncle|cousin|sister|brother|parents|family|dog|cat|puppy|kitten|pets?|bird|horse|rabbit|hamster|boss|friend|mate|neighbours?|self|life|job|work|body|looks|health|mind|sleep)\\b"
+"\\b(?:my life|myself|my job|my work|my body|my looks|the world|people|mondays?\\s+morning)\\b"
+"^(?:i|i'm|i've)\\s+"
+(("im ", "i am "), ("i m ", "i am "), ("ive ", "i have "))
+"\\b(?:but|because|so|though|although|when|whenever|if|since|which|that|keeps?|makes?|gets?|goes?|go|went|got|costs?|cost|is|are|was|were|will|would|can|could|have|has|had|need|needs|want|wants|helps?|works?|tastes?|smells?)\\b|\\band\\s+(?:i|it|its|it's|they|we|you|he|she|there|thats|that's)\\b"
+"\\b(?:ill|unwell|poorly|sick|dying|died|death|passed away|funeral|bereave\\w*|griev\\w*|cancer|chemo\\w*|radiotherap\\w*|tumou?r|dementia|alzheim\\w*|stroke|sepsis|surgery|operation|transplant|hospice|palliative|terminal|hospital|icu|ambulance|diagnos\\w*|bully\\w*|bullied|depress\\w*|suicid\\w*|self harm|miscarr\\w*|stillborn|addict\\w*|relapse\\w*|overdose\\w*|sectioned|in pain|suffering)\\b"
+("noted", "got it", "i'm listening", "i am listening", "thanks for telling me", "that's noted", "thats noted", "ok.", "okay.", "i don't know enough", "i dont know enough", "that's beyond what i know", "thats beyond what i know", "i'm not sure about that one", "im not sure about that one")

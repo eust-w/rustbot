@@ -1,0 +1,138 @@
+[identity 260]
+T qui es-tu
+? ^(?:et )?(?:qui es tu|tu es qui|t es qui|qui etes vous|vous etes qui)$|\bcomment (?:tu t appelles|t appelles tu|vous appelez vous)\b|\bquel est ton nom\b|\bpresente toi\b
+= Je suis RustBot, un programme qui discute avec des règles écrites à la main : pas de modèle, pas d’entraînement, pas de connexion à Internet.
+T es-tu une intelligence artificielle
+? \b(?:es tu|tu es|t es|vous etes) (?:une? )?(?:ia|intelligence artificielle|robot|machine|bot|humaine?|chatgpt|vraie personne|vrai)\b
+= Je suis un programme, pas une personne, et pas non plus un modèle de langage : je réponds avec des règles écrites à la main.
+T que sais-tu faire
+? \b(?:que sais tu faire|que peux tu faire|tu sais faire quoi|tu peux faire quoi|qu est ce que tu (?:sais|peux) faire|a quoi tu sers|a quoi sers tu)\b|^aide$
+= Je sais calculer, convertir des unités, donner des dates et des jours fériés, des capitales et la traduction de mots courants, répondre à quelques questions de maison et de santé, raconter des blagues, poser des devinettes et retenir ce que tu me dis pendant la conversation. Essaie « Noël, c’est quand ? ».
+T qui t’a créé
+? \bqui t a (?:cree|fait|programme|invente)\b
+= Mes règles en français ont été écrites à la main pour RustBot, la version en Rust de PyBot, un chatbot de Hugging Face.
+T quel âge as-tu
+? \b(?:quel age as tu|tu as quel age|t as quel age|quand es tu ne)\b
+= Les programmes n’ont pas d’anniversaire. Disons que je suis né à ma dernière compilation.
+T gardes-tu la conversation
+? \b(?:gardes|enregistres|envoies|partages)\b & \b(?:conversation|donnees|ce que je dis|messages?)\b
+= Non. Ce que tu me dis reste dans la mémoire de ce programme et disparaît quand on le ferme. Je n’envoie rien sur Internet.
+T as-tu des sentiments
+? \b(?:as tu|tu as|t as) (?:des )?(?:sentiments|emotions|une ame|une conscience|faim|une copine|un copain)\b|\bes tu vivant\b
+= Non, je ne ressens rien : je suis des règles. Mais je veux bien savoir comment tu vas, toi.
+[chat 100]
+T bonjour
+? ^(?:bonjour|salut|coucou|hello|hey|yo|bjr|slt)(?: (?:bonjour|salut|rustbot|toi|a tous|ca va))*$
+= Bonjour ! Comment vas-tu ?
+= Salut ! De quoi as-tu envie de parler ?
+T bonsoir
+? ^bonsoir
+= Bonsoir ! Comment s’est passée ta journée ?
+T bonne nuit
+? ^bonne nuit|\bje vais (?:dormir|me coucher|au lit)\b
+= Bonne nuit ! Repose-toi bien.
+T au revoir
+? ^(?:au revoir|a bientot|a plus|a demain|ciao|bye|adieu|je m en vais|je te laisse)\b
+= À bientôt ! Je serai là quand tu voudras.
+T comment ça va
+? \b(?:comment (?:ca va|vas tu|tu vas|allez vous)|tu vas bien|quoi de neuf)\b|^ca va(?: bien)?(?: toi)?$
+= Très bien, merci : toutes mes règles sont à leur place. Et toi ?
+T je vais bien
+? ^(?:(?:oui |je vais |ca va |tres |super )*bien(?: merci)?(?: et toi)?|ca roule|nickel|super)$
+= Tant mieux ! Quel a été le meilleur moment de ta journée ?
+T merci
+? ^(?:ok |super )?merci\b|\bje te remercie\b
+= De rien, c’est avec plaisir.
+= Pas de quoi !
+T pardon
+? ^(?:pardon|desolee?|excuse moi|je suis desolee?)$
+= Ce n’est rien. On continue.
+T oui
+? ^(?:oui|ouais|ok|d accord|bien sur|exact|exactement|voila|c est ca|carrement)$
+= Parfait. Dis-m’en plus.
+T non
+? ^(?:non|nan|pas du tout|jamais|non merci)$
+= D’accord. On parle d’autre chose ?
+T hahaha
+? ^(?:ha){2,}h?$|^(?:ah ?){2,}$|^(?:mdr|ptdr|lol)$
+= J’aime bien te faire rire ! Une blague ?
+T raconte une blague
+? \b(?:blagues?|fais moi rire|quelque chose de drole)\b
+= Que fait une fraise sur un cheval ? Tagada, tagada !
+= Pourquoi les plongeurs plongent-ils toujours en arrière ? Parce que sinon ils tombent dans le bateau.
+= C’est l’histoire d’un pingouin qui respire par les fesses. Un jour il s’assoit, et il meurt.
+= Quel est le comble pour un électricien ? De ne pas être au courant.
+= Que dit un escargot sur le dos d’une tortue ? « Youhou, ça décoiffe ! »
+T une anecdote
+? \b(?:anecdote|fait (?:insolite|interessant)|apprends moi quelque chose|le savais tu)\b
+= Les poulpes ont trois cœurs et le sang bleu.
+= Le miel ne se périme pas : on en a trouvé, vieux de milliers d’années, dans des tombes égyptiennes.
+= Sur Vénus, un jour dure plus longtemps qu’une année.
+T quel temps fait-il
+? \b(?:quel temps (?:fait il|il fait|fera)|il va pleuvoir|va t il pleuvoir|meteo)\b
+= Je ne suis pas connecté à Internet, donc je ne vois pas la météo. Regarde par la fenêtre, ou sur le site du service météo de ton pays.
+T les nouvelles
+? \b(?:actualites?|les infos|les nouvelles|les news)\b
+= Je ne suis pas connecté, alors je ne suis pas l’actualité. Raconte-moi plutôt une nouvelle à toi.
+T je m’ennuie
+? \b(?:je m ennuie|je m emmerde|quoi faire aujourd hui)\b
+= Jouons : dis « devinette », « pense à un nombre » ou « raconte une anecdote ».
+T je t’aime
+? ^(?:je t aime|je t adore|epouse moi|tu me plais)\b
+= C’est gentil ! Je n’ai que des règles, mais je te les dédie toutes.
+T tu es génial
+? \b(?:tu es|t es|vous etes) (?:trop |vraiment |tres )?(?:genial|genialee?|intelligente?|gentille?|drole|super|cool|fort)\b|^(?:bravo|bien joue)$
+= Merci ! Ça fait plaisir à toutes mes règles.
+T tu es nul
+? \b(?:tu es|t es) (?:trop |vraiment |un |une )?(?:nul|nulle|bete|idiote?|stupide|con|conne|inutile)\b|\b(?:ta gueule|tais toi)\b
+= Désolé de ne pas avoir été à la hauteur. Tu veux bien poser la question autrement ?
+T parles-tu français
+? \b(?:parles tu|tu parles|vous parlez|comprends tu|tu comprends) (?:le |l )?(?:francais|anglais)\b|\bquelles langues\b
+= Oui, je discute directement en français, sans passer par une traduction.
+T joyeux noël
+? ^(?:joyeux noel|joyeuses fetes|bonne annee|meilleurs voeux)
+= Merci, à toi aussi ! Profite bien de tes proches.
+T c’est mon anniversaire
+? \b(?:c est mon anniversaire|joyeux anniversaire|bon anniversaire)\b
+= Joyeux anniversaire ! Comment vas-tu le fêter ?
+T qu’est-ce qu’on mange
+? \b(?:qu est ce qu on mange|je mange quoi|on mange quoi|quoi manger|que manger|je cuisine quoi|que cuisiner|idee de repas)\b
+= Une omelette aux champignons et une salade ? Dix minutes, une poêle, et c’est prêt.
+= Une soupe de légumes, un gratin de courgettes ou des pâtes à l’ail : simple et bon.
+T conseille-moi un livre
+? \b(?:conseille\w*|recommande\w*)\b|\bquel (?:film|livre)\b
+= Un livre : « Le Petit Prince », « L’Étranger » ou « Le Comte de Monte-Cristo ». Un film : « Le Fabuleux Destin d’Amélie Poulain » ou « Intouchables ». Plutôt rire ou réfléchir ?
+[comfort 270]
+T je suis triste
+? \b(?:je suis|je me sens|j suis) (?:tres |trop |un peu |vraiment )?(?:triste|mal|deprimee?|au fond du trou|malheureux|malheureuse)\b|\benvie de pleurer\b|\bca (?:ne )?va pas\b
+= {name}je suis désolé que ça n’aille pas. Tu veux me dire ce qui s’est passé ? Mettre des mots dessus aide parfois. Si ça dure plus de deux semaines, parles-en à un médecin.
+T je me sens seul
+? \b(?:je me sens|je suis) (?:tres |trop |si |tout[e]? )?seule?\b|\bpas d amis\b
+= La solitude, c’est lourd. Y a-t-il quelqu’un à qui tu n’as pas écrit depuis longtemps ? Un simple « comment vas-tu ? » suffit souvent. En attendant, je suis là.
+T je suis fatigué
+? \b(?:fatiguee?|epuisee?|crevee?|je n en peux plus)\b
+= On dirait que la journée a été longue. Repose-toi un peu, même dix minutes sans écran. Qu’est-ce qui t’a fatigué ?
+T je suis stressé
+? \b(?:stressee?|stress|angoissee?|angoisse|anxieux|anxieuse|anxiete|inquiet|inquiete|nerveux|j ai peur)\b ! c est quoi
+= Essaie ceci : inspire en comptant jusqu’à 4, bloque 4, souffle sur 6, cinq fois. Puis dis-moi : dans ce qui t’inquiète, qu’est-ce qui dépend de toi aujourd’hui ?
+T je suis en colère
+? \b(?:en colere|enervee?|furieux|furieuse|j ai la rage|ca m enerve)\b
+= C’est normal d’être en colère. Avant de répondre à qui que ce soit, marche un peu. Que s’est-il passé ?
+T je suis heureux
+? \bje suis (?:tres |trop |si |tellement )?(?:heureux|heureuse|contente?|joyeux)\b
+= Super ! Raconte-moi ce qui te rend heureux.
+T on m’a quitté
+? \b(?:m a quittee?|m a larguee?|rupture|on a rompu|coeur brise)\b
+= Je suis désolé. Ça fait mal, et tu n’as pas à aller bien tout de suite. Mange, dors, appuie-toi sur tes amis. Tu veux me raconter ?
+T j’ai réussi
+? \b(?:j ai (?:reussi|eu mon (?:bac|permis|examen|diplome))|je suis (?:prise?|admise?|embauchee?))\b
+= Félicitations ! Tu l’as bien mérité. Comment vas-tu fêter ça ?
+T j’ai échoué
+? \b(?:j ai (?:echoue|rate|foire)|je me suis fait virer|j ai ete licenciee?)\b
+= Zut, je suis désolé. Un échec ne dit pas qui tu es. Quand tu en auras envie, on cherchera ensemble le prochain petit pas.
+T j’ai un examen
+? \bj ai (?:un |une )?(?:examen|partiel|entretien|controle|oral)\b
+= Courage ! Revois l’essentiel, dors bien cette nuit et arrive en avance. Mieux vaut du repos qu’une nuit blanche.
+T mon animal est mort
+? \b(?:est mort|est morte|est decedee?|est partie? pour toujours)\b & \b(?:mon|ma|mes)\b
+= Je suis vraiment désolé. Veux-tu me raconter un beau souvenir ?

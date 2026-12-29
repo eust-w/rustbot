@@ -1,0 +1,10 @@
+""
+" "
+"turns"
+"bot"
+"\\b(?:will|would|do|did|are|r|can|could)\\s+(?:you|u)\\s+(?:just\\s+|really\\s+|actually\\s+|even\\s+|ever\\s+|not\\s+)?judg\\w*\\s+(?:(?:a|the|other)\\s+)?(?:people|person|persons|someone|somebody|anyone|anybody|folk|folks|others|them|him|her)\\b|\\b(?:dont|do not|never)\\s+judg\\w*\\s+(?:(?:a|the|other)\\s+)?(?:people|anyone|anybody|someone|somebody|person|folk|folks)\\b"
+"\\bjudg\\w*\\s+(?:the|this|that|it|my|his|its)\\b|\\bjudg\\w*\\s+(?:a|an)\\s+(?!person\\b|people\\b|human\\b|child\\b|kid\\b|man\\b|woman\\b|guy\\b|girl\\b|boy\\b|teen\\w*\\b)\\w+"
+"\\bjudg(?:ing|ed)\\s+(?:by|on|from)\\b"
+"\\b(?:everyone|everybody|people|they|them|someone|somebody|nobody|no one|parents|friends|family|colleagues|strangers|relatives|neighbours)\\b(?:\\s+\\w+){0,3}\\s+judg\\w*|\\b(?:my|his|her|their|our|your)\\s+(?:\\w+\\s+){0,2}judg\\w*|\\b(?:she|he|they|it|shell|hell|theyll|theyd|shed|shes|hes)\\b(?:\\s+\\w+){0,3}\\s+judg\\w*|\\b(?:the|a|my|his|her|our|their|your)\\s+(?:\\w+\\s+){0,2}to\\s+judg\\w*\\s+(?:me|us)\\b"
+("I try not to. Nobody gets a verdict off me - what people tell me stays here. What's on your mind?", "No. I've no interest in scoring people - say whatever you came to say.", "I don't, no. Whatever you tell me I take as it comes, so where are we starting?")
+("got it", "noted:", "thanks for telling me", "i'm listening", "i am listening", "that's your call", "that sounds like a lot", "sorry, i don't know", "i don't know enough")

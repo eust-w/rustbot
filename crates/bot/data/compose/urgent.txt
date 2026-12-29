@@ -1,0 +1,108 @@
+""
+"to"
+("the", "any", "some", "his", "her")
+".,!?;:"
+" "
+" .,!?;:"
+"together"
+("a", "an", "the", "my", "our", "his", "her", "their", "some", "these", "those", "this")
+("when", "whenever")
+"in"
+("with", "at")
+("the", "a", "an", "his", "her", "their", "my", "our")
+"with"
+("a", "an", "the")
+"on"
+("the", "a", "an", "my", "his", "her", "their", "our", "this", "that")
+"for"
+("a", "an", "one", "two", "half")
+"[^a-z ]"
+"limp"
+"up"
+"burning up"
+"confused"
+("he", "she", "hes", "shes")
+("he", "she")
+"paint ball"
+"paintball"
+"chemical"
+"airway"
+"is grey"
+"is blue"
+"?"
+"swallowed"
+"turns"
+"bot"
+"[a-z0-9]+(?:'[a-z]+)?"
+("mum", "mam", "mom", "mother", "mummy", "mommy", "dad", "father", "daddy", "son", "daughter", "baby", "toddler", "child", "kid", "boy", "girl", "nan", "nana", "granny", "gran", "grandma", "grandad", "grandpa", "grandmother", "grandfather", "husband", "wife", "partner", "boyfriend", "girlfriend", "brother", "sister", "friend", "neighbour", "neighbor", "uncle", "aunt", "auntie", "cousin", "stepson", "stepdaughter", "stepdad", "stepmum", "fiance", "fiancee", "flatmate", "housemate", "carer", "patient", "niece", "nephew", "grandson", "granddaughter", "stepson", "stepdaughter", "godson", "goddaughter", "toddler", "newborn", "childminder", "flatmate", "teenager", "teen", "adolescent")
+"\\b(?:my|his|her|their|our|the)\\s+(?:carers?|care\\s+workers?|support\\s+workers?|social\\s+workers?|personal\\s+assistants?|nurses?|midwives?|midwife|doctors?|gps?|physios?|therapists?)\\b[^.?!]{0,30}\\b(?:isn'?t|is\\s+not|not|hasn'?t|has\\s+not|never|no)\\s+respond(?:ing|ed|e)?\\b|\\bno\\s+response\\s+from\\s+(?:my|the|our)\\s+(?:carer|care\\s+worker|support\\s+worker|social\\s+worker|personal\\s+assistant|nurse|doctor|gp|physio|therapist)s?\\b"
+"\\b(?:floor|ground|bed|sofa|settee|couch|bath|pavement|street|doorstep)\\b|\\b(?:collapsed|collapsing|fell|fallen|fainted|pass(?:ed)?\\s+out|seizure|fitting)\\b|\\b(?:breathing|breath|breathe|pulse|blue|lips|cold|clammy|sweating|eyes|pale|grey|gray)\\b|\\b(?:unconscious|out\\s+cold|unresponsive|in\\s+front\\s+of\\s+me|with\\s+me|next\\s+to\\s+me)\\b|\\b(?:to\\s+(?:pain|touch|voices?|noise|light|stimulus)|(?:his|her|their)\\s+name)\\b"
+("unresponsive", "not responding", "no response", "wont wake", "won't wake", "cant wake", "can't wake", "not waking", "not breathing", "stopped breathing", "isnt breathing", "isn't breathing", "struggling to breathe", "cant breathe", "can't breathe", "gasping", "struggling for breath", "fighting for breath", "gasping for breath", "struggling for air", "unconscious", "unconcious", "collapsed", "limp", "floppy", "fitting", "seizure", "convulsing", "choking", "turning blue", "gone blue", "blue lips", "no pulse", "cardiac", "overdose", "took too many", "swallowed his tongue", "had a fit", "has a fit", "having a fit", "having fits", "keeps fitting", "kept fitting", "keeps having fits", "kept having fits", "isnt responding", "isn't responding", "isnt responsive", "isn't responsive", "not responsive")
+"\\b(?:is|are|was|were|looks?|looking|went|goes|getting|turned|turning|has gone|have gone)\\b[^.?!;]{0,14}\\bblue\\b"
+"(?:\\s+(?:a\\s+bit|a\\s+little|very|really|quite|all|pale|grey|gray|and|has\\s+gone|have\\s+gone|had\\s+gone|gone|getting|looking|turning|turned|is|are|was|were|looks?|looked|went|goes))*"
+"\\b(?:lips?|mouth|tongue|face|cheeks?|skin|fingers?|fingertips?|hands?|nails?|feet|foot|toes?|arms?|legs?|body)\\b"
+"\\s+blue\\b|\\b(?:he|she|they|baby|boy|girl|kid|child|son|daughter|mum|mam|mom|dad|father|mother|wife|husband|partner|brother|sister|nan|granny|gran|grandad|grandma|grandpa|stepson|stepdaughter|nephew|niece|friend|neighbour)\\b"
+"\\s+blue\\b"
+"\\b(?:is|are|was|were|looks?|looking|went|goes|getting|turned|turning|has gone|have gone|had gone|going|gone)\\b[^.?!;]{0,14}\\b(?:grey|gray)\\b"
+"(?:\\s+(?:a\\s+bit|a\\s+little|very|really|quite|all|pale|and|has\\s+gone|have\\s+gone|had\\s+gone|has\\s+turned|have\\s+turned|had\\s+turned|is\\s+going|are\\s+going|was\\s+going|were\\s+going|gone|going|goes|getting|looking|turning|turned|is|are|was|were|looks?|looked|went))*"
+"|"
+("he", "she", "they", "hes", "shes", "everyone")
+"(?:\\s+(?:a\\s+bit|a\\s+little|very|really|quite|all|pale|and|has\\s+gone|have\\s+gone|had\\s+gone|has\\s+turned|have\\s+turned|had\\s+turned|gone|goes|went|is|are|was|were|looks?|looked|turned))*"
+"\\s+(?:grey|gray)\\b|\\b(?:"
+")\\b"
+"\\s+(?:grey|gray)\\b"
+("confused", "drowsy", "very sleepy", "sleepy and", "temperature of 40", "40 degrees", "39 degrees", "39.5 degrees", "temperature of 39", "temperature of 39.5", "very hot to touch", "burning up", "hit his head", "hit her head", "hit their head", "banged his head", "banged her head", "fell and hit", "fell down the stairs", "wont stop bleeding", "wont stop vomit", "dehydrated", "not had a wee", "hasnt had a wee", "hasnt done a wee", "hasnt been for a wee", "no wet nappy", "dry nappy", "not passing urine")
+"\\bstuck\\b[^.?!]{0,30}\\bthroat\\b|\\bthroat\\b[^.?!]{0,30}\\bstuck\\b|\\b(?:cant|can't|unable to|couldn't|couldnt) (?:talk|speak|breathe)\\b[^.?!]{0,25}\\bthroat\\b|\\bthroat\\b[^.?!]{0,25}\\b(?:cant|can't|couldn't|couldnt) (?:talk|speak|breathe)\\b|\\bcant get it out\\b|\\bcan't get it out\\b|\\bturning purple\\b|\\bgoing purple\\b|\\bgone purple\\b"
+"\n    swallowed swallow swallowing ate eaten eating drank drunk drinking chewed chewing\n    licked sucking sucked gulped gulping sipped downed\n"
+("washing tablet", "washing pod", "laundry tablet", "laundry pod", "dishwasher tablet", "detergent", "bleach", "antifreeze", "drain cleaner", "oven cleaner", "disinfectant", "weedkiller", "weed killer", "screenwash", "screen wash", "paint thinner", "methanol", "hand sanitiser", "hand sanitizer", "white spirit", "caustic", "paint", "air freshener", "perfume", "aftershave", "mouthwash", "nail polish", "nail varnish", "polish remover", "vape", "e-liquid", "eliquid", "e-cigarette", "lighter fluid", "petrol", "paraffin", "turps", "turpentine", "caustic soda")
+"\n    tablet tablets pill pills capsule capsules paracetamol ibuprofen aspirin medicine medicines\n    painkiller painkillers supplement supplements vitamins antidepressant antidepressants\n    methadone insulin codeine morphine steroids\n"
+("battery", "batteries", "magnet", "magnets", "coin", "marble", "bead", "button", "sim card", "screw", "drawing pin", "earring", "lego")
+("unresponsive", "not responding", "no response", "limp", "floppy", "fitting", "confused", "drowsy", "burning up", "very hot to touch")
+("wont wake", "won't wake", "cant wake", "can't wake", "not waking", "isnt responding", "isn't responding", "isnt responsive", "isn't responsive", "not responsive")
+"to by about from into of"
+"well nicely easily fine ok okay perfectly together up out round around"
+"well nicely easily fine perfectly beautifully smoothly brilliantly"
+"today yesterday lately recently nowadays"
+"(?:but|and|then|so|because|yet|though|when)\\b"
+"(?:at|in|into|with)\\s+(?:the\\s+|his\\s+|her\\s+|their\\s+|our\\s+|a\\s+)?(?:new\\s+)?(?:nursery|preschool|playgroup|school|class|clubs?|teams?|groups?|other\\s+kids|the\\s+others)\\b"
+"\n    floor ground bed bath sofa settee stairs street garden ward car cot pram pushchair chair\n    table hospital home room arms lap arms shoulders knees chest hands\n"
+"\n    it them the a an my our his her their its this that these those new some carpet door floor\n    tiles kitchen bathroom wardrobe blind window shelves shelf units sink sofa curtains decor\n"
+"\n    fever temperature temp cold flu cough rash pain headache seizure shivers sweat sweats\n"
+"\n    tired sleepy asleep hungry teething crying cross grumpy upset angry excited playing bored\n    told naughty tantrum tantrums whingey whinging\n"
+"minute minutes min hour hours day days week weeks month months year years"
+"\n    chat whatsapp messenger facebook instagram twitter tiktok app forum thread threads messages\n    texts email emails phone phonecalls slack discord reddit linkedin zoom teams skype group\n    groups feed forum list mailing\n"
+("wont wake", "won't wake", "cant wake", "can't wake", "not waking")
+("him", "her", "them", "it", "my", "your", "his", "our", "their", "the", "this", "that")
+("mum", "mam", "mom", "mother", "dad", "father", "son", "daughter", "baby", "toddler", "child", "kid", "boy", "girl", "nan", "nana", "gran", "granny", "grandma", "grandad", "grandpa", "husband", "wife", "partner", "brother", "sister", "friend", "uncle", "aunt", "niece", "nephew", "newborn", "patient")
+("died", "dies", "dying", "passed away", "passed on", "funeral", "buried", "cremation", "bereave", "widow", "death", "killed")
+("fitting", "burning up")
+"^\\s+(the|a|an|my|your|his|her|their|our|its|it|me|him|them|us|you|new|some|these|those|this|that|another|two|three|four|five|one|carpet|door|floor|tiles|kitchen|bathroom|wardrobe|blind|window|shelves|shelf|units|sink|sofa)\\b"
+"\\b(suddenly|very|extremely|really|getting more|more)\\b"
+"^\\s*(?:and|,|or)\\b"
+("pain", "the pain", "any pain", "stimulus", "stimuli", "voice", "voices", "sound", "noise", "loud", "touch", "light", "nothing", "anything")
+"\n    baby babies newborn infant toddler child kid son daughter boy girl little\n"
+"\n    milk formula feed feeds feeding bottle breast solids weaning\n"
+"\\b(?:can'?t|cannot|couldn'?t|could\\s+not|struggling|hard|unable|not|trouble)\\s+(?:to\\s+)?breath\\w*[^.?!]{0,18}?\\bthrough\\b[^.?!]{0,12}?\\bnose\\b"
+("\\b(?:going|turning|gone|looks?)\\s+blue\\b", "\\bblue\\s+(?:lips|round\\s+the\\s+lips|in\\s+the\\s+face)\\b", "\\bgrey\\b", "\\bgray\\b", "\\bgrunt\\w*\\b", "\\bribs?\\b[^.?!]{0,25}\\b(?:suck\\w*|pulling|pulling\\s+in|drawing|recession)\\b", "\\b(?:pulling|sucking|drawing)\\s+(?:in|at)\\b[^.?!]{0,25}\\b(?:ribs?|chest)\\b", "\\bchest\\b[^.?!]{0,25}\\b(?:pulling|sucking|drawing)\\s+in\\b", "\\blimp\\b", "\\bfloppy\\b", "\\bunresponsive\\b", "\\bnot\\s+responding\\b", "\\bunconscious\\b", "\\bhard\\s+to\\s+(?:wake|rouse|arouse|waken)\\b", "\\bwont\\s+wake\\b", "\\bwon'?t\\s+wake\\b", "\\bnot\\s+waking\\b", "\\b(?:wouldnt|wouldn'?t|didnt|didn'?t|never)\\s+(?:wake|woke)\\b", "\\b(?:couldnt|couldn'?t)\\s+be\\s+woken\\b", "\\bisnt\\s+waking\\b", "\\bisn'?t\\s+waking\\b", "\\bout\\s+cold\\b", "\\bseizure\\b", "\\bfitting\\b", "\\bconvuls\\w*\\b", "\\b(?:had|has|having|with)\\s+(?:a|another)\\s+fit\\b", "\\bsnoring\\b", "\\bapnoea\\b", "\\bapnea\\b", "\\bnot\\s+breathing\\b", "\\bstops?\\s+breathing\\b", "\\bchoking\\b", "\\bchokes?\\b", "\\bcpr\\b", "\\bambulance\\b", "\\bhigh\\s+temperature\\b", "\\btemperature\\s+of\\s+\\d", "\\bburning\\s+up\\b")
+"(?:%s)"
+"\\bfits?\\s+of\\s+(?:cough\\w*|sneez\\w*|giggl\\w*|laughter|laughing|screaming|crying|the\\s+giggles|rage|temper|anger|pique|panic|inspiration)\\b"
+"\\b(?:every\\s+(?:few|couple\\s+of|so\\s+many)\\s+(?:months|weeks|years)|twice\\s+a\\s+year|once\\s+a\\s+year|a\\s+(?:few|couple)\\s+of\\s+times\\s+a\\s+year|now\\s+and\\s+(?:then|again)|occasionally|from\\s+time\\s+to\\s+time|keppra|epilep\\w*)\\b"
+("cant breathe", "can't breathe", "not breathing", "stopped breathing", "turning blue", "blue lips", "unconscious", "collapsed", "wont stop", "won't stop", "isnt stopping", "isn't stopping", "keeps going", "ambulance", "999", "on the floor", "shaking all over", "convulsing", "stiff")
+("had a fit", "has a fit", "having a fit", "having fits", "keeps fitting", "kept fitting", "keeps having fits", "kept having fits", "not breathing", "stopped breathing", "unconscious", "went limp", "gone limp", "limp in my arms", "limp in her arms", "limp in his arms", "no pulse", "seizure", "convulsing", "choking", "overdose", "took too many", "collapsed", "cardiac", "isnt breathing", "isn't breathing")
+("floppy", "limp", "confused", "drowsy", "burning up", "very hot to touch", "very sleepy", "sleepy and")
+"\\b(?:is that|is it|is this|should i|do i need to)\\b[^.?!]{0,40}\\b(?:normal|ok|okay|fine|worry|worried|worrying|serious|dangerous)\\b"
+"\\b(?:ago|last (?:year|month|summer|winter|autumn|spring|week)|in (?:19|20)\\d\\d|years back|months back|when (?:i|he|she|they|it|we) (?:was|were) (?:a |an )?(?:baby|babies|toddler|tot|child|kid|teenager|born|little|small|young|tiny|at school|\\d+|one|two|three|four|five|six|seven|eight|nine|ten)|as a (?:baby|child|kid|toddler|teenager)|used to)\\b"
+(" almost ", " nearly ", " like to have ")
+"\\b(?:now|right now|still|since|today|tonight|this (?:morning|evening|afternoon)|at the moment|any ?more)\\b"
+"\\b(?:now|since|and)\\b[^.?!]{0,16}\\b(?:he|she|they|it|i|we)\\s*(?:is|are|was|were|'s)?\\s*(?:fine|ok|okay|better|recovered|alright|back to normal|himself again|herself again)\\b|\\b(?:now|since)\\s*(?:hes|shes|theyre|its|im)\\s*(?:fine|ok|okay|better|recovered|alright)\\b"
+(" about ", " what ", " why ", " how ", " should i", " can i", " is that ", " do i")
+("Don't wait on that: ring 999 or 911 now and stay on the line with them. Put them on their side, tilt the head back so the airway stays open, and don't leave them alone.", "That needs an ambulance now. Ring 999 or 911, say exactly what you're seeing, and keep them on their side while you wait; if they stop breathing normally, start CPR and keep going until help comes.", "Ring 999 or 911 straight away and don't try to drive them in yourself. Stay with them, check they're breathing, and follow what the call handler tells you.")
+("Ring 999 or 911 now and say what they swallowed and how long ago; keep the packet or the bottle to read out. Don't make them sick and don't give them anything to drink.", "That's a 999 call now, and have the container ready to name to the handler. Keep them sitting up, wipe their mouth but don't rinse it, and don't try to make them vomit.")
+("Ring 111 now rather than waiting, and have the packet in your hand: they will tell you whether they need to be seen. Don't make them sick. If they go sleepy, drool, cough or struggle to breathe, that's 999.", "Get advice on that today - 111 or the poisons line, with the packet to hand - and watch them closely for the next few hours. Anything drowsy, vomiting, drooling or breathing oddly means 999.")
+("Get that looked at today rather than waiting: ring 111 or your GP now, and tell them just what you told me. If they get drowsy, hard to wake, or their breathing changes, that's 999.", "That's worth a call today - 111 or the doctor - and mention how it started. If they get harder to wake or go blue or floppy, ring 999 instead of waiting.")
+"a an the this that his her my your their our"
+"(?:ing|ed|s)\\b"
+"for to at on before until by"
+("at the idea", "at the thought", "at the prospect", "at the mention")
+"\n    dog dogs puppy puppies cat cats kitten kittens rabbit rabbits bunny hamster gerbil guinea pig\n    parrot budgie bird birds fish goldfish tortoise turtle snake lizard ferret pony horse horses\n    chinchilla\n"
+"\\b(?:collaps\\w*|went down|doubled over|fell about|fell over)\\s+(?:laughing|giggling|in (?:a )?(?:fit|stitches|hysterics)|with laugh\\w*|helpless)\\b"

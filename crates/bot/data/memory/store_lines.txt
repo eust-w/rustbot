@@ -1,0 +1,171 @@
+("pets", "family-and-parenting")
+("say", "said", "saying", "remember", "recall", "again", "told", "tell", "know", "what's", "whats", "what")
+("you", "your", "we", "i")
+"(?!\\s+for\\b)"
+"telly|tv|television|radio|bbc|itv|channel|netflix|amazon|prime|disney|iplayer|now\\s?tv|sky|spotify|youtube|cinema|cinemas|pictures|theatre|theater|matinee|gig|gigs|concert|concerts|arena|playhouse|phone|phones|mobile|screen|screens|monitor|laptop|laptops|computer|computers|pc|tablet|tablets|ipad|kindle|speaker|speakers|headphones|earphones|earbuds|device"
+"(?!\\s*(?:(?:at|in)\\s+)?(?:the\\s+|a\\s+|my\\s+|our\\s+)?(?:"
+")\\b)"
+"(?:again|slower|slowly|step by step|once more|clearer|simply|for me|please|thanks|in order)"
+("allergies", "diet", "condition")
+{"allergies": "{Thing} back on the table, then.", "condition": "Right, no {thing} — that makes things easier, then.", "diet": "Right — meat is back on the table, then.", "pets": "Right — no {thing}, then."}
+{"allergies": "{Thing}, not {old} — got it.", "condition": "Right, {thing} now, not {old} — got it."}
+{"allergies": "the allergy note", "condition": "the health note", "diet": "the diet note", "budget": "the budget", "job": "the job", "city": "the place you live", "from": "where you’re from", "born": "where you were born", "age": "your age", "height": "your height", "name": "your name", "places": "that place"}
+("taste", "other", "people", "pet", None)
+"(?:job|work|name|budget|allerg\\w*|pets?|cats?|dogs?|kittens?|pupp(?:y|ies)|animals?|salary|birthday|age|partner|husband|wife|kids?|children|son|daughter|mum|mom|dad|sister|brother|car|address|postcode)"
+(("name", "is called"), ("allergies", "is allergic to"), ("condition", "has"), ("diet", "is"), ("diet", "eats"))
+{"name": "{v}, got it.", "allergies": "{v} it is, then — I'll keep your {who} off those.", "condition": "{v} it is, then — I'll keep that in mind for your {who}.", "diet": "{v} it is, then — that's what I'll go with for your {who}."}
+{"pound": "money", "pounds": "money", "quid": "money", "euro": "money", "euros": "money", "dollar": "money", "dollars": "money", "k": "money", "kilo": "weight", "kilos": "weight", "kg": "weight", "kgs": "weight", "kilogram": "weight", "kilograms": "weight", "stone": "weight", "stones": "weight", "st": "weight", "lb": "weight", "lbs": "weight", "gram": "weight", "grams": "weight", "g": "weight", "cm": "weight", "centimetre": "weight", "centimetres": "weight", "centimeter": "weight", "centimeters": "weight", "foot": "weight", "feet": "weight", "ft": "weight", "inch": "weight", "inches": "weight", "litre": "volume", "litres": "volume", "liter": "volume", "liters": "volume", "mile": "distance", "miles": "distance", "km": "distance", "minute": "time", "minutes": "time", "min": "time", "mins": "time", "hour": "time", "hours": "time", "day": "time", "days": "time", "week": "time", "weeks": "time", "month": "time", "months": "time", "year": "time", "years": "time"}
+{"budget": "money", "pay": "money", "salary": "money", "wage": "money", "rent": "money", "price": "money", "spend": "money", "weight": "weight", "height": "weight", "distance": "distance"}
+"in|on|at|for|by|before|after|and|then|this|next|of|to|from|until|till|or|but|so|with|without|the|a|an"
+"(?:an?|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|half\\s+an?|half|a\\s+couple\\s+of|a\\s+few|a\\s+bit\\s+of|\\d+(?:[.,]\\d+)?)"
+{"allergies": "Got it — no {v}."}
+("allergies")
+{"budget": "{v} — got it, I'll work to that.", "pet": "{v} — got it, I'll call the {a} {v}.", "pets_count": "{v} — got it.", "kids": "{v} — got it.", "name": "{v} — got it, I'll call you {v}.", "person_name": "{v} — got it, I'll say {v}.", "age": "{v} — got it, {v} it is.", "weight": "{v} — got it, you weigh {v}.", "city": "{v} — got it, I'll say {v}.", "places": "{v} — got it, I'll say {v}.", "job": "{v} — got it, I'll say {v}.", "plan": "Got it — {v}.", "allergies": "{v} — got it, I'll keep that out of anything I suggest.", "birthday": "Got it — your birthday is {v}.", "line": "{v} — got it."}
+{"plan": "{v}, not {w} — got it."}
+("{v}, not {w} — got it. How's {v} settling in?", "Right — {v}, not {w}. That's the name I'll use.", "{v}, not {w} — noted. {v} it is from now on.", "{v}, not {w}; glad you said. How's {v} getting on?")
+"{v} — got it."
+"(?:\\d{1,2}(?:[:.]\\d{2})?(?!\\d)|(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)\\b|noon|midday|midnight)(?:\\s*(?:am|pm|o'?clock))?"
+"[a-z]+(?:[ \\t]*-?[ \\t]*in[ \\t]*-?[ \\t]*laws?)?"
+"[ \\t]*-?[ \\t]*in[ \\t]*-?[ \\t]*laws?\\b"
+{"his": ("he"), "him": ("he"), "he": ("he"), "her": ("she"), "she": ("she"), "their": ("he", "she"), "them": ("he", "she"), "they": ("he", "she")}
+("son", "daughter", "child", "kid", "boy", "girl", "stepson", "stepdaughter", "twins")
+"(?:my|our)\\s+[a-z]+\\b|the\\s+(?:kids?|children|child)\\b|her\\b|him\\b|them\\b|she\\b|he\\b|they\\b"
+("son", "daughter", "twins", "baby", "child", "kid", "boy", "girl", "youngest", "eldest", "oldest")
+{"children": "child", "kids": "kid", "childs": "child", "babies": "baby", "boys": "boy", "girls": "girl", "sons": "son", "daughters": "daughter"}
+"parents"
+("parent", "mother", "mum", "mom", "mam", "mummy", "mommy", "father", "dad", "daddy", "papa", "stepmother", "stepfather")
+"grandparents"
+("grandparent", "grandmother", "grandma", "gran", "nan", "nana", "granny", "grandfather", "grandad", "granddad", "grandpa")
+"siblings"
+("sibling", "brother", "sister", "half brother", "half sister")
+"brothers"
+("brother", "half brother")
+"sisters"
+("sister", "half sister")
+"kids"
+"children"
+"twins"
+("twin", "son", "daughter", "child", "kid")
+"boys"
+("son", "boy", "child", "kid")
+"girls"
+("daughter", "girl", "child", "kid")
+"grandchildren"
+("grandson", "granddaughter", "grandchild")
+"uncles"
+("uncle")
+"aunts"
+("aunt")
+"cousins"
+("cousin")
+{"nuts": ("peanut butter", "satay sauce", "nut butter", "nut roast", "almond milk"), "peanuts": ("peanut butter", "satay sauce", "nut butter"), "dairy": ("ice cream", "ice-cream", "milk chocolate", "double cream", "sour cream", "cream cheese"), "gluten": ("soy sauce", "stock cube", "stock cubes"), "wheat": ("soy sauce", "stock cube", "stock cubes")}
+("answers", "chat")
+{"name": ("name"), "job": ("job"), "city": ("city", "town", "from"), "budget": ("budget"), "allergy": ("allergies", "allergy"), "pets": ("pets"), "age": ("age")}
+(("allergy", "\\ballerg"), ("budget", "\\bbudget"), ("pets", "\\b(?:dog|cat|pet|animal)s?\\b"), ("job", "\\b(?:job|work)\\b"), ("city", "\\b(?:city|place|town)\\b"), ("name", "\\bname\\b"), ("age", "\\bage\\b"))
+"where(?:abouts| abouts)?"
+"mum|mom|mother|dad|father|son|daughter|child|kid|wife|husband|partner|brother|sister|gran|granny|nan|nana|grandma|grandad|grandpa|grandmother|grandfather|friend|mate|baby|children|kids|nephew|niece|aunt|uncle|cousin|stepson|stepdaughter"
+"(?:is|are|was|were|has been|have been|had been|got|has got|have got|got taken|has ended up|ended up)?\\s*(?:really\\s+|very\\s+|quite\\s+|so\\s+)?(?:in hospital|in the hospital|in a coma|on a ventilator|unwell|(?:ill|sick)(?!\\s+of\\b)|poorly|dying|struggling|getting worse|worse)|(?:was|got|has been|had been)?\\s*(?:diagnosed|taken into hospital)|has cancer|had cancer|has had a fall|had a fall|took a fall|is terminal"
+{"minutes": ("minute", "minutes"), "hours": ("hour", "hours"), "steps": ("step", "steps"), "litres": ("litre", "litres"), "glasses": ("glass", "glasses"), "km": ("km", "km"), "miles": ("mile", "miles"), "days": ("day", "days"), "weeks": ("week", "weeks"), "nights": ("night", "nights"), "a week": ("session a week", "sessions a week"), "a day": ("session a day", "sessions a day")}
+(("a week", "(?:(?:times?|sessions?|runs?|workouts?|walks?)\\s+)?(?:a|per|each)\\s+week"), ("a day", "(?:(?:times?|sessions?|glasses?)\\s+)?(?:a|per|each)\\s+day"), ("minutes", "minutes?|mins?"), ("hours", "hours?|hrs?"), ("litres", "litres?|liters?|l\\b"), ("glasses", "glasses?"), ("steps", "steps?"), ("km", "km\\b|kilometres?|kilometers?|k\\b"), ("miles", "miles?|mi\\b"), ("days", "days?"), ("weeks", "weeks?"), ("nights", "nights?"), ("grams", "grams?|grammes?|g\\b"), ("calories", "calories|cals?\\b|kilocalories|kcals?"), ("micrograms", "micrograms?|microgrammes?|mcgs?|\\u00b5g|ug\\b"), ("milligrams", "milligrams?|milligrammes?|mgs?"))
+{"once": 1, "twice": 2, "one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10, "eleven": 11, "twelve": 12}
+"\\b(?:\\d+(?:,\\d{3})*(?:\\.\\d+)?|(?:once|twice|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)\\b)"
+("minutes", "hours")
+("hours", "minutes")
+("km", "miles")
+("miles", "km")
+"a week"
+{"week": ("week", "weeks", "fortnight", "fortnights"), "day": ("day", "days"), "month": ("month", "months"), "year": ("year", "years"), "hour": ("hour", "hours"), "minute": ("minute", "minutes"), "second": ("second", "seconds"), "mile": ("mile", "miles"), "km": ("km", "kilometre", "kilometres", "kilometer", "kilometers"), "kilo": ("kilo", "kilos", "kg", "kilogram", "kilograms"), "stone": ("stone", "stones"), "pound": ("pound", "pounds", "lb", "lbs")}
+("week", "day", "month", "year", "hour", "minute", "second")
+"(?:\\d{1,3}(?:,\\d{3})+(?:\\.\\d+)?|\\d+(?:\\.\\d+)?|a|an|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|fifteen|twenty|thirty|forty|fifty|sixty|ninety|hundred)"
+"(?:about|around|roughly|nearly|almost|up to|at least|over|under|just|only|maybe|probably|another)"
+"(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|hundred|dozen|couple|few|several|lot|lots|plenty|number)"
+"the|a|an|my|his|her|their|our|your|its|it|this|that|these|those|order|time|general|total|all|front|charge|public|private|fact|mind|particular|future|past|advance|june|july|may|march|april|august|september|october|november|december|january|february|monday|tuesday|wednesday|thursday|friday|saturday|sunday|home|work|bed|town|touch|least|once|twice|night|morning|evening|afternoon|weekend|month|year|between|case|some|any|no|one|two|first|last|next|same|other|else|person|people"
+{"we": "you", "our": "your", "my": "your", "us": "you", "me": "you", "im": "you are", "i": "you", "ive": "you've"}
+{"job": "job", "jobs": "job", "work": "job", "role": "job", "shift": "job", "shifts": "job", "hours": "job", "pay": "job", "salary": "job", "boss": "job", "colleagues": "job", "son": "people", "daughter": "people", "kid": "kids", "kids": "kids", "child": "kids", "children": "kids", "mum": "people", "dad": "people", "mother": "people", "father": "people", "sister": "people", "brother": "people", "partner": "people", "wife": "people", "husband": "people", "family": "people", "parents": "people", "dog": "pets", "cat": "pets", "puppy": "pets", "kitten": "pets", "pets": "pets", "car": "owns", "bike": "owns", "phone": "owns", "laptop": "owns", "house": "city", "flat": "city", "home": "city", "garden": "city", "town": "city", "area": "city", "name": "name", "age": "age", "budget": "budget", "diet": "diet"}
+("job", "people", "kids", "pets", "owns", "city", "places", "name", "age", "budget", "diet", "allergies")
+("job", "people", "owns", "kids", "pets", "name", "age", "budget", "diet")
+{"name": "\\bname\\b|\\bcalled\\b", "age": "\\bold\\b|\\bage\\b|\\d", "job": "\\bjob\\b|\\bwork\\b|\\bliving\\b|\\bam i an?\\b|\\bwas i an?\\b", "city": "\\bliv(?:e|es|ing)\\b|\\bhome\\b|\\bcity\\b|\\btown\\b", "from": "\\bfrom\\b|\\bhometown\\b|\\bgrew up\\b|\\bborn\\b", "allergies": "\\ballerg", "budget": "\\bbudget\\b|\\bspend\\b|\\bafford\\b|\\d", "diet": "\\bvegetarian\\b|\\bvegan\\b|\\bdiet\\b|\\beat\\b|\\bfood\\b", "pets": "\\bdog\\b|\\bcat\\b|\\bpet\\b|\\bhamster\\b|\\brabbit\\b|\\bfish\\b|\\bbird\\b|\\bhorse\\b"}
+("name", "age", "job", "city", "from", "diet", "budget", "allergies", "pets")
+("city", "places", "job", "diet", "plan", "plans")
+("", "", "twenty", "thirty", "forty", "fifty", "sixty", "seventy", "eighty", "ninety")
+("{Value}, not {was} — got it.", "{Value}, then — your {who} is {value} now.", "Not {was} — {value}. Got it.")
+("{Value} — got it, your {who} is {value} from now on.", "{Value}, then — I have your {who} down as {value}.")
+("{Value} — your {who}, not your {was_who}. Got it.", "Ah, it's your {who} who is {value} — I had that with your {was_who}.", "{Value} goes with your {who}, then, not your {was_who}. Noted.", "Your {who}, not your {was_who} — I've moved that over.")
+("Miso", "Pepper", "Juniper", "Biscuit", "Saffron", "Marmalade", "Clover", "Smudge", "Willow", "Pip")
+("Finn", "Nell", "Bramble", "Otto", "Rufus", "Tilly", "Ziggy", "Juno", "Alfie", "Moss")
+("Pip", "Peanut", "Willow", "Nibbles", "Bramble", "Squeak", "Poppy", "Titch")
+("Pick the one you would not mind calling across a park at night - that rules more names out than anything else.", "Say each one out loud first: a name you shorten anyway is the one you will end up using.", "Two syllables carries best, and use only the chosen one for the first fortnight, so it learns its own name quickly.", "The right answer is usually the one everybody in the house can spell and shout.")
+("Back to {thing}, then. What did you want to know about it?", "OK, back to {thing}. Where were we?", "Right, {thing} again. Go on.", "Back to {thing} it is. I'm still here.", "Righto, {thing}. What's the question?", "Back to {thing}. I've still got what you told me about it.")
+("You haven't told me about anything coming up yet. What's on?", "Nothing so far — you haven't mentioned anything coming up. What have you got?")
+("monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday")
+("children", "people", "parents", "kids", "twins", "boys", "girls", "friends", "mates", "flatmates", "housemates", "colleagues")
+{"vegan": ("meat, fish, dairy or eggs", ""), "plant-based": ("meat, fish, dairy or eggs", ""), "plant based": ("meat, fish, dairy or eggs", ""), "vegetarian": ("meat or fish", ""), "veggie": ("meat or fish", ""), "veg": ("meat or fish", ""), "pescatarian": ("meat", " (fish is fine)"), "gluten-free": ("gluten", ""), "dairy-free": ("dairy", ""), "lactose-free": ("dairy", ""), "wheat-free": ("wheat", ""), "sugar-free": ("sugar", ""), "low-carb": ("carbohydrates", "")}
+{"diet": ("diet", "diets", "dieting", "eat", "eats", "eating", "food", "meal", "meals", "vegan", "vegetarian", "veggie", "pescatarian", "keto", "paleo"), "budget": ("budget", "budgets", "afford", "affording", "save", "saving", "savings", "wage", "wages", "salary", "income", "earn", "earns", "earning", "cash"), "allergy": ("intolerant", "intolerance", "react", "reaction", "epipen", "coeliac", "celiac", "anaphylaxis", "anaphylactic"), "job": ("job", "jobs", "work", "works", "working", "worked", "role", "career", "employer", "employed", "office", "shift", "shifts", "boss", "manager", "colleagues")}
+{"allergy": ("allerg")}
+("son", "daughter", "child", "kid", "baby", "twin", "boy", "girl", "stepson", "stepdaughter", "teenager", "lad", "lass")
+"childs"
+("mum", "dad", "parent", "stepmum", "stepdad")
+("brother", "sister", "half-brother", "half-sister")
+("brother")
+("sister")
+("grandma", "grandad", "grandparent")
+{"mother": "mum", "mom": "mum", "mam": "mum", "mummy": "mum", "father": "dad", "daddy": "dad", "nana": "grandma", "nan": "grandma", "granny": "grandma", "gran": "grandma", "grandmother": "grandma", "grandpa": "grandad", "grandfather": "grandad", "auntie": "aunt", "kid": "child", "childs": "child", "kids": "child"}
+("january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december")
+("brothers", "sisters", "siblings", "children", "kids", "childs", "parents", "grandchildren", "grandparents", "aunts", "uncles", "cousins", "family", "brother", "sister", "child", "kid", "sons", "daughters", "mums", "dads", "parents", "son", "daughter", "mum", "dad", "parent", "grandson", "granddaughter", "aunt", "uncle", "cousin")
+{"sister": "her", "daughter": "her", "mum": "her", "granddaughter": "her", "aunt": "her", "brother": "him", "son": "him", "dad": "him", "grandson": "him", "uncle": "him"}
+{"vegetarian": ("meat", "fish"), "veggie": ("meat", "fish"), "vego": ("meat", "fish"), "pescatarian": ("meat"), "pescetarian": ("meat"), "vegan": ("meat", "fish", "dairy", "eggs"), "plant based": ("meat", "fish", "dairy", "eggs"), "plantbased": ("meat", "fish", "dairy", "eggs")}
+"brood"
+("son", "boy", "stepson")
+("daughter", "girl", "stepdaughter")
+("mum", "mother", "dad", "father", "stepmum", "stepdad", "parent")
+("brother", "sister", "stepbrother", "stepsister")
+"grandkids"
+("nan", "nana", "gran", "granny", "grandma", "grandad", "grandpa")
+("twins", "son", "daughter")
+("children", "childs", "kids", "twins", "babies")
+(("drive", "car"), ("ride", "bike"))
+("Noted — your {who} is pregnant, so nothing alcoholic for her. Say if you want a hand with what to cook or what to plan.", "Your {who} being pregnant is worth knowing — I'll keep drink out of anything I suggest.")
+("Noted — your {who} is {weeks} weeks pregnant, so nothing alcoholic for her. Say if you want a hand with what to cook or what to plan.", "Your {who} at {weeks} weeks — I'll keep drink out of anything I suggest, and say if a meal plan would help.")
+("Lovely news — {weeks} weeks. Nothing alcoholic in anything I suggest, and say if you want a hand with meals or with what to plan.", "That's lovely news — {weeks} weeks in, and I'll keep the drink out of anything I suggest. Say the word if a meal plan would help.")
+("Noted, your {who} doesn't drink — I'll not put wine in the plan.", "Good to know your {who} isn't drinking; I'll leave it out of what I suggest.")
+("Noted — your {who} is breastfeeding, so I'll keep the drink out of what I suggest and keep the ideas to food.", "Good to know your {who} is breastfeeding; I'll leave anything with drink in it off the list.")
+("Noted - I'll take that as something that was, not something now. Tell me what you'd like a hand with and I'll pick it up from there.", "Thanks for telling me. I'll keep that in the past rather than reading it as news now.")
+"dog|puppy|cat|kitten|rabbit|hamster|parrot|goldfish|fish|horse|pet"
+("she", "he", "they", "him", "her", "them")
+("allergies", "diet", "condition", "age", "job", "name", "budget", "pets", "places", "plan")
+{"coeliac": "gluten", "celiac": "gluten", "gluten intolerant": "gluten", "lactose intolerant": "dairy"}
+{"diabetic": "sugar and white carbs", "high cholesterol": "saturated fat and fried food", "high blood pressure": "salt"}
+{"bmw": "BMW", "vw": "VW", "mg": "MG", "gti": "GTI", "tdi": "TDI", "mpv": "MPV"}
+{2: "two", 3: "three", 4: "four", 5: "five", 6: "six", 7: "seven", 8: "eight", 9: "nine", 10: "ten"}
+{"pet": "pets", "allergy": "allergies", "budget": "budget", "job": "job", "name": "name", "city": "city", "limit": "limits"}
+{"cat": "cats", "dog": "dogs", "puppy": "puppies", "kitten": "kittens", "rabbit": "rabbits", "bunny": "bunnies", "hamster": "hamsters", "fish": "fish", "bird": "birds", "horse": "horses", "pony": "ponies", "parrot": "parrots", "mouse": "mice", "guinea pig": "guinea pigs", "tortoise": "tortoises"}
+{"name": "name", "job": "job", "city": "city", "from": "from", "diet": "diet", "budget": "budget", "allergy": "allergies", "allergies": "allergies", "age": "age", "pet": "pet", "pets": "pets", "limit": "allergies", "height": "height"}
+"(?:(?:'s|s'|s)(?!\\s+(?:the|a|an)\\b))?"
+("You said: ", "Your own words were: ", "This is what you told me: ", "You put it like this: ")
+("You asked: ", "Your question was: ", "What you said was a question: ")
+("We haven't really started yet — you go first.", "Nothing yet: there's nothing of yours to look back on. Where would you like to begin?", "So far it's just been hellos, so there's nothing to go back over. What's on your mind?", "We're still at the beginning — you haven't given me anything to hold onto yet.")
+("There's nothing before this chat for that to be, so I've no 'before' to go on. What is it you want?", "We've only just started, so there's nothing before this to point at — say the thing itself and I'll answer it.", "Nothing said yet for that to be. Tell me the thing in a word or two and I'll take it from there.", "You haven't said the thing itself yet — what is it?", "‘The usual’ is what you'd say to someone who already knows. I don't yet — what is it?")
+("There's nothing before this chat for that to be. What are we working on?", "I haven't got anything for that to point at yet — give me the thing in a few words and I'll answer for it.", "That's the first thing you've said, so I've nothing in hand for it to mean. What is it?", "Nothing said yet for that to be: tell me the thing itself in a word or two and I'll take it from there.")
+("Nothing yet — you haven't told me anything, so there's nothing for that to be. What was on your mind?", "You haven't said yet, so I'd be making it up. Tell me what it was and I'll keep it.")
+("cut", "reduce", "shorten", "lower", "drop", "halve", "taper", "ease", "ease off", "keep it", "keep to", "keep the", "keep your", "go easy", "take it", "skip", "swap", "switch", "replace", "rest", "ice", "warm up", "stretch", "cut back", "fewer", "less", "lighter", "gentler", "shorter", "slower")
+("Yes, but {limit}. And {condition}.", "Keep going, but {limit}. And {condition}.", "Yes — {limit}. And {condition}.", "Go on, but {limit}. And {condition}.")
+"(?:half\\s+an\\s+hour|an\\s+hour|(?:\\d+|an?|a\\s+couple\\s+of|a\\s+few|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|fifteen|twenty|thirty|forty|forty-five|fifty|sixty|ninety)\\s*(?:minutes?|mins?|hours?|hrs?))"
+{"a": 1, "an": 1, "one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10, "eleven": 11, "twelve": 12, "fifteen": 15, "twenty": 20, "thirty": 30, "forty": 40, "forty-five": 45, "fifty": 50, "sixty": 60, "ninety": 90}
+{"second": 1, "sec": 1, "minute": 60, "min": 60, "hour": 3600, "hr": 3600}
+("{part}. {budget} covers that.", "{part}. That fits inside {budget}.", "{part}. {budget} is enough for that.")
+("{part}. {budget} is more than enough for the steps of it.", "{part}. That is more than enough time for the steps of it, one at a time.", "{part}. Nothing in it needs longer than {budget}, so there is more than enough there.")
+"\\b(?:\\d+|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|fifteen|twenty|thirty|forty|fifty|sixty|ninety|hundred)\\b"
+("{part}. That wants longer than {budget}, but it is still the answer.", "{part}. It takes longer than {budget}, but this is still it.")
+("crisis", "suicide", "overdose", "call an ambulance", "999 now", "111 now", "hospital now", "call someone with you")
+("died", "passed away", "funeral", "sorry for your loss", "cancer", "hospice", "in hospital", "grief", "miss him", "miss her", "miss them")
+("Fair enough — we'll leave it there. I'm here if you want to come back to it.", "Alright, dropped. Say the word if you pick it up again later.", "That's fine by me. I'm not going anywhere if you change your mind.")
+("Of course. You don't have to talk about it with me — I'm here either way.", "That's alright. It can wait, and so can I.", "Understood. Nothing more from me on it unless you bring it up.")
+("Yes. Food, films, or something to do at the weekend — pick one and I'll run with it.", "Sure. Give me a subject — cooking, telly, plans — and I'll take it from there.", "Of course. Tell me what you'd rather chew on: dinner, a film, the weekend?")
+("Yes, gladly. Anything you'd rather think about — a film, dinner, the weekend?", "Of course. We can leave that where it is — something light instead, like dinner or a film?", "Happily. Something light, then — a film, dinner, or the weekend?")
+("Nothing came through before that one — say it again and I'll take it from there.", "I don't have a line from you before this one. Go on, and I'll pick it up.")
+("Yes — I've got it.", "I heard you, and I'm still here.", "Yes, that came through.")
+("Yes — I've got the question.", "Yes, I have it — anything else on it?", "Got it, I have your question.")
+("Yes — {said}.", "Got it — {said}.", "Yes, that's what I have: {said}.")
+"(?:half (?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)|quarter (?:past|to) (?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)|(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)(?: (?:thirty|fifteen|forty-five))?|(?:1[0-2]|0?[1-9])(?:[:. ][0-5]\\d)?\\s*(?:am|pm)?|noon|midday|midnight)"
+"(?:i|we|im|i'm|i am|we're|we are)"
+{"get up": "You're up at {at}.", "go to bed": "You go to bed at {at}.", "start work": "You start work at {at}.", "finish work": "You finish work at {at}.", "leave": "You leave at {at}.", "get home": "You get home at {at}."}

@@ -1,0 +1,58 @@
+"thing"
+"type"
+"text"
+"at"
+" "
+("title", "name", "place", "person")
+"-"
+"topic"
+(None, None)
+("name", "title", "person")
+"place"
+"geography-and-travel"
+"norm"
+()
+"clauses"
+"person"
+"to"
+""
+"[a-z']+"
+"animal_in_hand"
+"!\"#$%&'()*+,-./:;<=>?@[\\]^_`{|}~"
+"’"
+"'"
+"followup"
+"it"
+"that"
+"they"
+"there"
+"he"
+"she"
+"kind"
+("greeting", "thanks")
+"question"
+("it", "that", "they", "there")
+("they", "that")
+{"it": ("it", "its", "itself"), "that": ("that", "this", "these", "those", "one", "ones"), "they": ("they", "them", "their", "theirs"), "there": ("there"), "he": ("he", "him", "his", "himself"), "she": ("she", "her", "hers", "herself")}
+("and", "also", "but", "so", "what about", "how about", "what if", "and what", "then", "why", "how long", "how much", "how many", "how often", "when", "where", "which", "same", "another", "more", "else", "other", "instead", "so that", "ok and", "ok so", "even if", "does it", "is it", "can it", "will it", "does that", "is that", "can that", "will that", "would it", "should it", "what else", "anything else", "and then")
+"on in at with to for from by under over near into onto around\n    inside outside about off through across behind beside"
+"will would shall should can could do does did may might must"
+"there where place city area town country"
+"i you we they he she it there its im ive dont cant thats"
+"^(and|also|but|so)\\b"
+("title", "name", "person", "place", "thing")
+("title", "name", "person")
+"a an the this these those that my your his her its our their\n    some any each every another"
+"and but so then"
+"its their"
+"is was are were be been am do does did have has had will would can\n    could should to of in on at for from with by if when because so that which who"
+("he", "him", "his", "she", "her", "hers")
+"^(?:is|was|would|will|does|did|can|could|should)(?:n'?t)?\\s+it\\s+(?:[a-z']+\\s+){0,3}?to\\s+[a-z]+"
+"\\b(?:a|an|the|some|any|my|your|our|their|his|her|its|another)\\s+[a-z]"
+"it its them they that this these those him her one ones\n    there"
+"after before then while during since until till instead\n    without with on in at for to from about when if and but or that"
+"\\b(dogs?|pupp(?:y|ies)|cats?|kittens?|rabbits?|bunn(?:y|ies)|hamsters?|guinea\\s+pigs?|parrots?|budgies?|goldfish|fish|tortoises?|turtles?|snakes?|lizards?|geckos?|horses?|pon(?:y|ies))\\b"
+"i im ive id ill we weve wed"
+{"he": ("hes", "hed", "hisself"), "she": ("shes", "shed"), "they": ("theyre", "theyd", "theyll")}
+"dog dogs puppy puppies cat cats kitten kittens"
+"my mine our ours"

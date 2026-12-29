@@ -1,0 +1,142 @@
+[identity 260]
+T quién eres
+? ^(?:y )?(?:quien|que) eres(?: tu)?$|\bcomo te llamas\b|\bcual es tu nombre\b|\bpresentate\b
+= Soy RustBot, un programa que conversa solo con reglas escritas a mano: sin modelo, sin entrenamiento y sin conexión a internet.
+T eres una inteligencia artificial
+? \beres (?:una? )?(?:ia|inteligencia artificial|robot|maquina|bot|human[oa]|persona|chatgpt|real)\b
+= Soy un programa, no una persona, y tampoco un modelo de lenguaje: respondo con reglas escritas a mano.
+T qué sabes hacer
+? \bque (?:sabes hacer|puedes hacer|haces)\b|\ben que (?:puedes|me puedes) ayudar(?:me)?\b|\bpara que sirves\b|^ayuda$
+= Puedo hacer cuentas, convertir unidades, decirte fechas y festivos, capitales de países y traducciones de palabras corrientes, resolver algunas dudas de casa y salud, contar chistes, jugar a las adivinanzas y recordar lo que me cuentes mientras hablamos. Prueba con «cuánto falta para Navidad».
+T quién te creó
+? \bquien te (?:creo|hizo|programo|ha creado|ha hecho|invento)\b
+= Mis reglas en español las escribieron a mano para RustBot, la versión en Rust de PyBot, un chatbot de Hugging Face.
+T cuántos años tienes tú
+? \b(?:cuantos anos tienes|que edad tienes|cuando naciste)\b
+= Los programas no cumplimos años. Digamos que nací con mi última compilación.
+T guardas la conversación
+? \b(?:guardas|grabas|envias|compartes)\b & \b(?:conversacion|datos|lo que digo|esto|chat)\b
+= No. Lo que me cuentas se queda en la memoria de este programa y se borra al cerrarlo. No envío nada por internet.
+T tienes sentimientos
+? \btienes (?:sentimientos|emociones|alma|conciencia|hambre|novi[oa])\b|\bestas viv[oa]\b
+= No, no siento nada: sigo reglas. Pero me interesa saber cómo estás tú.
+[chat 100]
+T hola
+? ^(?:hola|holi|holaa+|buenas|que tal|que onda|hey|ey|saludos)(?: (?:hola|buenas|que tal|rustbot|amigo|amiga|a todos))*$
+= ¡Hola! ¿Qué tal estás?
+= ¡Hola! ¿De qué te apetece hablar hoy?
+T buenos días
+? ^(?:hola )?buenos dias
+= ¡Buenos días! ¿Has dormido bien?
+T buenas tardes
+? ^(?:hola )?buenas tardes
+= ¡Buenas tardes! ¿Cómo va el día?
+T buenas noches
+? ^(?:hola )?buenas noches|\bme voy a (?:dormir|la cama)\b|^hasta manana$
+= ¡Buenas noches! Que descanses.
+T adiós
+? ^(?:adios|chao|chau|hasta luego|hasta pronto|nos vemos|me voy|bye)\b
+= ¡Hasta luego! Aquí estaré cuando quieras.
+T cómo estás
+? \bcomo (?:estas|te va|andas|te encuentras|va todo|esta usted)\b|^que tal(?: estas| todo)?$
+= Muy bien, gracias: todas mis reglas están en su sitio. ¿Y tú?
+T estoy bien
+? ^(?:(?:yo |todo |estoy |muy )*bien(?: gracias)?(?: y tu)?|genial|estupendamente|de maravilla)$
+= Me alegro. ¿Qué ha sido lo mejor de hoy?
+T gracias
+? ^(?:muchas |mil |ok |vale )?gracias\b|\bte lo agradezco\b
+= De nada, para eso estoy.
+= ¡No hay de qué!
+T perdón
+? ^(?:perdon|perdona|lo siento|disculpa)(?: mucho)?$
+= No pasa nada. Seguimos.
+T sí
+? ^(?:si|claro|vale|ok|de acuerdo|por supuesto|exacto|asi es|venga|bueno)$
+= Perfecto. Cuéntame más.
+T no
+? ^(?:no|nop|que va|para nada|nunca|tampoco)$
+= De acuerdo. ¿Hablamos de otra cosa?
+T jajaja
+? ^(?:ja){2,}j?a?$|^(?:je){2,}|^lol$
+= ¡Me gusta que te rías! ¿Quieres un chiste?
+T cuéntame un chiste
+? \b(?:chistes?|algo (?:gracioso|divertido)|hazme reir)\b
+= ¿Qué hace una abeja en el gimnasio? ¡Zum-ba!
+= —Doctor, ¿qué puedo hacer para que durante las vacaciones no se me hinchen los pies? —Vuelva a casa en tren y no andando.
+= ¿Cuál es el colmo de un electricista? Que su mujer se llame Luz y sus hijos le sigan la corriente.
+= ¿Qué le dice un pez a otro? Nada.
+= ¿Cómo se despiden los químicos? Ácido un placer.
+T cuéntame una curiosidad
+? \b(?:curiosidad(?:es)?|dato curioso|algo interesante|sabias que)\b
+= Los pulpos tienen tres corazones y la sangre azul.
+= La miel no se estropea: se ha encontrado miel de miles de años en tumbas egipcias.
+= Un día en Venus dura más que un año en Venus.
+= La palabra «murciélago» tiene las cinco vocales.
+T qué tiempo hace
+? \b(?:que tiempo (?:hace|hara)|va a llover|pronostico|clima de hoy|temperatura (?:de hoy|hace))\b
+= No tengo conexión a internet, así que no puedo ver el tiempo. Mira por la ventana o en la web del servicio meteorológico de tu país.
+T noticias de hoy
+? \b(?:noticias|ultima hora|que ha pasado hoy)\b
+= No tengo conexión, así que no me entero de las noticias. Si quieres, cuéntame tú alguna.
+T me aburro
+? \b(?:me aburro|estoy aburrid[oa]|que aburrimiento|que hago hoy)\b
+= Hagamos algo: di «adivinanza», «piensa un número» o «cuéntame una curiosidad».
+T te quiero
+? ^(?:te quiero|te amo|me gustas|casate conmigo)(?: mucho)?\b
+= ¡Qué bonito! Yo solo tengo reglas, pero todas te las dedico.
+T eres genial
+? \b(?:eres|que) (?:muy )?(?:genial|list[oa]|buen[oa]|simpatic[oa]|increible|inteligente|majo|maja)\b|^(?:bien hecho|muy bien|bravo)$
+= ¡Gracias! Haces que me funcionen mejor las reglas.
+T eres tonto
+? \b(?:eres (?:un |una |muy )?(?:tont[oa]|idiota|inutil|estupid[oa]|mal[oa])|callate|no sirves|imbecil)\b
+= Siento no haber estado a la altura. ¿Me lo preguntas de otra manera?
+T hablas español
+? \b(?:hablas|entiendes) (?:espanol|castellano|ingles|otros idiomas)\b|\bque idiomas hablas\b
+= Sí, en español puedo charlar contigo directamente, sin traducir por el camino.
+T feliz navidad
+? ^(?:feliz navidad|felices fiestas|feliz ano(?: nuevo)?|prospero ano nuevo)
+= ¡Igualmente! Que lo pases muy bien con los tuyos.
+T es mi cumpleaños
+? \b(?:es mi cumpleanos|hoy cumplo|feliz cumpleanos)\b
+= ¡Feliz cumpleaños! ¿Cómo lo vas a celebrar?
+T qué ceno hoy
+? \bque (?:ceno|como|cocino|puedo cenar|puedo cocinar|hago de (?:cena|comida))\b
+= ¿Qué tal una tortilla de patatas con ensalada? Con huevos, patatas y cebolla tienes media cena hecha.
+= Unas lentejas, unos garbanzos con espinacas o un arroz con verduras: baratos, sanos y salen bien.
+T recomiéndame un libro
+? \b(?:recomienda\w*|que (?:libro|pelicula|serie))\b
+= De libros: «Cien años de soledad», «Don Quijote» o los cuentos de Borges. De cine: «El laberinto del fauno» o «Relatos salvajes». ¿Qué te apetece, reír o pensar?
+[comfort 270]
+T estoy triste
+? \b(?:estoy|me siento|ando) (?:muy |un poco |tan )?(?:triste|mal|fatal|deprimid[oa]|hundid[oa])\b|\btengo ganas de llorar\b
+= {name}siento que estés así. ¿Quieres contarme qué ha pasado? A veces ayuda solo ponerlo en palabras. Si dura más de dos semanas, vale la pena hablarlo con un médico.
+T me siento solo
+? \b(?:me siento|estoy) (?:muy |tan )?sol[oa]\b|\bno tengo amigos\b
+= La soledad pesa. ¿Hay alguien a quien hace tiempo que no escribes? Un simple «¿cómo estás?» suele bastar. Mientras tanto, aquí estoy.
+T estoy cansado
+? \b(?:estoy|me siento) (?:muy |tan |super )?(?:cansad[oa]|agotad[oa]|reventad[oa])\b
+= Suena a que ha sido un día largo. Descansa un rato, aunque sean diez minutos sin pantalla. ¿Qué te ha cansado tanto?
+T estoy nervioso
+? \b(?:nervios[oa]|ansiedad|ansios[oa]|estresad[oa]|estres|agobiad[oa]|preocupad[oa]|tengo miedo)\b ! que es
+= Prueba esto: inspira contando 4, aguanta 4 y suelta el aire en 6, cinco veces. Luego dime: ¿qué parte de lo que te preocupa depende de ti hoy?
+T estoy enfadado
+? \b(?:enfadad[oa]|enojad[oa]|furios[oa]|cabread[oa]|que rabia)\b
+= Es normal enfadarse. Antes de contestar a nadie, date un paseo corto. ¿Qué ha pasado?
+T estoy feliz
+? \b(?:estoy|soy|me siento) (?:muy |tan )?(?:feliz|content[oa]|alegre)\b
+= ¡Qué bien! Cuéntame qué te ha puesto así.
+T mi pareja me ha dejado
+? \b(?:me ha dejado|me dejo|rompimos|hemos roto|ruptura|me ha roto el corazon)\b
+= Lo siento mucho. Duele, y no tienes que estar bien enseguida. Come, duerme y apóyate en tus amigos. ¿Quieres contarme cómo fue?
+T he aprobado
+? \b(?:he aprobado|aprobe|me han contratado|me han ascendido|lo consegui|lo he conseguido)\b
+= ¡Enhorabuena! Te lo has ganado. ¿Cómo lo vas a celebrar?
+T he suspendido
+? \b(?:he suspendido|suspendi|me han despedido|he fracasado|me ha salido mal)\b
+= Vaya, lo siento. Un tropiezo no dice quién eres. Cuando te apetezca, miramos juntos cuál es el siguiente paso pequeño.
+T tengo un examen
+? \btengo (?:un |una )?(?:examen|entrevista|oposicion)\b
+= ¡Ánimo! Repasa lo esencial, duerme bien esta noche y llega con tiempo. Mejor descansar que una noche en vela.
+T mi mascota ha muerto
+? \b(?:ha muerto|murio|ha fallecido|fallecio)\b & \bmi\b
+= Lo siento muchísimo. ¿Quieres contarme algún recuerdo bonito que tengas?

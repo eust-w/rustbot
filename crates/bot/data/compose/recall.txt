@@ -1,0 +1,9 @@
+"turns"
+""
+"bot"
+" "
+" ."
+"."
+("How are you feeling about it?", "Is there anything you need before it?", "What do you want to have ready for it?")
+"a an the of to on in at for with and or but my your our their his her\nits it you i we they he she be been being am is are was were will would can could shall should\nmay might must going go gone away back off up down out over about around next last this that\nthese those coming week weeks month months year years day days night nights tomorrow today\ntonight soon again still just also too very really quite nearly almost more most less"
+"\\b(?:funeral|funerals|wake|burial|cremation|crematorium|memorial|mourners?|viewing|interment|graveside|obsequies|death|deaths|died|dying|passing|passed away|grave|remembrance)\\b"

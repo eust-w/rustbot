@@ -1,0 +1,32 @@
+[workspace]
+resolver = "2"
+members = ["crates/pyrt", "crates/bot", "crates/bot_cn", "crates/bot_intl", "crates/bot_ja", "crates/cli", "crates/rules"]
+default-members = ["crates/cli"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+
+[profile.release]
+opt-level = 3
+debug = 0
+panic = "abort"
+
+# The rules are a million lines of straight-line calls into the runtime: optimising them hard costs
+# minutes of build time and buys almost nothing.
+[profile.release.package.bot]
+opt-level = 2
+codegen-units = 256
+
+[profile.dev]
+debug = 0
+
+# For working on the runtime: the same behaviour, with the rules left unoptimised so they rebuild fast.
+[profile.quick]
+inherits = "release"
+incremental = true
+
+[profile.quick.package.bot]
+opt-level = 0
+codegen-units = 256

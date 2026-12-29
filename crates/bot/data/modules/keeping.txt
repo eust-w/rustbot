@@ -1,0 +1,21 @@
+""
+"utf-8"
+"big"
+" "
+"topic"
+"text"
+"about_bot_kind"
+("while", "keeping")
+"turns"
+"bot"
+"understood"
+"keeping"
+"while"
+("")
+" tail"
+"\\bhow\\s+many\\b"
+("As many as you like - there's no cap on messages here, so send them as they come.", "No limit on messages: as many as you want, long or short.", "Send as many as you like; there's no count I'm keeping.")
+("As long as you like — I'm not watching a clock, and nothing else is waiting on me. Say when you've had enough and I'll leave it there.", "No limit I can see: there's nowhere else I need to be, so take the time you need. If you'd rather pick it up later, that's fine too.", "All the time you want — I'm not counting lines or minutes, and I keep the thread while we talk. Say the word when you want to stop.", "There's no clock on this at my end. Go at your own pace, and if you'd rather stop and come back to it, that's no trouble.")
+("Not at all — carry on, I'm following. Say the rest of it.", "No, and I'd say so if it got hard to follow. Keep going.", "You're not boring me. Take as long as it needs.", "Not a bit of it. Nothing else is happening at this end, so go on.", "You're fine. I'm reading all of it, and I'll ask if I lose the thread.")
+("", "Where were we?", "What were you in the middle of?")
+"(?:should|shall|can|could|may)\\s+(?:i|we)\\s+(?:stop|quit|give\\s+up|pack\\s+it\\s+in|leave\\s+it|jack\\s+it\\s+in)(?:\\s+(?:now|then|it|this|that|doing\\s+(?:it|this|that)))?\\s*[.!?]*"

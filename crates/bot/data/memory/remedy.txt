@@ -1,0 +1,31 @@
+" "
+""
+"thing"
+"verb"
+"\\b(?:but|so|then|though|because|again|twice|afterwards)\\b"
+"\\band\\b(?=\\s+(?:it|its|it's|they|i|we|now|still|nothing|didnt|doesnt|no\\b|the\\s+\\w+\\s+(?:did|helped|worked)))"
+"[a-z0-9']+"
+"to"
+"gave"
+"a"
+"go"
+"try"
+("a", "an", "the", "some", "my", "our", "their")
+("a", "an", "the", "some", "my", "our", "their", "his", "her", "of", "that", "this")
+("of")
+"turns"
+"module"
+"bot"
+"\\b(?:try|trying|keep|rest|ice|see (?:a|your) (?:gp|doctor))\\b"
+"?"
+"[a-z']+"
+"user"
+"^\\W*(?:(?:and|but|so|oh|ok|okay|well|right|alright)\\s+)?(?:i|i've|ive|i'd|we|we've|weve)\\s*(?:have\\s+|had\\s+|just\\s+|already\\s+|also\\s+|finally\\s+)?(?P<verb>tried|took|used|gave|been using|been trying)\\s+(?P<thing>.+)$"
+"^(?:a|an|the|some|my|his|her|their|our|that|this|one|two|three)\\b"
+"\\b(?:did\\s?n'?t|does\\s?n'?t|not|no|never|helped|helps|worked|works|better|worse|relief|eased|eases|nothing|useless|pointless|yet|again|still)\\b"
+"that this it them those these everything all anything something\nnothing"
+"hurt hurts hurting hurtful pain painful ache aches aching achy achey sore\nill sick illness unwell cough coughing cold flu headache migraine fever temperature back knee\nshoulder neck ankle wrist hip throat stomach belly tooth toothache ear earache rash itch itchy burn\nburnt sprain sprained stiff stiffness swelling swollen dizzy faint sleep\nsleeping slept insomnia wake waking wakes sneeze sneezing blocked stuffy running congestion\nbleeding bleed cut bruise bruised lump dizzy nausea sick vomit diarrhoea constipated constipation heartburn\nreflux bloat bloated cramp cramps period contractions\ndripping drips leaking leaks leaked leak broken broke cracked squeaks squeaking squeak clogged\nblocked banging rattling stuck jammed seized mould mildew damp stains stained smell smells\nwont won'ts starts start starting\nfreezing freezes frozen slow slowly crashing crashes crashed glitching lagging laggy dropping\ndrops disconnects restart reboots overheating"
+("answers", "safety")
+("Did the {thing} take the edge off, or nothing?", "{Thing} - did that do anything?", "And did the {thing} make a difference?", "{Thing} - any help at all?", "How did the {thing} go - anything, or no difference?")
+"^(?:and|but|so|oh|ok|okay|well|right|alright)\\s+"
+"to for at in on with about of it that this"

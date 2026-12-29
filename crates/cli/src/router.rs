@@ -1,0 +1,108 @@
+//! Gives each line to the engine of its language, within one conversation.
+
+#[cfg(feature = "en")]
+use std::cell::OnceCell;
+use std::collections::HashMap;
+
+#[cfg(feature = "en")]
+use bot::runtime as english;
+use rules::runtime as native;
+
+use crate::language::{detect, Lang, LANGUAGES};
+
+/// The engines. The English one is loaded by the first line that needs it.
+pub struct Bot {
+    #[cfg(feature = "en")]
+    english: OnceCell<english::Bot>,
+    /// The only language to answer in; None goes by the line.
+    lang: Option<Lang>,
+}
+
+/// One conversation's memory: a part for each engine, and the language last spoken.
+#[derive(Default)]
+pub struct Memory {
+    #[cfg(feature = "en")]
+    english: english::Memory,
+    /// Those of the handwritten engines.
+    native: HashMap<Lang, native::Memory>,
+    lang: Option<Lang>,
+    /// A name the user asked one engine to forget, which the others are not to bring back.
+    forgotten: Option<String>,
+}
+
+impl Memory {
+    /// The user's name as an engine other than that of `lang` knows it. English, which also takes for names
+    /// what is none, comes last.
+    fn name_from_others(&self, lang: Lang) -> Option<String> {
+        let others = LANGUAGES.iter().map(|l| l.lang).filter(|l| *l != lang);
+        let native = others.filter_map(|l| self.native.get(&l)?.user.name.clone()).next();
+        #[cfg(feature = "en")]
+        let native = native.or_else(|| if lang == Lang::En { None } else { self.english.name() });
+        native.filter(|n| self.forgotten.as_ref() != Some(n))
+    }
+}
+
+pub struct Turn {
+    pub reply: String,
+    pub module: Option<&'static str>,
+}
+
+/// One turn of the handwritten engine of a language.
+fn native(lang: Lang) -> fn(&str, &mut native::Memory) -> native::Answer {
+    match lang {
+        #[cfg(feature = "zh")]
+        Lang::Zh => bot_cn::turn,
+        #[cfg(feature = "ja")]
+        Lang::Ja => bot_ja::turn,
+        #[cfg(feature = "ko")]
+        Lang::Ko => bot_intl::korean::turn,
+        #[cfg(feature = "es")]
+        Lang::Es => bot_intl::spanish::turn,
+        #[cfg(feature = "fr")]
+        Lang::Fr => bot_intl::french::turn,
+        #[cfg(feature = "de")]
+        Lang::De => bot_intl::german::turn,
+        #[cfg(feature = "ru")]
+        Lang::Ru => bot_intl::russian::turn,
+        #[cfg(feature = "ar")]
+        Lang::Ar => bot_intl::arabic::turn,
+        #[allow(unreachable_patterns)]
+        _ => unreachable!("only the languages of this build are chosen"),
+    }
+}
+
+impl Bot {
+    pub fn new(lang: Option<Lang>) -> Bot {
+        Bot {
+            #[cfg(feature = "en")]
+            english: OnceCell::new(),
+            lang,
+        }
+    }
+
+    /// One turn. Updates the memory in place.
+    pub fn turn(&self, text: &str, memory: &mut Memory) -> Turn {
+        // A line that could be in any language, such as a sum, stays with the one being spoken.
+        let spoken = || detect(text, memory.lang).or(memory.lang).unwrap_or(LANGUAGES[0].lang);
+        let lang = self.lang.unwrap_or_else(spoken);
+        memory.lang = Some(lang);
+        let known = memory.name_from_others(lang);
+        #[cfg(feature = "en")]
+        if lang == Lang::En {
+            if let Some(name) = known {
+                memory.english.suggest_name(&name);
+            }
+            let turn = self.english.get_or_init(english::Bot::load).turn(text, &mut memory.english);
+            return Turn { reply: turn.reply, module: turn.module };
+        }
+        // The engine also learns a name told in another language.
+        let own = memory.native.entry(lang).or_default();
+        own.user.name = own.user.name.take().or(known);
+        let before = own.user.name.clone();
+        let turn = native(lang)(text, own);
+        if own.user.name.is_none() && before.is_some() {
+            memory.forgotten = before;
+        }
+        Turn { reply: turn.reply, module: turn.module }
+    }
+}

@@ -1,0 +1,42 @@
+""
+" "
+"’"
+"'"
+" ?.!,"
+"\\b(?:that|which|who) (?:does|sells|fixes|repairs|makes|keeps|stocks)\\s+([a-z][a-z' ]{1,28})$"
+"\\b(?:get|buy|find|hire|pick up|source)\\s+(?:hold of\\s+)?(?:a|an|the|some|any|my|our)?\\s*([a-z][a-z' ]{1,28}?)(?:\\s+(?:from|near|round|around|close|locally|in|please|then|today|now|cheaply|cheap|asap)$|\\s*$)"
+"(?:any|some)\\s+([a-z][a-z' ]{1,28}?)(?:\\s+(?:near|round|around|open|in|that|to|please|today|now|locally)\\b|$)"
+"\\b(?:nearest|closest)\\s+([a-z][a-z' ]{1,28}?)(?:\\s+(?:near|to|for|in|that|please|today|now|open)\\b|$)"
+("place", "one", "spot")
+"\\b(?:is|are) there (?:a|an|any|somewhere|anywhere|any good|a decent)\\s+([a-z][a-z' ]{1,28}?)(?:\\s+(?:near|round|around|close|open|locally|in|that|to)\\b|$)"
+"\\b(?:my|our|the)\\b"
+"cash_machine"
+"\\bwho (?:does|sells|fixes|repairs|makes)\\b"
+"\\b(?:get|buy|find|hire|pick up|source)\\b"
+"\\bwhere (?:can|could|do|would|should|might) (?:i|we) (?:get|buy|find|hire|pick up|source)\\b|\\bwhere(?:'s| is| are)? (?:the )?(?:best|nearest|closest)\\b|\\bwhere (?:can|could) (?:i|we) (?:get|find) (?:somebody|someone)\\b|\\bwho (?:does|sells|fixes|repairs|makes|can) (?:this|that|it|them)?\\b"
+"\\b(?:is|are) there (?:a|an|any|anywhere|somewhere|any good|any decent|a good|a decent)\\b|\\bany (?:good|decent|half decent|nice)\\b|\\banywhere (?:i can|that|round here|near|to get|to buy)\\b"
+"\\b(?:near me|near here|near us|nearby|round here|around here|round the corner|close by|locally|in the area|in town|near york|near my|nearest)\\b"
+"\\b(?:can|could|would) (?:you|anybody|anyone) (?:recommend|suggest)\\b|\\b(?:do|did) you know (?:a|an|any|anyone|anybody|someone|somebody|of a|of any)\\b|\\bknow (?:a|an|any) (?:good|decent|reliable|half decent|trustworthy)\\b|\\banyone know (?:a|an|any)\\b|\\bwho (?:would|could) you (?:recommend|suggest)\\b|\\b(?:recommend|recommendation|recommendations) (?:for|of) (?:a|an|someone|somebody)\\b"
+"\\b(?:recommend|suggest) (?:i|we|me|that i|that we)\\b|\\bwould you (?:recommend|suggest) (?:seeing|going|trying|taking|using|booking|getting)\\b"
+"\\b(?:plumber|electrician|builder|joiner|carpenter|roofer|roofing|gardener|landscaper|decorator|painter|mechanic|garage|locksmith|glazier|chimney sweep|pest control|removals|handyman|odd job|surveyor|architect|cleaner|window cleaner|solicitor|lawyer|conveyancer|accountant|bookkeeper|dentist|orthodontist|hygienist|hairdresser|barber|vet|optician|physio|physiotherapist|osteopath|chiropractor|chiropodist|podiatrist|tutor|childminder|dog walker|dog groomer|nanny|carer|interpreter|translator|tailor|seamstress|upholsterer|tiler|plasterer|drainage|gas engineer|boiler engineer|heating engineer)\\b"
+"\\bopen\\b|\\bopening\\b|\\bclosed\\b|\\bshut\\b|\\blate\\b|\\bsunday\\b|\\bsaturday\\b|\\btonight\\b|\\bnow\\b|\\btoday\\b|\\bbank holiday\\b|\\bweekend\\b|24 hour|24-hour"
+"\\b(?:someone|somebody|a man|a person|anyone|who can|who could)\\b"
+"\\b(?:plumber|electrician|builder|joiner|carpenter|roofer|roofing|gardener|landscaper|decorator|painter|mechanic|garage|locksmith|glazier|chimney sweep|pest control|removals|man with a van|gas engineer|boiler engineer|heating engineer|tiler|plasterer|drainage|drain man|odd job|handyman|surveyor|architect|cleaner|window cleaner)\\b"
+"\\b(?:fix|fixes|fixed|repair|repairs|repaired|mend|mends|mended|service|services|serviced|install|installs|installed|fit|fits|fitted|replace|replaces|replaced|unblock|unblocks|unblocked|bleed|bleeds|bleeding|rewire|plaster|tile|decorate|assemble|put up|take down|cut back|trim|fell|haul|clear out|check over|mot|valet)\\b"
+"^(?:a|an|the|some|any|my|our|his|her|their)\\s+"
+"\\s+(?:from|from a|near me|near here|nearby|round here|around here|round the corner|close by|locally|in the area|in town|please|then|today|now|cheaply|cheap|asap|at all|if possible)$"
+("it", "its", "it's", "one", "ones", "them", "that", "this", "those", "these", "the part", "the bit", "the thing", "the other one", "the right one", "the same one", "a new one", "the rest", "some", "more", "the stuff", "stuff", "something", "anything", "part", "bit", "piece", "number", "spare", "the spare", "new one", "the new one", "a replacement")
+"\\b(?:setting|settings|option|menu|button|box|tick|toggle|app|website|web ?site|site|internet|online|account|profile|password|page|link|file|folder|form|email|e-mail|number|answer|word|phrase|name of|symbol|icon|tab|code|pin|receipt|invoice|statement|advice|help|support|information|info|idea|ideas|inspiration|motivation|energy|time|money|cash|courage|willpower|confidence|strength|protein|fibre|fiber|iron|calcium|vitamin|vitamins|carbs|calories|fat|nutrient|nutrients|hydration|sleep|results|result|prescription|referral|appointment|test|tests|tested|screening|screened|vaccinated|jab|jabbed|vaccine|vaccination|voucher|gift card|refund|compensation|complaint|report|permission|licence|license|visa|change|connection|platform|route|directions|ticket|bus|buses|train|trains|tube|taxi|tram|coach|get off|get on|get out|stop)\\b"
+"^(?:any|anywhere|somewhere)\\b"
+"\\b(?:advice|help|news|luck|update|updates|chance|word|ideas?|points?|sign|signs|problems?|trouble|issues?|questions?|objection|preference|reasons?|differences?|changes?|time|space|room|evidence|proof|complaints?|feedback|progress|better|worse|easier|harder|nicer|cheaper|different|new|same|news|warning|warnings)\\b"
+"\\b(?:cash machine|cash point|cashpoint|cashline|cash dispenser|atm|hole in the wall)\\b"
+"\\b(?:i'll|i will|im going|i'm going|we're going|were going|the council already)\\b"
+"\\b(?:own finder|own register|official (?:finder|register|list)|profession'?s own|professional body|trade body|lists? them by area|find a (?:solicitor|lawyer|vet|dentist|physio|accountant|plumber|electrician)|taking new (?:people|patients|clients))\\b"
+"\\b(?:has|have|had|who'?s|whos|that'?s|whose)\\s+(?:also\\s+)?had\\b"
+"\\b(?:van|trailer|ladder|ladders|generator|marquee|tables? and chairs|chairs|skip|pressure washer|trolley)\\b"
+("BUY_POOL", "TRADE_POOL", "PROFESSIONAL_POOL", "PLACE_ROUTE_POOL")
+"{"
+("No map on this side, so I can't see what's near you. \"{thing} near me\" in a map app lists the closest with their hours, and the branch's own page says whether they keep it.", "I can't see what's near you, so a pick from me would be a guess. Put \"{thing}\" into a map app with your town in the search, then ring before you go if it's a bus ride away.", "There's no list of places here. A map app search for \"{thing}\" and your town shows the nearest ones and what time they shut, which is the part I can't tell you.")
+("No map on this side, so I can't point you at anywhere near you. A map app with the name of the thing and your town is the quickest way, and a phone call settles whether they keep it.", "I can't see what's near you, so any shop I named would be a guess. Search it in a map app with your town added, and ring first: that saves the trip if they haven't got it.")
+("I can't recommend anyone - I've no way to see who's near you or how their work turns out. Two neighbours who've had the same job done is the best source for a name, then check it on the trade's register (Gas Safe for anything gas) before you book.", "Nobody I can name for that, and I won't guess with somebody's livelihood. Ask on a local group or two neighbours, check the name on the trade body's list, and get the price in writing before they start.")
+("No live opening times here. A map app will show today's hours for the ones near you, and for a pharmacy the NHS pharmacy finder lists which are open.", "I can't see what's open near you today. A map app with \"open now\" in the search is the quick way, and the branch's own page is the one that's kept right.")

@@ -1,0 +1,212 @@
+"[a-z']+"
+""
+"%g"
+("c", "celsius", "centigrade")
+"C"
+"f"
+"F"
+("deg", "degree", "degrees")
+" degrees"
+" "
+"\\b"
+"low"
+"high"
+"mark"
+"money"
+"unit"
+"text"
+"%s to %s%s"
+"at"
+"end"
+("c", "celsius", "centigrade", "deg", "degree", "degrees")
+("f", "fahrenheit")
+"below"
+"above"
+"inside"
+"turns"
+"answers"
+"module"
+"bot"
+"entry_answer"
+"number"
+","
+" ?!.,;"
+"^(?:(?:good )?(?:hi|hiya|hey|hello|morning|afternoon|evening|yo)\\b[ ,!.]*)+"
+"^(?:(?:and|so|but|ok|okay|alright|well|hmm|umm|er)[ ,]+)+"
+"(?P<figure>[£$€]?\\s?\\d[\\d,]*(?:\\.\\d+)?)\\s+(?:seems|seemed|feels|felt|looks|sounds)\\s+(?P<rest>\\S.*)$"
+"is %s %s"
+"figure"
+"rest"
+"(?P<figure>[£$€]?\\s?\\d[\\d,]*(?:\\.\\d+)?)\\s*(?:pounds?|quid|euros?|dollars?)?\\s*(?:for\\s+(?!a\\s+(?:day|week|month|year|hour)\\b)(?P<thing>[a-z][\\w' ]{0,40}?))?\\s*[-,]?\\s*(?:is|was|would)\\s+(?:that|this|it)\\s+(?P<word>a lot|too much|expensive|reasonable|ok|okay|alright|fine|fair|about right|steep|dear|pricey|cheap)\\b"
+"thing"
+"is %s %s%s"
+"word"
+" for "
+"(?P<figure>[£$€]?\\s?\\d[\\d,]*(?:\\.\\d+)?)(?P<between>[^0-9]{0,24}?)\\b(?:seems|seemed|feels|felt|looks|sounds)\\s+(?P<word>high|low|steep|expensive|cheap|dear|pricey|a lot|too much|too high|too low|about right|about average|a rip off|loads)\\b"
+"£"
+"$"
+"€"
+"[£$€]"
+"value"
+"subject"
+"rate"
+"(?:is|was|were|are|would|will|does|do|did|should|isn'?t|isnt|aren'?t|arent|that's|that is|thats|it's|it is|its|this is|am i being|am i|are they|are we being|have i been|did i)\\b"
+("that's", "that is", "thats", "it's", "it is", "its", "this is", "am i being", "am i", "are they", "are we being", "have i been")
+"(?:that|this|it|there|they|those)\\b"
+"^(?:that|this|it|there|they|those)\\b"
+"^(?:be|being|really|actually|roughly)\\s+"
+"mark2"
+"%s to %s"
+"{:,}"
+"{:,.2f}"
+"%s%s"
+"s"
+"[.;:!?]| - |\\band\\b"
+"user"
+"\\s*(?:an?|per|each)?\\s*"
+"s?\\b"
+"enough"
+"too long"
+" .,;:"
+"."
+", which "
+("", -1)
+"amount2"
+"amount"
+()
+"how much does a %s cost"
+"how much does %s cost"
+"how much is a %s"
+"clean"
+"words"
+"reply"
+(". ", "! ", "? ")
+"understood"
+"ref"
+("it", "that", "they", "them")
+"a "
+("month", "week", "year", "day")
+"%s a %s"
+"[\\u00a3$\\u20ac]"
+("miles", "km")
+"\\b(?:years?|yrs?|months?)\\s+old\\b"
+"?!. "
+"t"
+"%s is under the %s it should be"
+"%s: %s."
+" - that is the thing to put right."
+"%s is over the %s it should be, which is the thing to put right."
+"(?<![\\w.,])(-?\\d+(?:\\.\\d+)?)(?!\\d|[.,]\\d)"
+"(?:\\d\\s*)?(bar|bars|psi|c|f|celsius|centigrade|degrees|deg|mm|cm|kg|litres?|liters?|ml|watts?|volts?|hours?|hrs?|days?|weeks?|months?|years?|%)\\b"
+"(?:between\\s+)?(-?\\d+(?:\\.\\d+)?)\\s*(?:and|to|--|-|\\u2013)\\s*(-?\\d+(?:\\.\\d+)?)\\s*([a-z%]{1,10})?\\b"
+("bar", "bars", "psi", "c", "f", "celsius", "centigrade", "degrees", "deg", "mm", "cm", "kg", "litre", "litres", "liter", "liters", "ml", "watt", "watts", "volt", "volts", "%")
+("i", "im", "it", "its", "it's", "the", "my", "we", "is", "was", "were", "are", "be", "been", "says", "say", "said", "reads", "read", "shows", "shown", "showing", "gives", "gave", "gets", "has", "have", "had", "at", "about", "around", "roughly", "now", "still", "only", "just", "currently", "currently", "down", "up", "to", "of", "on", "in", "a", "an", "and", "but", "actually", "today", "tonight", "this", "morning", "afternoon", "evening", "gauge", "dial", "meter", "thermometer", "display", "screen", "number", "reading", "there", "that", "then", "so", "or", "they", "she", "he", "here", "sitting", "sits", "hovering", "by", "from", "door", "shelf", "fridge", "freezer", "boiler", "pressure", "temp", "temperature", "room", "house", "car", "tyre", "tyres", "tire", "tires", "oven", "probe", "water", "bar", "bars", "psi", "c", "f", "deg", "degree", "degrees", "centigrade", "celsius", "mm", "cm", "kg", "litre", "litres", "ml", "watt", "watts", "volt", "volts")
+"\\?|\\b(?:should|shall|is it|is that|do i|does it|what|why|how|which|when|where|would|could|can)\\b"
+{"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10, "eleven": 11, "twelve": 12, "thirteen": 13, "fourteen": 14, "fifteen": 15, "sixteen": 16, "seventeen": 17, "eighteen": 18, "nineteen": 19, "twenty": 20, "thirty": 30, "forty": 40, "fifty": 50, "sixty": 60, "seventy": 70, "eighty": 80, "ninety": 90}
+"|"
+"(?:between\\s+)?\\b("
+")\\b\\s*(?:and|to|\\u2013|-)\\s*("
+")\\b\\s*([a-z%]{1,10})?\\b"
+{"hour": "hours", "minute": "minutes", "day": "days", "week": "weeks", "month": "months", "year": "years", "mile": "miles", "litre": "litres", "liter": "liters", "gram": "grams", "calorie": "calories", "step": "steps", "hr": "hrs", "min": "mins"}
+("for", "of", "a", "an", "the", "in", "to", "and", "or", "at", "on", "with", "but", "so", "if", "when", "which", "that", "is", "are", "it", "you", "we", "they", "per", "each", "roughly", "about", "around", "plus", "max", "maximum", "minimum", "more", "less", "up", "down", "off", "out", "from", "by", "as", "than", "then", "there", "this", "these", "those", "his", "her", "their", "your", "my", "our", "its")
+"^(?:i'?m|im|i am|ive|i've|i just turned|i turned)\\s+\\d{1,3}(?:\\s*(?:years?|yrs?)(?:\\s+old)?)?(?:\\s+(?:now|this year))?\\s*[.!]?$"
+("and", "so", "but", "ok", "okay", "alright", "well", "hmm", "umm", "er")
+("is", "was", "were", "are", "would", "will", "does", "do", "did", "should")
+("that", "this", "it", "there", "they", "those")
+("a good price", "a fair price", "a good deal", "expensive", "cheap", "steep", "on the high side", "on the low side", "about the going rate", "the going rate")
+("a lot", "much", "too much", "too high", "too low", "too little", "about right", "about average", "enough", "a good price", "a fair price", "a good deal", "expensive", "cheap", "steep", "on the high side", "on the low side", "over the top", "about the going rate", "the going rate", "average", "above average", "below average", "too long", "too short")
+("too long", "too short")
+("normal", "reasonable", "ok", "okay", "fine", "fair", "right")
+("much", "about average")
+{"too expensive": "expensive", "too dear": "expensive", "too pricey": "expensive", "too cheap": "cheap", "a bit much": "too much", "bit much": "too much", "a bit steep": "steep", "a bit dear": "expensive", "a bit pricey": "expensive", "a bit expensive": "expensive", "quite a lot": "a lot", "loads": "a lot", "loads of money": "a lot", "overpriced": "expensive", "pricey": "expensive", "dear": "expensive", "a rip off": "expensive", "rip off": "expensive", "ripoff": "expensive", "a ripoff": "expensive", "ripped off": "expensive", "ripping me off": "expensive", "get ripped off": "expensive", "got ripped off": "expensive", "i get ripped off": "expensive", "i got ripped off": "expensive", "i was ripped off": "expensive", "i am being ripped off": "expensive", "overcharged": "expensive", "overcharging me": "expensive", "i was overcharged": "expensive", "been overcharged": "expensive", "get overcharged": "expensive", "get done": "expensive", "i got done": "expensive", "overpaying": "expensive", "paying too much": "too much", "over the odds": "expensive", "a con": "expensive", "excessive": "too much", "unreasonable": "too much", "exorbitant": "too much", "having a laugh": "expensive", "taking the mick": "expensive", "having me on": "expensive", "daylight robbery": "expensive", "a joke": "expensive", "how does that compare": "about right", "in the ballpark": "about right", "in line": "about average", "in line with what youd expect": "about average", "in line with what youd pay": "about average", "the normal price": "about average", "normal price": "about average", "a normal price": "about average", "price about right": "about right", "what it should cost": "about right", "sound about right": "about right", "sounds about right": "about right", "look about right": "about right", "looks about right": "about right", "cost that much": "too much", "that much": "too much", "this much": "too much", "acceptable": "about right", "alright": "about right", "all right": "about right", "sensible": "about right", "much good": "about right", "fair enough": "about right", "high": "too high", "low": "too low"}
+("really", "then", "though", "to me", "i think", "for that", "for it", "for one", "to pay", "to spend", "of money", "of it", "like that", "in total", "altogether", "for what it is", "for what they are", "for the size of it")
+"[\\s,]+(?:is(?:nt|n't)?\\s+(?:it|that|this|they)|innit|aint\\s+it|eh|dont\\s+(?:you|ya)\\s+think|do\\s+you\\s+think|wouldnt\\s+you\\s+say)[\\s?!.]*$"
+"\\s+(?:for|on)\\s+(?P<thing>(?:(?:a|an|the|my|our) )?[a-z][a-z' -]{1,40})$"
+"^(?:a|an|the|my|our) "
+("one", "ones", "them", "it", "that", "this", "those", "these", "same")
+"\\b(?:one|ones)$"
+"(?:(?P<mark>[£$€])\\s?)?(?P<number>\\d[\\d,]*(?:\\.\\d+)?)"
+("bar", "bars", "psi", "c", "f", "celsius", "centigrade", "degrees", "deg", "mm", "cm", "kg", "g", "grams", "litre", "litres", "liter", "liters", "ml", "watt", "watts", "volt", "volts", "%", "hour", "hours", "hr", "hrs", "minute", "minutes", "min", "mins", "day", "days", "week", "weeks", "month", "months", "year", "years", "mile", "miles", "km", "kcal", "calories", "steps", "degrees")
+("enough")
+("c", "f", "celsius", "centigrade", "deg", "degree", "degrees", "bar", "bars", "psi")
+"(?:an?|per|each)\\s+(?=(?:bar|psi|degrees?|hours?|hrs?|minutes?|mins?|days?|weeks?|months?|years?|miles?|km|kilos?|kg|litres?|steps)\\b)"
+"(bar|bars|psi|c|f|celsius|centigrade|degrees|deg|mm|cm|kg|kilos?|kilograms?|grams?|g|stone|stones|lb|lbs|litres?|liters?|ml|pints?|watts?|volts?|%|hours?|hrs?|minutes?|mins?|days?|weeks?|months?|years?|miles?|km|k|kcal|calories?|steps|pounds?|quid|dollars?|euros?|bucks?|pence)\\b"
+{"kilo": "kg", "kilos": "kg", "kilogram": "kg", "kilograms": "kg", "k": "km", "stone": "stone", "stones": "stone", "lb": "lb", "lbs": "lb", "pint": "pints"}
+("pound", "pounds", "quid", "dollar", "dollars", "euro", "euros", "buck", "bucks", "pence")
+"(?:(?P<mark>[£$€])\\s?)?(?P<low>\\d[\\d,]*(?:\\.\\d+)?)\\s*(?:to|and|\\u2013|-|--)\\s*(?:(?P<mark2>[£$€])\\s?)?(?P<high>\\d[\\d,]*(?:\\.\\d+)?)\\s*(?P<word>"
+")?\\b"
+"^[\\s,|\\-]{0,3}(?:years?|months?|weeks?|days?)?\\s*olds?\\b"
+("a lot", "much", "too much", "too high", "expensive", "steep", "over the top", "on the high side")
+("That is about right - {span} is the usual.", "That sits inside the {span} that is usual for it.", "Right in the usual range: {span}.")
+("No, that is about right - {span} is the usual.", "No, you are inside it: the usual is {span}.")
+("No, that is about right - {span} is the usual.", "No, that is fine: the usual is {span}.", "No - {span} is the usual, so you are inside it.")
+("That is on the high side: the usual is about {span}.", "Yes, a bit much - {span} is the usual.")
+("No - {span} is the usual, and that is under it.", "No, that is short of the usual {span}.")
+("No, that is inside the usual {span}.", "No - {span} is the usual, and that sits inside it.")
+("No, that is not too short - {span} is the usual.", "No - {span} is the usual, so there is plenty of room there.")
+("Yes, that is on the long side - the usual is {span}.", "Yes, that is longer than the usual {span}.")
+("Yes, that is on the short side - the usual is {span}.", "Yes, that is shorter than the usual {span}.")
+("No, that is on the high side: the usual is about {span}.", "No - {span} is the usual, so that is above it.")
+("Yes, that is enough - the usual is {span}.", "That is plenty: the usual is {span}.")
+("That is on the low side - the usual is about {span}.", "Yes, a bit low - {span} is the usual.")
+("That is on the low side - the usual is about {span}.", "No, that is under the {span} that is usual.")
+("That is a little short - the usual is {span}.", "No, that is under the {span} it needs.")
+("Yes, more than enough - the usual is {span}.", "That is plenty: {span} is the usual.")
+"\\b(?:if|when|with|unless|once|where|should)\\b"
+"^\\s*(?:a|an|per|each)\\s+(?:day|hour|week|month|visit|year|sq\\s?m)\\b"
+"\na an the and or but if when with without for of in on at to from by as so also plus than then\nis are was were be been being it its this that these those there here his her their your our my\none ones some any more most less much many about around roughly usually normally typically per\neach over under near up down out off just only too very quite really still even\n"
+("too low", "too little", "cheap", "on the low side")
+"^(?:buys|gets you|gets|gets a|pays for|fits|covers|includes|holds|lasts|makes|gives|comes to|is|are|will)\\b"
+"[,.;:()]|\\s+\\band\\s+(?:£|\\d)|\\s+\\u2014\\s+|\\s+-\\s+|\\s+but\\s+"
+"minute"
+"min"
+"hour"
+"hr"
+"day"
+"week"
+"month"
+"year"
+("No - {span} is the usual, so it depends how long yours has been going on.", "No, that is the usual: {span}. How long has yours been going on?", "No - {span} is the normal spread, so say how long yours has lasted and I'll place it.")
+"\\b("
+"|a|an|couple|few)\\s+("
+")\\b"
+{"a": 1.0, "an": 1.0, "couple": 2.0, "few": 3.0}
+"\\b(?:at|by|until|till|til|before|after|past)\\s*$"
+"^\\s*(?:am|pm|a\\.m|p\\.m|o'?clock)\\b"
+("What were you quoted? {span} is the usual, and then I can say whether yours is fair.", "What price have you got? {span} is the usual for that, so I can tell you where you sit.")
+("What figure have you got? The usual is {span}, and I'll say which side of it you are on.", "What is yours? {span} is the usual for it, so I can tell you where it lands.")
+("I didn't give you a price there, so I can't call it cheap or dear yet. Tell me the figure you have in mind and what it is for, and I'll say whether it is fair.", "There was no price in what I said, so there is nothing to weigh up yet. Give me the number and what it is for.", "None of that was money, so I can't tell you expensive or not yet. Give me the figure and what it is for, and I'll say whether it is fair.")
+"(?P<mark>[£$€])\\s?(?P<amount>\\d[\\d,]*(?:\\.\\d+)?)|\\b(?P<amount2>\\d[\\d,]*(?:\\.\\d+)?)\\s*(?P<word>"
+("{span} was the only price in that, so there is nothing to call dear yet. What have you been quoted?", "That answer named {span} and no range, so cheap or dear needs a second price. What figure are you weighing up?", "{span} is the figure I gave - one price, no range - so tell me the number you have in mind and I'll say where it sits.")
+("That was a range of {unit}, not a price: {span} is what it said, so cheap or dear does not come into it. If you are weighing up a figure, tell me it and what it is for.", "{span} is a usual range, not a price, so there is nothing there to call expensive. Give me the figure you are judging and I'll say where it sits.")
+{"hour": "hours", "hours": "hours", "hr": "hours", "hrs": "hours", "minute": "minutes", "minutes": "minutes", "min": "minutes", "mins": "minutes", "day": "days", "days": "days", "week": "weeks", "weeks": "weeks", "month": "months", "months": "months", "year": "years", "years": "years", "mile": "miles", "miles": "miles", "km": "kilometres", "calories": "calories", "kcal": "calories", "steps": "steps", "g": "grams", "grams": "grams", "kg": "kilos", "litre": "litres", "litres": "litres", "liter": "litres", "liters": "litres", "ml": "millilitres"}
+("That is the range itself: {span} is what it says, so nothing in it is out of the ordinary. If you have a figure of your own, tell me and I'll say where it sits.", "{span} is the usual, so that is the figure to hold next to yours. Give me your own and I'll place it on the range.", "Nothing there was out of the ordinary - {span} is the usual, and that is the figure I gave you. Tell me your own and I'll judge that one instead.")
+("Under {span} would be low, so the bottom of that is what to aim for. Tell me your figure and I'll say how far under it is.", "{span} is the usual, so anything under it is on the low side. What is yours?")
+("Over {span} would be high, so anything at the top of it is fine. Tell me your figure and I'll say how far over it is.", "{span} is the usual, so anything above that is on the high side. What is yours?")
+("too low", "on the low side", "below average", "too little", "not enough", "enough")
+("too high", "on the high side", "above average", "too much", "over the top")
+("That is about right for {thing} - {span} is the usual.", "Yes, that is in the normal range: {span} is the usual for {thing}.")
+("That is on the high side for {thing}: the usual is about {span}.", "Yes, a bit much for {thing} - {span} is the usual.")
+("That is on the low side for {thing} - the usual is about {span}.", "Yes, a bit low for {thing} - {span} is the usual.")
+("Yes, that is enough for {thing} - the usual is {span}.", "That is plenty for {thing}: {span} is the usual.")
+("That is a little short for {thing} - the usual is {span}.", "No, that is under the {span} it needs for {thing}.")
+("That is on the low side for {thing} - the usual is about {span}.", "No, that is under the {span} that {thing} usually costs.")
+"\n    one ones it that this these those them they him her he she thing things\n"
+"\\b(?:\\d+|one|two|three|four|five|six|seven|eight|nine|ten)\\s+(?:times?|x|runs?|sessions?|workouts?)\\s+(?:a|per|each|every)\\s+(?:day|week|month|year)\\b|\\btwice\\s+(?:a|per|each|every)\\s+(?:day|week|month|year)\\b"
+"(?:(?P<mark>[\\u00a3$\\u20ac])\\s?)?(?P<number>\\d[\\d,]*(?:\\.\\d+)?)\\s*(?:a|an|per|each)?\\s*(?P<unit>bar|bars|psi|hours?|hrs?|minutes?|mins?|days?|weeks?|months?|years?|miles?|km|kilos?|kg|grams?|g|steps|calories?|kcal|litres?|liters?|ml|pints?|watts?|volts?|degrees?|deg|pounds?|quid|dollars?|euros?|bucks?)\\b"
+"(?:(?P<mark>[\\u00a3$\\u20ac])\\s?)?(?P<number>\\d[\\d,]*(?:\\.\\d+)?)(?!\\d)"
+("bill", "bills", "electricity", "gas", "water", "heating", "rent", "mortgage", "insurance", "subscription", "subscriptions", "mobile", "broadband", "wifi", "council", "tax", "paying", "pay", "paid", "pays", "cost", "costs", "costing", "quote", "quoted", "price", "priced", "charged", "charge", "charging", "fee", "fees", "fare", "fares", "deposit", "debit", "invoice", "loan", "instalments", "installments", "monthly", "annual", "saving", "savings", "spend", "spends", "spending", "spent", "budget", "budgeting", "shop", "shopping")
+("month", "months", "week", "weeks", "year", "years")
+"\\b(?:the whole thing|the whole lot|for the lot|all in|altogether|in total|all told|the lot)\\b"
+("hour", "hours", "hr", "hrs", "minute", "minutes", "min", "mins")
+("mile", "miles", "km")
+("{said} is only high or low next to another figure for the same thing: what you were paying before, or what somebody else pays for it. What was it before?", "{said} needs a second figure beside it - your last one, or what a friend pays - before anyone can call it a lot. What is the other one?")
+("{said} is a real journey. Whether it is too far is about the time it takes you and what you want to be able to do at the other end - how long does it take?", "{said} comes down to the time rather than the miles: easy for one person, a long trip for another. How long does it take you?")
+("{said} is only too long against the rest of the day. What else has to fit into it?", "{said} - whether that is too much depends on what else the same time has to hold. What else is in the day?")
+("{said} is not something I can call a lot from here. What are you comparing it with?", "{said} - too much against what? Name the thing you are measuring it against and I will take it from there.")
+"\\b(?:was|were|is|cost|costs|cost me|paid|pay|spent|spend|charged|comes to|came to|set me back)\\s+(?:me\\s+|us\\s+)?[\\u00a3$\\u20ac]?\\d"
+"[\\u00a3$\\u20ac]|\\b(?:money|quid|pounds?|dollars?|euros?|bucks?|cost|costs|price|prices|pay|paying|spend|spending|afford)\\b"
+"^(?:and |so |ok(?:ay)?,? )?(?:is|was|were|would|does|do)\\s+(?:that|it|this|they|there)?\\s*(?:really\\s+|actually\\s+|still\\s+)?(?P<word>too (?:far|long|many|much|high)|a lot|about right|over the top|expensive|steep)\\b"
+("a lot", "much", "too much", "too high", "too many", "too far", "too long", "expensive", "steep", "over the top", "about right", "a good price", "a fair price", "the going rate", "about the going rate")
+"\\b(?:about where|most people|any(?:thing|one) (?:over|above|past)|more than about|\\\n    no more than|up to about|past that|beyond that|on the high side|on the low side|\\\n    on the dear side|on the cheap side|cheaper than|dearer than|more expensive than|\\\n    about right|is a lot|isn't a lot|is not a lot|fair price|good price|the going rate|\\\n    the usual (?:is|rate|range)|the average is)\\b"
+("That is where it should be - {span}.", "{value} is in the {span} it wants, so nothing to do there.", "Spot on: {span} is right for it.")

@@ -1,0 +1,98 @@
+"[a-z']+"
+" "
+"’"
+"'"
+" ?.!,"
+"\\b(?:you|your|u|show me)\\b"
+"\\b(?:you|u)\\b"
+"\\b(?:these|this|our|the)\\b"
+"\\b(?:help|teach|show) me\\b"
+"\\bhow (?:do|can|could) i\\b"
+"payslip"
+"[a-z]+"
+"pay"
+"in"
+"into"
+"\\bon[-\\s]?call\\b"
+"rota"
+"\\bwork(?:s|ing)?\\s+(?:out|on)\\b"
+""
+"how old you are"
+"\\bcalled$"
+("how many", "how much")
+" you have"
+" do you have"
+"how old are you"
+(("what your ", "what is "), ("when your ", "when is "), ("where your ", "where is "))
+" is"
+"your "
+"s"
+"\\b(whats|wheres|whens|hows)\\b"
+"whats"
+"what's"
+"wheres"
+"where's"
+"whens"
+"when's"
+"hows"
+"how's"
+"\\bmy\\b"
+"your"
+"\\bdo i have\\b"
+"do you have"
+"\\bhave i got\\b"
+"have you got"
+"\\bam i\\b"
+"are you"
+"turns"
+"user"
+"topics"
+"text"
+("ing", "ed", "es", "s")
+"\\d"
+"rates"
+"said"
+"what"
+"[^a-z]"
+"about the a an and or but that this it its was were is are be been\ndid do does say said tell told mention mentioned you your me my i we us our again"
+("mum", "mom", "mother", "dad", "father", "parent", "parents", "brother", "brothers", "sister", "sisters", "sibling", "siblings", "son", "sons", "daughter", "daughters", "kid", "kids", "child", "children", "baby", "wife", "husband", "partner", "nan", "nana", "gran", "granny", "grandma", "grandad", "grandpa", "grandparents", "aunt", "auntie", "uncle", "cousin", "cousins", "niece", "nephew", "inlaws", "family", "flatmate", "housemate", "landlord", "neighbour", "neighbours", "boss", "manager", "colleague", "carer", "name", "surname", "middlename", "nickname", "age", "birthday", "birthdate", "dob", "address", "postcode", "house", "flat", "home", "rent", "mortgage", "job", "work", "shift", "shifts", "rota", "wage", "wages", "salary", "pay", "holiday", "holidays", "leave", "appointment", "appointments", "referral", "prescription", "meds", "medication", "tablets", "results", "record", "records", "account", "bill", "bills", "order", "budget", "savings", "dog", "dogs", "cat", "cats", "pet", "pets", "puppy", "kitten", "car", "van", "bike")
+"^how (many|much)\\s+(.+?)\\s+(?:do|did) i have(?: left)?$"
+"^how (many|much)\\s+(.+?)\\s+have i got(?: left)?$"
+"^how old am i$"
+"^what(?:s| is| was)?\\s+my\\s+(.+?)$"
+"^(?:when|what time)(?:s| is| was)?\\s+my\\s+(.+?)$"
+"^(?:when|what time)\\s+(?:does|do|did|will|should|can)\\s+my\\s+(.+?)$"
+"^where(?:s| is| was)?\\s+my\\s+(.+?)$"
+("You haven't told me {q}, so I've no way to know - tell me and I'll remember it.", "I don't know {q}: that's yours, not something I can look up. Tell me and I'll keep it.", "I only know what you tell me, and you've not said {q}. What's the answer?")
+("{Q}? You've not said, so only you know - tell me and I'll remember it.", "{Q}? I can't look that up: it's about you. Say it once and I'll keep it.")
+"\\bhow (?:do|can|could|should|would|might) i\\b"
+"\\b(?:you|your|yours|yourself)\\b"
+("chat", "chats", "conversation", "conversations", "message", "messages", "history", "transcript", "transcripts", "logs")
+"\\b(?:see|read|open|look at|look back|check|bring up|pull up|access|scroll back|go back to|remember|recall|keep|store|save|hold|show me|do with)\\b"
+"\\b(?:see|read|open|look at|look back|check|bring up|pull up|access|scroll back|go back to|remember|recall|find|keep|store|save|hold|show me|know about|do with)\\b"
+"\\b(?:before|earlier|previous|previously|past|old|last|other|others|yesterday|prior|last time|history)\\b"
+"\\b(?:is|are) there (?:a |any |some )?\\b.{0,24}\\b(?:list|record|records|history|log|logs|copy|transcript)\\b|\\bdo you (?:have|keep|store) (?:a |any )?(?:record|records|list|history|log|logs|copy|transcript)\\b"
+"\\b(?:what|everything|all) (?:we|i) (?:said|talked about|wrote|asked)\\b.{0,30}\\b(?:before|earlier|yesterday|last time|previous|in another chat|in other chats)\\b"
+"\\b(?:learn|learns|learning|train|trains|training|trained|teach|teaches|teaching|update|updates|updating|improve|improves|improving|pick (?:things |stuff )?up|pick up on)\\b|\\b(?:do|will|would|are|did)\\s+(?:you|u)\\s+get(?:ting)?\\s+better\\b"
+"\\b(?:teach|teaches|show|shows|tell|tells|give|gives|feed|feeds)\\s+(?:you|u)\\b|\\b(?:you|u)\\s+(?:learn|learning|train|training|pick\\w*)\\b.{0,30}\\b(?:from|on|off)\\s+(?:me|what i|us|this|my|our|these|the chats)\\b|\\b(?:learn|train)\\w*\\s+(?:on|from)\\s+(?:my|our|these|this)\\b|\\blearn from me\\b|\\b(?:do|will|would|are|did)\\s+(?:you|u)\\s+get(?:ting)?\\s+better\\b"
+"\\b(?:again|remind me|did i say|did i tell you)\\b"
+("No: each chat starts empty for me, so nothing from another conversation comes through. Everything you tell me in this one stays with me, though - say it here and I'll use it. What was it about?", "I can't open earlier chats - a new one starts with nothing in it. What you and I say in this chat I do keep, so tell me here and I'll pick it up from there. What were you trying to find?", "There's no history on my side: what we say stays in this conversation, and a new chat begins blank. So say it once more here and I'll have it. What was it?")
+("No training as we talk: I'm a program with a lot of everyday things in it, and what I pick up is only what you say here, while we are in this chat. Nothing you tell me teaches me for the next person.", "I don't learn from the chat, no - nothing is fed back in. I'm the same program at the end of it as at the start, with everything you said in front of me while we talk.", "Nothing I hear changes what I know: no training, no memory of it afterwards. What you say does get used - here, in this conversation, as we go.")
+("my", "our", "the", "these", "those", "your", "all", "any", "every", "this", "that", "previous", "past", "old", "last", "earlier", "other", "another", "same")
+"^(?:when|what time|what day|which day|what days|which days|how many hours)\\s+(?:do|did|will|should|am|can|have)\\s+i\\b(.*)$"
+"^when(?:s| is| was)?\\s+(?:my\\s+)?pay ?day$"
+("work", "works", "working", "shift", "shifts", "rota", "hours", "overtime", "oncall")
+("shift", "shifts", "rota", "hours", "overtime", "oncall")
+("paid", "payday", "wage", "wages", "salary")
+("Your rota isn't something I can see, so read the hours off it and tell me and I'll keep them.", "That lives on your rota rather than anywhere I can see, so tell me what it says.", "No window on your rota from this end, sorry, so say the hours and I'll remember them.")
+("A pay date is set in your contract, not known here, so tell me the date and I'll keep it.", "Your pay date is on the contract you signed, so say it once and I'll remember it.")
+"\\b(?:to|for|with|about|at|in|on|from|by|due|like|doing|going|coming|getting|allowed|before|after|now|then|anymore|originally|anyway)\\b|\\w+ing\\b"
+"\\b(?:(where|what|when|why|who|how\\s+often|how\\s+many\\s+times)\\s+)?did\\s+(?:i|we)\\s+(?:ever\\s+)?(?:say|tell\\s+you|mention)\\b"
+"\\bhow\\s+(?:often|many\\s+times)\\b"
+"\\bhow\\s+(?:old|big|heavy|long|far|tall|late|early)\\b|\\bwhat\\s+colou?r\\b"
+"\\b\\d+\\s*(?:times?|x)\\b|\\b(?:once|twice|daily|weekly|monthly)\\b|\\bevery\\s+(?:day|week|month|year|morning|night)\\b"
+"go goes going went do does doing get gets got have has had make makes\nmade take takes took put see saw look start stop carry"
+("You told me: “{said}”", "That was you, not me: “{said}”", "From your own words: “{said}”")
+("You've not said that to me yet, so there's nothing to hand back - tell me and I'll keep it.", "I've nothing on that from you: it's yours to tell me, and then it's kept.")
+("You've not said that to me, but the nearest you've given me is: “{said}”", "Nothing of yours on that yet - the closest is “{said}”, and I'll keep the rest when you say it.")
+"^how\\s+(?:often|many\\s+times)\\s+(?:do|did|does)\\s+(?:i|we)\\s+(\\w+)(?:\\s+(?:it|that|this|them|now))?$"

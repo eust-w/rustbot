@@ -1,0 +1,48 @@
+("cost of living", "costs of living", "living costs", "living cost")
+"living"
+"In London the same month is roughly £2,000, nearly all of it rent: a one-bed is £1,300 to £1,900 there before the bills."
+"Outside London one adult needs roughly £1,200 a month: rent £600 to £900, council tax about £180, energy about £145, food £150 to £200, and about £100 for broadband, phone and travel."
+" "
+""
+"text"
+"clean"
+"topic"
+("", "money")
+"\\b(salary|wage)\\b.{0,20}\\b(need|needed|require[sd]?)\\b"
+"a year|per year|each year|yearly|annual"
+"On £{:,} a year you take home about £{:,} a month. "
+(1750, 2100)
+(1050, 1300)
+"in London"
+"outside London"
+"You need roughly £%s a year before tax to live on your own %s - about £%s a month after tax. "
+","
+" Both move, so check this year's band and the price cap."
+" Tell me the figure you have in mind and I will say whether it covers the month."
+"£%s a month is enough %s, with room to save."
+"£%s a month is enough %s only with a cheap rent - there is little left at the end of the month."
+"£%s a month leaves you about £%s short of what one adult needs %s."
+("week", "fortnight", "month", "year")
+("keep", "records", "receipts", "payslips", "statements", "tax return", "how long", "how many years")
+"£{:,} {} is £{:,} {}."
+("earn", "earns", "salary", "wage", "wages", "paid", "pay", "job")
+" After tax and National Insurance that is about £{:,} a month, or £{:,} a year."
+("money")
+("enough to live on", "enough to live", "enough to get by", "enough to survive", "to live on my own", "to live alone", "to live in london", "to live on your own", "enough money to live", "money to live on", "cost of living", "living costs", "afford to live", "live on", "live off", "survive on", "get by on", "need to live", "left to live on")
+("enough", "get by", "manage", "survive", "cope", "cover", "afford", "live off", "stretch to", "left over")
+("a month", "per month", "each month", "monthly", "a week", "per week", "each week", "weekly", "a year", "per year", "each year", "yearly", "annual", "salary", "wage", "wages", "income", "take home", "on my own", "on your own", "by myself", "by yourself", "living alone", "live alone")
+("how much does a single person need", "how much does someone need", "how much do i need", "how much money do i need", "how much money does it take", "what do i need to live", "how much does it cost")
+("need to earn", "earn to live", "earn enough", "salary do i need", "salary would i need", "wage do i need", "how much do i need to earn", "what do i need to earn")
+"\\blondon\\b|zone [12]|inner city"
+"enough-to-live-on"
+("deposit", "saved", "savings goal", "mortgage", "buy a flat", "buy a house", "for food", "on food", "food shop", "for petrol", "on petrol", "universal credit", "benefit", "benefits", "carer", "carers", "pension", "abroad", "dog", "dogs", "cat", "cats", "pet", "pets", "plants", "my partner", "my husband", "my wife", "my son", "my daughter", "family of", "two of us", "kids", "children", "rent", "deposit", "council tax", "energy bill", "gas bill", "electric bill")
+("enough", "much", "how do i", "can i", "could i", "will i", "do i", "is it", "would i", "need", "get by", "afford", "only", "just", "survive", "manage", "cover")
+"\\s*(?:a|an|per|each|every|/)\\s*(week|weekly|fortnight|fortnightly|month|monthly|year|yearly|annually|annual)"
+{"week": 52.0, "weekly": 52.0, "fortnight": 26.0, "fortnightly": 26.0, "month": 12.0, "monthly": 12.0, "year": 1.0, "yearly": 1.0, "annual": 1.0, "annually": 1.0}
+"\\b(?:a|an|per|each|every|over|in|for|of|the)\\s*(week|fortnight|month|year)\\b|\\b(yearly|annually|annual|monthly|weekly)\\b"
+{"yearly": "year", "annually": "year", "annual": "year", "monthly": "month", "weekly": "week"}
+{"year": "a year", "month": "a month", "week": "a week", "fortnight": "a fortnight"}
+("how much", "how many", "whats", "what's", "what is", "what does", "what would", "what will", "comes to", "come to", "convert", "worth", "equivalent", "in a year", "in a month", "in a week", "over a year", "over a month", "a year in total", "a year altogether")
+"a-sum-in-another-period"
+(("a month", "a week", "a fortnight", "a month", "per month", "monthly", "each month", "weekly", "every week", "each week", "a month"), ("a year", "yearly", "a yr", "per year", "annually", "annual", "over a year", "in a year", "a month", "monthly", "per month", "a week", "weekly", "per week"))
+("spare", "save", "saving", "savings", "put by", "put aside", "put away", "set aside", "rent", "landlord", "deposit", "mortgage", "afford", "budget", "cheapest", "how long", "records", "receipts", "after tax", "take home", "take-home", "net pay", "tax")

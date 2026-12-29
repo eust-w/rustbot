@@ -1,0 +1,16 @@
+" "
+"words"
+"gammon"
+("cooking", "food-and-drink")
+"Pork is 30 minutes a 500g at 180C (160C fan) and 70C in the middle."
+"A joint up to 2 kilos takes 6 to 8 hours on low, or 4 to 5 on high: stand it on a trivet or a bed of onion and carrot with 150 to 250ml of stock, and keep the lid on. Pork is done at 70C inside; a joint you want to pull wants 90C, which is another few hours on low. No crackling in a slow cooker - finish that under a hot grill."
+("kilo", "kilos", "kg", "kgs", "kilogram", "kilograms", "pound", "pounds")
+("pork", "beef", "lamb", "veal", "mutton", "ham")
+("1", "2", "3", "4", "5", "6", "7", "8", "9")
+" of "
+("kg", "kgs", "lb", "lbs", "G")
+("slow cooker", "slow cook", "slowcooker", "slow-cooker", "crockpot", "crock pot", "crock-pot")
+"joint-time"
+("joint", "gammon", "ham")
+("how long", "time", "roast", "roasting", "oven", "temperature", "cook", "cooking", "minutes", "done", "kilos", "kilo", "kg", "kgs", "pounds", "pound", "lbs", "slow cooker", "slow cook", "slowcooker", "slow-cooker", "crockpot", "crock pot", "crock-pot")
+("joint of", "roast joint", "leg of", "shoulder of", "beef joint", "pork joint", "chicken", "turkey", "duck", "goose", "bird", "mince", "my joint", "joints hurt", "joint pain", "knee", "knees", "hip", "hips", "shoulder hurts", "shoulder", "shoulders", "brisket", "briskets", "slow roast", "slowly", "low and slow", "overnight", "pulled", "calorie", "calories", "kcal", "how many calories", "how much is", "how much are", "how much does a kilo", "price", "prices", "cost", "costs", "per kilo", "a kilo cost", "cheapest", "cheaper", "offer", "on offer", "supermarket", "butcher charge", "defrost", "defrosting", "thaw", "thawing", "frozen", "freeze", "freezer", "from frozen", "rest", "resting", "rests", "rested", "keep", "keeps", "keeping", "fridge", "ice", "icing", "heal", "healing", "heals", "recover", "recovery")

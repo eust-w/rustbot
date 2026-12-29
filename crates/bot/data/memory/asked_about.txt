@@ -1,0 +1,11 @@
+""
+" "
+" ,;:"
+"."
+"turns"
+"bot"
+"(?<=[.!?])\\s+"
+("Back to {thing}: {reply}", "Back to {thing} then: {reply}", "It is the same answer on {thing}: {reply}", "As before on {thing}: {reply}")
+("Back to what I said: {reply}", "It is the same answer as before: {reply}", "As before: {reply}", "Back to it: {reply}")
+"\nwhat which who whom whose how when where why whether whats\nnow then again left else next other same other another anything something nothing everything\nplease thanks ok okay well so and but\n"
+"^(?:if|and|or|but|so|then|also|because|when|while|though|although|plus|that said)\\b"
