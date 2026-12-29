@@ -9,6 +9,7 @@ use bot::runtime as english;
 use rules::runtime as native;
 
 use crate::language::{detect, Lang, LANGUAGES};
+use crate::topic::Topic;
 
 /// The engines. The English one is loaded by the first line that needs it.
 pub struct Bot {
@@ -26,6 +27,8 @@ pub struct Memory {
     /// Those of the handwritten engines.
     native: HashMap<Lang, native::Memory>,
     lang: Option<Lang>,
+    /// What it is about, for a follow-up in another language.
+    topic: Option<Topic>,
     /// A name the user asked one engine to forget, which the others are not to bring back.
     forgotten: Option<String>,
 }
@@ -85,7 +88,9 @@ impl Bot {
         // A line that could be in any language, such as a sum, stays with the one being spoken.
         let spoken = || detect(text, memory.lang).or(memory.lang).unwrap_or(LANGUAGES[0].lang);
         let lang = self.lang.unwrap_or_else(spoken);
-        memory.lang = Some(lang);
+        let switched = memory.lang.replace(lang).is_some_and(|before| before != lang);
+        let asked = memory.topic.filter(|_| switched).and_then(|topic| topic.question(lang));
+        memory.topic = Topic::after(text, memory.topic);
         let known = memory.name_from_others(lang);
         #[cfg(feature = "en")]
         if lang == Lang::En {
@@ -98,6 +103,10 @@ impl Bot {
         // The engine also learns a name told in another language.
         let own = memory.native.entry(lang).or_default();
         own.user.name = own.user.name.take().or(known);
+        if switched {
+            // What was last asked in this language is no longer what the conversation is about.
+            own.slot = asked;
+        }
         let before = own.user.name.clone();
         let turn = native(lang)(text, own);
         if own.user.name.is_none() && before.is_some() {

@@ -147,13 +147,20 @@ words.means = « {word} » veut dire « {answer} ».
 words.none = « {word} » n’est pas dans mon petit dictionnaire, et je préfère ne pas inventer.
 
 name.tell = \b(?:je m appelle|mon nom est|mon prenom est|moi c est|appelle moi) {x}{end}
+# « Je suis ... » is a name when it is a common one, or has capitals and is none of name.other.
+name.am = \bje suis {x}{end}
+name.other = francaise?|belge|suisse|canadien(?:ne)?|quebecoise?|algerien(?:ne)?|marocaine?|tunisien(?:ne)?|senegalaise?|parisien(?:ne)?|bretonn?e?|europeen(?:ne)?|africaine?|anglaise?|allemande?|italien(?:ne)?|espagnole?|americaine?|catholique|chretien(?:ne)?|musulmane?|juif|juive|bouddhiste|athee|belier|taureau|gemeaux|cancer|lion|vierge|balance|scorpion|sagittaire|capricorne|verseau|poissons|dieu|charlie|content|heureux|heureuse|la|ici|monsieur|madame|dr
+name.first = Marie;Camille;Léa;Manon;Chloé;Emma;Inès;Sarah;Julie;Laura;Sophie;Céline;Nathalie;Isabelle;Sylvie;Catherine;Valérie;Sandrine;Émilie;Mathilde;Pauline;Juliette;Louise;Alice;Anna;Lucie;Clara;Zoé;Jade;Lina;Nadia;Fatima;Amélie;Élodie;Audrey;Caroline;Charlotte;Hélène;Anne;Margaux;Eva;Nina;Laure;Aurélie;Mélanie;Stéphanie;Florence;Agathe;Yasmine;Leïla
+name.first = Pierre;Jean;Paul;Jacques;Michel;Thomas;Nicolas;Julien;Antoine;Alexandre;Maxime;Lucas;Hugo;Louis;Gabriel;Arthur;Raphaël;Jules;Adam;Karim;Mohamed;Ahmed;Mehdi;Youssef;Olivier;Laurent;Philippe;François;Éric;Vincent;Sébastien;Guillaume;Romain;Quentin;Benoît;Mathieu;Matthieu;Théo;Nathan;Léo;Simon;Étienne;Bruno;Christophe;Damien;Fabien;Florian;Jérôme;Kevin;Luc;Marc;Yann;Samuel;David;Daniel;Baptiste;Clément;Victor
 name.not = comment|comme .*|qui|quoi|bien|mal|rien|ca|toi|vous|pas .*|le|la|un|une|tres .*|dur|trop .*
-name.ask = \b(?:comment je m appelle|quel est mon (?:nom|prenom)|qui suis je|tu te souviens de mon (?:nom|prenom)|c est quoi mon (?:nom|prenom)|tu connais mon (?:nom|prenom))\b
+name.ask = \bmon (?:nom|prenom) et (?:(?:mon )?age|(?:mon )?(?:metier|travail))\b
+name.ask = \b(?:comment je m appelle|quel est mon (?:nom|prenom)|qui suis je|tu (?:te (?:souviens|rappelles)|as retenu)(?: encore)?(?: de)? (?:mon (?:nom|prenom)|comment je m appelle)|c est quoi mon (?:nom|prenom)|tu connais mon (?:nom|prenom))\b
 name.told = Enchanté, {x} ! De quoi veux-tu parler ?
 name.told = Ravi de te connaître, {x}. Je retiens ton prénom.
 name.is = Tu t’appelles {x}.
 name.none = Tu ne m’as pas encore dit ton prénom. Comment t’appelles-tu ?
 age.tell = \bj ai {n} ans
+age.ask = \bmon (?:nom|prenom) et (?:mon )?age\b
 age.ask = \b(?:quel age j ai|quel est mon age|j ai quel age|quel age ai je)\b
 age.told = {x} ans, c’est noté.
 age.is = Tu m’as dit que tu as {x} ans.
@@ -164,6 +171,7 @@ city.told = {x}, c’est noté. Qu’est-ce que tu y préfères ?
 city.is = Tu m’as dit où tu habites : {x}.
 city.none = Tu ne m’as pas dit où tu habites.
 job.tell = \b(?:je travaille comme|je suis (?=(?:medecin|infirmier|infirmiere|prof|professeur|ingenieur|avocat|etudiant|developpeu|cuisinier|serveu|architecte|journaliste|pompier|policier|psychologue|dentiste|comptable|vendeu|graphiste|chauffeur|electricien|menuisier|mecanicien|veterinaire|pharmacien|ecrivain|acteur|actrice|retraite|boulanger|coiffeu|instit))) ?{x}{end}
+job.ask = \bmon (?:nom|prenom) et (?:mon )?(?:metier|travail)\b
 job.ask = \b(?:quel est mon (?:metier|travail)|je travaille dans quoi|je fais quoi dans la vie|c est quoi mon (?:metier|travail))\b
 job.told = {x}, un beau métier. C’est noté.
 job.is = Tu m’as dit ton métier : {x}.

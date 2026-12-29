@@ -51,7 +51,7 @@ T ich habe durchfall
 ? \bdurchfall\b
 = Am wichtigsten ist Flüssigkeit: Elektrolytlösung aus der Apotheke in kleinen Schlucken. Reis, Banane, Zwieback. Zum Arzt bei Blut, hohem Fieber, nach 2 bis 3 Tagen oder bei kleinen Kindern und alten Menschen.
 T ich kann nicht schlafen
-? \b(?:kann nicht (?:ein)?schlafen|schlaflos\w*|schlafstoerung\w*|besser schlafen)\b
+? \b(?:(?:nicht|kaum|schlecht|wenig|kein auge) geschlafen|konnte (?:\w+ ){0,3}nicht (?:ein)?schlafen|kann (?:nachts |abends |heute |gerade |einfach |schon wieder |seit \w+ )*nicht (?:gut |mehr |richtig )?(?:ein|durch)?schlafen|schlafe (?:so |sehr |nachts )*schlecht|nicht einschlafen|schlaflos\w*|schlafstoerung\w*|besser schlafen)\b
 = Steh immer zur gleichen Zeit auf, nachmittags kein Kaffee mehr und die letzte Stunde kein Bildschirm. Nach 20 Minuten wach liegen lieber aufstehen und etwas Ruhiges tun. Dauert es länger als einen Monat, sprich mit einem Arzt.
 T ich habe einen kater
 ? \b(?:einen kater|verkatert)\b

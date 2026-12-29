@@ -151,23 +151,31 @@ words.means = „{word}“ bedeutet „{answer}“.
 words.none = „{word}“ steht nicht in meinem kleinen Wörterbuch, und erfinden möchte ich nichts.
 
 name.tell = \b(?:ich heisse|mein name ist|ich bin der|nenn mich|man nennt mich) {x}{end}
+# "Ich bin ..." is a name only when it is a common one: every noun has a capital.
+name.am = \bich bin {x}{end}
+name.other = .*
+name.first = Lena;Anna;Lea;Laura;Sarah;Julia;Lisa;Katharina;Hannah;Hanna;Sophie;Sofia;Marie;Mia;Emma;Emilia;Leonie;Johanna;Clara;Klara;Lara;Nina;Jana;Vanessa;Sabine;Susanne;Petra;Monika;Andrea;Claudia;Stefanie;Nicole;Melanie;Christina;Kathrin;Katrin;Anja;Heike;Birgit;Ursula;Renate;Eva;Maria;Miriam;Franziska;Theresa;Charlotte;Luisa;Paula;Greta;Frieda;Ida;Maja;Helena;Sandra;Tanja;Silke;Antje;Ute;Karin;Ingrid;Helga;Ayşe;Elif;Fatma;Olga;Alina;Amelie;Pia;Merle;Svenja;Kerstin
+name.first = Lukas;Leon;Finn;Paul;Jonas;Felix;Max;Maximilian;Ben;Elias;Noah;Luis;Tim;Tom;Jan;Niklas;Moritz;Philipp;Alexander;David;Daniel;Michael;Thomas;Andreas;Stefan;Stephan;Christian;Markus;Martin;Peter;Klaus;Wolfgang;Jürgen;Hans;Uwe;Frank;Bernd;Dieter;Matthias;Sebastian;Tobias;Florian;Fabian;Simon;Julian;Johannes;Jakob;Anton;Emil;Oskar;Henry;Theo;Karl;Fritz;Heinz;Günter;Ralf;Sven;Lars;Nils;Torsten;Oliver;Marcel;Dennis;Kevin;Patrick;Marco;Mehmet;Mustafa;Ali;Ahmed;Rolf;Holger;Kai;Benjamin;Samuel;Erik;Robert;Georg;Manuel
 name.not = wie|wie .*|genauso .*|auch .*|was|wer|gut|schlecht|nicht .*|der|die|das|ein .*|eine .*|so|anders|beste|meinung|.* der|ansicht
+name.ask = \bmein(?:en)? namen? und (?:(?:mein )?alter|(?:mein(?:en)? )?beruf)\b
 name.ask = \b(?:wie heisse ich|wie ist mein name|was ist mein name|wer bin ich|kennst du meinen namen|weisst du (?:noch )?(?:meinen namen|wie ich heisse))\b
 name.told = Freut mich, {x}! Worüber möchtest du reden?
 name.told = Schön, dich kennenzulernen, {x}. Den Namen merke ich mir.
 name.is = Du heißt {x}.
 name.none = Du hast mir deinen Namen noch nicht gesagt. Wie heißt du?
-age.tell = \bich bin {n}(?: jahre(?: alt)?|(?=[.!,]|$))
+age.tell = (?:\bich |^|, ?|\bund )bin {n}(?: jahre(?: alt)?|(?= ?[.!,]|$| und ))
+age.ask = \bmein(?:en)? namen? und (?:mein )?alter\b
 age.ask = \b(?:wie alt bin ich|wie ist mein alter)\b
 age.told = {x} Jahre, gemerkt.
 age.is = Du hast gesagt, du bist {x} Jahre alt.
 age.none = Du hast mir dein Alter noch nicht gesagt.
-city.tell = \b(?:ich|und) (?:wohne|lebe) (?:in der |in den |in |im ){x}{end}
+city.tell = (?:\b(?:ich|und) |^|, ?)(?:wohne|lebe) (?:in der |in den |in |im ){x}{end}
 city.ask = \bwo (?:wohne|lebe) ich\b
 city.told = Du wohnst also hier: {x}. Gemerkt. Was gefällt dir dort am besten?
 city.is = Dein Wohnort, wie du ihn mir genannt hast: {x}.
 city.none = Du hast mir nicht gesagt, wo du wohnst.
-job.tell = \bich (?:arbeite als|bin (?:von beruf )?(?=(?:\w*(?:lehrer|arzt|aerztin|ingenieur|anwaelt|anwalt|student|entwickler|programmierer|koch|koechin|kellner|architekt|journalist|psycholog|verkaeufer|designer|fahrer|elektriker|tischler|schreiner|mechaniker|apotheker|autor|schauspieler|rentner|baecker|polizist|pfleger|schueler|informatiker))(?:in)?\b)) ?{x}{end}
+job.tell = \b(?:ich|und) (?:arbeite als|bin (?:von beruf )?(?=(?:\w*(?:lehrer|arzt|aerztin|ingenieur|anwaelt|anwalt|student|entwickler|programmierer|koch|koechin|kellner|architekt|journalist|psycholog|verkaeufer|designer|fahrer|elektriker|tischler|schreiner|mechaniker|apotheker|autor|schauspieler|rentner|baecker|polizist|pfleger|schueler|informatiker))(?:in)?\b)) ?{x}{end}
+job.ask = \bmein(?:en)? namen? und (?:mein(?:en)? )?beruf\b
 job.ask = \b(?:was (?:ist mein beruf|arbeite ich|bin ich von beruf)|als was arbeite ich)\b
 job.told = {x}, ein spannender Beruf. Gemerkt.
 job.is = Dein Beruf, wie du ihn mir genannt hast: {x}.
@@ -178,7 +186,8 @@ like.told = Du magst „{x}“, gute Wahl. Seit wann?
 like.told = Gemerkt: Du magst „{x}“. Was gefällt dir daran?
 like.is = Das magst du, hast du gesagt: {x}.
 like.none = Du hast mir noch nicht erzählt, was du magst.
-dislike.tell = \b(?:ich (?:hasse|mag kein(?:e|en)?|kann)) {x}(?: nicht (?:leiden|ausstehen))?(?=(?: nicht (?:leiden|ausstehen))?[.!,]|$)
+dislike.tell = \bich kann {x} (?:gar |ueberhaupt )?nicht (?:leiden|ausstehen)\b
+dislike.tell = \bich (?:hasse|mag kein(?:e|en)?) {x}(?=[.!,]|$)
 dislike.tell = \bich mag {x} (?:gar |ueberhaupt )?nicht{end}
 dislike.ask = \bwas (?:mag ich nicht|hasse ich)\b
 dislike.told = Verstanden, „{x}“ ist nichts für dich. Das merke ich mir.
