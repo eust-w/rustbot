@@ -4,36 +4,78 @@
 //!     rustbot -p "your message"        one reply, then exit
 //!     echo "your message" | rustbot    one reply per input line
 //!
-//! The bot itself is the `bot` crate. This file only adds the command line.
+//! English is answered by the `bot` crate and Chinese by `bot_cn`, each a feature of this crate; `router`
+//! picks one for each line.
+//! This file only adds the command line.
 
 use std::io::{self, BufRead, IsTerminal, Write};
 use std::process::ExitCode;
 use std::time::{Duration, Instant};
 
-use bot::runtime::{seed, Bot, Memory};
+mod router;
+
+use pyrt::builtins::seed;
+use router::{Bot, Lang, Memory, LANGUAGES};
 
 /// The rules make and drop small values all the time, which the system allocator is slow at.
 #[global_allocator]
 static ALLOCATOR: mimalloc::MiMalloc = mimalloc::MiMalloc;
-
-/// The commit of the original that the `bot` crate was ported from.
-const SOURCE_COMMIT: &str = "24cbc0439e07";
 
 const LOGO: &str = r"    ____             __  ____        __
    / __ \__  _______/ /_/ __ )____  / /_
   / /_/ / / / / ___/ __/ __  / __ \/ __/
  / _, _/ /_/ (__  ) /_/ /_/ / /_/ / /_
 /_/ |_|\__,_/____/\__/_____/\____/\__/";
-const TAGLINE: &str = "A chatbot written in plain Rust. No weights, no training, just rules.";
-const USER_PREFIX: &str = "user: ";
+
+/// The words around the chat.
+struct Screen {
+    tagline: &'static str,
+    hint: &'static str,
+    help: &'static str,
+    new: &'static str,
+    user: &'static str,
+}
+
 const BOT_PREFIX: &str = "rustbot: ";
-const HINT: &str = "Type a message and press Enter. /reset starts a new conversation, /exit quits.";
-const HELP: &str = "Commands:
+#[cfg(feature = "en")]
+const ENGLISH: Screen = Screen {
+    tagline: "A chatbot written in plain Rust. No weights, no training, just rules.",
+    hint: "Type a message and press Enter. /reset starts a new conversation, /exit quits.",
+    help: "Commands:
   /reset   clear the screen and start again (RustBot forgets what was said)
   /help    show this help
-  /exit    quit (Ctrl+D works too)";
+  /exit    quit (Ctrl+D works too)",
+    new: "New conversation.",
+    user: "user: ",
+};
+#[cfg(feature = "zh")]
+const CHINESE: Screen = Screen {
+    tagline: "纯 Rust 写的聊天机器人。没有权重，没有训练，只有规则。",
+    hint: "输入一句话按回车。/重置 重新开始，/退出 离开。",
+    help: "命令：
+  /重置   清屏并重新开始（RustBot 会忘掉说过的话），也可以输入 /reset
+  /帮助   显示这段帮助，也可以输入 /help
+  /退出   退出，也可以输入 /exit 或按 Ctrl+D
+不知道聊什么就输入「你会什么」。",
+    new: "新的对话开始了。",
+    user: "你: ",
+};
 
-const USAGE: &str = "usage: rustbot [-h] [-p TEXT] [-i] [-s N] [-v] [--version]";
+/// The words in the language the user has fixed, or else in the first of this build.
+fn screen(lang: Option<Lang>) -> Screen {
+    match lang.unwrap_or(LANGUAGES[0].lang) {
+        #[cfg(feature = "en")]
+        Lang::En => ENGLISH,
+        #[cfg(feature = "zh")]
+        Lang::Zh => CHINESE,
+    }
+}
+
+fn codes(separator: &str) -> String {
+    LANGUAGES.iter().map(|l| l.code).collect::<Vec<_>>().join(separator)
+}
+
+const USAGE: &str = "usage: rustbot [-h] [-p TEXT] [-i] [-l LANG] [-s N] [-v] [--version]";
 const OPTIONS: &str = "Chat with RustBot, a chatbot written in plain Rust: no model, no weights.
 
 options:
@@ -41,6 +83,8 @@ options:
   -p TEXT, --prompt TEXT
                         reply to this one message and exit
   -i, --interactive     with -p: keep chatting after the first reply
+  -l LANG, --lang LANG  auto (default) answers each line in its own language; one of this
+                        build's languages (%LANGUAGES%) uses only that one
   -s N, --seed N        seed for RustBot's choice of wording, to get the same replies again
   -v, --verbose         after each reply, show the module that produced it and the time it took
   --version             show the version and exit
@@ -52,6 +96,8 @@ per input line.";
 struct Args {
     prompt: Option<String>,
     interactive: bool,
+    /// None for the language of each line.
+    lang: Option<Lang>,
     seed: Option<i64>,
     verbose: bool,
 }
@@ -73,6 +119,7 @@ fn parse(args: impl IntoIterator<Item = String>) -> Result<Command, String> {
             let short = match name {
                 "prompt" => 'p',
                 "interactive" => 'i',
+                "lang" => 'l',
                 "seed" => 's',
                 "verbose" => 'v',
                 "help" => 'h',
@@ -81,7 +128,7 @@ fn parse(args: impl IntoIterator<Item = String>) -> Result<Command, String> {
             };
             (vec![short], value)
         } else if let Some(short) = arg.strip_prefix('-').filter(|s| !s.is_empty()) {
-            match short.find(['p', 's']) {
+            match short.find(['p', 'l', 's']) {
                 Some(i) => {
                     let rest = &short[i + 1..];
                     (short[..=i].chars().collect(), (!rest.is_empty()).then(|| rest.to_string()))
@@ -95,6 +142,15 @@ fn parse(args: impl IntoIterator<Item = String>) -> Result<Command, String> {
             match c {
                 'p' => {
                     out.prompt = Some(value.take().or_else(|| args.next()).ok_or("argument -p/--prompt: expected one argument")?)
+                }
+                'l' => {
+                    let lang = value.take().or_else(|| args.next()).ok_or("argument -l/--lang: expected one argument")?;
+                    let known = LANGUAGES.iter().find(|l| l.code == lang).map(|l| l.lang);
+                    if known.is_none() && lang != "auto" {
+                        let codes = codes(", ");
+                        return Err(format!("argument -l/--lang: invalid choice: '{lang}' (this build has auto, {codes})"));
+                    }
+                    out.lang = known;
                 }
                 's' => {
                     let n = value.take().or_else(|| args.next()).ok_or("argument -s/--seed: expected one argument")?;
@@ -163,9 +219,9 @@ enum Input {
 
 impl Input {
     /// The next line, or None at the end of the input or on Ctrl+C.
-    fn read(&mut self) -> io::Result<Option<String>> {
+    fn read(&mut self, prompt: &str) -> io::Result<Option<String>> {
         match self {
-            Input::Terminal(editor) => match editor.readline(USER_PREFIX) {
+            Input::Terminal(editor) => match editor.readline(prompt) {
                 Ok(line) => {
                     // A line that cannot go in the history is still a line.
                     let _ = editor.add_history_entry(&line);
@@ -175,7 +231,7 @@ impl Input {
                 Err(e) => Err(io::Error::other(e)),
             },
             Input::Plain => {
-                print!("{USER_PREFIX}");
+                print!("{prompt}");
                 io::stdout().flush()?;
                 let mut line = String::new();
                 let n = io::stdin().read_line(&mut line)?;
@@ -185,36 +241,44 @@ impl Input {
     }
 }
 
-fn opening(out: &mut impl Write) -> io::Result<()> {
-    writeln!(out, "{LOGO}\n\n{TAGLINE}\n{HINT}\n")
+fn opening(out: &mut impl Write, screen: &Screen) -> io::Result<()> {
+    writeln!(out, "{LOGO}\n\n{}\n{}\n", screen.tagline, screen.hint)
+}
+
+/// A line as the commands are written. Chinese input methods may type them in full width.
+fn command(text: &str) -> String {
+    #[cfg(feature = "zh")]
+    let text = &bot_cn::text::normalize(text);
+    text.trim().to_lowercase()
 }
 
 /// An interactive conversation. `/reset` clears it, and in a terminal wipes the screen too.
 fn chat(bot: &Bot, args: &Args) -> io::Result<()> {
+    let screen = screen(args.lang);
     let mut out = io::stdout();
     let mut input = match rustyline::DefaultEditor::new() {
         Ok(editor) if io::stdin().is_terminal() => Input::Terminal(Box::new(editor)),
         _ => Input::Plain,
     };
-    opening(&mut out)?;
+    opening(&mut out, &screen)?;
     let mut memory = Memory::default();
     let mut first = args.prompt.clone();
     loop {
         let text = match first.take() {
             Some(text) => {
-                writeln!(out, "{USER_PREFIX}{text}")?;
+                writeln!(out, "{}{text}", screen.user)?;
                 text
             }
-            None => match input.read()? {
+            None => match input.read(screen.user)? {
                 Some(text) => text,
                 None => return writeln!(out),
             },
         };
-        match text.trim().to_lowercase().as_str() {
+        match command(&text).as_str() {
             "" => continue,
-            "/exit" | "/quit" | "/bye" => return Ok(()),
-            "/help" => writeln!(out, "{HELP}\n")?,
-            "/reset" => {
+            "/exit" | "/quit" | "/bye" | "/退出" | "/再见" => return Ok(()),
+            "/help" | "/帮助" => writeln!(out, "{}\n", screen.help)?,
+            "/reset" | "/重置" | "/重新开始" => {
                 memory = Memory::default();
                 if let Some(n) = args.seed {
                     seed(n);
@@ -222,9 +286,9 @@ fn chat(bot: &Bot, args: &Args) -> io::Result<()> {
                 if out.is_terminal() {
                     // Cursor to the top, erase the screen, erase the scrollback.
                     write!(out, "\x1b[H\x1b[2J\x1b[3J")?;
-                    opening(&mut out)?;
+                    opening(&mut out, &screen)?;
                 } else {
-                    writeln!(out, "New conversation.\n")?;
+                    writeln!(out, "{}\n", screen.new)?;
                 }
             }
             _ => {
@@ -244,7 +308,7 @@ fn run(args: &Args) -> io::Result<()> {
     if let Some(n) = args.seed {
         seed(n);
     }
-    let bot = Bot::load();
+    let bot = Bot::new(args.lang);
     match &args.prompt {
         Some(prompt) if !args.interactive => one_shot(&bot, prompt, args),
         _ if piped => pipe(&bot, args),
@@ -256,11 +320,12 @@ fn main() -> ExitCode {
     let args = match parse(std::env::args().skip(1)) {
         Ok(Command::Run(args)) => args,
         Ok(Command::Help) => {
-            println!("{USAGE}\n\n{OPTIONS}");
+            println!("{USAGE}\n\n{}", OPTIONS.replace("%LANGUAGES%", &codes(", ")));
             return ExitCode::SUCCESS;
         }
         Ok(Command::Version) => {
-            println!("rustbot {} (bot at commit {SOURCE_COMMIT})", env!("CARGO_PKG_VERSION"));
+            let languages: Vec<String> = LANGUAGES.iter().map(|l| format!("{}: {}", l.code, l.source)).collect();
+            println!("rustbot {} ({})", env!("CARGO_PKG_VERSION"), languages.join(", "));
             return ExitCode::SUCCESS;
         }
         Err(e) => {
@@ -291,15 +356,21 @@ mod tests {
 
     #[test]
     fn options_can_be_short_long_joined_or_given_with_an_equals_sign() {
-        let want = Args { prompt: Some("hi there".into()), interactive: true, seed: Some(3), verbose: true };
-        assert_eq!(args(&["-p", "hi there", "-i", "-s", "3", "-v"]), Ok(Command::Run(want)));
-        let want = Args { prompt: Some("hi".into()), interactive: true, seed: Some(-3), verbose: true };
-        assert_eq!(args(&["-ivphi", "--seed=-3"]), Ok(Command::Run(want)));
+        let want = Args {
+            prompt: Some("hi there".into()),
+            interactive: true,
+            lang: Some(LANGUAGES[0].lang),
+            seed: Some(3),
+            verbose: true,
+        };
+        assert_eq!(args(&["-p", "hi there", "-i", "-l", LANGUAGES[0].code, "-s", "3", "-v"]), Ok(Command::Run(want)));
+        let want = Args { prompt: Some("hi".into()), interactive: true, lang: None, seed: Some(-3), verbose: true };
+        assert_eq!(args(&["-ivphi", "--seed=-3", "--lang=auto"]), Ok(Command::Run(want)));
     }
 
     #[test]
     fn bad_options_are_refused() {
-        for line in [&["--nope"][..], &["-p"], &["-s", "x"], &["hello"], &["--verbose=1"]] {
+        for line in [&["--nope"][..], &["-p"], &["-s", "x"], &["-l", "fr"], &["hello"], &["--verbose=1"]] {
             assert!(args(line).is_err(), "{line:?}");
         }
     }

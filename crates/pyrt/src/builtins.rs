@@ -53,7 +53,8 @@ pub fn seed(n: i64) {
     RANDOM.set(Some(Random::from_int(n)));
 }
 
-fn with_random<T>(f: impl FnOnce(&mut Random) -> T) -> T {
+/// Draw from the generator that `seed` sets.
+pub fn with_random<T>(f: impl FnOnce(&mut Random) -> T) -> T {
     RANDOM.with_borrow_mut(|r| {
         f(r.get_or_insert_with(|| {
             let now = std::time::SystemTime::now().duration_since(std::time::UNIX_EPOCH).unwrap_or_default();

@@ -58,6 +58,35 @@ impl Memory {
     pub fn repr(&self) -> String {
         pyrt::value::repr(&self.0)
     }
+
+    /// The user's name, if they have given it.
+    pub fn name(&self) -> Option<String> {
+        match entry(&entry(&self.0, "user")?, "name")? {
+            V::Str(name) if !name.is_empty() => Some(name.to_string()),
+            _ => None,
+        }
+    }
+
+    /// Take over a name given elsewhere, unless there is one already.
+    pub fn suggest_name(&mut self, name: &str) {
+        let (V::Dict(memory), user) = (&self.0, entry(&self.0, "user")) else { return };
+        let insert = |d: &mut Dict, key: &str, value: V| {
+            let key = V::from(key);
+            d.insert(hash(&key).unwrap_or(0), key, value);
+        };
+        match user {
+            None => insert(&mut memory.borrow_mut(), "user", record(&[("name", name.into())])),
+            Some(V::Dict(user)) if entry(&V::Dict(user.clone()), "name").is_none() => insert(&mut user.borrow_mut(), "name", name.into()),
+            Some(_) => {}
+        }
+    }
+}
+
+fn entry(dict: &V, key: &str) -> Option<V> {
+    let V::Dict(d) = dict else { return None };
+    let key = V::from(key);
+    let found = d.borrow().get(hash(&key).ok()?, &key).cloned();
+    found
 }
 
 fn debug(what: &str, name: &str, e: &pyrt::value::Exc) {

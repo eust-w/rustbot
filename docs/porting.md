@@ -42,7 +42,7 @@ PYTHONHASHSEED=0 python3.13 tools/py2rs.py /path/to/pybot
 | 逐轮对比（全部语料） | 76,295 轮，没有真正的差异，见下 |
 | 正则对比：原版编译的全部模式 | 14,539 个模式、197,358 次搜索，0 个不同 |
 | 命令行管道模式 `-s 0` | 5 行样例输出与原版逐字节相同 |
-| Rust 测试 | 运行时 7 个、命令行 13 个，全部通过 |
+| Rust 测试 | 运行时 7 个、命令行 21 个，全部通过 |
 
 ```sh
 cargo build --release --workspace --examples --bins

@@ -9,7 +9,15 @@ license.workspace = true
 name = "rustbot"
 path = "src/main.rs"
 
+# The languages the bot speaks. A build needs at least one.
+[features]
+default = ["en", "zh"]
+en = ["dep:bot"]
+zh = ["dep:bot_cn"]
+
 [dependencies]
-bot = { path = "../bot" }
+bot = { path = "../bot", optional = true }
+bot_cn = { path = "../bot_cn", optional = true }
+pyrt = { path = "../pyrt" }
 rustyline = { version = "15", default-features = false }
 mimalloc = { version = "0.1", default-features = false }

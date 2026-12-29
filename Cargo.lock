@@ -32,6 +32,20 @@ dependencies = [
 ]
 
 [[package]]
+name = "bot_cn"
+version = "0.1.0"
+dependencies = [
+ "chrono",
+ "num-bigint",
+ "num-integer",
+ "num-rational",
+ "num-traits",
+ "pyrt",
+ "unicode-general-category",
+ "unicode-normalization",
+]
+
+[[package]]
 name = "bumpalo"
 version = "3.20.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -225,6 +239,17 @@ dependencies = [
 ]
 
 [[package]]
+name = "num-rational"
+version = "0.4.2"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "f83d14da390562dca69fc84082e73e548e1ad308d24accdedd2720017cb37824"
+dependencies = [
+ "num-bigint",
+ "num-integer",
+ "num-traits",
+]
+
+[[package]]
 name = "num-traits"
 version = "0.2.19"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -272,7 +297,9 @@ name = "rustbot"
 version = "0.1.0"
 dependencies = [
  "bot",
+ "bot_cn",
  "mimalloc",
+ "pyrt",
  "rustyline",
 ]
 
@@ -349,6 +376,12 @@ checksum = "a24fcb985fb3225094813ef0a31bf46ac93c9cae3c875f0930cf111b55c347ec"
 dependencies = [
  "pin-project-lite",
 ]
+
+[[package]]
+name = "unicode-general-category"
+version = "1.1.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "0b993bddc193ae5bd0d623b49ec06ac3e9312875fdae725a975c51db1cc1677f"
 
 [[package]]
 name = "unicode-ident"
