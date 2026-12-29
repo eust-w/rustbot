@@ -21,7 +21,7 @@ defaults:
 
 jobs:
   package:
-    name: ${{ matrix.target }}
+    name: ${{ matrix.name || matrix.target }}
     strategy:
       fail-fast: false
       matrix:
@@ -31,8 +31,8 @@ jobs:
           - { target: aarch64-unknown-linux-musl, os: ubuntu-24.04-arm }
           - { target: armv7-unknown-linux-musleabihf, os: ubuntu-latest, with: zigbuild, run: qemu-arm }
           - { target: riscv64gc-unknown-linux-musl, os: ubuntu-latest, with: zigbuild, run: qemu-riscv64 }
-          - { target: aarch64-apple-darwin, os: macos-latest }
-          - { target: x86_64-apple-darwin, os: macos-latest, run: arch -x86_64 }
+          # Both in one job, because GitHub is short of these machines.
+          - { target: aarch64-apple-darwin x86_64-apple-darwin, name: apple-darwin, os: macos-latest }
           - { target: x86_64-pc-windows-msvc, os: windows-latest }
           - { target: aarch64-pc-windows-msvc, os: windows-11-arm }
     runs-on: ${{ matrix.os }}
@@ -57,29 +57,33 @@ jobs:
           "$RUNNER_TEMP/zig/bin/pip" install -q ziglang==0.17.1 cargo-zigbuild==0.25.1
           echo "$RUNNER_TEMP/zig/bin" >> "$GITHUB_PATH"
       - name: Rosetta
-        if: matrix.target == 'x86_64-apple-darwin'
+        if: runner.os == 'macOS'
         run: arch -x86_64 /usr/bin/true || softwareupdate --install-rosetta --agree-to-license
-      - run: tools/release.sh --target ${{ matrix.target }}
+      - name: Build the packages
+        run: for target in ${{ matrix.target }}; do tools/release.sh --target "$target"; done
         env:
           CARGO_BUILD: ${{ matrix.with || 'build' }}
       - name: Try the packages
         run: |
           cd dist
           tried=0
+          run="${{ matrix.run }}"
           for sum in *.sha256; do
             archive=${sum%.sha256}
             case $archive in
               *.zip) 7z x -bso0 "$archive"; bot=${archive%.zip}/rustbot.exe ;;
               *) tar -xzf "$archive"; bot=${archive%.tar.gz}/rustbot ;;
             esac
-            ${{ matrix.run }} "$bot" --version
-            ${{ matrix.run }} "$bot" -p "3+5" | grep 8
+            case $archive in *x86_64-apple*) run="arch -x86_64" ;; *aarch64-apple*) run= ;; esac
+            $run "$bot" --version
+            $run "$bot" -p "3+5" | grep 8
             tried=$((tried + 1))
           done
-          test "$tried" = 10
+          set -- ${{ matrix.target }}
+          test "$tried" = $(($# * 10))
       - uses: actions/upload-artifact@v7
         with:
-          name: rustbot-${{ matrix.target }}
+          name: rustbot-${{ matrix.name || matrix.target }}
           path: |
             dist/*.tar.gz*
             dist/*.zip*
