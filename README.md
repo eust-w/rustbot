@@ -32,6 +32,7 @@ rustbot: Nice to meet you, Sam. What can I help with?
 | `crates/pyrt` | 手写的运行时：正则、集合顺序、随机数等 Python 语义 |
 | `tools/parity.py` | 与原版逐轮对比 |
 | `tools/check_regex.py` | 正则引擎与 CPython `re` 的对比 |
+| `tools/winrate.py` | 用 LLM 裁判计算 SmolTalkBench 胜率 |
 
 - [docs/pybot-analysis.md](docs/pybot-analysis.md)：对原版的详细分析
 - [docs/porting.md](docs/porting.md)：复刻的做法、验证结果和已知差异
