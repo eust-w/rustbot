@@ -27,6 +27,14 @@ RustBot 是一个只靠规则的聊天机器人，参考了 [pybot-cn](https://g
 - **说得清来源。** `-v` 显示每句回复出自哪个模块，`-s` 让回复可以重现。
 - **经过对比。** 英文和中文都与各自的规则来源逐轮对比过，共几十万轮。
 
+加上 `-v`，每句回复都会显示出自哪个模块。点击可看[视频](docs/assets/rustbot-demo.mp4)。
+
+<div align="center">
+
+<a href="docs/assets/rustbot-demo.mp4"><img src="docs/assets/rustbot-demo.gif" alt="RustBot 0.2.0 用四种语言回答，并显示每句回复出自哪个模块" width="860"></a>
+
+</div>
+
 ## 安装
 
 **Linux 和 macOS**

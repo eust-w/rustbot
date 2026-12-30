@@ -27,6 +27,14 @@ and was never trained: every reply comes from a rule you can find, read and chan
 - **Explainable.** `-v` names the module behind each reply, and `-s` makes the replies repeatable.
 - **Checked.** English and Chinese were compared with the projects their rules come from, over hundreds of thousands of turns.
 
+With `-v`, every reply shows the module it came from. Click for the [video](docs/assets/rustbot-demo.mp4).
+
+<div align="center">
+
+<a href="docs/assets/rustbot-demo.mp4"><img src="docs/assets/rustbot-demo.gif" alt="RustBot 0.2.0 answering in four languages, with the module behind each reply" width="860"></a>
+
+</div>
+
 ## Install
 
 **Linux and macOS**
