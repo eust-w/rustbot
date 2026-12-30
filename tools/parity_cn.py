@@ -7,6 +7,8 @@ tables put into questions, random strings that its own patterns match, and rando
 them. Six make a conversation. For every turn the reply, the module, every candidate with its score and
 the memory must be the same, with the clock set to the same time.
 
+What the original says of itself is not kept: `RENAMED` puts RustBot's words for it before comparing.
+
 The one known difference is a poet asked for by name when a line names two: the original takes
 whichever comes first in a Python set, the port the one whose poem comes first in the table.
 """
@@ -25,6 +27,18 @@ import unicodedata
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TRACE = os.environ.get("TRACE_CN") or os.path.join(HERE, "target", "release", "examples", "trace_cn")
 CLOCKS = ["2026-12-28T09:05:00", "2026-02-16T23:59:00", "2027-02-06T00:00:00", "2024-02-29T12:30:00"]
+
+# What pybot-cn says of itself, and what RustBot says instead.
+RENAMED = {
+    "我叫 PyBot，中文版。我不是大模型，没有权重也没有训练，全靠 Python 写的规则来答话。":
+        "我叫 RustBot。我不是大模型，没有权重也没有训练，全靠 Rust 写的规则来答话。",
+    "英文部分来自 Hugging Face 开源的 PyBot，是一千多个智能体用 Python 规则写出来的；中文部分是这个项目新写的，同样只用规则。":
+        "我是用 Rust 写的开源项目，参考了 pybot-cn。中文规则来自 pybot-cn，英文规则来自 Hugging Face 的 PyBot，都只用规则，没有模型。",
+    "再做一个你自己用得上的脚本。我就是用它写的。":
+        "再做一个你自己用得上的脚本。我自己是用 Rust 写的。",
+    "我叫 PyBot，是个靠规则聊天的程序。":
+        "我叫 RustBot，是个靠规则聊天的程序。",
+}
 
 DRIVER = r'''
 import datetime, random, sys
@@ -238,6 +252,8 @@ def main():
             assert len(want) == len(said) == len(got), (len(want), len(said), len(got))
             for (talk, i), a, b in zip(said, want, got):
                 turns += 1
+                for old, new in RENAMED.items():
+                    a = a.replace(old, new)
                 modules[a.split("\t")[1]] += 1
                 if a == b:
                     continue

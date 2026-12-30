@@ -137,7 +137,8 @@ fn the_same_seed_gives_the_same_replies() {
 #[test]
 fn version_help_and_bad_options() {
     let ran = run(&["--version"], "");
-    assert!(ran.out.starts_with("rustbot 0.1.0 (") && ran.out.lines().count() == 1);
+    let name = concat!("rustbot ", env!("CARGO_PKG_VERSION"), " (");
+    assert!(ran.out.starts_with(name) && ran.out.lines().count() == 1);
     for (code, built) in languages() {
         assert_eq!(ran.out.contains(&format!("{code}: ")), built, "{code}");
     }

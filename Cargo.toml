@@ -1,10 +1,10 @@
 [workspace]
 resolver = "2"
-members = ["crates/pyrt", "crates/bot", "crates/bot_cn", "crates/bot_intl", "crates/bot_ja", "crates/cli", "crates/rules"]
+members = ["crates/pyrt", "crates/bot", "crates/bot_cn", "crates/bot_cn_more", "crates/bot_intl", "crates/bot_ja", "crates/cli", "crates/rules"]
 default-members = ["crates/cli"]
 
 [workspace.package]
-version = "0.1.0"
+version = "0.2.0"
 edition = "2021"
 license = "Apache-2.0"
 

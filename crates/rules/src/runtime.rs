@@ -271,6 +271,11 @@ impl<'a> Turn<'a> {
     pub fn whole(&self, pattern: &Re) -> bool {
         pattern.full(&self.core).is_some() || pattern.full(&self.t).is_some()
     }
+
+    /// What an engine would reply to another line at this point, the best first.
+    pub fn ask(&mut self, engine: &'static Engine, text: &str) -> Vec<Reply> {
+        propose(&mut Turn::new(engine, text, self.memory, self.now, true))
+    }
 }
 
 /// One of the options at random, if possible not one of the last few things said.
@@ -331,9 +336,39 @@ impl Engine {
 
     /// [`Engine::turn`], with the clock given.
     pub fn turn_at(&'static self, text: &str, memory: &mut Memory, now: NaiveDateTime) -> Answer {
+        self.answer(None, text, memory, now)
+    }
+
+    /// [`Engine::turn_at`], where a line with no reply that scores above `sure` goes on to another engine.
+    /// That one is heard only if it is surer; otherwise the turn is what it would be without it.
+    pub fn turn_or(
+        &'static self,
+        other: &'static Engine,
+        sure: i64,
+        text: &str,
+        memory: &mut Memory,
+        now: NaiveDateTime,
+    ) -> Answer {
+        self.answer(Some((other, sure)), text, memory, now)
+    }
+
+    fn answer(
+        &'static self,
+        other: Option<(&'static Engine, i64)>,
+        text: &str,
+        memory: &mut Memory,
+        now: NaiveDateTime,
+    ) -> Answer {
         let mut turn = Turn::new(self, text, memory, now, false);
         (self.observe)(&mut turn);
-        let candidates = propose(&mut turn);
+        let mut candidates = propose(&mut turn);
+        let score = candidates.first().map_or(0, |r| r.score);
+        if let Some((other, _)) = other.filter(|o| score <= o.1) {
+            let found = propose(&mut Turn::new(other, text, memory, now, false));
+            if found.first().is_some_and(|r| r.score > score) {
+                candidates = found;
+            }
+        }
         let best = candidates.first().cloned().unwrap_or_else(|| Reply::new(0, self.fallback));
         memory.apply(best.effects);
         memory.turns.push(Said { user: text.into(), bot: best.text.clone(), module: best.module });

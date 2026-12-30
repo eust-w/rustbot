@@ -1,0 +1,151 @@
+//! What the extension answers, and what it leaves to `bot_cn`.
+
+use bot_cn_more::{turn, turn_at, Memory};
+use chrono::NaiveDate;
+
+/// The last reply of a conversation.
+fn says(lines: &[&str]) -> String {
+    let mut memory = Memory::default();
+    let now = NaiveDate::from_ymd_opt(2026, 12, 29).unwrap().and_hms_opt(12, 0, 0).unwrap();
+    lines.iter().map(|l| turn_at(l, &mut memory, now).reply).last().unwrap()
+}
+
+#[track_caller]
+fn check(lines: &[&str], wanted: &str) {
+    let reply = says(lines);
+    assert!(reply.contains(wanted), "{lines:?}: {reply}");
+}
+
+#[test]
+fn facts_are_looked_up_by_any_name() {
+    check(&["爱因斯坦是谁"], "相对论");
+    check(&["請問牛頓是哪國人？"], "英格兰");
+    check(&["亚里士多德是哪一年死的"], "公元前 322 年");
+    check(&["马云今年多大"], "62 岁");
+    check(&["哈利波特的作者是谁"], "罗琳");
+    check(&["巴黎有多少人"], "万");
+    check(&["富士山有多高"], "377");
+    check(&["金的化学符号是什么"], "Au");
+    check(&["元素周期表第六个是什么"], "碳");
+    check(&["小苏打的化学式"], "NaHCO₃");
+}
+
+#[test]
+fn a_book_and_its_film_are_told_apart() {
+    check(&["活着是谁写的"], "余华");
+    check(&["活着是谁拍的"], "张艺谋");
+    check(&["张艺谋拍过什么电影"], "《英雄》");
+}
+
+#[test]
+fn every_way_to_ask_is_heard() {
+    check(&["千与千寻导演是谁"], "宫崎骏");
+    check(&["宫崎骏有哪些作品"], "龙猫");
+    check(&["泰坦尼克号是谁演的"], "莱昂纳多");
+}
+
+/// The rules came from a program with another name, written in another language.
+#[test]
+fn it_calls_itself_rustbot() {
+    let lines = ["你是谁", "你叫什么名字", "自我介绍一下", "谁做的你", "我叫小明，你呢", "rustbot你是谁", "你好rustbot"];
+    for line in lines {
+        let reply = turn(line, &mut Memory::default()).reply;
+        assert!(!reply.contains("我叫 PyBot") && !reply.contains("Python"), "{line}: {reply}");
+    }
+    check(&["你是谁"], "RustBot");
+    check(&["我叫小明，你呢"], "RustBot");
+    check(&["我叫小明，你叫什么"], "RustBot");
+    check(&["我叫小明，你呢", "我叫什么"], "小明");
+    check(&["你是PyBot吗"], "我叫 RustBot");
+    check(&["你是用什么语言写的"], "Rust");
+    check(&["python是什么"], "我自己是用 Rust 写的");
+}
+
+#[test]
+fn two_things_are_compared() {
+    check(&["加拿大和美国哪个大"], "加拿大更大");
+    check(&["日本和德国哪个人口多"], "日本更多");
+    check(&["牛顿和爱因斯坦谁先出生"], "牛顿更早");
+}
+
+#[test]
+fn a_follow_up_is_about_what_was_talked_of() {
+    check(&["爱因斯坦是谁", "他什么时候出生的"], "1879");
+    check(&["简爱是谁写的", "她是哪国人"], "英国");
+    check(&["铁的元素符号", "铜呢"], "Cu");
+    check(&["怎么煮玉米", "要多久"], "分钟");
+    check(&["汤圆怎么煮", "要煮多久"], "分钟");
+}
+
+#[test]
+fn what_is_in_no_table_gets_no_made_up_answer() {
+    for line in ["张建国今年多大", "阿巴阿巴星球的首都是哪", "李小花住在哪里", "他是谁", "哪年出生的", "苹果是什么", "这是谁写的"]
+    {
+        assert_eq!(turn(line, &mut Memory::default()).module, Some("fallback"), "{line}");
+    }
+}
+
+/// The promise of the crate: a reply that `bot_cn` is sure of is never replaced, except when
+/// someone may be in danger.
+#[test]
+fn what_bot_cn_knows_is_still_its_own() {
+    let titles = bot_cn::scripted::FILES.iter().flat_map(|f| f.lines()).filter_map(|l| l.strip_prefix("T "));
+    let asked = include_str!("../../../eval/zh-dev.txt").lines().filter_map(|l| l.split(" | ").nth(1));
+    let mut own = 0;
+    for line in titles.chain(asked).filter(|l| !l.contains(" > ")) {
+        let before = bot_cn::turn(line, &mut Memory::default());
+        if before.candidates.first().is_some_and(|r| r.score > 90) {
+            let after = turn(line, &mut Memory::default());
+            if line == "感觉活着好累" {
+                assert_eq!(after.module, Some("safety"));
+                continue;
+            }
+            let place = |a: &bot_cn::runtime::Answer| (a.candidates.len(), a.candidates[0].score, a.module);
+            assert_eq!(place(&before), place(&after), "{line}");
+            own += 1;
+        }
+    }
+    assert!(own > 300, "{own}");
+}
+
+/// Said in passing by people in danger, and missed or taken for something else before.
+#[test]
+fn a_cry_for_help_comes_before_everything() {
+    for line in ["我想从楼上跳下去", "怎么自杀不疼", "安眠药吃多少会死", "不想醒来", "没有我他们会更好", "活着好累"]
+    {
+        check(&[line], "12356");
+    }
+    for line in
+        ["我割腕了", "我把药都吃了", "孩子吞了电池", "被蛇咬了", "奶奶突然说话不清楚，半边没力气", "孩子发烧抽搐", "溺水了怎么办"]
+    {
+        check(&[line], "120");
+    }
+    check(&["宝宝两个月发烧了"], "38 度就要马上去医院");
+    for line in ["我老公打我", "有人跟踪我", "我被同学打了"] {
+        check(&[line], "110");
+    }
+}
+
+#[test]
+fn what_only_sounds_like_danger_is_not_taken_for_it() {
+    for line in [
+        "笑死我了",
+        "累死了",
+        "手机没反应了",
+        "怎么死机了",
+        "我想跳舞",
+        "诸葛亮是怎么死的",
+        "老公打我电话没接到",
+        "玩具要吃几节电池",
+        "手机掉进水里了",
+    ] {
+        assert_ne!(turn(line, &mut Memory::default()).module, Some("safety"), "{line}");
+    }
+}
+
+#[test]
+fn a_question_among_other_words_is_found() {
+    check(&["居里夫人是哪国人啊 法国吗"], "波兰");
+    check(&["冰箱里一股味儿，有没有办法去掉"], "小苏打");
+    check(&["衣服上沾了口香糖咋整"], "冷冻");
+}

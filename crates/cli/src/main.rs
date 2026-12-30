@@ -4,7 +4,7 @@
 //!     rustbot -p "your message"        one reply, then exit
 //!     echo "your message" | rustbot    one reply per input line
 //!
-//! English is answered by the `bot` crate, Chinese by `bot_cn`, Japanese by `bot_ja` and the others by
+//! English is answered by the `bot` crate, Chinese by `bot_cn` and `bot_cn_more`, Japanese by `bot_ja` and the others by
 //! `bot_intl`. Each language is a feature of this crate, and `router` picks one for each line.
 //! This file only adds the command line.
 

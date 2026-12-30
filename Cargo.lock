@@ -25,7 +25,7 @@ checksum = "3ded4057c258ba199e2d26386d3af3780957ecaee6c4ef4041c6b4b8b97c0b06"
 
 [[package]]
 name = "bot"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "mimalloc",
  "pyrt",
@@ -33,7 +33,7 @@ dependencies = [
 
 [[package]]
 name = "bot_cn"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "chrono",
  "num-bigint",
@@ -45,8 +45,17 @@ dependencies = [
 ]
 
 [[package]]
+name = "bot_cn_more"
+version = "0.2.0"
+dependencies = [
+ "bot_cn",
+ "chrono",
+ "rules",
+]
+
+[[package]]
 name = "bot_intl"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "chrono",
  "num-bigint",
@@ -58,7 +67,7 @@ dependencies = [
 
 [[package]]
 name = "bot_ja"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "chrono",
  "num-bigint",
@@ -299,7 +308,7 @@ dependencies = [
 
 [[package]]
 name = "pyrt"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "chrono",
  "num-bigint",
@@ -318,7 +327,7 @@ dependencies = [
 
 [[package]]
 name = "rules"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "chrono",
  "num-bigint",
@@ -332,10 +341,10 @@ dependencies = [
 
 [[package]]
 name = "rustbot"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "bot",
- "bot_cn",
+ "bot_cn_more",
  "bot_intl",
  "bot_ja",
  "mimalloc",

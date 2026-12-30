@@ -1,0 +1,11 @@
+[package]
+name = "bot_cn_more"
+description = "What RustBot answers in Chinese beyond the rules of pybot-cn"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+bot_cn = { path = "../bot_cn" }
+rules = { path = "../rules" }
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }

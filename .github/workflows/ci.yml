@@ -44,7 +44,7 @@ jobs:
             cargo test --release --locked -p rustbot --no-default-features --features "$language"
           done
       - name: Runtime and the handwritten engines
-        run: cargo test --release --locked -p pyrt -p rules -p bot_cn -p bot_ja -p bot_intl
+        run: cargo test --release --locked -p pyrt -p rules -p bot_cn -p bot_cn_more -p bot_ja -p bot_intl
       - name: English edition
         run: cargo test --release --locked -p rustbot --no-default-features --features en
       - name: Multilingual edition
@@ -57,8 +57,8 @@ jobs:
       - uses: actions/checkout@v7
       - run: rustup toolchain install "$RUST" --profile minimal --component clippy,rustfmt && rustup default "$RUST"
       # The rules in crates/bot are generated and not formatted.
-      - run: cargo fmt -p pyrt -p rules -p bot_cn -p bot_ja -p bot_intl -p rustbot -- --check
-      - run: cargo clippy --release --locked -p pyrt -p rules -p bot_cn -p bot_ja -p bot_intl --all-targets -- -D warnings
+      - run: cargo fmt -p pyrt -p rules -p bot_cn -p bot_cn_more -p bot_ja -p bot_intl -p rustbot -- --check
+      - run: cargo clippy --release --locked -p pyrt -p rules -p bot_cn -p bot_cn_more -p bot_ja -p bot_intl --all-targets -- -D warnings
       - run: cargo clippy --release --locked -p rustbot --all-targets --no-default-features --features zh -- -D warnings
       - run: cargo clippy --release --locked -p rustbot --all-targets --no-default-features --features ja -- -D warnings
       - run: cargo clippy --release --locked -p rustbot --all-targets --no-default-features --features ko,es,fr,de,ru,ar -- -D warnings

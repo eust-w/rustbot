@@ -301,7 +301,7 @@ pub fn respond(turn: &mut Turn) -> Replies {
     };
     let mut reply = acknowledge(turn, fact);
     if turn.t.contains("你呢") {
-        reply += "我叫 PyBot，是个靠规则聊天的程序。";
+        reply += "我叫 RustBot，是个靠规则聊天的程序。";
     }
     // 「我喜欢……」 gives way to a more particular answer; a name does not.
     let small_talk = matches!(fact, Fact::Like(_) | Fact::Dislike(_) | Fact::Pet(_));

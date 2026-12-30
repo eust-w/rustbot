@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.2.0
+
+- In Chinese it now calls itself RustBot, written in Rust. It used to say PyBot and Python, like the program its rules come from.
+- **Chinese answers more**: on 200 questions kept apart, 77.0% are answered right instead of 51.0%, and 10.5% wrong instead of 7.5%. What it answered before is unchanged, except for lines that may be a cry for help.
+- Facts on 7,819 people, 8,121 works and 4,839 places from [Wikidata](https://www.wikidata.org), with comparisons and follow-up questions.
+- More ways of saying that someone is in danger are understood, and come before everything else. The new wording has not been reviewed by a professional.
+- `eval/` measures how much is answered. The Chinese edition grows from about 2 MB to 5 MB.
+- The other languages answer as before.
+
+The files are named as in [0.1.0](https://github.com/eust-w/rustbot/releases/tag/v0.1.0): `rustbot-EDITION-SYSTEM`, in ten editions for eight systems. `SHA256SUMS` has the checksums. The programs are not signed, so macOS and Windows may ask before running them.
+
+RustBot has answers for emergencies and crises, but rules miss things, and it is no substitute for a doctor or for emergency services.
+
 ## 0.1.0
 
 The first release: a chatbot made of rules, in nine languages, written with reference to [pybot-cn](https://github.com/eust-w/pybot-cn).

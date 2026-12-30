@@ -23,7 +23,7 @@ and was never trained: every reply comes from a rule you can find, read and chan
 - **Nine languages in one conversation.** Each line is answered in its own language, and your name and the subject carry over.
 - **Runs anywhere.** One program for Linux, macOS and Windows, on x86, ARM and RISC-V. No Python and nothing to download later.
 - **Private.** It never uses the network, and forgets the conversation when it ends.
-- **Tiny if you want.** An edition with a single language other than English is about 2 MB and answers in milliseconds.
+- **Tiny if you want.** An edition with a single language other than English is 2 to 5 MB and answers in milliseconds.
 - **Explainable.** `-v` names the module behind each reply, and `-s` makes the replies repeatable.
 - **Checked.** English and Chinese were compared with the projects their rules come from, over hundreds of thousands of turns.
 
@@ -112,12 +112,14 @@ On an Apple silicon Mac, with the same conversation of 103 turns for both progra
 | Memory | 174 MB with all entries loaded | about 550 MB after four turns |
 
 RustBot needs more memory for English, because its regular expressions are compiled. The other languages are far lighter: a
-Chinese reply, start included, takes less than 10 ms and 14 MB.
+Chinese reply, start included, takes less than 10 ms and 14 MB, or 40 ms and 36 MB when the
+tables of facts are needed.
 
 | Edition | Program | Download |
 |---|---:|---:|
-| `multi` | 75 MB | 25 MB |
+| `multi` | 78 MB | 27 MB |
 | `en` | 73 MB | 25 MB |
+| `zh` | 5 MB | 2 MB |
 | any other | about 2 MB | about 1 MB |
 
 ## How good is it?
@@ -128,8 +130,9 @@ answers, as PyBot does: their replies there are identical. [How this was measure
 
 > [!IMPORTANT]
 > RustBot has answers for emergencies and crises, but rules miss things. It is no substitute for a doctor or for emergency
-> services. Except for English and Chinese, which follow their originals, no native speaker has reviewed the rules or the
-> [helpline numbers](docs/other-languages.md#求助电话).
+> services. English and Chinese follow their originals. No professional has reviewed the
+> [health and safety answers added to Chinese](docs/chinese.md#扩展层), and no native speaker has reviewed the rules or the
+> [helpline numbers](docs/other-languages.md#求助电话) of the other languages.
 
 ## How it works
 
@@ -137,7 +140,7 @@ answers, as PyBot does: their replies there are identical. [How this was measure
 flowchart LR
     line([Your line]) --> router{Which language?}
     router -->|English| en[bot]
-    router -->|Chinese| zh[bot_cn]
+    router -->|Chinese| zh[bot_cn, then bot_cn_more]
     router -->|Japanese| ja[bot_ja]
     router -->|six others| intl[bot_intl]
     en & zh & ja & intl --> score[Every module proposes<br>replies with a score]
@@ -150,6 +153,8 @@ What a reply would change in the memory only happens if it is the one said.
 |---|---|
 | `crates/cli` | The command line, language detection and the choice of engine |
 | `crates/bot` | English, generated from PyBot by `tools/py2rs.py`; do not edit it by hand |
+| `crates/bot_cn_more` | What Chinese has beyond pybot-cn: more everyday knowledge, facts from Wikidata, more ways to ask |
+| `eval` | Questions to measure how much is answered: `python3 eval/run.py target/release/rustbot eval/zh-blind.txt` |
 | `crates/bot_cn`, `crates/bot_ja`, `crates/bot_intl` | The other languages, written by hand; their knowledge is plain text in `data/` |
 | `crates/rules` | What the handwritten engines share |
 | `crates/pyrt` | Python's behaviour in Rust: regular expressions, set order, random numbers |
@@ -169,7 +174,7 @@ T boil an egg                       the title
 ```
 
 ```sh
-cargo test --release -p rules -p bot_cn -p bot_ja -p bot_intl    # the handwritten engines, without the long English build
+cargo test --release -p rules -p bot_cn -p bot_cn_more -p bot_ja -p bot_intl    # the handwritten engines, without the long English build
 cargo test --release -p rustbot                                  # the whole program
 tools/release.sh zh                                              # package an edition
 ```
@@ -181,5 +186,6 @@ To build with only some languages: `cargo build --release --no-default-features 
 [Apache License 2.0](LICENSE). The English rules and texts come from [huggingface/pybot](https://github.com/huggingface/pybot)
 (Apache-2.0, commit `24cbc0439e07`) and were converted to Rust. The Chinese ones come from
 [eust-w/pybot-cn](https://github.com/eust-w/pybot-cn) (Apache-2.0), with character tables from
-[OpenCC](https://github.com/BYVoid/OpenCC) (Apache-2.0). The libraries in the program are listed in
+[OpenCC](https://github.com/BYVoid/OpenCC) (Apache-2.0). Facts on people, works and places come from
+[Wikidata](https://www.wikidata.org) (CC0). The libraries in the program are listed in
 [THIRD-PARTY.txt](THIRD-PARTY.txt).

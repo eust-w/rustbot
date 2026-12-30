@@ -48,7 +48,7 @@ pub fn bare(text: &str) -> String {
 pub fn core(text: &str) -> String {
     let bare = bare(text);
     let opened = re!("^(?:请问一下|请问|问一下|问下|我想问一下|我想问问|我想问|想问一下|想问|我想知道|你知道|你知不知道|知道|\
-         能不能告诉我|可以告诉我|能告诉我|告诉我|麻烦你?|不好意思|对了|话说|诶|哎|欸|嗯+|呃+|额+|那个|pybot)+(?=.)")
+         能不能告诉我|可以告诉我|能告诉我|告诉我|麻烦你?|不好意思|对了|话说|诶|哎|欸|嗯+|呃+|额+|那个|pybot|rustbot)+(?=.)")
     .remove(&bare);
     let stripped = re!("(?<=.)[啊呀呢吧嘛哦哈啦哇喔噢耶呗哟哒~]+$").remove(&opened);
     if stripped.is_empty() {

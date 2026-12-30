@@ -1,4 +1,4 @@
-//! PyBot's Chinese engine: rules that read Chinese directly, with no translation step.
+//! RustBot's Chinese engine: rules that read Chinese directly, with no translation step.
 //!
 //! Ported by hand from [pybot-cn](https://github.com/eust-w/pybot-cn), and held against it turn by
 //! turn by `tools/parity_cn.py`. What the engine knows is in `data/`, as text files that can be edited
@@ -12,6 +12,7 @@ mod modules;
 mod number;
 pub mod text;
 
+pub use modules::{scripted, ENGINE};
 pub use rules::runtime::{self, Memory};
 use rules::{random, re};
 

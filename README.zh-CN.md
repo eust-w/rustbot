@@ -23,7 +23,7 @@ RustBot 是一个只靠规则的聊天机器人，参考了 [pybot-cn](https://g
 - **一段对话里九种语言。** 用什么语言说，就用什么语言答；名字和话题换了语言也还记得。
 - **到处能跑。** Linux、macOS、Windows，x86、ARM、RISC-V 都有现成的程序，不需要 Python，也不用再下载别的东西。
 - **不外传。** 从不联网，对话结束就忘。
-- **可以很小。** 英文以外的单语言版约 2 MB，几毫秒就能回答。
+- **可以很小。** 英文以外的单语言版只有 2 到 5 MB，几毫秒就能回答。
 - **说得清来源。** `-v` 显示每句回复出自哪个模块，`-s` 让回复可以重现。
 - **经过对比。** 英文和中文都与各自的规则来源逐轮对比过，共几十万轮。
 
@@ -110,12 +110,13 @@ echo "法国的首都是哪里" | rustbot            # 每行输入对应一行�
 | 英文平均每轮 | 约 0.42 秒 | **约 0.22 秒** |
 | 内存 | 加载全部词条后 174 MB | 四轮后约 550 MB |
 
-英文占的内存比原版多，因为正则表达式是编译过的。其他语言轻得多：中文回答一句，连启动在内不到 10 毫秒，占 14 MB。
+英文占的内存比原版多，因为正则表达式是编译过的。其他语言轻得多：中文回答一句，连启动在内不到 10 毫秒，占 14 MB；要查事实表时约 40 毫秒、36 MB。
 
 | 版本 | 程序 | 下载 |
 |---|---:|---:|
-| `multi` | 75 MB | 25 MB |
+| `multi` | 78 MB | 27 MB |
 | `en` | 73 MB | 25 MB |
+| `zh` | 5 MB | 2 MB |
 | 其他任意一种 | 约 2 MB | 约 1 MB |
 
 ## 水平如何
@@ -125,7 +126,7 @@ echo "法国的首都是哪里" | rustbot            # 每行输入对应一行�
 
 > [!IMPORTANT]
 > RustBot 能回应急救和求助，但规则总有漏掉的说法，不能代替医生或急救服务。
-> 英文和中文沿用原版，其他语言的规则和[求助电话](docs/other-languages.md#求助电话)都还没有母语者审阅过。
+> 英文和中文沿用原版，中文新增的[健康和安全内容](docs/chinese.md#扩展层)、其他语言的规则和[求助电话](docs/other-languages.md#求助电话)都还没有专业人士或母语者审阅过。
 
 ## 原理
 
@@ -133,7 +134,7 @@ echo "法国的首都是哪里" | rustbot            # 每行输入对应一行�
 flowchart LR
     line([你说的话]) --> router{哪种语言？}
     router -->|英文| en[bot]
-    router -->|中文| zh[bot_cn]
+    router -->|中文| zh[bot_cn，再问 bot_cn_more]
     router -->|日文| ja[bot_ja]
     router -->|其他六种| intl[bot_intl]
     en & zh & ja & intl --> score[各模块提出回复<br>并打分]
@@ -147,7 +148,9 @@ flowchart LR
 | `crates/cli` | 命令行、语言判断、选择引擎 |
 | `crates/bot` | 英文，由 `tools/py2rs.py` 从 PyBot 生成，**不要手改** |
 | `crates/bot_cn`、`crates/bot_ja`、`crates/bot_intl` | 其他语言，手写；知识是 `data/` 里的文本 |
+| `crates/bot_cn_more` | 中文在 pybot-cn 之外多会的：更多生活常识、来自 Wikidata 的事实、更多种问法 |
 | `crates/rules` | 手写引擎共用的部分 |
+| `eval` | 评测题，量一量能答上多少：`python3 eval/run.py target/release/rustbot eval/zh-blind.txt` |
 | `crates/pyrt` | 用 Rust 重现的 Python 行为：正则、集合顺序、随机数 |
 
 文档：[PyBot 分析](docs/pybot-analysis.md) · [复刻说明](docs/porting.md) · [中文](docs/chinese.md) ·
@@ -165,7 +168,7 @@ T 水壶除水垢                    标题
 ```
 
 ```sh
-cargo test --release -p rules -p bot_cn -p bot_ja -p bot_intl    # 手写的引擎，不用等英文编译
+cargo test --release -p rules -p bot_cn -p bot_cn_more -p bot_ja -p bot_intl    # 手写的引擎，不用等英文编译
 cargo test --release -p rustbot                                  # 整个程序
 tools/release.sh zh                                              # 打包一个版本
 ```
@@ -177,4 +180,5 @@ tools/release.sh zh                                              # 打包一个�
 [Apache License 2.0](LICENSE)。英文规则和文本来自 [huggingface/pybot](https://github.com/huggingface/pybot)
 （Apache-2.0，提交 `24cbc0439e07`），已转换为 Rust。中文规则和文本来自 [eust-w/pybot-cn](https://github.com/eust-w/pybot-cn)
 （Apache-2.0），其中繁简对照表取自 [OpenCC](https://github.com/BYVoid/OpenCC)（Apache-2.0）。
+人物、作品和地点的事实来自 [Wikidata](https://www.wikidata.org)（CC0）。
 程序里用到的库见 [THIRD-PARTY.txt](THIRD-PARTY.txt)。

@@ -265,12 +265,21 @@ mod tests {
             include_str!("../../bot_cn/data/know_world.txt"),
             include_str!("../../bot_cn/data/talk_main.txt"),
             include_str!("../../bot_cn/data/poems.txt"),
+            include_str!("../../bot_cn_more/data/home.txt"),
+            include_str!("../../bot_cn_more/data/food.txt"),
+            include_str!("../../bot_cn_more/data/health.txt"),
+            include_str!("../../bot_cn_more/data/work.txt"),
+            include_str!("../../bot_cn_more/data/world.txt"),
+            include_str!("../../bot_cn_more/data/talk.txt"),
+            include_str!("../../bot_cn_more/data/more.txt"),
+            include_str!("../../bot_cn_more/data/safety.txt"),
         ];
         let japanese = [include_str!("../../bot_ja/data/know.txt"), include_str!("../../bot_ja/data/talk.txt")];
         let said = |files: &[&'static str]| -> Vec<&'static str> {
             let lines = files
                 .iter()
                 .flat_map(|f| f.lines())
+                .filter(|l| !l.starts_with("? "))
                 .filter_map(|l| l.strip_prefix("T ").or(l.strip_prefix("= ")).or(l.split('|').nth(3)));
             lines.collect()
         };

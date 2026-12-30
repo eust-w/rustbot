@@ -9,7 +9,7 @@ use crate::re::Re;
 use crate::runtime::{Replies, Turn};
 use crate::text::normalize;
 
-const FILES: [&str; 5] = [
+pub const FILES: [&str; 5] = [
     include_str!("../../data/know_home.txt"),
     include_str!("../../data/know_life.txt"),
     include_str!("../../data/know_more.txt"),
@@ -17,7 +17,10 @@ const FILES: [&str; 5] = [
     include_str!("../../data/talk_main.txt"),
 ];
 
-static BOOK: LazyLock<Book> = LazyLock::new(|| {
+static BOOK: LazyLock<Book> = LazyLock::new(|| Book::new(words(&FILES)));
+
+/// How Chinese asks around a book made of these files.
+pub fn words(files: &'static [&'static str]) -> Words {
     let follow = [
         ("多久", "(?:(?:大概|大约|一般|那)?(?:要|需要|得)?(?:多久|多长时间|几天|几分钟|几个小时)(?:能好|才行|呢)?)"),
         ("为什么", "(?:这?是?(?:为什么|为啥|为何|什么原因|什么原理|咋回事|怎么回事)(?:呢|会这样|这样)?)"),
@@ -30,8 +33,8 @@ static BOOK: LazyLock<Book> = LazyLock::new(|| {
         ("多少", "(?:(?:那)?(?:要|需要|放|加|吃|喝)?(?:多少|几个|多少量)(?:呢|合适)?)"),
     ]
     .map(|(key, pattern)| (key, Re::new(pattern)));
-    Book::new(Words {
-        files: &FILES,
+    Words {
+        files,
         normalize,
         follow: follow.into(),
         another: "还有",
@@ -40,8 +43,8 @@ static BOOK: LazyLock<Book> = LazyLock::new(|| {
         spaced: false,
         unsure: |title| format!("关于「{title}」，我知道的就是刚才那些，这一点我没有把握，不想瞎说。"),
         perhaps: |title, reply| format!("你想问的大概是「{title}」：{reply}"),
-    })
-});
+    }
+}
 
 pub fn respond(turn: &mut Turn) -> Replies {
     BOOK.respond(turn)

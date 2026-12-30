@@ -54,7 +54,7 @@ pub struct Turn {
 fn native(lang: Lang) -> fn(&str, &mut native::Memory) -> native::Answer {
     match lang {
         #[cfg(feature = "zh")]
-        Lang::Zh => bot_cn::turn,
+        Lang::Zh => bot_cn_more::turn,
         #[cfg(feature = "ja")]
         Lang::Ja => bot_ja::turn,
         #[cfg(feature = "ko")]

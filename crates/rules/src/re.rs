@@ -27,6 +27,11 @@ impl Caps {
         self.groups[group].as_deref()
     }
 
+    /// [`Caps::get`], where the pattern may have fewer groups.
+    pub fn try_get(&self, group: usize) -> Option<&str> {
+        self.groups.get(group)?.as_deref()
+    }
+
     /// The group's text, empty when it took no part in the match.
     pub fn str(&self, group: usize) -> &str {
         self.get(group).unwrap_or("")
