@@ -371,7 +371,11 @@ fn answer(ask: Ask, name: &str, s: Subject, turn: &Turn) -> Option<String> {
                 return Some(who(row));
             }
             // A short title is more often the word itself: 「苹果是什么」 does not ask for the film.
-            let titled = name.chars().count() > 2 || turn.raw.contains('《') || re!("书|小说|电影|画|诗|剧").is_match(&turn.core);
+            // So is one that something is known about: 「人工智能是什么」.
+            let known = || crate::asked::closest(&turn.core).is_some_and(|c| c.like > 0.3);
+            let titled = turn.raw.contains('《')
+                || re!("书|小说|电影|画|诗|剧").is_match(&turn.core)
+                || name.chars().count() > 2 && !known();
             if let Some(row) = s.work(work::ABOUT).or(s.work(work::NAME)).filter(|_| titled) {
                 let mut text = format!("《{}》：{}。", row[work::NAME], about(row[work::ABOUT]));
                 if row[work::ABOUT].is_empty() {
@@ -433,6 +437,8 @@ fn answer(ask: Ask, name: &str, s: Subject, turn: &Turn) -> Option<String> {
             // A film of a book has the same name.
             if re!("拍|导").is_match(&turn.core) {
                 directed().or_else(written)
+            } else if turn.core.contains("画的") {
+                by(work::PAINTER, "的画家是")
             } else {
                 written().or_else(directed)
             }

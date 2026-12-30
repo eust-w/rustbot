@@ -57,6 +57,11 @@ impl Reply {
         Reply { score, text: text.into(), module: None, effects: Effects::default() }
     }
 
+    /// What the reply is about, if it says.
+    pub fn about(&self) -> Option<&str> {
+        self.effects.topic.as_deref()
+    }
+
     /// The reply as the only proposal.
     pub fn only(self) -> Replies {
         Ok(vec![self])
@@ -328,6 +333,9 @@ pub struct Answer {
     pub candidates: Vec<Reply>,
 }
 
+/// Whether to keep a reply.
+pub type Believe<'a> = &'a dyn Fn(&Reply) -> bool;
+
 impl Engine {
     /// One turn. Updates the memory in place.
     pub fn turn(&'static self, text: &str, memory: &mut Memory) -> Answer {
@@ -341,20 +349,22 @@ impl Engine {
 
     /// [`Engine::turn_at`], where a line with no reply that scores above `sure` goes on to another engine.
     /// That one is heard only if it is surer; otherwise the turn is what it would be without it.
+    /// `believe` says which of the replies of either to keep.
     pub fn turn_or(
         &'static self,
         other: &'static Engine,
         sure: i64,
+        believe: Believe,
         text: &str,
         memory: &mut Memory,
         now: NaiveDateTime,
     ) -> Answer {
-        self.answer(Some((other, sure)), text, memory, now)
+        self.answer(Some((other, sure, believe)), text, memory, now)
     }
 
     fn answer(
         &'static self,
-        other: Option<(&'static Engine, i64)>,
+        other: Option<(&'static Engine, i64, Believe)>,
         text: &str,
         memory: &mut Memory,
         now: NaiveDateTime,
@@ -362,11 +372,15 @@ impl Engine {
         let mut turn = Turn::new(self, text, memory, now, false);
         (self.observe)(&mut turn);
         let mut candidates = propose(&mut turn);
-        let score = candidates.first().map_or(0, |r| r.score);
-        if let Some((other, _)) = other.filter(|o| score <= o.1) {
-            let found = propose(&mut Turn::new(other, text, memory, now, false));
-            if found.first().is_some_and(|r| r.score > score) {
-                candidates = found;
+        if let Some((other, sure, believe)) = other {
+            candidates.retain(believe);
+            let score = candidates.first().map_or(0, |r| r.score);
+            if score <= sure {
+                let mut found = propose(&mut Turn::new(other, text, memory, now, false));
+                found.retain(believe);
+                if found.first().is_some_and(|r| r.score > score) {
+                    candidates = found;
+                }
             }
         }
         let best = candidates.first().cloned().unwrap_or_else(|| Reply::new(0, self.fallback));

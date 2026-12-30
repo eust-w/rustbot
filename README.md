@@ -23,7 +23,7 @@ and was never trained: every reply comes from a rule you can find, read and chan
 - **Nine languages in one conversation.** Each line is answered in its own language, and your name and the subject carry over.
 - **Runs anywhere.** One program for Linux, macOS and Windows, on x86, ARM and RISC-V. No Python and nothing to download later.
 - **Private.** It never uses the network, and forgets the conversation when it ends.
-- **Tiny if you want.** An edition with a single language other than English is 2 to 5 MB and answers in milliseconds.
+- **Tiny if you want.** An edition with a single language other than English is 2 to 9 MB and answers in milliseconds.
 - **Explainable.** `-v` names the module behind each reply, and `-s` makes the replies repeatable.
 - **Checked.** English and Chinese were compared with the projects their rules come from, over hundreds of thousands of turns.
 
@@ -120,14 +120,14 @@ On an Apple silicon Mac, with the same conversation of 103 turns for both progra
 | Memory | 174 MB with all entries loaded | about 550 MB after four turns |
 
 RustBot needs more memory for English, because its regular expressions are compiled. The other languages are far lighter: a
-Chinese reply, start included, takes less than 10 ms and 14 MB, or 40 ms and 36 MB when the
-tables of facts are needed.
+Chinese reply, start included, takes less than 10 ms and 14 MB, or up to 200 ms and 44 MB
+the first time that its larger tables are needed.
 
 | Edition | Program | Download |
 |---|---:|---:|
-| `multi` | 78 MB | 27 MB |
+| `multi` | 81 MB | 28 MB |
 | `en` | 73 MB | 25 MB |
-| `zh` | 5 MB | 2 MB |
+| `zh` | 9 MB | 3 MB |
 | any other | about 2 MB | about 1 MB |
 
 ## How good is it?

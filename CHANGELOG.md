@@ -1,9 +1,16 @@
 # Changelog
 
+## Unreleased
+
+- **Chinese answers more everyday talk**: 2,817 things people ask about, with some 50,000 ways of asking. They were written with language models while the program was made, each answer checked by a second model; the program itself still has no model and stays offline. No person has reviewed them all.
+- **Fewer answers beside the point**: a rule that only happens to find its word in a long line is no longer believed. Of 461 free lines kept apart, 29.3% are answered well (0.2.0: 16.3%) and 17.4% wrongly (0.2.0: 44.0%), as judged by a model.
+- `tools/expand_zh.py` writes more of them, and `eval/judge.py` measures it.
+- The Chinese edition grows from 5 MB to about 9 MB.
+
 ## 0.2.0
 
 - In Chinese it now calls itself RustBot, written in Rust. It used to say PyBot and Python, like the program its rules come from.
-- **Chinese answers more**: on 200 questions kept apart, 77.0% are answered right instead of 51.0%, and 10.5% wrong instead of 7.5%. What it answered before is unchanged, except for lines that may be a cry for help.
+- **Chinese answers more**: on 200 questions kept apart, 77.0% are answered right instead of 51.0%, and 10.5% wrong instead of 7.5%. What it answered before is unchanged, except for lines that may be a cry for help. Those questions are short and plain: of 461 freer messages, such as people type, a stricter judge found only 16% answered well.
 - Facts on 7,819 people, 8,121 works and 4,839 places from [Wikidata](https://www.wikidata.org), with comparisons and follow-up questions.
 - More ways of saying that someone is in danger are understood, and come before everything else. The new wording has not been reviewed by a professional.
 - `eval/` measures how much is answered. The Chinese edition grows from about 2 MB to 5 MB.

@@ -9,6 +9,7 @@
 #[macro_use]
 extern crate rules;
 
+pub mod asked;
 mod book;
 mod facts;
 mod followup;
@@ -43,6 +44,7 @@ static ENGINE: Engine = engine(&[
     ("facts", facts::respond),
     ("followup", followup::respond),
     ("more", book::respond),
+    ("asked", asked::respond),
     ("rewrite", rewrite::respond),
     ("similar", similar::respond),
 ]);
@@ -59,5 +61,6 @@ pub fn turn_at(text: &str, memory: &mut Memory, now: chrono::NaiveDateTime) -> A
     // A cry for help is answered as one, whatever else the line could mean.
     let danger = SAFETY.turn_at(text, &mut Memory::default(), now).module.is_some();
     let (other, sure) = if danger { (&SAFETY, DANGER - 1) } else { (&ENGINE, UNSURE) };
-    bot_cn::ENGINE.turn_or(other, sure, text, memory, now)
+    let believe = asked::believer(&text::core(&text::normalize(text)));
+    bot_cn::ENGINE.turn_or(other, sure, &believe, text, memory, now)
 }
