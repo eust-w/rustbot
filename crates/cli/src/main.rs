@@ -140,11 +140,11 @@ fn parse(args: impl IntoIterator<Item = String>) -> Result<Command, String> {
     Ok(Command::Run(out))
 }
 
-/// One turn: the reply on one line, the module it came from, and the time it took.
-fn answer(bot: &Bot, text: &str, memory: &mut Memory) -> (String, Option<&'static str>, Duration) {
+/// One turn: the reply, on one line unless it is code for a person to read, the module it came from, and the time it took.
+fn answer(bot: &Bot, text: &str, memory: &mut Memory, lines: bool) -> (String, Option<&'static str>, Duration) {
     let start = Instant::now();
     let turn = bot.turn(text, memory);
-    let mut reply = turn.reply.split_whitespace().collect::<Vec<_>>().join(" ");
+    let mut reply = if lines && turn.lines { turn.reply } else { turn.reply.split_whitespace().collect::<Vec<_>>().join(" ") };
     if reply.is_empty() {
         reply = "Hello!".into();
     }
@@ -166,7 +166,7 @@ fn details(module: Option<&str>, took: Duration) -> String {
 }
 
 fn one_shot(bot: &Bot, prompt: &str, args: &Args) -> io::Result<()> {
-    let (reply, module, took) = answer(bot, prompt, &mut start(args));
+    let (reply, module, took) = answer(bot, prompt, &mut start(args), true);
     writeln!(io::stdout(), "{reply}")?;
     if args.verbose {
         eprintln!("{}", details(module, took));
@@ -181,7 +181,7 @@ fn pipe(bot: &Bot, args: &Args) -> io::Result<()> {
     let mut line = Vec::new();
     while stdin.read_until(b'\n', &mut line)? > 0 {
         let text = String::from_utf8_lossy(&line);
-        let (reply, module, took) = answer(bot, text.trim_end_matches(['\r', '\n']), &mut memory);
+        let (reply, module, took) = answer(bot, text.trim_end_matches(['\r', '\n']), &mut memory, false);
         writeln!(io::stdout(), "{reply}")?;
         if args.verbose {
             eprintln!("{}", details(module, took));
@@ -265,7 +265,7 @@ fn chat(bot: &Bot, args: &Args) -> io::Result<()> {
             }
             None if text.trim().is_empty() => continue,
             None => {
-                let (reply, module, took) = answer(bot, &text, &mut memory);
+                let (reply, module, took) = answer(bot, &text, &mut memory, true);
                 writeln!(out, "{BOT_PREFIX}{reply}")?;
                 if args.verbose {
                     writeln!(out, "{}", details(module, took))?;

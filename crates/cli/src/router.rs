@@ -66,6 +66,8 @@ impl Memory {
 pub struct Turn {
     pub reply: String,
     pub module: Option<&'static str>,
+    /// Its lines are to be kept, as those of code.
+    pub lines: bool,
 }
 
 /// Whether the rules had no answer to a question, which is when they talk of what they cannot know.
@@ -126,9 +128,10 @@ impl Bot {
             let name = memory.name(lang);
             let code = LANGUAGES.iter().find(|l| l.lang == lang).map_or("en", |l| l.code);
             let safety = turn.module == Some("safety");
-            let offline = online::Offline { lang: code, unsure: unsure(lang, &turn), safety, name: name.as_deref() };
+            let offline =
+                online::Offline { lang: code, unsure: unsure(lang, &turn), reply: &turn.reply, safety, name: name.as_deref() };
             if let Some(found) = online.answer(text, &offline) {
-                turn = Turn { reply: found.text, module: Some(found.module) };
+                turn = Turn { reply: found.text, module: Some(found.module), lines: true };
             }
             memory.online = Some(online);
         }
@@ -150,7 +153,7 @@ impl Bot {
                 memory.english.suggest_name(&name);
             }
             let turn = self.english.get_or_init(english::Bot::load).turn(text, &mut memory.english);
-            return Turn { reply: turn.reply, module: turn.module };
+            return Turn { reply: turn.reply, module: turn.module, lines: false };
         }
         // The engine also learns a name told in another language.
         let own = memory.native.entry(lang).or_default();
@@ -164,6 +167,6 @@ impl Bot {
         if own.user.name.is_none() && before.is_some() {
             memory.forgotten = before;
         }
-        Turn { reply: turn.reply, module: turn.module }
+        Turn { reply: turn.reply, module: turn.module, lines: false }
     }
 }

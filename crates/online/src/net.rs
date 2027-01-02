@@ -13,6 +13,11 @@ pub struct Fail;
 /// Where pages come from: the network, or in tests what was kept of it.
 pub trait Net {
     fn get(&self, url: &str, headers: &[(&str, &str)]) -> Result<String, Fail>;
+
+    /// The user's own token for GitHub, if they gave one.
+    fn github(&self) -> Option<String> {
+        None
+    }
 }
 
 pub struct Http(ureq::Agent);
@@ -37,6 +42,10 @@ impl Default for Http {
 }
 
 impl Net for Http {
+    fn github(&self) -> Option<String> {
+        std::env::var("RUSTBOT_GITHUB_TOKEN").ok().filter(|t| !t.is_empty())
+    }
+
     fn get(&self, url: &str, headers: &[(&str, &str)]) -> Result<String, Fail> {
         let mut request = self.0.get(url);
         for (name, value) in headers {

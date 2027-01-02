@@ -4,6 +4,7 @@
 //! answer first. What they know is kept, and a cry for help is never sent anywhere.
 
 mod ask;
+mod code;
 mod html;
 mod likeness;
 pub mod net;
@@ -12,6 +13,7 @@ mod web;
 mod wiki;
 
 use ask::Ask;
+use code::Code;
 use likeness::{share, start, words};
 use net::{Http, Net};
 use web::Hit;
@@ -22,6 +24,8 @@ pub struct Offline<'a> {
     pub lang: &'a str,
     /// They had no answer.
     pub unsure: bool,
+    /// What they say.
+    pub reply: &'a str,
     /// They took it for a cry for help.
     pub safety: bool,
     /// What the user is called, which is not to be sent.
@@ -56,6 +60,24 @@ impl Default for Online {
 const PAGE: usize = 400;
 /// How well an article or a page has to answer to be given for an answer.
 const LIKE: f32 = 0.62;
+
+/// What is asked for in so many words is sent. A question is, unless there is something private in it, which
+/// the 「I」 of 「how do I」 is not.
+fn sendable(code: &Code, name: Option<&str>) -> bool {
+    match code {
+        Code::How(question) => {
+            let question = rules::re!(r"(?i)\bhow (?:do|can|should|could) i\b").replace(question, |_| "how to".into());
+            ask::may_be_sent(&format!("{question}？"), name)
+        }
+        _ => true,
+    }
+}
+
+/// Whether a reply to a question on a programming language says nothing of it, and so took it for something else.
+fn beside(line: &str, reply: &str) -> bool {
+    let to_it = rules::re!(r"(?i)你|您|\b(?:you|your)\b").is_match(line);
+    !to_it && code::language(line).is_some_and(|language| !reply.to_lowercase().contains(language))
+}
 
 /// What a page says, and where.
 fn quote(text: &str, title: &str, url: &str) -> String {
@@ -117,8 +139,27 @@ impl Online {
                 });
                 (text, "web")
             }
+            Some(Ask::Code(code)) if sendable(&code, offline.name) => match code::find(&*self.net, &code, zh) {
+                Ok(Some(found)) => {
+                    self.links = found.links;
+                    (found.text, "code")
+                }
+                // How something is done may also be written elsewhere.
+                _ => match &code {
+                    Code::How(question) => (self.search(offline.lang, question, true)?, "web"),
+                    _ => (
+                        say(
+                            "没查到，也可能是对方限制了次数。换几个词，或者过会儿再试。",
+                            "I found nothing, or the site has had enough of me for now. Try other words, or later.",
+                        ),
+                        "code",
+                    ),
+                },
+            },
             Some(Ask::Live(query)) if ask::may_be_sent(&format!("{query}？"), offline.name) => (self.live(&query)?, "web"),
-            _ if offline.unsure && ask::may_be_sent(line, offline.name) => (self.search(offline.lang, line, false)?, "web"),
+            _ if (offline.unsure || beside(line, offline.reply)) && ask::may_be_sent(line, offline.name) => {
+                (self.search(offline.lang, line, false)?, "web")
+            }
             _ => return None,
         };
         Some(Reply { text, module })
@@ -144,7 +185,7 @@ impl Online {
         let mut text = quote(&start(&best.text, 200), &best.title, &best.url);
         if told {
             for (i, h) in hits.iter().filter(|h| h.url != best.url).take(2).enumerate() {
-                text += &format!(" [{}] {} {}", i + 2, h.title, h.url);
+                text += &format!("\n[{}] {} {}", i + 2, h.title, h.url);
                 self.links.push(h.url.clone());
             }
         }
@@ -157,7 +198,7 @@ impl Online {
         self.links = hits.iter().take(3).map(|h| h.url.clone()).collect();
         let list =
             hits.iter().take(3).enumerate().map(|(i, h)| format!("[{}] {} - {} {}", i + 1, h.title, start(&h.text, 90), h.url));
-        Some(list.collect::<Vec<_>>().join(" "))
+        Some(list.collect::<Vec<_>>().join("\n"))
     }
 
     fn read(&mut self, url: &str, zh: bool) -> String {
@@ -236,7 +277,7 @@ mod tests {
     }
 
     fn offline(lang: &str, unsure: bool) -> Offline<'_> {
-        Offline { lang, unsure, safety: false, name: None }
+        Offline { lang, unsure, safety: false, reply: "", name: None }
     }
 
     fn text(online: &mut Online, line: &str, offline: &Offline) -> String {
@@ -261,6 +302,33 @@ mod tests {
         let named = Offline { name: Some("Ann"), ..offline("en", true) };
         assert!(o.answer("Who is Ann?", &named).is_none());
         assert!(asked.borrow().is_empty());
+    }
+
+    #[test]
+    fn a_question_on_a_language_taken_for_another_is_looked_up() {
+        assert!(beside("What does lifetime mean in Rust?", "A Lifetime ISA pays 25%"));
+        assert!(!beside("Rust是什么", "Rust 是一门编程语言"));
+        assert!(!beside("你会 Python 吗", "会一点"));
+        assert!(!beside("人生的意义是什么", "没有标准答案"));
+    }
+
+    #[test]
+    fn code_is_found_on_stack_overflow_and_keeps_its_lines() {
+        let (mut o, asked) = online(&[
+            (
+                "/answers",
+                r#"{"items":[{"answer_id":7,"content_license":"CC BY-SA 4.0","body":"<p>So:</p><pre><code>a\n  b</code></pre>"}]}"#,
+            ),
+            ("stackexchange", r#"{"items":[{"question_id":1,"score":9,"title":"Reversing a string in Rust"}]}"#),
+        ]);
+        let said = text(&mut o, "Rust怎么反转字符串？", &offline("zh", false));
+        assert_eq!(
+            said,
+            "Reversing a string in Rust\nSo:\n    a\n      b\n来自 Stack Overflow (CC BY-SA 4.0): https://stackoverflow.com/a/7"
+        );
+        assert!(asked.borrow()[0].contains("tagged=rust") && asked.borrow()[0].contains("q=reverse%20string"));
+        assert!(o.answer("how do I fix my wife's python error", &offline("en", false)).is_none());
+        assert!(text(&mut o, "搜代码 spawn", &offline("zh", false)).contains("RUSTBOT_GITHUB_TOKEN"));
     }
 
     #[test]

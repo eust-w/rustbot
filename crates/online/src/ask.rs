@@ -2,6 +2,8 @@
 
 use rules::re;
 
+use crate::code::{self, Code};
+
 #[derive(Debug, Clone, PartialEq)]
 pub enum Ask {
     /// To search for something, said in so many words.
@@ -13,6 +15,7 @@ pub enum Ask {
     },
     /// What changes from day to day, which no rule can know.
     Live(String),
+    Code(Code),
     Read(String),
     /// One of the addresses found last, from 1.
     Open(usize),
@@ -97,6 +100,9 @@ pub fn ask(text: &str) -> Option<Ask> {
         {
             return Some(Ask::Read(url));
         }
+    }
+    if let Some(code) = code::ask(line) {
+        return Some(Ask::Code(code));
     }
     let said = re!("^(?:请|麻烦|能不能|可以|能)?(?:你)?(?:帮我|给我|替我)?(?:上网|联网|在网上|去网上)?(?:再)?(?:搜索|搜一搜|搜一下|搜搜|搜|百度|谷歌|查一查|查一下|查查)(?:一下)?(?:关于)?[：: ]*(.{2,}?)[。？?！!吗]*$")
         .search(line)
