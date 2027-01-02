@@ -15,14 +15,14 @@
 ## 结构
 
 `crates/online`：`ask`（听懂要做什么）、`net`（唯一发请求的地方，测试时换成存好的应答）、`html`、
-`wiki`、`web`（DuckDuckGo 网页版）、`weather`、`code`、`act`（调用 `cua-driver`）。
+`wiki`、`web`（DuckDuckGo 网页版）、`weather`、`code`、`act`（一步步操作）、`driver`（调用 `cua-driver`）。
 `cli` 里离线引擎答完后，再问 `online` 要不要换掉这句。构建特性 `online`，不要它时程序不含任何网络代码。
 
 ## 步骤
 
 1. 搜索、天气、读网页。
-2. 代码搜索：GitHub 仓库、Stack Overflow、crates.io；有 `GITHUB_TOKEN` 时搜代码内容。
+2. 代码搜索：GitHub 仓库、Stack Overflow、crates.io；有 `RUSTBOT_GITHUB_TOKEN` 时搜代码内容。
 3. 扩大离线回答：合并重复的语料，补没答好的。
-4. 操作：浏览器用单独的环境，桌面只在用户点名的窗口里动。
+4. 操作：浏览器用单独的环境，桌面只在用户点名打开的程序里动。
 
 每一步单独测试和提交。测试不联网。

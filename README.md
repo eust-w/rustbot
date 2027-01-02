@@ -2,7 +2,7 @@
 
 # RustBot
 
-**A chatbot with no model in it.** Nine languages, one file, no network, no GPU — just rules, in Rust.
+**A chatbot with no model in it.** Nine languages, one file, offline unless you say otherwise, no GPU — just rules, in Rust.
 
 [![CI](https://github.com/eust-w/rustbot/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/eust-w/rustbot/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/eust-w/rustbot?color=f0883e)](https://github.com/eust-w/rustbot/releases/latest)
@@ -22,8 +22,9 @@ and was never trained: every reply comes from a rule you can find, read and chan
 
 - **Nine languages in one conversation.** Each line is answered in its own language, and your name and the subject carry over.
 - **Runs anywhere.** One program for Linux, macOS and Windows, on x86, ARM and RISC-V. No Python and nothing to download later.
-- **Private.** It never uses the network, and forgets the conversation when it ends.
-- **Tiny if you want.** An edition with a single language other than English is 2 to 9 MB and answers in milliseconds.
+- **Private.** It uses no network unless you start it with `--online`, and forgets the conversation when it ends.
+- **Online if you want.** It can [search the web, read pages, find code and work a browser](#online), always with the source.
+- **Tiny if you want.** An edition with a single language other than English is 5 to 12 MB and answers in milliseconds.
 - **Explainable.** `-v` names the module behind each reply, and `-s` makes the replies repeatable.
 - **Checked.** English and Chinese were compared with the projects their rules come from, over hundreds of thousands of turns.
 
@@ -94,8 +95,35 @@ echo "法国的首都是哪里" | rustbot                    # one reply for eac
 | `-p TEXT`, `--prompt TEXT` | Reply to this one message and exit |
 | `-i`, `--interactive` | With `-p`: keep chatting after the first reply |
 | `-l LANG`, `--lang LANG` | `auto` (the default) answers each line in its own language; a code such as `en` or `zh` uses only that one |
+| `-o`, `--online` | Look things up on the web: [what it does and what it sends](#online) |
+| `-a`, `--act` | As `-o`, and work web pages and programs as you tell it to |
 | `-s N`, `--seed N` | Get the same wording again |
 | `-v`, `--verbose` | Show the module behind each reply, and the time it took |
+
+## Online
+
+Not in 0.2.0 yet: for now this needs a build from source.
+
+```sh
+rustbot --online
+```
+
+The rules still answer first. With `--online`, RustBot also looks up what they cannot answer, and does as it is told:
+
+| Say | It |
+|---|---|
+| `What is the Higgs boson?` | quotes Wikipedia or a web page, with the link |
+| `search for …`, `open 2`, `more` | searches, opens a result, reads on |
+| `weather in Paris tomorrow` | asks Open-Meteo |
+| `how do I reverse a string in Python` | quotes the best answer on Stack Overflow, with its code |
+| `find a terminal chatbot on GitHub`, `搜一下 npm 日期 包` | lists projects or libraries |
+
+With `--act` it also works a browser of its own and your programs, one step for each line: `open https://… in the browser`,
+`what's on the page`, `type … into the search box`, `click …`, `open Calculator`. This needs
+[cua-driver](https://github.com/trycua/cua). Any button that may send, buy or change something waits for your yes.
+
+There is no model here either: it quotes and does not sum up, and it makes no plans. Cries for help and lines about yourself are not
+looked up. [Where questions go, and the limits](docs/online.md).
 
 ## Languages
 
@@ -125,10 +153,12 @@ the first time that its larger tables are needed.
 
 | Edition | Program | Download |
 |---|---:|---:|
-| `multi` | 81 MB | 28 MB |
-| `en` | 73 MB | 25 MB |
-| `zh` | 9 MB | 3 MB |
-| any other | about 2 MB | about 1 MB |
+| `multi` | 88 MB | 31 MB |
+| `en` | 79 MB | 27 MB |
+| `zh` | 12 MB | 5 MB |
+| any other | about 5 MB | about 2 MB |
+
+These are the sizes of the current source; 0.2.0 is smaller.
 
 ## How good is it?
 

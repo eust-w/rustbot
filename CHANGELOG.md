@@ -2,10 +2,13 @@
 
 ## Unreleased
 
-- **Chinese answers more everyday talk**: 2,817 things people ask about, with some 50,000 ways of asking. They were written with language models while the program was made, each answer checked by a second model; the program itself still has no model and stays offline. No person has reviewed them all.
+- **Online, if you allow it**: with `--online`, questions that the rules cannot answer are looked up on Wikipedia and the web, and answered with a quote and its link. It also tells the weather, searches, reads pages, and finds code on Stack Overflow, GitHub, crates.io and npm. Without the option it uses no network, as before. [What is sent where](docs/online.md).
+- **Web pages and programs**: with `--act` it works a browser with an empty profile, and your programs, one step for each line you say. It needs [cua-driver](https://github.com/trycua/cua), asks before pressing a button that may send or change something, and types no passwords.
+- **Sums in Chinese**: loans, BMI, other number bases, circles, ages and days between dates are worked out instead of explained.
+- **Chinese answers more everyday talk**: 2,661 things people ask about, with some 50,000 ways of asking. They were written with language models while the program was made, each answer checked by a second model; the program itself still has no model. Another 46 entries, on games, paperwork, cars and small skills, were written by a model too and not checked by a second. No person has reviewed them all.
 - **Fewer answers beside the point**: a rule that only happens to find its word in a long line is no longer believed. Of 461 free lines kept apart, 29.3% are answered well (0.2.0: 16.3%) and 17.4% wrongly (0.2.0: 44.0%), as judged by a model.
 - `tools/expand_zh.py` writes more of them, and `eval/judge.py` measures it.
-- The Chinese edition grows from 5 MB to about 9 MB.
+- The Chinese edition grows from 5 MB to about 11 MB, 2 MB of it for the network; every other edition grows by those 2 MB.
 
 ## 0.2.0
 
