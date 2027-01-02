@@ -38,7 +38,7 @@ fn codes(separator: &str) -> String {
     LANGUAGES.iter().map(|l| l.code).collect::<Vec<_>>().join(separator)
 }
 
-const USAGE: &str = "usage: rustbot [-h] [-p TEXT] [-i] [-l LANG] [-o] [-s N] [-v] [--version]";
+const USAGE: &str = "usage: rustbot [-h] [-p TEXT] [-i] [-l LANG] [-o] [-a] [-s N] [-v] [--version]";
 const OPTIONS: &str = "Chat with RustBot, a chatbot written in plain Rust: no model, no weights.
 
 options:
@@ -50,6 +50,8 @@ options:
                         build's languages (%LANGUAGES%) uses only that one
   -o, --online          look up on the web what you ask it to, the weather, and questions that the
                         rules cannot answer; without it RustBot never uses the network
+  -a, --act             as -o, and work a browser of its own and your programs as you tell it to;
+                        needs cua-driver, and asks before anything that may send or change something
   -s N, --seed N        seed for RustBot's choice of wording, to get the same replies again
   -v, --verbose         after each reply, show the module that produced it and the time it took
   --version             show the version and exit
@@ -66,6 +68,8 @@ struct Args {
     seed: Option<i64>,
     /// Whether it may use the network.
     online: bool,
+    /// Whether it may also work pages and programs.
+    act: bool,
     verbose: bool,
 }
 
@@ -88,6 +92,7 @@ fn parse(args: impl IntoIterator<Item = String>) -> Result<Command, String> {
                 "interactive" => 'i',
                 "lang" => 'l',
                 "online" => 'o',
+                "act" => 'a',
                 "seed" => 's',
                 "verbose" => 'v',
                 "help" => 'h',
@@ -125,6 +130,8 @@ fn parse(args: impl IntoIterator<Item = String>) -> Result<Command, String> {
                     out.seed = Some(n.trim().parse().map_err(|_| format!("argument -s/--seed: invalid int value: '{n}'"))?);
                 }
                 'i' => out.interactive = true,
+                'a' if cfg!(feature = "online") => (out.online, out.act) = (true, true),
+                'a' => return Err("argument -a/--act: this build cannot use the network".into()),
                 'o' if cfg!(feature = "online") => out.online = true,
                 'o' => return Err("argument -o/--online: this build cannot use the network".into()),
                 'v' => out.verbose = true,
@@ -155,7 +162,7 @@ fn answer(bot: &Bot, text: &str, memory: &mut Memory, lines: bool) -> (String, O
 fn start(args: &Args) -> Memory {
     #[cfg(feature = "online")]
     if args.online {
-        return Memory::online();
+        return Memory::online(args.act);
     }
     let _ = args;
     Memory::default()
@@ -335,11 +342,19 @@ mod tests {
             lang: Some(LANGUAGES[0].lang),
             seed: Some(3),
             online: false,
+            act: false,
             verbose: true,
         };
         assert_eq!(args(&["-p", "hi there", "-i", "-l", LANGUAGES[0].code, "-s", "3", "-v"]), Ok(Command::Run(want)));
-        let want =
-            Args { prompt: Some("hi".into()), interactive: true, lang: None, seed: Some(-3), online: false, verbose: true };
+        let want = Args {
+            prompt: Some("hi".into()),
+            interactive: true,
+            lang: None,
+            seed: Some(-3),
+            online: false,
+            act: false,
+            verbose: true,
+        };
         assert_eq!(args(&["-ivphi", "--seed=-3", "--lang=auto"]), Ok(Command::Run(want)));
     }
 

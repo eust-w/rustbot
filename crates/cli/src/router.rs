@@ -38,8 +38,10 @@ pub struct Memory {
 
 impl Memory {
     #[cfg(feature = "online")]
-    pub fn online() -> Memory {
-        Memory { online: Some(online::Online::default()), ..Memory::default() }
+    pub fn online(act: bool) -> Memory {
+        let online = online::Online::default();
+        let online = if act { online.acting(Box::new(online::driver::Cua)) } else { online };
+        Memory { online: Some(online), ..Memory::default() }
     }
 
     /// What the user is called, in whichever language it was told.

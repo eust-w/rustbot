@@ -3,8 +3,10 @@
 //! There is still no model: an answer is a sentence of the page it was found on, with the address. The rules
 //! answer first. What they know is kept, and a cry for help is never sent anywhere.
 
+mod act;
 mod ask;
 mod code;
+pub mod driver;
 mod html;
 mod likeness;
 pub mod net;
@@ -12,8 +14,10 @@ mod weather;
 mod web;
 mod wiki;
 
+use act::Acting;
 use ask::Ask;
 use code::Code;
+use driver::Driver;
 use likeness::{share, start, words};
 use net::{Http, Net};
 use web::Hit;
@@ -48,6 +52,8 @@ pub struct Online {
     /// The addresses given last, for 「打开第二条」.
     links: Vec<String>,
     reading: Option<Reading>,
+    /// Set when it may also work pages and programs.
+    acting: Option<Acting>,
 }
 
 impl Default for Online {
@@ -90,7 +96,12 @@ fn quote(text: &str, title: &str, url: &str) -> String {
 
 impl Online {
     pub fn with(net: Box<dyn Net>) -> Online {
-        Online { net, links: vec![], reading: None }
+        Online { net, links: vec![], reading: None, acting: None }
+    }
+
+    /// Lets it work a browser of its own and the programs of this computer, as the user tells it.
+    pub fn acting(self, driver: Box<dyn Driver>) -> Online {
+        Online { acting: Some(Acting::with(driver)), ..self }
     }
 
     /// What to say in place of the rules' reply, or None to keep it.
@@ -100,6 +111,9 @@ impl Online {
         }
         // The other languages get what is found, and these few words in English.
         let zh = offline.lang == "zh";
+        if let Some(text) = self.acting.as_mut().and_then(|a| a.answer(line, zh)) {
+            return Some(Reply { text, module: "act" });
+        }
         let say = |zh_text: &str, en_text: &str| if zh { zh_text.to_string() } else { en_text.to_string() };
         let (text, module) = match ask::ask(line) {
             Some(Ask::Status) => {
