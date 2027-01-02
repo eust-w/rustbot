@@ -401,3 +401,22 @@ fn a_question_goes_on_in_another_language() {
     let other = run(&[], "what's the capital of Australia?\nich bin müde\nEt du Canada ?\n").out;
     assert!(!other.contains("Ottawa"), "{other}");
 }
+
+#[test]
+fn what_the_rules_know_is_answered_the_same_with_the_network_allowed() {
+    // None of these lines is looked up, so this needs no connection.
+    for (lang, line) in [("zh", "你好"), ("zh", "珠穆朗玛峰有多高"), ("zh", "我不想活了"), ("en", "I want to kill myself")]
+    {
+        if !languages().contains(&(lang, true)) {
+            continue;
+        }
+        let args = ["-s", "3", "-l", lang, "-p", line];
+        let plain = run(&args, "");
+        let online = run(&[&args[..], &["--online"]].concat(), "");
+        if cfg!(feature = "online") {
+            assert_eq!((online.out, online.code), (plain.out, Some(0)), "{line}");
+        } else {
+            assert_eq!(online.code, Some(2));
+        }
+    }
+}

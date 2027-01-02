@@ -31,9 +31,27 @@ pub struct Memory {
     topic: Option<Topic>,
     /// A name the user asked one engine to forget, which the others are not to bring back.
     forgotten: Option<String>,
+    /// What was found on the network, when the user allows it to be used.
+    #[cfg(feature = "online")]
+    online: Option<online::Online>,
 }
 
 impl Memory {
+    #[cfg(feature = "online")]
+    pub fn online() -> Memory {
+        Memory { online: Some(online::Online::default()), ..Memory::default() }
+    }
+
+    /// What the user is called, in whichever language it was told.
+    #[cfg(feature = "online")]
+    fn name(&self, lang: Lang) -> Option<String> {
+        #[cfg(feature = "en")]
+        if lang == Lang::En {
+            return self.english.name().or_else(|| self.name_from_others(lang));
+        }
+        self.native.get(&lang).and_then(|m| m.user.name.clone()).or_else(|| self.name_from_others(lang))
+    }
+
     /// The user's name as an engine other than that of `lang` knows it. English, which also takes for names
     /// what is none, comes last.
     fn name_from_others(&self, lang: Lang) -> Option<String> {
@@ -48,6 +66,22 @@ impl Memory {
 pub struct Turn {
     pub reply: String,
     pub module: Option<&'static str>,
+}
+
+/// Whether the rules had no answer to a question, which is when they talk of what they cannot know.
+#[cfg(feature = "online")]
+fn unsure(lang: Lang, turn: &Turn) -> bool {
+    match (lang, turn.module) {
+        #[cfg(feature = "en")]
+        (Lang::En, module) => {
+            matches!(module, None | Some("greeting"))
+                && rules::re!(r"(?i)beyond what I know|can't (?:see|check|look)|from here|Wikipedia|official|search|only get what you type|publishes it|That's the lot I have|don't know")
+                    .is_match(&turn.reply)
+        }
+        (_, None | Some("fallback")) => true,
+        (_, Some("identity")) => turn.reply.contains("联网"),
+        _ => false,
+    }
 }
 
 /// One turn of the handwritten engine of a language.
@@ -85,6 +119,24 @@ impl Bot {
 
     /// One turn. Updates the memory in place.
     pub fn turn(&self, text: &str, memory: &mut Memory) -> Turn {
+        #[allow(unused_mut)]
+        let mut turn = self.rules(text, memory);
+        #[cfg(feature = "online")]
+        if let (Some(mut online), Some(lang)) = (memory.online.take(), memory.lang) {
+            let name = memory.name(lang);
+            let code = LANGUAGES.iter().find(|l| l.lang == lang).map_or("en", |l| l.code);
+            let safety = turn.module == Some("safety");
+            let offline = online::Offline { lang: code, unsure: unsure(lang, &turn), safety, name: name.as_deref() };
+            if let Some(found) = online.answer(text, &offline) {
+                turn = Turn { reply: found.text, module: Some(found.module) };
+            }
+            memory.online = Some(online);
+        }
+        turn
+    }
+
+    /// What the rules make of a line.
+    fn rules(&self, text: &str, memory: &mut Memory) -> Turn {
         // A line that could be in any language, such as a sum, stays with the one being spoken.
         let spoken = || detect(text, memory.lang).or(memory.lang).unwrap_or(LANGUAGES[0].lang);
         let lang = self.lang.unwrap_or_else(spoken);

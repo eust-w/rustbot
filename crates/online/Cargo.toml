@@ -1,0 +1,13 @@
+[package]
+name = "online"
+description = "What RustBot looks up on the network, when it is allowed to"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+rules = { path = "../rules" }
+serde_json = "1"
+# With ring, which builds for every system of the releases without more than a C compiler.
+ureq = { version = "3", default-features = false, features = ["rustls-no-provider", "rustls-webpki-roots", "gzip", "charset"] }
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }

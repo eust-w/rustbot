@@ -38,7 +38,7 @@ fn codes(separator: &str) -> String {
     LANGUAGES.iter().map(|l| l.code).collect::<Vec<_>>().join(separator)
 }
 
-const USAGE: &str = "usage: rustbot [-h] [-p TEXT] [-i] [-l LANG] [-s N] [-v] [--version]";
+const USAGE: &str = "usage: rustbot [-h] [-p TEXT] [-i] [-l LANG] [-o] [-s N] [-v] [--version]";
 const OPTIONS: &str = "Chat with RustBot, a chatbot written in plain Rust: no model, no weights.
 
 options:
@@ -48,6 +48,8 @@ options:
   -i, --interactive     with -p: keep chatting after the first reply
   -l LANG, --lang LANG  auto (default) answers each line in its own language; one of this
                         build's languages (%LANGUAGES%) uses only that one
+  -o, --online          look up on the web what you ask it to, the weather, and questions that the
+                        rules cannot answer; without it RustBot never uses the network
   -s N, --seed N        seed for RustBot's choice of wording, to get the same replies again
   -v, --verbose         after each reply, show the module that produced it and the time it took
   --version             show the version and exit
@@ -62,6 +64,8 @@ struct Args {
     /// None for the language of each line.
     lang: Option<Lang>,
     seed: Option<i64>,
+    /// Whether it may use the network.
+    online: bool,
     verbose: bool,
 }
 
@@ -83,6 +87,7 @@ fn parse(args: impl IntoIterator<Item = String>) -> Result<Command, String> {
                 "prompt" => 'p',
                 "interactive" => 'i',
                 "lang" => 'l',
+                "online" => 'o',
                 "seed" => 's',
                 "verbose" => 'v',
                 "help" => 'h',
@@ -120,6 +125,8 @@ fn parse(args: impl IntoIterator<Item = String>) -> Result<Command, String> {
                     out.seed = Some(n.trim().parse().map_err(|_| format!("argument -s/--seed: invalid int value: '{n}'"))?);
                 }
                 'i' => out.interactive = true,
+                'o' if cfg!(feature = "online") => out.online = true,
+                'o' => return Err("argument -o/--online: this build cannot use the network".into()),
                 'v' => out.verbose = true,
                 'h' => return Ok(Command::Help),
                 'V' => return Ok(Command::Version),
@@ -144,12 +151,22 @@ fn answer(bot: &Bot, text: &str, memory: &mut Memory) -> (String, Option<&'stati
     (reply, turn.module, start.elapsed())
 }
 
+/// The memory of a new conversation.
+fn start(args: &Args) -> Memory {
+    #[cfg(feature = "online")]
+    if args.online {
+        return Memory::online();
+    }
+    let _ = args;
+    Memory::default()
+}
+
 fn details(module: Option<&str>, took: Duration) -> String {
     format!("[module: {} | {:.0} ms]", module.unwrap_or("none"), took.as_secs_f64() * 1000.0)
 }
 
 fn one_shot(bot: &Bot, prompt: &str, args: &Args) -> io::Result<()> {
-    let (reply, module, took) = answer(bot, prompt, &mut Memory::default());
+    let (reply, module, took) = answer(bot, prompt, &mut start(args));
     writeln!(io::stdout(), "{reply}")?;
     if args.verbose {
         eprintln!("{}", details(module, took));
@@ -159,7 +176,7 @@ fn one_shot(bot: &Bot, prompt: &str, args: &Args) -> io::Result<()> {
 
 /// Input that is not a terminal: one reply per line.
 fn pipe(bot: &Bot, args: &Args) -> io::Result<()> {
-    let mut memory = Memory::default();
+    let mut memory = start(args);
     let mut stdin = io::stdin().lock();
     let mut line = Vec::new();
     while stdin.read_until(b'\n', &mut line)? > 0 {
@@ -217,7 +234,7 @@ fn chat(bot: &Bot, args: &Args) -> io::Result<()> {
         _ => Input::Plain,
     };
     opening(&mut out, &screen)?;
-    let mut memory = Memory::default();
+    let mut memory = start(args);
     let mut first = args.prompt.clone();
     loop {
         let text = match first.take() {
@@ -234,7 +251,7 @@ fn chat(bot: &Bot, args: &Args) -> io::Result<()> {
             Some(screen::Command::Exit) => return Ok(()),
             Some(screen::Command::Help) => writeln!(out, "{}\n", screen.help)?,
             Some(screen::Command::Reset) => {
-                memory = Memory::default();
+                memory = start(args);
                 if let Some(n) = args.seed {
                     seed(n);
                 }
@@ -317,10 +334,12 @@ mod tests {
             interactive: true,
             lang: Some(LANGUAGES[0].lang),
             seed: Some(3),
+            online: false,
             verbose: true,
         };
         assert_eq!(args(&["-p", "hi there", "-i", "-l", LANGUAGES[0].code, "-s", "3", "-v"]), Ok(Command::Run(want)));
-        let want = Args { prompt: Some("hi".into()), interactive: true, lang: None, seed: Some(-3), verbose: true };
+        let want =
+            Args { prompt: Some("hi".into()), interactive: true, lang: None, seed: Some(-3), online: false, verbose: true };
         assert_eq!(args(&["-ivphi", "--seed=-3", "--lang=auto"]), Ok(Command::Run(want)));
     }
 

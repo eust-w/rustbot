@@ -9,9 +9,11 @@ license.workspace = true
 name = "rustbot"
 path = "src/main.rs"
 
-# The languages the bot speaks. A build needs at least one.
+# The languages the bot speaks. A build needs at least one. Without `online` the program has nothing in it
+# that could use the network.
 [features]
-default = ["ar", "de", "en", "es", "fr", "ja", "ko", "ru", "zh"]
+default = ["ar", "de", "en", "es", "fr", "ja", "ko", "online", "ru", "zh"]
+online = ["dep:online"]
 ar = ["dep:bot_intl", "bot_intl/ar"]
 de = ["dep:bot_intl", "bot_intl/de"]
 en = ["dep:bot"]
@@ -27,6 +29,7 @@ bot = { path = "../bot", optional = true }
 bot_cn_more = { path = "../bot_cn_more", optional = true }
 bot_intl = { path = "../bot_intl", optional = true, default-features = false }
 bot_ja = { path = "../bot_ja", optional = true }
+online = { path = "../online", optional = true }
 pyrt = { path = "../pyrt" }
 rules = { path = "../rules" }
 rustyline = { version = "15", default-features = false }

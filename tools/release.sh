@@ -33,7 +33,7 @@ for languages in "$@"; do
     esac
     name=rustbot-$edition-$target
     # shellcheck disable=SC2086
-    cargo "${CARGO_BUILD:-build}" --release --locked -p rustbot --no-default-features --features "$languages" $cross
+    cargo "${CARGO_BUILD:-build}" --release --locked -p rustbot --no-default-features --features "$languages,online" $cross
     rm -rf "dist/$name"
     mkdir "dist/$name"
     cp LICENSE THIRD-PARTY.txt README.md README.zh-CN.md "dist/$name/"
