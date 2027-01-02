@@ -9,7 +9,7 @@ extern crate rules;
 
 mod lunar;
 mod modules;
-mod number;
+pub mod number;
 pub mod text;
 
 pub use modules::{scripted, ENGINE};

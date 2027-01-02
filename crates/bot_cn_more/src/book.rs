@@ -6,7 +6,7 @@ use bot_cn::scripted::words;
 use rules::book::Book;
 use rules::runtime::{Replies, Turn};
 
-pub const FILES: [&str; 7] = [
+pub const FILES: [&str; 8] = [
     include_str!("../data/home.txt"),
     include_str!("../data/food.txt"),
     include_str!("../data/health.txt"),
@@ -14,6 +14,7 @@ pub const FILES: [&str; 7] = [
     include_str!("../data/world.txt"),
     include_str!("../data/talk.txt"),
     include_str!("../data/more.txt"),
+    include_str!("../data/daily.txt"),
 ];
 
 static BOOK: LazyLock<Book> = LazyLock::new(|| Book::new(words(&FILES)));

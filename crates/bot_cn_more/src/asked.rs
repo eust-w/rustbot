@@ -227,20 +227,30 @@ pub fn closest(text: &str) -> Option<Closest> {
     of(&likeness(text))
 }
 
+/// Whether two things are so much alike that either answers a question about the other: 「冰箱除味」 and
+/// 「冰箱异味怎么去除」. Being close to both is no doubt about what is asked.
+fn kin(a: &str, b: &str) -> bool {
+    let (a, b) = (parts(a), parts(b));
+    let both = a.iter().filter(|p| b.contains(p)).count();
+    // A name is most of a short title, and there are many things to ask about one person.
+    both >= 5 && 200 * both >= KIN * (a.len() + b.len())
+}
+
 /// The closest of this file or of the books. The two tell of some of the same things, so an entry has to be
 /// ahead only of the others of its own.
 fn of(like: &[f32]) -> Option<Closest> {
     let index = &*INDEX;
     let first = |places: std::ops::Range<usize>| {
-        let (mut best, mut next) = ((0.0, None), 0.0);
-        for (like, entry) in places.map(|i| (like[i], &index.entries[i])) {
-            if like > best.0 {
-                next = best.0;
-                best = (like, Some(entry));
-            } else if like > next {
-                next = like;
-            }
+        let mut near = places.map(|i| (like[i], &index.entries[i])).filter(|n| n.0 > 0.0).collect::<Vec<_>>();
+        // Only the first few can matter, and sorting them all would take longer than all the rest.
+        let few = 6.min(near.len());
+        if few < near.len() {
+            near.select_nth_unstable_by(few, |a, b| b.0.total_cmp(&a.0));
         }
+        near.truncate(few);
+        near.sort_by(|a, b| b.0.total_cmp(&a.0));
+        let best = (near.first().map_or(0.0, |n| n.0), near.first().map(|n| n.1));
+        let next = near.iter().skip(1).find(|n| !kin(near[0].1.title, n.1.title)).map_or(0.0, |n| n.0);
         best.1.map(|e| Closest { like: best.0, ahead: best.0 - next, title: e.title, reply: e.reply })
     };
     let (asked, book) = (first(0..index.asked), first(index.asked..index.entries.len()));
@@ -251,6 +261,8 @@ fn of(like: &[f32]) -> Option<Closest> {
     }
 }
 
+/// The share of two titles, in hundredths, that makes them kin: twice what they have in common of all they have.
+const KIN: usize = 50;
 /// How close, and how far ahead, an entry has to be to be answered. These numbers are the best found on
 /// questions that the entries were not written from.
 const LIKE: f32 = 0.22;
